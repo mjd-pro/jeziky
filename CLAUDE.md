@@ -29,3 +29,15 @@ Do not work on this PC (2026-12-23):
   Never commit keystores.
 
 Keep output small: pipe through `tail`, grep for `error`/`FAILED`.
+
+## Releases (from 0.2.0)
+
+- Bump the version in `package.json` and `android/app/build.gradle` (`versionCode` +1, `versionName`), write
+  `docs/release-notes/vX.Y.Z.sl.md`, push tag `vX.Y.Z`. "Build Jeziky" builds everything, writes `SHA256SUMS` and creates
+  a **draft** release; Matic publishes it. Run the workflow by hand (no tag) for a test build without a release.
+- The APK is signed with Jeziky's release key (alias `jeziky`, valid until 2054), kept outside the repo in
+  `..\Signing\` and in the GitHub secrets `JEZIKY_KEYSTORE_B64` / `JEZIKY_KS_PASS`. Losing it means Obtainium and
+  Android can't update installed apps; keep a backup off this PC.
+- macOS jobs have not got a runner on this account so far (`macos-latest` and `macos-15` both stay queued); the macOS
+  job adds DMGs to the draft by itself if it ever runs.
+- `release.yml` (tags `jeziky-v*`) is the later App Centre path; don't use it before the SDK migration.

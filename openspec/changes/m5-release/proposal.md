@@ -13,9 +13,9 @@ got a machine on GitHub so far.
   the Slovenian note. Matic publishes it.
 - **macOS:** runs on an explicit runner label instead of `macos-latest`, and adds its DMGs and their checksums to
   the draft when it finishes, so a slow macOS queue doesn't hold up the rest.
-- **Release note:** `docs/release/v0.2.0.sl.md`.
+- **Release note:** `docs/release-notes/v0.2.0.sl.md`.
 
 ## Impact
 
 - No behaviour change in the app (`skip_specs`).
-- Files: `.github/workflows/build.yml`, `android/app/build.gradle`, `docs/release/`, `CLAUDE.md`, `../BUGS.md`.
+- Files: `.github/workflows/build.yml`, `android/app/build.gradle`, `docs/release-notes/`, `CLAUDE.md`, `../BUGS.md`.
