@@ -45,6 +45,18 @@ export function App({ store, syncer }: { store: Store; syncer: Syncer }) {
     return () => mq.removeEventListener('change', fn);
   }, [store, version]);
 
+  // Top bar sits on the glow until the page scrolls (navigation spec, sticky top bar).
+  useEffect(() => {
+    const fn = () => {
+      const on = window.scrollY > 8;
+      if (on) document.documentElement.dataset.scrolled = '';
+      else delete document.documentElement.dataset.scrolled;
+    };
+    fn();
+    window.addEventListener('scroll', fn, { passive: true });
+    return () => window.removeEventListener('scroll', fn);
+  }, [screen]);
+
   // start where we left off
   useEffect(() => {
     if (booted) return;
@@ -151,7 +163,8 @@ export function App({ store, syncer }: { store: Store; syncer: Syncer }) {
 
   return (
     <Ctx.Provider value={ctx}>
-      <div className={tab ? 'app has-bar' : 'app'}>
+      <div className={(tab ? 'app has-bar' : 'app') + (screen.name === 'home' && person && course ? ' wide' : '')}>
+        <div className={screen.name === 'home' ? 'glow' : 'glow short'} aria-hidden="true" />
         {view}
         <ReportFooter />
       </div>

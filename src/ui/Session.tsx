@@ -12,6 +12,7 @@ import { ResourceCard } from './ResourceCard';
 import { daysLabel, type TKey } from '../i18n';
 import { dayKey } from '../core/util';
 import { setReportContext } from '../core/report';
+import { stepChips } from '../core/home';
 import { recentCourseReport } from '../core/recent';
 import { desktop } from '../platform';
 import { PACK_METAS } from '../packs';
@@ -94,23 +95,39 @@ export function Session({ extra }: { extra?: boolean }) {
   }
 
   const title = t(STEP_LABEL[step]);
+  const chips = stepChips(steps.length, stepIdx);
   return (
     <>
-      <div className="top">
-        <h1>{title}</h1>
+      <div className="top sess-head">
+        <h1 className="sr-only">{title}</h1>
+        <button className="sess-close" onClick={() => nav({ name: 'home' })} aria-label={t('close')}>
+          <IconClose />
+        </button>
+        <div className="sess-bar" role="progressbar" aria-valuemin={0} aria-valuemax={steps.length} aria-valuenow={stepIdx + 1}>
+          <i style={{ width: `${(100 * (stepIdx + 1)) / steps.length}%` }} />
+        </div>
+        <span className="sess-count">
+          {stepIdx + 1} / {steps.length}
+        </span>
         {step !== 'cards' && (
-          <button className="btn ghost small" onClick={next}>
+          <button className="sess-skip" onClick={next}>
             {t('skip')}
           </button>
         )}
-        <button className="btn ghost iconbtn" onClick={() => nav({ name: 'home' })} aria-label={t('close')}>
-          <IconClose />
-        </button>
-      </div>
-      <div className="steps">
-        {steps.map((s, i) => (
-          <i key={s} className={i < stepIdx ? 'done' : i === stepIdx ? 'on' : ''} title={t(STEP_LABEL[s])} />
-        ))}
+        <div className="chips">
+          {steps.slice(0, chips.done).map((s) => (
+            <span key={s} className="done" title={t(STEP_LABEL[s])} aria-label={t(STEP_LABEL[s])}>
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="#fff" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M5 12.5l4.5 4.5L19 7.5" />
+              </svg>
+            </span>
+          ))}
+          <span className="cur" aria-current="step">
+            {title}
+          </span>
+          {chips.next !== null && <span>{t(STEP_LABEL[steps[chips.next]])}</span>}
+          {chips.more > 0 && <span>+{chips.more}</span>}
+        </div>
       </div>
 
       {step === 'cards' && (

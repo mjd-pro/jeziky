@@ -93,12 +93,13 @@ describe('phone recovery through the hub', () => {
 });
 
 describe('name and ID', () => {
-  it('uses Jeziky and si.lutrik.jeziky everywhere, version 0.2.0', () => {
+  it('uses Jeziky and si.lutrik.jeziky everywhere, one version on every platform', () => {
     const pkg = JSON.parse(read('package.json'));
-    expect([pkg.productName, pkg.build.productName, pkg.build.appId, pkg.version]).toEqual(['Jeziky', 'Jeziky', 'si.lutrik.jeziky', '0.2.0']);
+    expect([pkg.productName, pkg.build.productName, pkg.build.appId]).toEqual(['Jeziky', 'Jeziky', 'si.lutrik.jeziky']);
+    const v = String(pkg.version).replace(/\./g, '\\.');
     expect(JSON.parse(read('capacitor.config.json'))).toMatchObject({ appId: 'si.lutrik.jeziky', appName: 'Jeziky' });
-    expect(read('android/app/build.gradle')).toMatch(/applicationId "si\.lutrik\.jeziky"[\s\S]*versionName "0\.2\.0"/);
-    expect(read('android-lite/AndroidManifest.xml')).toMatch(/package="si\.lutrik\.jeziky"[\s\S]*versionName="0\.2\.0"[\s\S]*android:label="Jeziky"/);
+    expect(read('android/app/build.gradle')).toMatch(new RegExp(`applicationId "si\\.lutrik\\.jeziky"[\\s\\S]*versionName "${v}"`));
+    expect(read('android-lite/AndroidManifest.xml')).toMatch(new RegExp(`package="si\\.lutrik\\.jeziky"[\\s\\S]*versionName="${v}"[\\s\\S]*android:label="Jeziky"`));
     expect(read('index.html')).toContain('<title>Jeziky</title>');
   });
 

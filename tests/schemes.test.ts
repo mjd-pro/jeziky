@@ -48,7 +48,7 @@ describe('colour schemes', () => {
 
   it('every scheme is readable in light and dark', () => {
     for (const s of SCHEMES)
-      for (const [dark, bg] of [[false, '#eef1f5'], [true, '#121418']] as const) {
+      for (const [dark, bg] of [[false, '#ebe8e2'], [true, '#1f1e1c']] as const) {
         const { a1, a2, acc } = colours(s, dark);
         expect(contrast(a2, '#ffffff'), `${s} ${dark ? 'dark' : 'light'} white on gradient end`).toBeGreaterThanOrEqual(4.5);
         expect(contrast(a1, '#ffffff'), `${s} ${dark ? 'dark' : 'light'} white on fill`).toBeGreaterThanOrEqual(4.5);
