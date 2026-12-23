@@ -16,8 +16,22 @@ android {
             ignoreAssetsPattern = '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
         }
     }
+    // Release signing (M5): Jeziky's own key, given by the build (GitHub secrets), never committed.
+    // Without these variables only the debug APK can be built.
+    def ks = System.getenv("JEZIKY_KEYSTORE")
+    signingConfigs {
+        if (ks) {
+            release {
+                storeFile file(ks)
+                storePassword System.getenv("JEZIKY_KS_PASS")
+                keyAlias "jeziky"
+                keyPassword System.getenv("JEZIKY_KS_PASS")
+            }
+        }
+    }
     buildTypes {
         release {
+            if (ks) signingConfig signingConfigs.release
             minifyEnabled false
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
         }
