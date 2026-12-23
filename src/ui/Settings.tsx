@@ -43,13 +43,38 @@ export function Settings() {
         <div className="field" style={{ marginTop: 14 }}>
           <span>{t('colours')}</span>
           {/* per device, like the theme */}
-          <div className="seg schemes">
+          <div className="scheme-cards" role="radiogroup" aria-label={t('colours')}>
             {SCHEMES.map((s) => (
-              <button key={s} className={scheme === s ? 'on' : ''} aria-pressed={scheme === s} onClick={() => void store.saveMeta({ scheme: s })}>
-                <i className="swatch" style={{ background: `linear-gradient(135deg, ${SCHEME_SWATCH[s][0]}, ${SCHEME_SWATCH[s][1]})` }} />
-                {t(`scheme_${s}`)}
+              <button
+                key={s}
+                role="radio"
+                aria-checked={scheme === s}
+                className={'scheme-card' + (scheme === s ? ' on' : '')}
+                onClick={() => void store.saveMeta({ scheme: s })}
+              >
+                <span className="sw" style={{ background: `linear-gradient(100deg, ${SCHEME_SWATCH[s][0]}, ${SCHEME_SWATCH[s][1]})` }} />
+                <span className="nm">
+                  <span>
+                    <b>{t(`scheme_${s}`)}</b>
+                    <small>{t(`schemeSub_${s}`)}</small>
+                  </span>
+                  {scheme === s && (
+                    <span className="ok">
+                      <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="var(--panel)" strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round">
+                        <path d="M5 12.5l4.5 4.5L19 7.5" />
+                      </svg>
+                    </span>
+                  )}
+                </span>
               </button>
             ))}
+          </div>
+          <div className="scheme-preview" aria-hidden="true">
+            <span className="btn primary small">{t('startShort')}</span>
+            <span className="track">
+              <i />
+            </span>
+            <b style={{ color: 'var(--acc)', fontSize: 14 }}>62 %</b>
           </div>
         </div>
         {person && (

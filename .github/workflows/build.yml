@@ -110,7 +110,8 @@ jobs:
           cd out && sha256sum * > SHA256SUMS && cat SHA256SUMS && cd ..
           NOTE="docs/release-notes/$TAG.sl.md"
           test -f "$NOTE" || { echo "::error::$NOTE missing"; exit 1; }
-          gh release create "$TAG" out/* --draft --title "Jeziky ${TAG#v}" --notes-file "$NOTE"
+          pre=""; [[ "$TAG" == *-* ]] && pre="--prerelease"   # v0.3.0-beta.1 → prerelease
+          gh release create "$TAG" out/* --draft $pre --title "Jeziky ${TAG#v}" --notes-file "$NOTE"
 
   macos:
     # Explicit label: macos-latest sat in the queue for hours on this repo.
