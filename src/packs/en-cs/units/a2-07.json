@@ -1,0 +1,944 @@
+{
+  "id": "a2-07",
+  "level": "A2",
+  "order": 7,
+  "title": {
+    "t": "U lékaře",
+    "s": "At the doctor's"
+  },
+  "intro": "In this unit you learn to make an appointment, describe your symptoms, understand the doctor's instructions and get medicine at the pharmacy. Grammar: the conditional (bych, bys …) for polite requests and advice, and ať and Mám …? for instructions.",
+  "items": [
+    {
+      "id": "a2-07-002",
+      "kind": "word",
+      "t": "praktický lékař",
+      "s": "GP, family doctor",
+      "pos": "noun",
+      "g": "m",
+      "forms": "praktický lékař, praktického lékaře",
+      "ex": {
+        "t": "Nejdřív zavolejte svému praktickému lékaři.",
+        "s": "First call your GP."
+      },
+      "tags": [
+        "health",
+        "people"
+      ]
+    },
+    {
+      "id": "a2-07-003",
+      "kind": "word",
+      "t": "zubař",
+      "s": "dentist",
+      "pos": "noun",
+      "g": "m",
+      "forms": "zubař, zubaře",
+      "n": "Masculine animate. A woman is zubařka.",
+      "ex": {
+        "t": "Zítra jdu k zubaři.",
+        "s": "I'm going to the dentist tomorrow."
+      },
+      "tags": [
+        "health",
+        "people"
+      ]
+    },
+    {
+      "id": "a2-07-005",
+      "kind": "word",
+      "t": "pacient",
+      "s": "patient",
+      "pos": "noun",
+      "g": "m",
+      "forms": "pacient, pacienta",
+      "n": "Masculine animate. A woman is pacientka.",
+      "ex": {
+        "t": "V čekárně je dnes hodně pacientů.",
+        "s": "There are a lot of patients in the waiting room today."
+      },
+      "tags": [
+        "health",
+        "people"
+      ]
+    },
+    {
+      "id": "a2-07-006",
+      "kind": "word",
+      "t": "ordinace",
+      "s": "doctor's surgery, consulting room",
+      "pos": "noun",
+      "g": "f",
+      "forms": "ordinace, ordinace",
+      "ex": {
+        "t": "Ordinace je ve druhém patře.",
+        "s": "The surgery is on the second floor."
+      },
+      "tags": [
+        "health",
+        "places"
+      ]
+    },
+    {
+      "id": "a2-07-007",
+      "kind": "word",
+      "t": "čekárna",
+      "s": "waiting room",
+      "pos": "noun",
+      "g": "f",
+      "forms": "čekárna, čekárny",
+      "ex": {
+        "t": "Počkejte prosím v čekárně.",
+        "s": "Please wait in the waiting room."
+      },
+      "tags": [
+        "health",
+        "places"
+      ]
+    },
+    {
+      "id": "a2-07-008",
+      "kind": "word",
+      "t": "pohotovost",
+      "s": "emergency service, out-of-hours clinic",
+      "pos": "noun",
+      "g": "f",
+      "forms": "pohotovost, pohotovosti",
+      "n": "Zubní pohotovost = emergency dentist.",
+      "ex": {
+        "t": "V noci jsme museli jet na pohotovost.",
+        "s": "We had to go to the emergency clinic in the night."
+      },
+      "tags": [
+        "health",
+        "places"
+      ]
+    },
+    {
+      "id": "a2-07-011",
+      "kind": "word",
+      "t": "recept",
+      "s": "prescription; recipe",
+      "pos": "noun",
+      "g": "m",
+      "forms": "recept, receptu",
+      "n": "Na recept = on prescription. Often electronic (eRecept): you get a code.",
+      "ex": {
+        "t": "Tenhle lék je jen na recept.",
+        "s": "This medicine is prescription only."
+      },
+      "ff": {
+        "cs": "receipt",
+        "cs_means": "účtenka"
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a2-07-013",
+      "kind": "word",
+      "t": "prášek",
+      "s": "pill",
+      "pos": "noun",
+      "g": "m",
+      "forms": "prášek, prášku",
+      "n": "Everyday word for a pill (also 'powder'). Prášek proti bolesti = painkiller.",
+      "ex": {
+        "t": "Vezměte si prášek proti bolesti.",
+        "s": "Take a painkiller."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a2-07-014",
+      "kind": "word",
+      "t": "tableta",
+      "s": "tablet",
+      "pos": "noun",
+      "g": "f",
+      "forms": "tableta, tablety",
+      "ex": {
+        "t": "Berte jednu tabletu třikrát denně.",
+        "s": "Take one tablet three times a day."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a2-07-016",
+      "kind": "word",
+      "t": "kašel",
+      "s": "cough",
+      "pos": "noun",
+      "g": "m",
+      "forms": "kašel, kašle",
+      "ex": {
+        "t": "Mám suchý kašel.",
+        "s": "I have a dry cough."
+      },
+      "tags": [
+        "health",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "a2-07-017",
+      "kind": "word",
+      "t": "rýma",
+      "s": "runny nose, cold",
+      "pos": "noun",
+      "g": "f",
+      "forms": "rýma, rýmy",
+      "ex": {
+        "t": "Mám rýmu a bolí mě v krku.",
+        "s": "I have a cold and a sore throat."
+      },
+      "tags": [
+        "health",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "a2-07-020",
+      "kind": "word",
+      "t": "alergie",
+      "s": "allergy",
+      "pos": "noun",
+      "g": "f",
+      "forms": "alergie, alergie",
+      "n": "Alergie na + accusative: alergie na pyl.",
+      "ex": {
+        "t": "Mám alergii na penicilin.",
+        "s": "I'm allergic to penicillin."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a2-07-021",
+      "kind": "word",
+      "t": "tlak",
+      "s": "blood pressure; pressure",
+      "pos": "noun",
+      "g": "m",
+      "forms": "tlak, tlaku",
+      "ex": {
+        "t": "Máte trochu vysoký tlak.",
+        "s": "Your blood pressure is a bit high."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a2-07-022",
+      "kind": "word",
+      "t": "zdravotní pojištění",
+      "s": "health insurance",
+      "pos": "noun",
+      "g": "n",
+      "forms": "zdravotní pojištění, zdravotního pojištění",
+      "n": "The insurance company is pojišťovna; you show your insurance card (kartička pojištěnce).",
+      "ex": {
+        "t": "Máte zdravotní pojištění?",
+        "s": "Do you have health insurance?"
+      },
+      "tags": [
+        "health",
+        "office"
+      ]
+    },
+    {
+      "id": "a2-07-023",
+      "kind": "word",
+      "t": "neschopenka",
+      "s": "sick note",
+      "pos": "noun",
+      "g": "f",
+      "forms": "neschopenka, neschopenky",
+      "n": "Everyday word. The official term is pracovní neschopnost.",
+      "ex": {
+        "t": "Doktor mi dal neschopenku na týden.",
+        "s": "The doctor gave me a sick note for a week."
+      },
+      "tags": [
+        "health",
+        "work"
+      ]
+    },
+    {
+      "id": "a2-07-024",
+      "kind": "word",
+      "t": "objednat se",
+      "s": "to make an appointment",
+      "pos": "verb",
+      "forms": "objednat se, objednám se",
+      "n": "Perfective. Objednat se k lékaři = make an appointment with the doctor.",
+      "ex": {
+        "t": "Musím se objednat k zubaři.",
+        "s": "I have to make an appointment with the dentist."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a2-07-025",
+      "kind": "word",
+      "t": "vyšetřit",
+      "s": "to examine",
+      "pos": "verb",
+      "forms": "vyšetřit, vyšetřím",
+      "n": "Perfective. Imperfective: vyšetřovat. Noun: vyšetření (examination).",
+      "ex": {
+        "t": "Doktor mě vyšetřil a poslal na rentgen.",
+        "s": "The doctor examined me and sent me for an X-ray."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a2-07-027",
+      "kind": "word",
+      "t": "ležet",
+      "s": "to lie; to stay in bed",
+      "pos": "verb",
+      "forms": "ležet, ležím",
+      "ex": {
+        "t": "Doktor řekl, že musím tři dny ležet.",
+        "s": "The doctor said I have to stay in bed for three days."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a2-07-028",
+      "kind": "word",
+      "t": "uzdravit se",
+      "s": "to get better, to recover",
+      "pos": "verb",
+      "forms": "uzdravit se, uzdravím se",
+      "n": "Perfective.",
+      "ex": {
+        "t": "Doufám, že se brzy uzdravíš.",
+        "s": "I hope you get better soon."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a2-07-031",
+      "kind": "phrase",
+      "t": "Co vás trápí?",
+      "s": "What seems to be the problem?",
+      "pos": "phrase",
+      "n": "What the doctor asks; literally 'What is troubling you?'",
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a2-07-033",
+      "kind": "phrase",
+      "t": "Točí se mi hlava.",
+      "s": "I feel dizzy.",
+      "pos": "phrase",
+      "tags": [
+        "health",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "a2-07-034",
+      "kind": "phrase",
+      "t": "Bolí mě v krku.",
+      "s": "I have a sore throat.",
+      "pos": "phrase",
+      "tags": [
+        "health",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "a2-07-035",
+      "kind": "phrase",
+      "t": "Mám teplotu.",
+      "s": "I have a temperature.",
+      "pos": "phrase",
+      "n": "Teplota is a raised temperature; horečka is a real fever.",
+      "tags": [
+        "health",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "a2-07-036",
+      "kind": "phrase",
+      "t": "Od kdy to máte?",
+      "s": "How long have you had it?",
+      "pos": "phrase",
+      "n": "Literally 'Since when do you have it?'",
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a2-07-037",
+      "kind": "phrase",
+      "t": "Svlékněte se do půl těla.",
+      "s": "Strip to the waist, please.",
+      "pos": "phrase",
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a2-07-038",
+      "kind": "phrase",
+      "t": "Zhluboka dýchejte.",
+      "s": "Breathe deeply.",
+      "pos": "phrase",
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a2-07-039",
+      "kind": "phrase",
+      "t": "Jste na něco alergický?",
+      "s": "Are you allergic to anything?",
+      "pos": "phrase",
+      "n": "To a woman: Jste na něco alergická?",
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a2-07-040",
+      "kind": "phrase",
+      "t": "Berte to třikrát denně po jídle.",
+      "s": "Take it three times a day after meals.",
+      "pos": "phrase",
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a2-07-041",
+      "kind": "phrase",
+      "t": "Měl byste zůstat doma.",
+      "s": "You should stay at home.",
+      "pos": "phrase",
+      "n": "Formal, to a man. To a woman: Měla byste zůstat doma.",
+      "tags": [
+        "health"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a2-07-g1",
+      "title": "The conditional: bych, bys, by …",
+      "body": [
+        {
+          "p": "The Czech conditional ('would') is the **past form of the verb** (the -l form) + **bych, bys, by, bychom, byste, by**. You use it for wishes, **polite requests** and, with **mít**, for **advice** ('should')."
+        },
+        {
+          "table": [
+            [
+              "",
+              "singular",
+              "plural"
+            ],
+            [
+              "1st person",
+              "šel bych",
+              "šli bychom"
+            ],
+            [
+              "2nd person",
+              "šel bys",
+              "šli byste"
+            ],
+            [
+              "3rd person",
+              "šel by",
+              "šli by"
+            ]
+          ]
+        },
+        {
+          "p": "Like jsem and se, the forms of **bych** stand in **second position** in the sentence: Chtěl **bych** … / Já **bych** chtěl … The -l form agrees with the speaker: chtěl bych (a man), chtěla bych (a woman)."
+        },
+        {
+          "p": "**Měl/a bych** = I should. **Neměl/a bys** = you shouldn't. In formal address to one person you say **Měl byste / Měla byste** (singular -l form, plural byste)."
+        },
+        {
+          "ex": [
+            [
+              "Chtěla bych se objednat k lékaři.",
+              "I'd like to make an appointment with the doctor."
+            ],
+            [
+              "Měl bys víc pít.",
+              "You should drink more."
+            ],
+            [
+              "Mohl byste mi napsat recept?",
+              "Could you write me a prescription?"
+            ],
+            [
+              "Na tvém místě bych šel k doktorovi.",
+              "If I were you, I'd go to the doctor."
+            ],
+            [
+              "Neměla byste nosit těžké věci.",
+              "You shouldn't carry heavy things."
+            ]
+          ]
+        },
+        {
+          "tip": "Never add jsem: chtěl **bych**, not 'chtěl jsem bych'. In speech you often hear **bysme** for bychom; the standard form is **bychom**."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-07-g1-d1",
+          "kind": "choice",
+          "prompt": "Chtěla ___ se objednat na zítra.",
+          "cs": "I'd like to make an appointment for tomorrow.",
+          "options": [
+            "bych",
+            "bys",
+            "by"
+          ],
+          "answer": 0,
+          "explain": "1st person singular: bych."
+        },
+        {
+          "id": "a2-07-g1-d2",
+          "kind": "fill",
+          "prompt": "Měl ___ víc spát. (you, informal)",
+          "cs": "You should sleep more.",
+          "answers": [
+            "bys"
+          ],
+          "explain": "2nd person singular (ty): bys."
+        },
+        {
+          "id": "a2-07-g1-d3",
+          "kind": "choice",
+          "prompt": "Pane Nováku, měl ___ zůstat doma.",
+          "cs": "Mr Novák, you should stay at home.",
+          "options": [
+            "byste",
+            "bys",
+            "bychom"
+          ],
+          "answer": 0,
+          "explain": "Formal you (vy) to one man: měl byste."
+        },
+        {
+          "id": "a2-07-g1-d4",
+          "kind": "fill",
+          "prompt": "Mohli ___ přijít zítra? (we)",
+          "cs": "Could we come tomorrow?",
+          "answers": [
+            "bychom"
+          ],
+          "explain": "1st person plural: bychom (colloquially bysme)."
+        },
+        {
+          "id": "a2-07-g1-d5",
+          "kind": "order",
+          "words": [
+            "bych",
+            "Chtěl",
+            "prášek",
+            "proti",
+            "bolesti"
+          ],
+          "answer": "Chtěl bych prášek proti bolesti.",
+          "cs": "I'd like a painkiller."
+        },
+        {
+          "id": "a2-07-g1-d6",
+          "kind": "choice",
+          "prompt": "Na tvém místě ___ šel k lékaři.",
+          "cs": "If I were you, I'd go to the doctor.",
+          "options": [
+            "bych",
+            "bys",
+            "jsem"
+          ],
+          "answer": 0,
+          "explain": "'I would' = bych."
+        },
+        {
+          "id": "a2-07-g1-d7",
+          "kind": "order",
+          "words": [
+            "byste",
+            "mi",
+            "Mohl",
+            "napsat",
+            "recept"
+          ],
+          "answer": "Mohl byste mi napsat recept?",
+          "cs": "Could you write me a prescription?"
+        },
+        {
+          "id": "a2-07-g1-d8",
+          "kind": "fill",
+          "prompt": "Děti ___ neměly jíst tolik sladkostí.",
+          "cs": "Children shouldn't eat so many sweets.",
+          "answers": [
+            "by"
+          ],
+          "explain": "3rd person plural: by (the same as singular)."
+        }
+      ]
+    },
+    {
+      "id": "a2-07-g2",
+      "title": "Mám …? (Should I …?) and ať (tell him to …)",
+      "body": [
+        {
+          "p": "**Mám / Máme** + infinitive in a question asks for instructions: 'Should I …? Shall we …?' In a statement it means 'I'm supposed to': **Mám brát tyhle léky týden.** = I'm supposed to take this medicine for a week."
+        },
+        {
+          "p": "**ať** + present tense passes on a request or wish: 'tell him to …, let her …, I hope …'. You use it when you report what someone said you should do, and in wishes."
+        },
+        {
+          "table": [
+            [
+              "Czech",
+              "English"
+            ],
+            [
+              "Mám si vzít prášek?",
+              "Should I take a pill?"
+            ],
+            [
+              "Kdy mám přijít?",
+              "When should I come?"
+            ],
+            [
+              "Máme zavolat sanitku?",
+              "Shall we call an ambulance?"
+            ],
+            [
+              "Ať přijde zítra.",
+              "Tell him to come tomorrow."
+            ],
+            [
+              "Doktor říkal, ať hodně piju.",
+              "The doctor said I should drink a lot."
+            ],
+            [
+              "Řekni jí, ať mi zavolá.",
+              "Tell her to call me."
+            ],
+            [
+              "Ať se brzy uzdravíš!",
+              "I hope you get well soon!"
+            ]
+          ]
+        },
+        {
+          "ex": [
+            [
+              "Mám si to vzít před jídlem?",
+              "Should I take it before meals?"
+            ],
+            [
+              "Sestra říká, ať počkáme venku.",
+              "The nurse says we should wait outside."
+            ],
+            [
+              "Ať se ti daří!",
+              "All the best! (May things go well for you.)"
+            ]
+          ]
+        },
+        {
+          "tip": "After **ať** use a normal present-tense verb, not the infinitive: ať **zavolá** (not 'ať zavolat'). For a single action use the perfective verb."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-07-g2-d1",
+          "kind": "choice",
+          "prompt": "___ si vzít ten prášek před jídlem, nebo po jídle?",
+          "cs": "Should I take the pill before or after meals?",
+          "options": [
+            "Mám",
+            "Ať",
+            "Bych"
+          ],
+          "answer": 0,
+          "explain": "Asking for instructions: Mám + infinitive."
+        },
+        {
+          "id": "a2-07-g2-d2",
+          "kind": "fill",
+          "prompt": "Doktor říkal, ___ zůstanu v posteli.",
+          "cs": "The doctor said I should stay in bed.",
+          "answers": [
+            "ať"
+          ],
+          "explain": "Reported instruction: ať + present."
+        },
+        {
+          "id": "a2-07-g2-d3",
+          "kind": "choice",
+          "prompt": "Řekni Petrovi, ať ___ k lékaři.",
+          "cs": "Tell Petr to go to the doctor.",
+          "options": [
+            "jde",
+            "jít",
+            "šel"
+          ],
+          "answer": 0,
+          "explain": "After ať: present tense (jde), not the infinitive."
+        },
+        {
+          "id": "a2-07-g2-d4",
+          "kind": "fill",
+          "prompt": "Kdy ___ přijít na kontrolu? (I)",
+          "cs": "When should I come for a check-up?",
+          "answers": [
+            "mám"
+          ],
+          "explain": "Mám + infinitive = should I."
+        },
+        {
+          "id": "a2-07-g2-d5",
+          "kind": "order",
+          "words": [
+            "Mám",
+            "sanitku",
+            "zavolat"
+          ],
+          "answer": "Mám zavolat sanitku?",
+          "cs": "Shall I call an ambulance?"
+        },
+        {
+          "id": "a2-07-g2-d6",
+          "kind": "choice",
+          "prompt": "___ se brzy uzdravíš!",
+          "cs": "I hope you get better soon!",
+          "options": [
+            "Ať",
+            "Mám",
+            "Kdy"
+          ],
+          "answer": 0,
+          "explain": "A wish: ať + present."
+        },
+        {
+          "id": "a2-07-g2-d7",
+          "kind": "order",
+          "words": [
+            "ať",
+            "Řekni",
+            "mi",
+            "jí",
+            "zavolá"
+          ],
+          "answer": "Řekni jí, ať mi zavolá.",
+          "cs": "Tell her to call me."
+        },
+        {
+          "id": "a2-07-g2-d8",
+          "kind": "fill",
+          "prompt": "Sestra říká, ___ počkáme v čekárně.",
+          "cs": "The nurse says we should wait in the waiting room.",
+          "answers": [
+            "ať"
+          ],
+          "explain": "Passing on an instruction: ať + present."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a2-07-r1",
+      "title": "U paní doktorky",
+      "text": "A: Dobrý den, pane Dvořáku. Co vás trápí?\nB: Dobrý den, paní doktorko. Od pondělí mám horečku a kašel a bolí mě v krku.\nA: Jakou máte teplotu?\nB: Včera večer jsem měl třicet osm a půl.\nA: Berete nějaké léky?\nB: Jen prášky proti bolesti.\nA: Svlékněte se prosím do půl těla. Zhluboka dýchejte. Ještě jednou. Dobře, plíce jsou v pořádku. Máte chřipku.\nB: Mám jít do práce?\nA: Ne, to určitě ne. Měl byste zůstat aspoň pět dní doma a hodně pít. Dám vám neschopenku.\nB: Mám si vzít nějaký lék?\nA: Když budete mít horečku, vezměte si paracetamol. Když to bude horší, zavolejte mi.\nB: Děkuju, na shledanou.",
+      "glossary": [
+        {
+          "t": "paní doktorko",
+          "s": "doctor (addressing a woman doctor)"
+        },
+        {
+          "t": "plíce",
+          "s": "lungs"
+        },
+        {
+          "t": "v pořádku",
+          "s": "all right, fine"
+        },
+        {
+          "t": "aspoň",
+          "s": "at least"
+        },
+        {
+          "t": "horší",
+          "s": "worse"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Od kdy je pan Dvořák nemocný?",
+          "options": [
+            "Od pondělí",
+            "Od včerejška",
+            "Od soboty"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Co má pan Dvořák?",
+          "options": [
+            "Chřipku",
+            "Alergii",
+            "Vysoký tlak"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Jak dlouho má zůstat doma?",
+          "options": [
+            "Dva dny",
+            "Aspoň pět dní",
+            "Dva týdny"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Co mu dá doktorka?",
+          "options": [
+            "Neschopenku",
+            "Recept na antibiotika",
+            "Termín v nemocnici"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "A: Hello, Mr Dvořák. What seems to be the problem?\nB: Hello, doctor. Since Monday I've had a fever and a cough, and I have a sore throat.\nA: What's your temperature?\nB: Last night it was thirty-eight and a half.\nA: Are you taking any medication?\nB: Just painkillers.\nA: Please strip to the waist. Breathe deeply. Once more. Good, your lungs are fine. You have flu.\nB: Should I go to work?\nA: No, definitely not. You should stay at home for at least five days and drink a lot. I'll give you a sick note.\nB: Should I take any medicine?\nA: If you have a fever, take paracetamol. If it gets worse, call me.\nB: Thank you, goodbye."
+    },
+    {
+      "id": "a2-07-r2",
+      "title": "Noc na zubní pohotovosti",
+      "text": "Mark je Angličan a dva roky bydlí v Brně. Minulý týden ho v noci začal strašně bolet zub. Nevěděl, co má dělat, a tak zavolal sousedce Janě. „Měl bys jít na zubní pohotovost,“ řekla mu. „Tvůj zubař má v noci zavřeno.“ Mark tam jel taxíkem. V čekárně seděli ještě dva pacienti, takže musel čekat skoro hodinu. Zubařka byla milá a mluvila trochu anglicky. Vyšetřila mu zub a řekla, že má zánět. Dala mu lék proti bolesti a recept na antibiotika. „Ráno jděte do lékárny a berte to dvakrát denně,“ řekla. „A objednejte se ke svému zubaři, ať se na to podívá.“ Ve čtvrtek už bylo Markovi mnohem lépe.",
+      "glossary": [
+        {
+          "t": "strašně",
+          "s": "terribly"
+        },
+        {
+          "t": "má zavřeno",
+          "s": "is closed"
+        },
+        {
+          "t": "zánět",
+          "s": "inflammation, infection"
+        },
+        {
+          "t": "podívat se na",
+          "s": "to have a look at"
+        },
+        {
+          "t": "bylo mu lépe",
+          "s": "he felt better"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Proč Mark v noci zavolal sousedce?",
+          "options": [
+            "Bolel ho zub",
+            "Měl horečku",
+            "Ztratil klíče"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Jak dlouho čekal v čekárně?",
+          "options": [
+            "Deset minut",
+            "Skoro hodinu",
+            "Dvě hodiny"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Co dostal od zubařky?",
+          "options": [
+            "Neschopenku",
+            "Lék proti bolesti a recept",
+            "Nic"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Co mu zubařka poradila?",
+          "options": [
+            "Ať se objedná ke svému zubaři",
+            "Ať jede do nemocnice",
+            "Ať tři dny nejí"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "Mark is English and has lived in Brno for two years. Last week, in the night, he got a terrible toothache. He didn't know what to do, so he called his neighbour Jana. \"You should go to the emergency dentist,\" she told him. \"Your dentist is closed at night.\" Mark went there by taxi. Two more patients were sitting in the waiting room, so he had to wait almost an hour. The dentist was nice and spoke a little English. She examined his tooth and said he had an infection. She gave him a painkiller and a prescription for antibiotics. \"Go to the pharmacy in the morning and take it twice a day,\" she said. \"And make an appointment with your own dentist so that he can have a look at it.\" By Thursday Mark felt much better."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a2-07-s1",
+      "task": "Call a doctor's surgery and make an appointment: say who you are, what is wrong and when you can come. (4–5 sentences)",
+      "useful": [
+        "Dobrý den, tady …",
+        "Chtěl/a bych se objednat k …",
+        "Od včerejška mám …",
+        "Mohl/a bych přijít …?",
+        "Ráno nemůžu."
+      ],
+      "model": "Dobrý den, tady Anna Smithová. Chtěla bych se objednat k paní doktorce. Od včerejška mám horečku a kašel. Mohla bych přijít ještě dnes odpoledne? Ráno nemůžu, mám malé dítě."
+    },
+    {
+      "id": "a2-07-s2",
+      "task": "Describe your symptoms to the doctor and ask what you should do. (4–5 sentences)",
+      "useful": [
+        "Bolí mě …",
+        "Mám horečku / kašel / rýmu.",
+        "Je mi špatně.",
+        "Od kdy …",
+        "Mám zůstat doma?",
+        "Mám si vzít …?"
+      ],
+      "model": "Od soboty je mi špatně a točí se mi hlava. Bolí mě v krku a mám rýmu. Včera večer jsem měl teplotu. Mám zůstat doma, nebo můžu jít do práce? A mám si vzít nějaký lék?"
+    },
+    {
+      "id": "a2-07-s3",
+      "task": "A friend is ill. Give them advice with měl/měla bys and wish them well. (4–5 sentences)",
+      "useful": [
+        "Měl/a bys …",
+        "Neměl/a bys …",
+        "Na tvém místě bych …",
+        "Ať se brzy uzdravíš!"
+      ],
+      "model": "Měla bys zůstat doma a hodně spát. Neměla bys chodit do práce. Měla bys pít čaj s medem. Na tvém místě bych zítra šla k doktorovi. Ať se brzy uzdravíš!"
+    }
+  ]
+}

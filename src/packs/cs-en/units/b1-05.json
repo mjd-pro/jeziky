@@ -1,0 +1,1051 @@
+{
+  "id": "b1-05",
+  "level": "B1",
+  "order": 5,
+  "title": {
+    "t": "Housing and neighbours",
+    "s": "Bydlení a sousedé"
+  },
+  "intro": "Naučíš se mluvit o nájmu, typech domů, opravách a vztazích se sousedy a zdvořile si postěžovat. V gramatice: modální slovesa pro odhad (must, might, can't) a předpovědi s will / might.",
+  "items": [
+    {
+      "id": "b1-05-001",
+      "kind": "word",
+      "t": "landlord",
+      "s": "pronajímatel",
+      "pos": "noun",
+      "n": "Žena: landlady.",
+      "ex": {
+        "t": "Our landlord lives in the flat downstairs.",
+        "s": "Náš pronajímatel bydlí v bytě pod námi."
+      },
+      "tags": [
+        "renting"
+      ]
+    },
+    {
+      "id": "b1-05-002",
+      "kind": "word",
+      "t": "tenant",
+      "s": "nájemník",
+      "pos": "noun",
+      "ex": {
+        "t": "The previous tenants left the flat very clean.",
+        "s": "Předchozí nájemníci nechali byt moc čistý."
+      },
+      "tags": [
+        "renting"
+      ]
+    },
+    {
+      "id": "b1-05-003",
+      "kind": "word",
+      "t": "tenancy agreement",
+      "s": "nájemní smlouva",
+      "pos": "noun",
+      "ex": {
+        "t": "Read the tenancy agreement before you sign it.",
+        "s": "Než nájemní smlouvu podepíšeš, přečti si ji."
+      },
+      "tags": [
+        "renting"
+      ]
+    },
+    {
+      "id": "b1-05-004",
+      "kind": "word",
+      "t": "deposit",
+      "s": "kauce, záloha",
+      "pos": "noun",
+      "ex": {
+        "t": "We paid a deposit of one month's rent.",
+        "s": "Zaplatili jsme kauci ve výši jednoho měsíčního nájmu."
+      },
+      "tags": [
+        "renting"
+      ]
+    },
+    {
+      "id": "b1-05-005",
+      "kind": "word",
+      "t": "bills",
+      "s": "účty (za energie, vodu apod.)",
+      "pos": "noun",
+      "n": "Bills included = energie v ceně.",
+      "ex": {
+        "t": "The rent is £850 a month, bills included.",
+        "s": "Nájem je 850 liber měsíčně včetně energií."
+      },
+      "tags": [
+        "renting"
+      ]
+    },
+    {
+      "id": "b1-05-006",
+      "kind": "word",
+      "t": "council tax",
+      "s": "místní daň (z bydlení)",
+      "pos": "noun",
+      "n": "Britský poplatek obci, platí ho obvykle nájemník.",
+      "ex": {
+        "t": "Students don't usually have to pay council tax.",
+        "s": "Studenti obvykle místní daň platit nemusí."
+      },
+      "tags": [
+        "renting"
+      ]
+    },
+    {
+      "id": "b1-05-007",
+      "kind": "word",
+      "t": "estate agent",
+      "s": "realitní makléř; realitní kancelář",
+      "pos": "noun",
+      "ex": {
+        "t": "The estate agent showed us four flats in one afternoon.",
+        "s": "Makléř nám za jedno odpoledne ukázal čtyři byty."
+      },
+      "tags": [
+        "renting"
+      ]
+    },
+    {
+      "id": "b1-05-008",
+      "kind": "word",
+      "t": "mortgage",
+      "s": "hypotéka",
+      "pos": "noun",
+      "ex": {
+        "t": "It took us twenty-five years to pay off the mortgage.",
+        "s": "Splatit hypotéku nám trvalo dvacet pět let."
+      },
+      "tags": [
+        "buying"
+      ]
+    },
+    {
+      "id": "b1-05-009",
+      "kind": "word",
+      "t": "property",
+      "s": "nemovitost; majetek",
+      "pos": "noun",
+      "ex": {
+        "t": "Property in London is very expensive.",
+        "s": "Nemovitosti v Londýně jsou hodně drahé."
+      },
+      "tags": [
+        "buying"
+      ]
+    },
+    {
+      "id": "b1-05-010",
+      "kind": "word",
+      "t": "detached house",
+      "s": "samostatně stojící dům",
+      "pos": "noun",
+      "ex": {
+        "t": "They live in a detached house with a big garden.",
+        "s": "Bydlí v samostatném domě s velkou zahradou."
+      },
+      "tags": [
+        "houses"
+      ]
+    },
+    {
+      "id": "b1-05-011",
+      "kind": "word",
+      "t": "semi-detached house",
+      "s": "dvojdům, polovina dvojdomku",
+      "pos": "noun",
+      "ex": {
+        "t": "We bought a semi-detached house on the edge of town.",
+        "s": "Koupili jsme půlku dvojdomku na okraji města."
+      },
+      "tags": [
+        "houses"
+      ]
+    },
+    {
+      "id": "b1-05-012",
+      "kind": "word",
+      "t": "terraced house",
+      "s": "řadový dům",
+      "pos": "noun",
+      "n": "Typické britské řadovky z 19. století.",
+      "ex": {
+        "t": "Our street is full of red-brick terraced houses.",
+        "s": "Naše ulice je plná cihlových řadových domů."
+      },
+      "tags": [
+        "houses"
+      ]
+    },
+    {
+      "id": "b1-05-013",
+      "kind": "word",
+      "t": "block of flats",
+      "s": "bytový dům, panelák",
+      "pos": "noun",
+      "ex": {
+        "t": "I grew up in a block of flats in Most.",
+        "s": "Vyrostl jsem v paneláku v Mostě."
+      },
+      "tags": [
+        "houses"
+      ]
+    },
+    {
+      "id": "b1-05-014",
+      "kind": "word",
+      "t": "flatmate",
+      "s": "spolubydlící",
+      "pos": "noun",
+      "alt": [
+        "housemate"
+      ],
+      "ex": {
+        "t": "My flatmate always forgets to buy toilet paper.",
+        "s": "Můj spolubydlící vždycky zapomene koupit toaleťák."
+      },
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "b1-05-015",
+      "kind": "word",
+      "t": "unfurnished",
+      "s": "nezařízený (bez nábytku)",
+      "pos": "adj",
+      "n": "Opak: furnished = zařízený.",
+      "ex": {
+        "t": "Most flats in Dublin are rented unfurnished.",
+        "s": "Většina bytů v Dublinu se pronajímá nezařízená."
+      },
+      "tags": [
+        "renting"
+      ]
+    },
+    {
+      "id": "b1-05-016",
+      "kind": "word",
+      "t": "spacious",
+      "s": "prostorný",
+      "pos": "adj",
+      "ex": {
+        "t": "The living room is bright and spacious.",
+        "s": "Obývák je světlý a prostorný."
+      },
+      "tags": [
+        "description"
+      ]
+    },
+    {
+      "id": "b1-05-017",
+      "kind": "word",
+      "t": "cosy",
+      "s": "útulný",
+      "pos": "adj",
+      "n": "Americky cozy.",
+      "ex": {
+        "t": "It's a small but cosy cottage.",
+        "s": "Je to malá, ale útulná chalupa."
+      },
+      "tags": [
+        "description"
+      ]
+    },
+    {
+      "id": "b1-05-019",
+      "kind": "word",
+      "t": "damp",
+      "s": "vlhký; vlhkost",
+      "pos": "adj",
+      "ex": {
+        "t": "The bathroom is a bit damp in winter.",
+        "s": "Koupelna je v zimě trochu vlhká."
+      },
+      "tags": [
+        "problems"
+      ]
+    },
+    {
+      "id": "b1-05-020",
+      "kind": "word",
+      "t": "mould",
+      "s": "plíseň",
+      "pos": "noun",
+      "n": "Americky mold.",
+      "ex": {
+        "t": "There's mould on the bedroom wall.",
+        "s": "Na stěně v ložnici je plíseň."
+      },
+      "tags": [
+        "problems"
+      ]
+    },
+    {
+      "id": "b1-05-021",
+      "kind": "word",
+      "t": "leak",
+      "s": "protékat, unikat",
+      "pos": "verb",
+      "forms": "leak, leaked, leaked",
+      "n": "Také podstatné jméno: a leak = únik, místo, kudy teče.",
+      "ex": {
+        "t": "The kitchen tap is leaking again.",
+        "s": "Kohoutek v kuchyni zase kape."
+      },
+      "tags": [
+        "problems"
+      ]
+    },
+    {
+      "id": "b1-05-022",
+      "kind": "word",
+      "t": "boiler",
+      "s": "kotel (plynový, na topení a vodu)",
+      "pos": "noun",
+      "ex": {
+        "t": "The boiler broke down, so we've got no hot water.",
+        "s": "Porouchal se kotel, takže nemáme teplou vodu."
+      },
+      "tags": [
+        "problems"
+      ]
+    },
+    {
+      "id": "b1-05-023",
+      "kind": "word",
+      "t": "central heating",
+      "s": "ústřední topení",
+      "pos": "noun",
+      "ex": {
+        "t": "The house hasn't got central heating, only a fire.",
+        "s": "Dům nemá ústřední topení, jen krb."
+      },
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "b1-05-024",
+      "kind": "word",
+      "t": "plumber",
+      "s": "instalatér",
+      "pos": "noun",
+      "n": "Výslovnost bez b: /ˈplʌmə/.",
+      "ex": {
+        "t": "We need a plumber to fix the shower.",
+        "s": "Potřebujeme instalatéra, aby opravil sprchu."
+      },
+      "tags": [
+        "problems"
+      ]
+    },
+    {
+      "id": "b1-05-025",
+      "kind": "word",
+      "t": "repair",
+      "s": "opravit",
+      "pos": "verb",
+      "forms": "repair, repaired, repaired",
+      "n": "Také podstatné jméno: repairs = opravy.",
+      "ex": {
+        "t": "The landlord says he'll repair the window next week.",
+        "s": "Pronajímatel říká, že okno opraví příští týden."
+      },
+      "tags": [
+        "problems"
+      ]
+    },
+    {
+      "id": "b1-05-026",
+      "kind": "word",
+      "t": "next-door neighbour",
+      "s": "soused od vedle",
+      "pos": "noun",
+      "ex": {
+        "t": "Our next-door neighbour feeds our cat when we're away.",
+        "s": "Když jsme pryč, soused od vedle krmí naši kočku."
+      },
+      "tags": [
+        "neighbours"
+      ]
+    },
+    {
+      "id": "b1-05-027",
+      "kind": "word",
+      "t": "get on with",
+      "s": "vycházet s (někým)",
+      "pos": "verb",
+      "forms": "get on, got on, got on",
+      "ex": {
+        "t": "We get on really well with our neighbours.",
+        "s": "Se sousedy vycházíme moc dobře."
+      },
+      "tags": [
+        "neighbours"
+      ]
+    },
+    {
+      "id": "b1-05-028",
+      "kind": "word",
+      "t": "complain",
+      "s": "stěžovat si",
+      "pos": "verb",
+      "forms": "complain, complained, complained",
+      "n": "Complain about something = stěžovat si na něco.",
+      "ex": {
+        "t": "The people upstairs complained about our party.",
+        "s": "Lidi nad námi si stěžovali na náš večírek."
+      },
+      "tags": [
+        "neighbours"
+      ]
+    },
+    {
+      "id": "b1-05-029",
+      "kind": "word",
+      "t": "complaint",
+      "s": "stížnost",
+      "pos": "noun",
+      "ex": {
+        "t": "We've had several complaints about the noise.",
+        "s": "Dostali jsme několik stížností na hluk."
+      },
+      "tags": [
+        "neighbours"
+      ]
+    },
+    {
+      "id": "b1-05-030",
+      "kind": "word",
+      "t": "move in",
+      "s": "nastěhovat se",
+      "pos": "verb",
+      "forms": "move in, moved in, moved in",
+      "n": "Opak: move out = vystěhovat se.",
+      "ex": {
+        "t": "A young family moved in next door last month.",
+        "s": "Vedle se minulý měsíc nastěhovala mladá rodina."
+      },
+      "tags": [
+        "neighbours"
+      ]
+    },
+    {
+      "id": "b1-05-031",
+      "kind": "word",
+      "t": "bin",
+      "s": "popelnice, koš",
+      "pos": "noun",
+      "n": "Put the bins out = vystavit popelnice (k vyvezení).",
+      "ex": {
+        "t": "Don't forget to put the bins out on Tuesday.",
+        "s": "Nezapomeň v úterý vystavit popelnice."
+      },
+      "tags": [
+        "neighbours"
+      ]
+    },
+    {
+      "id": "b1-05-032",
+      "kind": "word",
+      "t": "recycling",
+      "s": "recyklace, tříděný odpad",
+      "pos": "noun",
+      "ex": {
+        "t": "The recycling is collected every two weeks.",
+        "s": "Tříděný odpad se vyváží každé dva týdny."
+      },
+      "tags": [
+        "neighbours"
+      ]
+    },
+    {
+      "id": "b1-05-034",
+      "kind": "phrase",
+      "t": "keep an eye on",
+      "s": "dohlédnout na, pohlídat",
+      "pos": "phrase",
+      "ex": {
+        "t": "Could you keep an eye on the house while we're away?",
+        "s": "Mohli byste nám pohlídat dům, zatímco budeme pryč?"
+      },
+      "tags": [
+        "neighbours"
+      ]
+    },
+    {
+      "id": "b1-05-035",
+      "kind": "phrase",
+      "t": "Sorry to bother you, but …",
+      "s": "Promiňte, že obtěžuji, ale …",
+      "pos": "phrase",
+      "tags": [
+        "polite"
+      ]
+    },
+    {
+      "id": "b1-05-036",
+      "kind": "phrase",
+      "t": "Would you mind turning the music down?",
+      "s": "Nevadilo by vám ztlumit hudbu?",
+      "pos": "phrase",
+      "tags": [
+        "polite"
+      ]
+    },
+    {
+      "id": "b1-05-037",
+      "kind": "phrase",
+      "t": "Pop round any time!",
+      "s": "Kdykoli se zastavte!",
+      "pos": "phrase",
+      "n": "Hovorové, přátelské pozvání (pop round = zaskočit).",
+      "tags": [
+        "polite"
+      ]
+    },
+    {
+      "id": "b1-05-038",
+      "kind": "phrase",
+      "t": "It's not a big deal.",
+      "s": "Nic se neděje, to nic není.",
+      "pos": "phrase",
+      "tags": [
+        "polite"
+      ]
+    },
+    {
+      "id": "b1-05-039",
+      "kind": "phrase",
+      "t": "house prices",
+      "s": "ceny nemovitostí (domů a bytů)",
+      "pos": "phrase",
+      "ex": {
+        "t": "House prices have risen a lot in our area.",
+        "s": "Ceny nemovitostí v naší oblasti hodně vzrostly."
+      },
+      "tags": [
+        "buying"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b1-05-g1",
+      "title": "Odhad: must, might, can't",
+      "body": [
+        {
+          "p": "Modální slovesa umí vyjádřit, **jak moc jsi si jistý**, že něco platí (teď nebo obecně). Za nimi je vždy infinitiv bez to."
+        },
+        {
+          "table": [
+            [
+              "jistota",
+              "sloveso",
+              "příklad",
+              "česky"
+            ],
+            [
+              "skoro jistě ano",
+              "must",
+              "They must be at home.",
+              "Určitě jsou doma."
+            ],
+            [
+              "možná",
+              "might / may / could",
+              "It might be the plumber.",
+              "Možná je to instalatér."
+            ],
+            [
+              "skoro jistě ne",
+              "can't",
+              "That can't be our neighbour.",
+              "To nemůže být náš soused."
+            ]
+          ]
+        },
+        {
+          "ex": [
+            [
+              "The lights are on. They must be at home.",
+              "Svítí se. Určitě jsou doma."
+            ],
+            [
+              "He's been working all day. He must be exhausted.",
+              "Celý den pracoval. Musí být úplně vyčerpaný."
+            ],
+            [
+              "The parcel might be for the people upstairs.",
+              "Ten balík je možná pro lidi nad námi."
+            ]
+          ]
+        },
+        {
+          "p": "Odhad o ději, který právě probíhá: must / might / can't + be + -ing: They must be sleeping."
+        },
+        {
+          "tip": "Opakem must (určitě ano) je při odhadu **can't** (určitě ne), ne mustn't. Mustn't znamená zákaz: You mustn't smoke here. Česky říkáme „to nemůže být pravda“ – angličtina má stejnou logiku: That can't be true."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-05-g1-d1",
+          "kind": "choice",
+          "prompt": "The lights are on. They ___ be at home.",
+          "cs": "Svítí se. Určitě jsou doma.",
+          "options": [
+            "must",
+            "can't",
+            "mustn't"
+          ],
+          "answer": 0,
+          "explain": "Logický závěr, skoro jistě ano: must."
+        },
+        {
+          "id": "b1-05-g1-d2",
+          "kind": "choice",
+          "prompt": "That ___ be our neighbour – she's on holiday in Spain.",
+          "cs": "To nemůže být naše sousedka – je na dovolené ve Španělsku.",
+          "options": [
+            "must",
+            "can't",
+            "might"
+          ],
+          "answer": 1,
+          "explain": "Skoro jistě ne: can't."
+        },
+        {
+          "id": "b1-05-g1-d3",
+          "kind": "fill",
+          "prompt": "I'm not sure who that is. It ___ be the plumber.",
+          "cs": "Nevím jistě, kdo to je. Možná je to instalatér.",
+          "answers": [
+            "might",
+            "may",
+            "could"
+          ],
+          "explain": "Možnost: might / may / could."
+        },
+        {
+          "id": "b1-05-g1-d4",
+          "kind": "choice",
+          "prompt": "They've got three cars and a boat. They ___ be quite rich.",
+          "cs": "Mají tři auta a loď. Určitě jsou dost bohatí.",
+          "options": [
+            "can't",
+            "mustn't",
+            "must"
+          ],
+          "answer": 2,
+          "explain": "Logický závěr: must."
+        },
+        {
+          "id": "b1-05-g1-d5",
+          "kind": "fill",
+          "prompt": "He's been working all day. He ___ be exhausted.",
+          "cs": "Celý den pracoval. Musí být úplně vyčerpaný.",
+          "answers": [
+            "must"
+          ],
+          "explain": "Jsem si skoro jistý: must."
+        },
+        {
+          "id": "b1-05-g1-d6",
+          "kind": "order",
+          "words": [
+            "The",
+            "parcel",
+            "might",
+            "be",
+            "for",
+            "the",
+            "people",
+            "upstairs"
+          ],
+          "answer": "The parcel might be for the people upstairs.",
+          "cs": "Ten balík je možná pro lidi nad námi."
+        },
+        {
+          "id": "b1-05-g1-d7",
+          "kind": "choice",
+          "prompt": "The flat ___ be damp – there's no mould anywhere.",
+          "cs": "Ten byt nemůže být vlhký – nikde není plíseň.",
+          "options": [
+            "must",
+            "might",
+            "can't"
+          ],
+          "answer": 2,
+          "explain": "Skoro jistě ne: can't (ne mustn't)."
+        }
+      ]
+    },
+    {
+      "id": "b1-05-g2",
+      "title": "Předpovědi: will, won't, might",
+      "body": [
+        {
+          "p": "Když předpovídáš budoucnost podle svého názoru nebo zkušenosti, použij **will / won't** (jsi si docela jistý) nebo **might / might not** (možná). Za nimi je infinitiv bez to."
+        },
+        {
+          "table": [
+            [
+              "jistota",
+              "tvar",
+              "příklad"
+            ],
+            [
+              "jistě / myslím, že ano",
+              "will ('ll)",
+              "Prices will go up."
+            ],
+            [
+              "asi ano",
+              "will probably",
+              "The rent will probably go up."
+            ],
+            [
+              "možná",
+              "might / may",
+              "We might move next year."
+            ],
+            [
+              "asi ne",
+              "probably won't",
+              "She probably won't like it."
+            ],
+            [
+              "jistě ne",
+              "won't",
+              "The landlord won't agree."
+            ]
+          ]
+        },
+        {
+          "ex": [
+            [
+              "I think house prices will rise next year.",
+              "Myslím, že ceny nemovitostí příští rok vzrostou."
+            ],
+            [
+              "Take an umbrella. It might rain later.",
+              "Vezmi si deštník. Později možná bude pršet."
+            ],
+            [
+              "I don't think the new neighbours will stay long.",
+              "Nemyslím si, že noví sousedé zůstanou dlouho."
+            ]
+          ]
+        },
+        {
+          "p": "Pozor na slovosled: **will probably** (kladně), ale **probably won't** (záporně)."
+        },
+        {
+          "tip": "Česky říkáme „Myslím, že nepřijdou.“ Anglicky se zápor přesouvá k think: I don't think they'll come (ne „I think they won't come“, i když to není chyba). Na plány a rozhodnutí už hotová se spíš používá going to (viz A2)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-05-g2-d1",
+          "kind": "choice",
+          "prompt": "I think house prices ___ go up next year.",
+          "cs": "Myslím, že ceny nemovitostí příští rok vzrostou.",
+          "options": [
+            "will",
+            "are",
+            "might to"
+          ],
+          "answer": 0,
+          "explain": "Předpověď podle názoru: will + infinitiv."
+        },
+        {
+          "id": "b1-05-g2-d2",
+          "kind": "fill",
+          "prompt": "Take an umbrella. It ___ rain later.",
+          "cs": "Vezmi si deštník. Později možná bude pršet.",
+          "answers": [
+            "might",
+            "may",
+            "could"
+          ],
+          "explain": "Možná: might / may / could."
+        },
+        {
+          "id": "b1-05-g2-d3",
+          "kind": "choice",
+          "prompt": "Don't worry, the landlord ___ fix the boiler tomorrow – he promised.",
+          "cs": "Neboj, pronajímatel zítra kotel opraví – slíbil to.",
+          "options": [
+            "might",
+            "will",
+            "must"
+          ],
+          "answer": 1,
+          "explain": "Jsme si jistí (slíbil to): will."
+        },
+        {
+          "id": "b1-05-g2-d4",
+          "kind": "fill",
+          "prompt": "I don't think the new neighbours ___ stay long.",
+          "cs": "Nemyslím si, že noví sousedé zůstanou dlouho.",
+          "answers": [
+            "will"
+          ],
+          "explain": "I don't think + will (zápor je u think)."
+        },
+        {
+          "id": "b1-05-g2-d5",
+          "kind": "choice",
+          "prompt": "We ___ move next year, but we haven't decided yet.",
+          "cs": "Možná se příští rok přestěhujeme, ale ještě jsme se nerozhodli.",
+          "options": [
+            "will",
+            "won't",
+            "might"
+          ],
+          "answer": 2,
+          "explain": "Nejistá možnost: might."
+        },
+        {
+          "id": "b1-05-g2-d6",
+          "kind": "order",
+          "words": [
+            "The",
+            "rent",
+            "will",
+            "probably",
+            "go",
+            "up"
+          ],
+          "answer": "The rent will probably go up.",
+          "cs": "Nájem asi vzroste."
+        },
+        {
+          "id": "b1-05-g2-d7",
+          "kind": "choice",
+          "prompt": "She ___ like the flat – it's too small for her.",
+          "cs": "Ten byt se jí asi nebude líbit – je pro ni moc malý.",
+          "options": [
+            "will probably",
+            "probably won't",
+            "won't probably"
+          ],
+          "answer": 1,
+          "explain": "V záporu: probably won't (probably stojí před won't)."
+        },
+        {
+          "id": "b1-05-g2-d8",
+          "kind": "fill",
+          "prompt": "Do you think they'll accept our offer? – I'm not sure. They ___.",
+          "cs": "Myslíš, že naši nabídku přijmou? – Nevím jistě. Možná.",
+          "answers": [
+            "might",
+            "may"
+          ],
+          "explain": "Nejistá odpověď: They might."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "b1-05-r1",
+      "title": "Notice to all residents",
+      "text": "NOTICE TO ALL RESIDENTS\nRosewood Court, Blocks A and B\n\nDear residents,\n\nAs many of you know, there have been problems with the heating in Block B since October. After several complaints, the management company has finally agreed to replace the old boiler.\n\nThe work will start on Monday 3rd March and will take about two weeks. During this time:\n\n– The hot water in Block B will be switched off between 9 a.m. and 4 p.m. on weekdays. It might also be off for a few hours on the first Saturday.\n– The car park behind Block A will be closed, as the engineers will need the space for their vans.\n– The lifts will work as normal, but they might be slower than usual because the workers will use them to carry equipment.\n\nWe are sorry for any inconvenience. If you have young children, elderly relatives or a medical condition and you are worried about the work, please contact us. We might be able to lend you an electric heater.\n\nPlease also remember that until the end of March, bins should be put out on Tuesday evenings, not on Mondays.\n\nThank you for your patience.\n\nHelen Brooks\nResidents' Association",
+      "glossary": [
+        {
+          "t": "notice",
+          "s": "oznámení, vyhláška"
+        },
+        {
+          "t": "resident",
+          "s": "obyvatel (domu)"
+        },
+        {
+          "t": "management company",
+          "s": "správcovská firma"
+        },
+        {
+          "t": "replace",
+          "s": "vyměnit"
+        },
+        {
+          "t": "switch off",
+          "s": "vypnout"
+        },
+        {
+          "t": "inconvenience",
+          "s": "nepříjemnost, potíže"
+        },
+        {
+          "t": "medical condition",
+          "s": "zdravotní potíže, nemoc"
+        },
+        {
+          "t": "lend",
+          "s": "půjčit (komu)"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why is the boiler being replaced?",
+          "options": [
+            "The residents asked for a bigger one.",
+            "There have been problems with the heating since October.",
+            "The old boiler was too noisy."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "When will the hot water be off in Block B?",
+          "options": [
+            "Between 9 a.m. and 4 p.m. on weekdays",
+            "All day for two weeks",
+            "Only at weekends"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why will the car park be closed?",
+          "options": [
+            "It is being repaired.",
+            "It is too small.",
+            "The engineers will need it for their vans."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Who should contact the Residents' Association?",
+          "options": [
+            "People who are worried about the work, for example with young children",
+            "Everyone in Block A",
+            "People who want to change their bin day"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "OZNÁMENÍ VŠEM OBYVATELŮM\nRosewood Court, bloky A a B\n\nVážení obyvatelé,\n\njak mnozí z vás vědí, od října jsou v bloku B problémy s topením. Po několika stížnostech správcovská firma konečně souhlasila, že starý kotel vymění.\n\nPráce začnou v pondělí 3. března a potrvají asi dva týdny. Během této doby:\n\n– V bloku B bude ve všední dny od 9 do 16 hodin vypnutá teplá voda. Možná bude vypnutá i na pár hodin první sobotu.\n– Parkoviště za blokem A bude uzavřené, protože technici budou potřebovat místo pro své dodávky.\n– Výtahy budou fungovat normálně, ale možná budou pomalejší než obvykle, protože jimi dělníci budou vozit vybavení.\n\nOmlouváme se za případné nepříjemnosti. Pokud máte malé děti, starší příbuzné nebo zdravotní potíže a práce vás znepokojují, ozvěte se nám prosím. Možná vám budeme moci půjčit elektrický přímotop.\n\nNezapomeňte také, že do konce března se popelnice vystavují v úterý večer, ne v pondělí.\n\nDěkujeme za trpělivost.\n\nHelen Brooksová\nSdružení obyvatel domu"
+    },
+    {
+      "id": "b1-05-r2",
+      "title": "The dog next door",
+      "text": "When Ondřej and Bára moved into their terraced house in Nottingham, the only thing they knew about their neighbours was that they had a very loud dog. Every evening at seven it started barking, and every morning at six it started again.\n\n‘They must work nights,’ Bára said one morning, ‘because nobody ever seems to be there.’\n\n‘Or they might be away,’ Ondřej answered. ‘Maybe someone just comes to feed the dog.’\n\nAfter two weeks, Bára decided to write a note. She thought about it for a long time, because she didn't want their first contact to be a complaint. In the end she wrote: ‘Hello, we're your new neighbours from number 14. We'd love to meet you. Pop round for a cup of tea any time!’\n\nThe next day there was a knock at the door. An elderly man was standing there with a tin of biscuits. His name was Derek. He explained that his wife was in hospital and that he spent most of the day with her. The dog, Biscuit, was lonely and barked when he was alone.\n\nNow Ondřej takes Biscuit for a walk every afternoon, and Derek waters their plants when they go back to Czechia for Christmas. ‘I think we'll be friends for a long time,’ says Bára. ‘And the dog is much quieter now.’",
+      "glossary": [
+        {
+          "t": "bark",
+          "s": "štěkat"
+        },
+        {
+          "t": "seem",
+          "s": "zdát se"
+        },
+        {
+          "t": "feed",
+          "s": "krmit"
+        },
+        {
+          "t": "note",
+          "s": "vzkaz, lísteček"
+        },
+        {
+          "t": "knock",
+          "s": "zaklepání"
+        },
+        {
+          "t": "elderly",
+          "s": "starší, postarší"
+        },
+        {
+          "t": "tin",
+          "s": "plechovka, plechová krabice"
+        },
+        {
+          "t": "water (the plants)",
+          "s": "zalévat (květiny)"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What did Bára think at first?",
+          "options": [
+            "The neighbours must work nights.",
+            "The neighbours didn't like them.",
+            "The dog was ill."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why did Bára think carefully about the note?",
+          "options": [
+            "Her English wasn't very good.",
+            "She didn't want their first contact to be a complaint.",
+            "She didn't know the neighbours' names."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why was the dog barking?",
+          "options": [
+            "It was hungry.",
+            "It didn't like Ondřej.",
+            "It was lonely when Derek was at the hospital."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Derek do for Ondřej and Bára?",
+          "options": [
+            "He waters their plants at Christmas.",
+            "He walks their dog.",
+            "He bakes biscuits for them every week."
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "Když se Ondřej a Bára nastěhovali do svého řadového domu v Nottinghamu, jediné, co o sousedech věděli, bylo, že mají hodně hlučného psa. Každý večer v sedm začal štěkat a každé ráno v šest začal znovu.\n\n„Určitě pracují v noci,“ řekla jednoho rána Bára, „protože tam nikdy nikdo není.“\n\n„Nebo jsou možná pryč,“ odpověděl Ondřej. „Třeba jen někdo chodí toho psa krmit.“\n\nPo dvou týdnech se Bára rozhodla napsat vzkaz. Dlouho o něm přemýšlela, protože nechtěla, aby jejich první kontakt byla stížnost. Nakonec napsala: „Dobrý den, jsme vaši noví sousedé z čísla 14. Rádi bychom se s vámi seznámili. Kdykoli se zastavte na šálek čaje!“\n\nDruhý den někdo zaklepal na dveře. Stál tam postarší pán s plechovkou sušenek. Jmenoval se Derek. Vysvětlil, že jeho žena je v nemocnici a že s ní tráví většinu dne. Pes Biscuit (Sušenka) byl osamělý a štěkal, když byl sám.\n\nTeď Ondřej každé odpoledne chodí s Biscuitem na procházku a Derek jim zalévá květiny, když jezdí na Vánoce domů do Česka. „Myslím, že budeme přátelé ještě dlouho,“ říká Bára. „A pes je teď mnohem tišší.“"
+    }
+  ],
+  "speaking": [
+    {
+      "id": "b1-05-s1",
+      "task": "Popiš, kde a jak bydlíš: typ domu nebo bytu, nájem nebo vlastní, co se ti líbí a jaké máš sousedy. (6–8 vět)",
+      "useful": [
+        "I live in a … in …",
+        "We rent / We've got a mortgage.",
+        "It's spacious / cosy / a bit damp.",
+        "We get on well with …",
+        "The only problem is …"
+      ],
+      "model": "I live in a two-bedroom flat in a block of flats near the centre of Glasgow. We rent it from a private landlord, and bills aren't included. The flat is quite spacious and we've got a nice view of the park. The only problem is that the bathroom is a bit damp in winter. We get on well with our next-door neighbours. They're a retired couple who keep an eye on the flat when we're away. The people upstairs are students, and they can be noisy at weekends."
+    },
+    {
+      "id": "b1-05-s2",
+      "task": "Soused(ka) nad tebou pouští pozdě večer hlasitou hudbu. Zaklepej a zdvořile si postěžuj. (4–6 vět)",
+      "useful": [
+        "Sorry to bother you, but …",
+        "Would you mind …?",
+        "I have to get up early.",
+        "It's not a big deal, but …",
+        "Thanks for understanding."
+      ],
+      "model": "Hi, sorry to bother you. I'm Petr, from the flat downstairs. It's not a big deal, but the music is quite loud and I can hear it in my bedroom. I have to get up at five tomorrow for work. Would you mind turning it down a bit after ten? Thanks very much for understanding."
+    },
+    {
+      "id": "b1-05-s3",
+      "task": "Jak podle tebe budeš bydlet za deset let? Kde, v jakém domě, s kým? Použij will, probably won't a might. (5–7 vět)",
+      "useful": [
+        "In ten years I think I'll …",
+        "I'll probably …",
+        "I might …",
+        "I probably won't …",
+        "I don't think I'll …"
+      ],
+      "model": "In ten years I think I'll still live in England, but probably not in London. House prices are too high here, so I'll probably move to a smaller town. I might buy a terraced house with a garden. I probably won't live alone – I'd like to have a family. I don't think I'll go back to the Czech Republic, but I might buy a small cottage there for the summers."
+    }
+  ]
+}

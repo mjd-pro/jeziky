@@ -1,0 +1,1083 @@
+{
+  "id": "b1-04",
+  "level": "B1",
+  "order": 4,
+  "title": {
+    "t": "Zdravje in življenjski slog",
+    "s": "Zdraví a životní styl"
+  },
+  "intro": "Naučíš se mluvit o zdravém životním stylu, pohybu, stravě a o tom, jak funguje slovinské zdravotnictví (osebni zdravnik, napotnica). Z gramatiky si procvičíš slovesa pohybu iti × hoditi, peljati × voziti a skloňování číslovek.",
+  "items": [
+    {
+      "id": "b1-04-001",
+      "kind": "phrase",
+      "t": "življenjski slog",
+      "s": "životní styl",
+      "pos": "phrase",
+      "ex": {
+        "t": "Zdravnica mi je svetovala, naj spremenim življenjski slog.",
+        "s": "Lékařka mi poradila, abych změnil životní styl."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "b1-04-002",
+      "kind": "word",
+      "t": "prehrana",
+      "s": "strava, výživa",
+      "pos": "noun",
+      "g": "f",
+      "forms": "prehrana, prehrane",
+      "ex": {
+        "t": "Zdrava prehrana je zame zelo pomembna.",
+        "s": "Zdravá strava je pro mě velmi důležitá."
+      },
+      "tags": [
+        "health",
+        "food"
+      ]
+    },
+    {
+      "id": "b1-04-003",
+      "kind": "word",
+      "t": "uravnotežen",
+      "s": "vyvážený",
+      "pos": "adj",
+      "forms": "uravnotežen, uravnotežena, uravnoteženo",
+      "ex": {
+        "t": "Trudim se jesti uravnoteženo.",
+        "s": "Snažím se jíst vyváženě."
+      },
+      "tags": [
+        "health",
+        "food"
+      ]
+    },
+    {
+      "id": "b1-04-004",
+      "kind": "word",
+      "t": "gibanje",
+      "s": "pohyb",
+      "pos": "noun",
+      "g": "n",
+      "forms": "gibanje, gibanja",
+      "ex": {
+        "t": "Za zdravje je pomembno redno gibanje.",
+        "s": "Pro zdraví je důležitý pravidelný pohyb."
+      },
+      "tags": [
+        "health",
+        "sport"
+      ]
+    },
+    {
+      "id": "b1-04-005",
+      "kind": "word",
+      "t": "telovadba",
+      "s": "cvičení, tělocvik",
+      "pos": "noun",
+      "g": "f",
+      "forms": "telovadba, telovadbe",
+      "ex": {
+        "t": "Jutranja telovadba me zbudi bolj kot kava.",
+        "s": "Ranní cvičení mě probudí víc než káva."
+      },
+      "tags": [
+        "sport"
+      ]
+    },
+    {
+      "id": "b1-04-006",
+      "kind": "word",
+      "t": "telovaditi",
+      "s": "cvičit",
+      "pos": "verb",
+      "forms": "telovaditi, telovadim",
+      "ex": {
+        "t": "Dvakrat na teden telovadim v fitnesu.",
+        "s": "Dvakrát týdně cvičím ve fitku."
+      },
+      "tags": [
+        "sport"
+      ]
+    },
+    {
+      "id": "b1-04-007",
+      "kind": "word",
+      "t": "tek",
+      "s": "běh",
+      "pos": "noun",
+      "g": "m",
+      "forms": "tek, teka",
+      "ex": {
+        "t": "Po teku se vedno dobro raztegnem.",
+        "s": "Po běhu se vždycky pořádně protáhnu."
+      },
+      "tags": [
+        "sport"
+      ]
+    },
+    {
+      "id": "b1-04-009",
+      "kind": "word",
+      "t": "pohodništvo",
+      "s": "pěší turistika",
+      "pos": "noun",
+      "g": "n",
+      "forms": "pohodništvo, pohodništva",
+      "n": "pohodnik = turista (pěší), iti na pohod = jít na túru.",
+      "ex": {
+        "t": "Pohodništvo je moj najljubši konjiček.",
+        "s": "Pěší turistika je můj nejoblíbenější koníček."
+      },
+      "tags": [
+        "sport"
+      ]
+    },
+    {
+      "id": "b1-04-010",
+      "kind": "word",
+      "t": "kondicija",
+      "s": "kondice, fyzička",
+      "pos": "noun",
+      "g": "f",
+      "forms": "kondicija, kondicije",
+      "ex": {
+        "t": "Po zimi nimam nobene kondicije.",
+        "s": "Po zimě nemám vůbec žádnou kondici."
+      },
+      "tags": [
+        "sport",
+        "health"
+      ]
+    },
+    {
+      "id": "b1-04-011",
+      "kind": "word",
+      "t": "shujšati",
+      "s": "zhubnout",
+      "pos": "verb",
+      "forms": "shujšati, shujšam",
+      "ex": {
+        "t": "V treh mesecih je shujšal za pet kilogramov.",
+        "s": "Za tři měsíce zhubl pět kilo."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "b1-04-012",
+      "kind": "word",
+      "t": "zrediti se",
+      "s": "přibrat, ztloustnout",
+      "pos": "verb",
+      "forms": "zrediti se, zredim se",
+      "ex": {
+        "t": "Med prazniki sem se malo zredila.",
+        "s": "Přes svátky jsem trochu přibrala."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "b1-04-013",
+      "kind": "word",
+      "t": "teža",
+      "s": "váha, hmotnost",
+      "pos": "noun",
+      "g": "f",
+      "forms": "teža, teže",
+      "ex": {
+        "t": "Zadnje čase pazim na težo.",
+        "s": "Poslední dobou si hlídám váhu."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "b1-04-014",
+      "kind": "word",
+      "t": "kaditi",
+      "s": "kouřit",
+      "pos": "verb",
+      "forms": "kaditi, kadim",
+      "ex": {
+        "t": "Nehal je kaditi pred tremi leti.",
+        "s": "Přestal kouřit před třemi lety."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "b1-04-015",
+      "kind": "word",
+      "t": "odvisnost",
+      "s": "závislost",
+      "pos": "noun",
+      "g": "f",
+      "forms": "odvisnost, odvisnosti",
+      "ex": {
+        "t": "Odvisnost od telefona je danes pogosta.",
+        "s": "Závislost na telefonu je dnes častá."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "b1-04-016",
+      "kind": "word",
+      "t": "izgorelost",
+      "s": "vyhoření",
+      "pos": "noun",
+      "g": "f",
+      "forms": "izgorelost, izgorelosti",
+      "ex": {
+        "t": "Zaradi izgorelosti je bila tri mesece doma.",
+        "s": "Kvůli vyhoření byla tři měsíce doma."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "b1-04-017",
+      "kind": "word",
+      "t": "spanec",
+      "s": "spánek",
+      "pos": "noun",
+      "g": "m",
+      "forms": "spanec, spanca",
+      "ex": {
+        "t": "Premalo spanca škoduje zdravju.",
+        "s": "Málo spánku škodí zdraví."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "b1-04-018",
+      "kind": "word",
+      "t": "škodovati",
+      "s": "škodit",
+      "pos": "verb",
+      "forms": "škodovati, škodujem",
+      "ex": {
+        "t": "Sedenje pred zaslonom škoduje očem.",
+        "s": "Sezení před obrazovkou škodí očím."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "b1-04-019",
+      "kind": "word",
+      "t": "koristen",
+      "s": "užitečný, prospěšný",
+      "pos": "adj",
+      "forms": "koristen, koristna, koristno",
+      "ex": {
+        "t": "Hoja je koristna za srce.",
+        "s": "Chůze prospívá srdci."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "b1-04-020",
+      "kind": "word",
+      "t": "redno",
+      "s": "pravidelně",
+      "pos": "adv",
+      "ex": {
+        "t": "Zdravila morate jemati redno.",
+        "s": "Léky musíte brát pravidelně."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "b1-04-021",
+      "kind": "word",
+      "t": "sladkarije",
+      "s": "sladkosti",
+      "pos": "noun",
+      "g": "pl",
+      "forms": "sladkarije, sladkarij",
+      "ex": {
+        "t": "Sladkarije jem samo ob nedeljah.",
+        "s": "Sladkosti jím jen v neděli."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "b1-04-022",
+      "kind": "phrase",
+      "t": "osebni zdravnik",
+      "s": "praktický lékař",
+      "pos": "phrase",
+      "n": "Ženský tvar: osebna zdravnica. Každý pojištěnec si ho vybírá sám.",
+      "ex": {
+        "t": "Moja osebna zdravnica je zelo prijazna.",
+        "s": "Moje praktická lékařka je moc milá."
+      },
+      "tags": [
+        "health",
+        "doctor"
+      ]
+    },
+    {
+      "id": "b1-04-023",
+      "kind": "phrase",
+      "t": "zdravstveni dom",
+      "s": "zdravotní středisko, poliklinika",
+      "pos": "phrase",
+      "ex": {
+        "t": "Ambulanta je v prvem nadstropju zdravstvenega doma.",
+        "s": "Ordinace je v prvním patře zdravotního střediska."
+      },
+      "tags": [
+        "health",
+        "doctor"
+      ]
+    },
+    {
+      "id": "b1-04-024",
+      "kind": "phrase",
+      "t": "preventivni pregled",
+      "s": "preventivní prohlídka",
+      "pos": "phrase",
+      "ex": {
+        "t": "Enkrat na leto grem na preventivni pregled.",
+        "s": "Jednou za rok chodím na preventivní prohlídku."
+      },
+      "tags": [
+        "health",
+        "doctor"
+      ]
+    },
+    {
+      "id": "b1-04-026",
+      "kind": "word",
+      "t": "specialist",
+      "s": "specialista, odborný lékař",
+      "pos": "noun",
+      "g": "m",
+      "forms": "specialist, specialista",
+      "n": "Ženský tvar: specialistka.",
+      "alt": [
+        "specialistka"
+      ],
+      "ex": {
+        "t": "Na pregled pri specialistu sem čakala dva meseca.",
+        "s": "Na vyšetření u specialisty jsem čekala dva měsíce."
+      },
+      "tags": [
+        "health",
+        "doctor"
+      ]
+    },
+    {
+      "id": "b1-04-027",
+      "kind": "phrase",
+      "t": "čakalna doba",
+      "s": "čekací doba",
+      "pos": "phrase",
+      "ex": {
+        "t": "Čakalne dobe so ponekod zelo dolge.",
+        "s": "Čekací doby jsou někde velmi dlouhé."
+      },
+      "tags": [
+        "health",
+        "doctor"
+      ]
+    },
+    {
+      "id": "b1-04-028",
+      "kind": "phrase",
+      "t": "krvni tlak",
+      "s": "krevní tlak",
+      "pos": "phrase",
+      "ex": {
+        "t": "Sestra mi je izmerila krvni tlak.",
+        "s": "Sestra mi změřila krevní tlak."
+      },
+      "tags": [
+        "health",
+        "doctor"
+      ]
+    },
+    {
+      "id": "b1-04-029",
+      "kind": "word",
+      "t": "cepljenje",
+      "s": "očkování",
+      "pos": "noun",
+      "g": "n",
+      "forms": "cepljenje, cepljenja",
+      "ex": {
+        "t": "Na cepljenje proti gripi se lahko naročite po telefonu.",
+        "s": "Na očkování proti chřipce se můžete objednat telefonicky."
+      },
+      "tags": [
+        "health",
+        "doctor"
+      ]
+    },
+    {
+      "id": "b1-04-032",
+      "kind": "word",
+      "t": "okrevati",
+      "s": "zotavovat se, uzdravovat se",
+      "pos": "verb",
+      "forms": "okrevati, okrevam",
+      "ex": {
+        "t": "Po operaciji je okreval doma.",
+        "s": "Po operaci se zotavoval doma."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "b1-04-033",
+      "kind": "phrase",
+      "t": "biti v bolniškem staležu",
+      "s": "být na nemocenské",
+      "pos": "phrase",
+      "ex": {
+        "t": "Kolegica je že dva tedna v bolniškem staležu.",
+        "s": "Kolegyně je už dva týdny na nemocenské."
+      },
+      "tags": [
+        "health",
+        "work"
+      ]
+    },
+    {
+      "id": "b1-04-034",
+      "kind": "word",
+      "t": "zdravilišče",
+      "s": "lázně",
+      "pos": "noun",
+      "g": "n",
+      "forms": "zdravilišče, zdravilišča",
+      "ex": {
+        "t": "Babica je šla za deset dni v zdravilišče.",
+        "s": "Babička jela na deset dní do lázní."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "b1-04-035",
+      "kind": "word",
+      "t": "odpovedati se",
+      "s": "vzdát se (čeho), odříct si",
+      "pos": "verb",
+      "forms": "odpovedati se, odpovem se",
+      "n": "Vazba se 3. pádem: odpovedati se kajenju = vzdát se kouření.",
+      "ex": {
+        "t": "Za en mesec sem se odpovedala sladkorju.",
+        "s": "Na měsíc jsem se vzdala cukru."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "b1-04-036",
+      "kind": "phrase",
+      "t": "biti v dobri formi",
+      "s": "být v dobré formě",
+      "pos": "phrase",
+      "ex": {
+        "t": "Pri sedemdesetih je dedek še vedno v dobri formi.",
+        "s": "Dědeček je v sedmdesáti pořád v dobré formě."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "b1-04-037",
+      "kind": "phrase",
+      "t": "Kako skrbiš za svoje zdravje?",
+      "s": "Jak se staráš o své zdraví?",
+      "pos": "phrase",
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "b1-04-038",
+      "kind": "phrase",
+      "t": "Pazim, kaj jem.",
+      "s": "Dávám si pozor, co jím.",
+      "pos": "phrase",
+      "tags": [
+        "health",
+        "food"
+      ]
+    },
+    {
+      "id": "b1-04-039",
+      "kind": "phrase",
+      "t": "Naročila sem se na pregled.",
+      "s": "Objednala jsem se na vyšetření.",
+      "pos": "phrase",
+      "n": "Muž: Naročil sem se …",
+      "alt": [
+        "Naročil sem se na pregled."
+      ],
+      "tags": [
+        "health",
+        "doctor"
+      ]
+    },
+    {
+      "id": "b1-04-040",
+      "kind": "phrase",
+      "t": "Kar tako naprej!",
+      "s": "Jen tak dál!",
+      "pos": "phrase",
+      "tags": [
+        "health"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b1-04-g1",
+      "title": "Slovesa pohybu: iti × hoditi, peljati × voziti",
+      "body": [
+        {
+          "p": "Slovinština rozlišuje stejně jako čeština pohyb **jednorázový / jedním směrem** a pohyb **opakovaný / obecný**. Rozdíl je v tom, že slovinština nerozlišuje „jít“ a „jet“ tak přísně: **iti** a **hoditi** se běžně používají i pro cestu dopravním prostředkem."
+        },
+        {
+          "table": [
+            [
+              "",
+              "jednorázově, jedním směrem",
+              "opakovaně, obecně",
+              "česky"
+            ],
+            [
+              "pěšky / obecně",
+              "iti (grem)",
+              "hoditi (hodim)",
+              "jít – chodit (i jet – jezdit)"
+            ],
+            [
+              "jet (jako cestující)",
+              "peljati se (peljem se)",
+              "voziti se (vozim se)",
+              "jet – jezdit"
+            ],
+            [
+              "vézt někoho, něco",
+              "peljati (peljem)",
+              "voziti (vozim)",
+              "vézt – vozit"
+            ],
+            [
+              "řídit auto",
+              "–",
+              "voziti (vozim)",
+              "řídit"
+            ]
+          ]
+        },
+        {
+          "p": "**Pozor:** *Ali znaš voziti?* = Umíš řídit? *Peljem te domov.* = Odvezu tě domů. *Peljati psa na sprehod* = vyvést psa na procházku (peljati znamená i „vést“)."
+        },
+        {
+          "ex": [
+            [
+              "Jutri grem k zdravniku.",
+              "Zítra jdu k lékaři."
+            ],
+            [
+              "Vsak dan hodim v službo peš.",
+              "Každý den chodím do práce pěšky."
+            ],
+            [
+              "V službo se vozim z vlakom.",
+              "Do práce jezdím vlakem."
+            ],
+            [
+              "Danes se peljem z avtobusom.",
+              "Dnes jedu autobusem."
+            ],
+            [
+              "Ko sem bila otrok, smo vsako poletje hodili na morje.",
+              "Když jsem byla malá, jezdili jsme každé léto k moři."
+            ]
+          ]
+        },
+        {
+          "tip": "Hoditi na morje, hoditi na smučanje, hoditi v fitnes = jezdit k moři, jezdit lyžovat, chodit do fitka. Hoditi tu znamená opakování, ne nutně chůzi pěšky."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-04-g1-d1",
+          "kind": "choice",
+          "prompt": "Vsak dan ___ v službo peš.",
+          "cs": "Každý den chodím do práce pěšky.",
+          "options": [
+            "hodim",
+            "grem",
+            "peljem"
+          ],
+          "answer": 0,
+          "explain": "Opakovaný pohyb (vsak dan) → hoditi: hodim."
+        },
+        {
+          "id": "b1-04-g1-d2",
+          "kind": "choice",
+          "prompt": "Jutri ___ k zdravniku.",
+          "cs": "Zítra jdu k lékaři.",
+          "options": [
+            "grem",
+            "hodim",
+            "vozim"
+          ],
+          "answer": 0,
+          "explain": "Jednorázová cesta → iti: grem."
+        },
+        {
+          "id": "b1-04-g1-d3",
+          "kind": "fill",
+          "prompt": "Ali znaš ___ avto?",
+          "cs": "Umíš řídit auto?",
+          "answers": [
+            "voziti"
+          ],
+          "explain": "Řídit = voziti."
+        },
+        {
+          "id": "b1-04-g1-d4",
+          "kind": "fill",
+          "prompt": "V službo se vsak dan ___ z vlakom.",
+          "cs": "Do práce jezdím každý den vlakem.",
+          "answers": [
+            "vozim"
+          ],
+          "explain": "Opakovaná cesta dopravním prostředkem → voziti se: vozim se."
+        },
+        {
+          "id": "b1-04-g1-d5",
+          "kind": "choice",
+          "prompt": "Danes te ___ k zdravniku, ker si bolan.",
+          "cs": "Dnes tě zavezu k lékaři, protože jsi nemocný.",
+          "options": [
+            "peljem",
+            "vozim",
+            "nesem"
+          ],
+          "answer": 0,
+          "explain": "Jednorázově někoho vézt → peljati: peljem. Nesem = nesu."
+        },
+        {
+          "id": "b1-04-g1-d6",
+          "kind": "choice",
+          "prompt": "Ko sem bila otrok, smo vsako poletje ___ na morje.",
+          "cs": "Když jsem byla malá, jezdili jsme každé léto k moři.",
+          "options": [
+            "hodili",
+            "šli",
+            "peljali"
+          ],
+          "answer": 0,
+          "explain": "Opakování (vsako poletje) → hoditi: smo hodili na morje."
+        },
+        {
+          "id": "b1-04-g1-d7",
+          "kind": "order",
+          "words": [
+            "v",
+            "na",
+            "Dvakrat",
+            "fitnes",
+            "hodim",
+            "teden"
+          ],
+          "answer": "Dvakrat na teden hodim v fitnes.",
+          "cs": "Dvakrát týdně chodím do fitka."
+        }
+      ]
+    },
+    {
+      "id": "b1-04-g2",
+      "title": "Skloňování číslovek",
+      "body": [
+        {
+          "p": "Číslovky 1–4 se skloňují podobně jako v češtině, od 5 výš mají všechny pády stejné koncovky (-ih, -im, -imi). Po číslovce 2 stojí podstatné jméno ve **dvojném čísle**, po 3 a 4 v množném čísle, od 5 ve 2. pádě množného čísla (pet tablet – stejně jako česky)."
+        },
+        {
+          "table": [
+            [
+              "pád",
+              "2",
+              "3",
+              "4",
+              "5"
+            ],
+            [
+              "1. (kdo, kaj)",
+              "dva / dve",
+              "trije / tri",
+              "štirje / štiri",
+              "pet"
+            ],
+            [
+              "2. (koga, česa)",
+              "dveh",
+              "treh",
+              "štirih",
+              "petih"
+            ],
+            [
+              "3. (komu, čemu)",
+              "dvema",
+              "trem",
+              "štirim",
+              "petim"
+            ],
+            [
+              "4. (koga, kaj)",
+              "dva / dve",
+              "tri",
+              "štiri",
+              "pet"
+            ],
+            [
+              "6. (pri kom)",
+              "dveh",
+              "treh",
+              "štirih",
+              "petih"
+            ],
+            [
+              "7. (s kom)",
+              "dvema",
+              "tremi",
+              "štirimi",
+              "petimi"
+            ]
+          ]
+        },
+        {
+          "p": "Číslovky se objevují v častých spojeních: **ob dveh** (ve dvě), **do treh** (do tří), **pred petimi leti** (před pěti lety), **po štirih tednih** (po čtyřech týdnech), **s tremi otroki** (se třemi dětmi). **Na rozdíl od češtiny** má číslovka 2 v 3. a 7. pádě tvar **dvema** pro oba pády."
+        },
+        {
+          "ex": [
+            [
+              "Vzemite dve tableti zjutraj.",
+              "Vezměte si dvě tablety ráno."
+            ],
+            [
+              "Ambulanta je odprta do dveh.",
+              "Ordinace je otevřená do dvou."
+            ],
+            [
+              "Pred dvema letoma sem začela teči.",
+              "Před dvěma lety jsem začala běhat."
+            ],
+            [
+              "Živi s tremi otroki.",
+              "Žije se třemi dětmi."
+            ]
+          ]
+        },
+        {
+          "tip": "Po číslovce 2 nezapomeň na dvojné číslo i u podstatného jména: dve tableti, dva tedna, pred dvema letoma, z dvema zdravnikoma."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-04-g2-d1",
+          "kind": "choice",
+          "prompt": "Pred ___ leti sem nehala kaditi.",
+          "cs": "Před pěti lety jsem přestala kouřit.",
+          "options": [
+            "petimi",
+            "pet",
+            "petih"
+          ],
+          "answer": 0,
+          "explain": "Pred + 7. pád: petimi."
+        },
+        {
+          "id": "b1-04-g2-d2",
+          "kind": "choice",
+          "prompt": "Živim s ___ otroki.",
+          "cs": "Žiju se třemi dětmi.",
+          "options": [
+            "tremi",
+            "trije",
+            "treh"
+          ],
+          "answer": 0,
+          "explain": "S + 7. pád: tremi."
+        },
+        {
+          "id": "b1-04-g2-d3",
+          "kind": "fill",
+          "prompt": "Ambulanta je odprta do ___ popoldne. (2)",
+          "cs": "Ordinace je otevřená do dvou odpoledne.",
+          "answers": [
+            "dveh"
+          ],
+          "explain": "Do + 2. pád: dveh."
+        },
+        {
+          "id": "b1-04-g2-d4",
+          "kind": "fill",
+          "prompt": "Vzemite ___ tableti zjutraj. (2)",
+          "cs": "Vezměte si dvě tablety ráno.",
+          "answers": [
+            "dve"
+          ],
+          "explain": "Tableta je ženského rodu → dve tableti (4. pád, dvojné číslo)."
+        },
+        {
+          "id": "b1-04-g2-d5",
+          "kind": "choice",
+          "prompt": "Po ___ tednih sem se počutila bolje.",
+          "cs": "Po čtyřech týdnech jsem se cítila lépe.",
+          "options": [
+            "štirih",
+            "štirje",
+            "štirimi"
+          ],
+          "answer": 0,
+          "explain": "Po (časově) + 6. pád: štirih."
+        },
+        {
+          "id": "b1-04-g2-d6",
+          "kind": "choice",
+          "prompt": "Pogovarjala sem se z ___ zdravnikoma.",
+          "cs": "Mluvila jsem se dvěma lékaři.",
+          "options": [
+            "dvema",
+            "dveh",
+            "dva"
+          ],
+          "answer": 0,
+          "explain": "Z + 7. pád dvojného čísla: dvema zdravnikoma."
+        },
+        {
+          "id": "b1-04-g2-d7",
+          "kind": "fill",
+          "prompt": "Vsak dan prehodim pet ___. (kilometer)",
+          "cs": "Každý den ujdu pět kilometrů.",
+          "answers": [
+            "kilometrov"
+          ],
+          "explain": "Od 5 výš: 2. pád množného čísla – pet kilometrov."
+        },
+        {
+          "id": "b1-04-g2-d8",
+          "kind": "order",
+          "words": [
+            "letoma",
+            "Pred",
+            "začela",
+            "dvema",
+            "teči",
+            "sem"
+          ],
+          "answer": "Pred dvema letoma sem začela teči.",
+          "cs": "Před dvěma lety jsem začala běhat."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "b1-04-r1",
+      "title": "Nov začetek",
+      "text": "Matej je imel štirideset let, ko mu je osebna zdravnica na preventivnem pregledu povedala, da ima previsok krvni tlak. »Če ničesar ne spremenite, boste čez nekaj let imeli resne težave,« mu je rekla. Matej je bil v šoku. Vsak dan se je v službo vozil z avtom, čeprav je bila pisarna samo dva kilometra od doma. Kosilo je jedel kar za pisalno mizo, zvečer pa je gledal televizijo in jedel čips.\n\nOdločil se je, da bo poskusil drugače. Najprej je avto pustil doma in začel hoditi v službo peš. Prvi teden ga je bolelo celo telo, po dveh tednih pa je že opazil, da se zjutraj počuti bolje. Ob sobotah je s prijatelji začel kolesariti ob Savi. Najtežje mu je bilo odpovedati se cigaretam, a tudi to mu je uspelo.\n\nPri prehrani mu je pomagala žena. Zdaj jedo več zelenjave in manj mesa, sladkarije pa so samo še za nedelje. Matej je v štirih mesecih shujšal za osem kilogramov.\n\nKo je po pol leta spet šel k zdravnici, je imel skoraj normalen krvni tlak. »Kar tako naprej,« mu je rekla. Matej se smeje, da je zdaj v boljši formi kot pri dvajsetih. Prejšnji mesec je s sinom prvič šel na Triglav. Pravi, da tega ne bi zmogel, če ne bi spremenil svojega življenjskega sloga.",
+      "glossary": [
+        {
+          "t": "previsok",
+          "s": "příliš vysoký"
+        },
+        {
+          "t": "pisalna miza",
+          "s": "psací stůl"
+        },
+        {
+          "t": "opaziti",
+          "s": "všimnout si"
+        },
+        {
+          "t": "uspeti",
+          "s": "podařit se"
+        },
+        {
+          "t": "pri dvajsetih",
+          "s": "ve dvaceti (letech)"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kaj je ugotovila zdravnica?",
+          "options": [
+            "Da ima Matej previsok krvni tlak",
+            "Da ima Matej zlomljeno nogo",
+            "Da je Matej alergičen"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kako Matej zdaj hodi v službo?",
+          "options": [
+            "Z avtom",
+            "Peš",
+            "Z avtobusom"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Za koliko kilogramov je shujšal v štirih mesecih?",
+          "options": [
+            "Za štiri",
+            "Za osem",
+            "Za dvajset"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kam je šel s sinom?",
+          "options": [
+            "Na morje",
+            "Na Triglav",
+            "K zdravnici"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Mateji bylo čtyřicet let, když mu praktická lékařka při preventivní prohlídce řekla, že má příliš vysoký krevní tlak. „Jestli nic nezměníte, budete mít za pár let vážné potíže,“ řekla mu. Matej byl v šoku. Do práce jezdil každý den autem, přestože kancelář byla jen dva kilometry od domu. Oběd jedl rovnou u psacího stolu a večer se díval na televizi a jedl chipsy.\n\nRozhodl se, že to zkusí jinak. Nejdřív nechal auto doma a začal chodit do práce pěšky. První týden ho bolelo celé tělo, ale po dvou týdnech si už všiml, že se ráno cítí lépe. V sobotu začal s přáteli jezdit na kole podél Sávy. Nejtěžší pro něj bylo vzdát se cigaret, ale i to se mu podařilo.\n\nSe stravou mu pomohla manželka. Teď jedí víc zeleniny a méně masa a sladkosti jsou už jen na neděli. Matej za čtyři měsíce zhubl osm kilo.\n\nKdyž po půl roce šel znovu k lékařce, měl skoro normální krevní tlak. „Jen tak dál,“ řekla mu. Matej se směje, že je teď v lepší formě než ve dvaceti. Minulý měsíc vystoupil se synem poprvé na Triglav. Říká, že by to nezvládl, kdyby nezměnil svůj životní styl."
+    },
+    {
+      "id": "b1-04-r2",
+      "title": "Obvestilo pacientom",
+      "text": "OBVESTILO PACIENTOM\n\nSpoštovani pacienti,\n\nobveščamo vas, da bo naša ambulanta družinske medicine od 1. do 14. julija zaradi dopusta zaprta. V tem času vas bo nadomeščala dr. Petra Zupan v ambulanti v drugem nadstropju. Ob ponedeljkih, sredah in petkih bo ordinirala od sedmih do dveh, ob torkih in četrtkih pa od dvanajstih do sedmih zvečer.\n\nProsimo vas, da se na pregled vedno naročite vnaprej, po telefonu ali po e-pošti. Brez naročila vas bomo lahko sprejeli samo v nujnih primerih. Recepte za zdravila, ki jih jemljete redno, lahko naročite po e-pošti; pripravljeni bodo v dveh do treh delovnih dneh.\n\nČe potrebujete napotnico za specialista, se oglasite pri medicinski sestri. Na cepljenje proti gripi se lahko naročite že zdaj, cepili pa bomo od oktobra naprej.\n\nOpozarjamo vas tudi, da je čakalnica zaradi prenove prostorov do konca meseca v pritličju, levo od vhoda.\n\nOb prvem obisku po dopustu prinesite s seboj kartico zdravstvenega zavarovanja in seznam vseh zdravil, ki jih trenutno jemljete. Tako bomo lahko hitreje posodobili vaše podatke.\n\nV nujnih primerih ponoči in ob praznikih pokličite dežurno službo ali številko 112.\n\nHvala za razumevanje.\n\nVaša ambulanta",
+      "glossary": [
+        {
+          "t": "nadomeščati",
+          "s": "zastupovat"
+        },
+        {
+          "t": "ordinirati",
+          "s": "ordinovat, mít ordinační hodiny"
+        },
+        {
+          "t": "nujen primer",
+          "s": "naléhavý případ"
+        },
+        {
+          "t": "oglasiti se",
+          "s": "zastavit se, ohlásit se"
+        },
+        {
+          "t": "dežurna služba",
+          "s": "pohotovost"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Zakaj bo ambulanta zaprta?",
+          "options": [
+            "Zaradi dopusta",
+            "Zaradi prenove",
+            "Zaradi bolezni"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kdaj ordinira dr. Zupan ob torkih?",
+          "options": [
+            "Od sedmih do dveh",
+            "Od dvanajstih do sedmih",
+            "Ves dan"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kje dobite napotnico za specialista?",
+          "options": [
+            "Pri medicinski sestri",
+            "V lekarni",
+            "Po e-pošti"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kje je čakalnica do konca meseca?",
+          "options": [
+            "V drugem nadstropju",
+            "V pritličju",
+            "V kleti"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "OZNÁMENÍ PACIENTŮM\n\nVážení pacienti,\n\noznamujeme vám, že naše ordinace praktického lékaře bude od 1. do 14. července z důvodu dovolené zavřená. Po tuto dobu vás bude zastupovat MUDr. Petra Zupan v ordinaci ve druhém patře. V pondělí, ve středu a v pátek bude ordinovat od sedmi do dvou, v úterý a ve čtvrtek od dvanácti do sedmi večer.\n\nProsíme vás, abyste se na vyšetření vždy objednávali předem, telefonicky nebo e-mailem. Bez objednání vás budeme moci přijmout jen v naléhavých případech. Recepty na léky, které berete pravidelně, si můžete objednat e-mailem; budou připravené do dvou až tří pracovních dnů.\n\nPokud potřebujete doporučení ke specialistovi, obraťte se na zdravotní sestru. Na očkování proti chřipce se můžete objednat už teď, očkovat budeme od října.\n\nUpozorňujeme vás také, že čekárna je kvůli rekonstrukci prostor až do konce měsíce v přízemí, vlevo od vchodu.\n\nPři první návštěvě po dovolené si s sebou přineste kartičku zdravotního pojištění a seznam všech léků, které momentálně užíváte. Budeme tak moci rychleji aktualizovat vaše údaje.\n\nV naléhavých případech v noci a o svátcích volejte pohotovost nebo číslo 112.\n\nDěkujeme za pochopení.\n\nVaše ordinace"
+    }
+  ],
+  "speaking": [
+    {
+      "id": "b1-04-s1",
+      "task": "Popiš, jak se staráš o své zdraví: pohyb, strava, spánek. Co bys chtěl(a) změnit? (6–8 vět)",
+      "useful": [
+        "Dvakrat na teden hodim …",
+        "Pazim, kaj jem.",
+        "Premalo spim.",
+        "Rad/Rada bi se odpovedal/odpovedala …",
+        "Ob vikendih gremo …"
+      ],
+      "model": "Dvakrat na teden hodim plavat, ob vikendih pa gremo z družino na pohod. V službo se vozim z avtobusom, zadnjo postajo pa grem peš. Pazim, kaj jem, a sladkarijam se težko odpovem. Moja največja težava je spanec – spim samo šest ur. Rada bi hodila spat prej in manj časa preživela pred zaslonom. Mislim, da bi se potem počutila veliko bolje."
+    },
+    {
+      "id": "b1-04-s2",
+      "task": "Telefonicky se objednej u praktického lékaře: řekni, co tě trápí, jak dlouho to trvá, a domluv si termín. Použij číslovky (časy, dny). (5–6 replik)",
+      "useful": [
+        "Rad/Rada bi se naročil/naročila na pregled.",
+        "Že dva tedna me boli …",
+        "Ali imate prost termin …?",
+        "Ob dveh mi ustreza.",
+        "Ali potrebujem napotnico?"
+      ],
+      "model": "Dober dan, rada bi se naročila na pregled pri doktorici Zupan. Že dva tedna me boli hrbet, posebno zjutraj. Ali imate kakšen prost termin ta teden? V četrtek ob dveh mi zelo ustreza. Ali bom potrebovala napotnico za fizioterapijo? Hvala, nasvidenje."
+    },
+    {
+      "id": "b1-04-s3",
+      "task": "Kam a jak jezdíš na výlety nebo do práce? Porovnej, jak to bylo dřív a jak je to teď. Použij iti/hoditi a peljati se/voziti se. (5–6 vět)",
+      "useful": [
+        "Prej sem se vozil/vozila …",
+        "Zdaj hodim …",
+        "Včasih se peljem …",
+        "Ko sem bil/bila otrok, smo hodili …",
+        "Ali znaš voziti?"
+      ],
+      "model": "Ko sem živela v Brnu, sem se v službo vozila s tramvajem. Zdaj v Radovljici hodim v službo peš, ker je blizu. Ob sobotah se včasih peljem z vlakom v Ljubljano. Ko sem bila otrok, smo vsako poletje hodili na morje na Hrvaško. Voziti sem se naučila šele pri tridesetih."
+    }
+  ]
+}

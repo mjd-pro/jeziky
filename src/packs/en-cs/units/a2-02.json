@@ -1,0 +1,997 @@
+{
+  "id": "a2-02",
+  "level": "A2",
+  "order": 2,
+  "title": {
+    "t": "Plány a budoucnost",
+    "s": "Plans and the future"
+  },
+  "intro": "Talk about what you're going to do: next weekend, next summer, next year. You'll learn the Czech future tense and meet verbal aspect – the idea that most Czech verbs come in pairs.",
+  "items": [
+    {
+      "id": "a2-02-001",
+      "kind": "word",
+      "t": "plán",
+      "s": "plan",
+      "pos": "noun",
+      "g": "m",
+      "forms": "plán, plánu",
+      "ex": {
+        "t": "Jaké máš plány na léto?",
+        "s": "What are your plans for the summer?"
+      },
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-002",
+      "kind": "word",
+      "t": "plánovat",
+      "s": "plan",
+      "pos": "verb",
+      "forms": "plánovat, plánuji",
+      "n": "In everyday speech: plánuju.",
+      "ex": {
+        "t": "Plánujeme cestu do Itálie.",
+        "s": "We're planning a trip to Italy."
+      },
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-003",
+      "kind": "word",
+      "t": "dovolená",
+      "s": "holiday, leave (time off work)",
+      "pos": "noun",
+      "g": "f",
+      "forms": "dovolená, dovolené",
+      "n": "Declines like an adjective: na dovolené (on holiday), na dovolenou (on to holiday).",
+      "ex": {
+        "t": "Na dovolenou pojedeme v srpnu.",
+        "s": "We're going on holiday in August."
+      },
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-004",
+      "kind": "word",
+      "t": "prázdniny",
+      "s": "school holidays",
+      "pos": "noun",
+      "g": "pl",
+      "forms": "prázdniny, prázdnin",
+      "ex": {
+        "t": "O prázdninách budou děti u babičky.",
+        "s": "During the school holidays the children will stay with their grandma."
+      },
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-005",
+      "kind": "word",
+      "t": "svátek",
+      "s": "name day; public holiday",
+      "pos": "noun",
+      "g": "m",
+      "forms": "svátek, svátku",
+      "n": "Every day in the Czech calendar has a name; people with that name celebrate their svátek.",
+      "ex": {
+        "t": "Zítra má svátek Jana.",
+        "s": "Tomorrow is Jana's name day."
+      },
+      "tags": [
+        "events"
+      ]
+    },
+    {
+      "id": "a2-02-006",
+      "kind": "word",
+      "t": "volný",
+      "s": "free (not busy, not taken)",
+      "pos": "adj",
+      "forms": "volný, volná, volné",
+      "ex": {
+        "t": "V pátek mám volný den.",
+        "s": "I've got a day off on Friday."
+      },
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-007",
+      "kind": "word",
+      "t": "domluvit se",
+      "s": "arrange, agree",
+      "pos": "verb",
+      "forms": "domluvit se, domluvím se",
+      "n": "Perfective; imperfective partner: domlouvat se.",
+      "ex": {
+        "t": "Domluvili jsme se na sobotu.",
+        "s": "We agreed on Saturday."
+      },
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-008",
+      "kind": "word",
+      "t": "termín",
+      "s": "date, appointment slot; deadline",
+      "pos": "noun",
+      "g": "m",
+      "forms": "termín, termínu",
+      "ex": {
+        "t": "Máte volný termín příští týden?",
+        "s": "Do you have a free slot next week?"
+      },
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-009",
+      "kind": "word",
+      "t": "rezervovat",
+      "s": "book, reserve",
+      "pos": "verb",
+      "forms": "rezervovat, rezervuji",
+      "n": "In everyday speech: rezervuju.",
+      "ex": {
+        "t": "Rezervoval jsem stůl na sedm hodin.",
+        "s": "I've booked a table for seven o'clock."
+      },
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-010",
+      "kind": "word",
+      "t": "příští",
+      "s": "next",
+      "pos": "adj",
+      "forms": "příští, příští, příští",
+      "n": "Soft adjective: the same form for all genders.",
+      "ex": {
+        "t": "Příští týden budu v Praze.",
+        "s": "I'll be in Prague next week."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a2-02-011",
+      "kind": "word",
+      "t": "pozítří",
+      "s": "the day after tomorrow",
+      "pos": "adv",
+      "ex": {
+        "t": "Pozítří přijede babička.",
+        "s": "Grandma is coming the day after tomorrow."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a2-02-014",
+      "kind": "word",
+      "t": "možná",
+      "s": "maybe, perhaps",
+      "pos": "adv",
+      "ex": {
+        "t": "Možná přijdu později.",
+        "s": "Maybe I'll come later."
+      },
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-015",
+      "kind": "word",
+      "t": "určitě",
+      "s": "definitely, certainly",
+      "pos": "adv",
+      "ex": {
+        "t": "Určitě ti zavolám.",
+        "s": "I'll definitely call you."
+      },
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-016",
+      "kind": "word",
+      "t": "chystat se",
+      "s": "be going to, get ready",
+      "pos": "verb",
+      "forms": "chystat se, chystám se",
+      "n": "chystat se + infinitive = be about to / plan to; chystat se na + accusative = get ready for.",
+      "ex": {
+        "t": "Chystáme se koupit nové auto.",
+        "s": "We're going to buy a new car."
+      },
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-017",
+      "kind": "word",
+      "t": "zrušit",
+      "s": "cancel",
+      "pos": "verb",
+      "forms": "zrušit, zruším",
+      "n": "Perfective; imperfective partner: rušit.",
+      "ex": {
+        "t": "Koncert zrušili kvůli dešti.",
+        "s": "The concert was cancelled because of the rain."
+      },
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-018",
+      "kind": "word",
+      "t": "kalendář",
+      "s": "calendar, diary",
+      "pos": "noun",
+      "g": "m",
+      "forms": "kalendář, kalendáře",
+      "ex": {
+        "t": "Podívám se do kalendáře.",
+        "s": "I'll check my diary."
+      },
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-019",
+      "kind": "word",
+      "t": "zůstat",
+      "s": "stay, remain",
+      "pos": "verb",
+      "forms": "zůstat, zůstanu",
+      "n": "Perfective; imperfective partner: zůstávat.",
+      "ex": {
+        "t": "Zítra zůstanu doma.",
+        "s": "I'll stay at home tomorrow."
+      },
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-020",
+      "kind": "word",
+      "t": "připravit",
+      "s": "prepare, get ready",
+      "pos": "verb",
+      "forms": "připravit, připravím",
+      "n": "Perfective; imperfective partner: připravovat.",
+      "ex": {
+        "t": "Večeři připravím já.",
+        "s": "I'll make dinner."
+      },
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-021",
+      "kind": "word",
+      "t": "přesunout",
+      "s": "move, reschedule",
+      "pos": "verb",
+      "forms": "přesunout, přesunu",
+      "n": "Perfective; imperfective partner: přesouvat.",
+      "ex": {
+        "t": "Můžeme schůzku přesunout na čtvrtek?",
+        "s": "Can we move the meeting to Thursday?"
+      },
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-022",
+      "kind": "word",
+      "t": "později",
+      "s": "later",
+      "pos": "adv",
+      "ex": {
+        "t": "Zavolám ti později.",
+        "s": "I'll call you later."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a2-02-023",
+      "kind": "word",
+      "t": "psát",
+      "s": "write (be writing, write regularly)",
+      "pos": "verb",
+      "forms": "psát, píšu",
+      "n": "Imperfective; perfective partner: napsat. Formal 1sg: píši.",
+      "ex": {
+        "t": "Večer budu psát e-maily.",
+        "s": "In the evening I'll be writing emails."
+      },
+      "tags": [
+        "aspect"
+      ]
+    },
+    {
+      "id": "a2-02-024",
+      "kind": "word",
+      "t": "napsat",
+      "s": "write (and finish)",
+      "pos": "verb",
+      "forms": "napsat, napíšu",
+      "n": "Perfective of psát. Its present form means future: napíšu = I'll write.",
+      "ex": {
+        "t": "Napíšu ti zítra.",
+        "s": "I'll write to you tomorrow."
+      },
+      "tags": [
+        "aspect"
+      ]
+    },
+    {
+      "id": "a2-02-026",
+      "kind": "word",
+      "t": "přečíst",
+      "s": "read (through to the end)",
+      "pos": "verb",
+      "forms": "přečíst, přečtu",
+      "n": "Perfective of číst. Past: přečetl.",
+      "ex": {
+        "t": "Tu knihu přečtu do neděle.",
+        "s": "I'll finish reading the book by Sunday."
+      },
+      "tags": [
+        "aspect"
+      ]
+    },
+    {
+      "id": "a2-02-029",
+      "kind": "word",
+      "t": "udělat",
+      "s": "do, make (and finish)",
+      "pos": "verb",
+      "forms": "udělat, udělám",
+      "n": "Perfective of dělat.",
+      "ex": {
+        "t": "Udělám to hned.",
+        "s": "I'll do it right away."
+      },
+      "tags": [
+        "aspect"
+      ]
+    },
+    {
+      "id": "a2-02-030",
+      "kind": "word",
+      "t": "těšit se",
+      "s": "look forward (to)",
+      "pos": "verb",
+      "forms": "těšit se, těším se",
+      "n": "těšit se na + accusative.",
+      "ex": {
+        "t": "Těším se na prázdniny.",
+        "s": "I'm looking forward to the holidays."
+      },
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-031",
+      "kind": "phrase",
+      "t": "Co budeš dělat o víkendu?",
+      "s": "What are you doing at the weekend?",
+      "pos": "phrase",
+      "tags": [
+        "question"
+      ]
+    },
+    {
+      "id": "a2-02-032",
+      "kind": "phrase",
+      "t": "Máš v sobotu čas?",
+      "s": "Are you free on Saturday?",
+      "pos": "phrase",
+      "tags": [
+        "question"
+      ]
+    },
+    {
+      "id": "a2-02-033",
+      "kind": "phrase",
+      "t": "Půjdeme na kafe?",
+      "s": "Shall we go for a coffee?",
+      "pos": "phrase",
+      "n": "kafe is the everyday word; the standard word for coffee is káva.",
+      "tags": [
+        "invitation"
+      ]
+    },
+    {
+      "id": "a2-02-034",
+      "kind": "phrase",
+      "t": "Rád!",
+      "s": "I'd love to!",
+      "pos": "phrase",
+      "alt": [
+        "Ráda!"
+      ],
+      "n": "A man says Rád!, a woman Ráda! Also: S radostí! (With pleasure!)",
+      "tags": [
+        "reaction"
+      ]
+    },
+    {
+      "id": "a2-02-035",
+      "kind": "phrase",
+      "t": "Bohužel nemůžu.",
+      "s": "Unfortunately I can't.",
+      "pos": "phrase",
+      "n": "More formal: Bohužel nemohu.",
+      "tags": [
+        "reaction"
+      ]
+    },
+    {
+      "id": "a2-02-036",
+      "kind": "phrase",
+      "t": "Kdy se ti to hodí?",
+      "s": "When suits you?",
+      "pos": "phrase",
+      "n": "Formal: Kdy se vám to hodí?",
+      "tags": [
+        "question"
+      ]
+    },
+    {
+      "id": "a2-02-037",
+      "kind": "phrase",
+      "t": "Hezké svátky!",
+      "s": "Happy holidays!",
+      "pos": "phrase",
+      "tags": [
+        "wish"
+      ]
+    },
+    {
+      "id": "a2-02-038",
+      "kind": "phrase",
+      "t": "Domluveno!",
+      "s": "It's a deal! Agreed!",
+      "pos": "phrase",
+      "tags": [
+        "reaction"
+      ]
+    },
+    {
+      "id": "a2-02-039",
+      "kind": "phrase",
+      "t": "Uvidíme.",
+      "s": "We'll see.",
+      "pos": "phrase",
+      "tags": [
+        "reaction"
+      ]
+    },
+    {
+      "id": "a2-02-040",
+      "kind": "phrase",
+      "t": "Mám něco přinést?",
+      "s": "Shall I bring anything?",
+      "pos": "phrase",
+      "tags": [
+        "question"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a2-02-g1",
+      "title": "Future tense (budu + infinitive, perfective present)",
+      "body": [
+        {
+          "p": "Czech forms the future in two ways, depending on the verb's aspect (see the next topic). **Imperfective** verbs use **budu, budeš, bude …** + infinitive: **Budu pracovat.** (I'll be working / I'll work.)"
+        },
+        {
+          "table": [
+            [
+              "",
+              "singular",
+              "plural"
+            ],
+            [
+              "1.",
+              "budu psát",
+              "budeme psát"
+            ],
+            [
+              "2.",
+              "budeš psát",
+              "budete psát"
+            ],
+            [
+              "3.",
+              "bude psát",
+              "budou psát"
+            ]
+          ]
+        },
+        {
+          "p": "The verb **být** itself just uses these forms without an infinitive: **Zítra budu doma.** (I'll be at home tomorrow.)"
+        },
+        {
+          "p": "**Perfective** verbs have no budu-future. Their present-tense forms already mean the future: **napíšu** = I'll write (it), **koupím** = I'll buy, **udělám** = I'll do. *Budu napsat* is always wrong."
+        },
+        {
+          "p": "The basic verbs of going take a prefix instead: jít → **půjdu** (I'll go on foot), jet → **pojedu** (I'll go by vehicle), letět → **poletím** (I'll fly). Not *budu jít*."
+        },
+        {
+          "ex": [
+            [
+              "Příští týden budu v Praze.",
+              "I'll be in Prague next week."
+            ],
+            [
+              "Večer budeme vařit.",
+              "We'll be cooking tonight."
+            ],
+            [
+              "Ten e-mail napíšu zítra.",
+              "I'll write that email tomorrow."
+            ],
+            [
+              "V sobotu půjdeme do kina.",
+              "On Saturday we're going to the cinema."
+            ],
+            [
+              "Na dovolenou pojedeme autem.",
+              "We'll drive on holiday."
+            ]
+          ]
+        },
+        {
+          "tip": "Czech has no separate 'going to' form. 'I'm going to cook' and 'I'll cook' are both budu vařit (or uvařím). To stress a plan, add chystám se or plánuji: Chystám se koupit kolo."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-02-g1-d1",
+          "kind": "choice",
+          "prompt": "Zítra ___ doma.",
+          "cs": "I'll be at home tomorrow.",
+          "options": [
+            "budu",
+            "jsem byl",
+            "bude"
+          ],
+          "answer": 0,
+          "explain": "Future of být, 1st person: budu."
+        },
+        {
+          "id": "a2-02-g1-d2",
+          "kind": "fill",
+          "prompt": "Večer ___ vařit. (my)",
+          "cs": "We'll be cooking this evening.",
+          "answers": [
+            "budeme"
+          ],
+          "explain": "my → budeme + infinitive."
+        },
+        {
+          "id": "a2-02-g1-d3",
+          "kind": "choice",
+          "prompt": "V sobotu ___ do kina.",
+          "cs": "On Saturday we'll go to the cinema.",
+          "options": [
+            "půjdeme",
+            "budeme jít",
+            "jdeme jsme"
+          ],
+          "answer": 0,
+          "explain": "jít has its own future: půjdu, půjdeš … půjdeme."
+        },
+        {
+          "id": "a2-02-g1-d4",
+          "kind": "choice",
+          "prompt": "Ten e-mail ___ zítra.",
+          "cs": "I'll write that email tomorrow.",
+          "options": [
+            "napíšu",
+            "budu napsat",
+            "napsal"
+          ],
+          "answer": 0,
+          "explain": "napsat is perfective: its present form napíšu already means the future."
+        },
+        {
+          "id": "a2-02-g1-d5",
+          "kind": "fill",
+          "prompt": "Příští rok ___ v Brně. (oni, být)",
+          "cs": "Next year they'll be in Brno.",
+          "answers": [
+            "budou"
+          ],
+          "explain": "oni → budou."
+        },
+        {
+          "id": "a2-02-g1-d6",
+          "kind": "fill",
+          "prompt": "Zítra ___ do Prahy. (jet, já)",
+          "cs": "Tomorrow I'll go to Prague (by train or car).",
+          "answers": [
+            "pojedu"
+          ],
+          "explain": "jet → pojedu, not budu jet."
+        },
+        {
+          "id": "a2-02-g1-d7",
+          "kind": "order",
+          "words": [
+            "budeš",
+            "Co",
+            "dělat",
+            "o",
+            "víkendu"
+          ],
+          "answer": "Co budeš dělat o víkendu",
+          "cs": "What are you doing at the weekend?"
+        },
+        {
+          "id": "a2-02-g1-d8",
+          "kind": "order",
+          "words": [
+            "ti",
+            "Zavolám",
+            "později"
+          ],
+          "answer": "Zavolám ti později",
+          "cs": "I'll call you later."
+        }
+      ]
+    },
+    {
+      "id": "a2-02-g2",
+      "title": "Aspect (psát / napsat)",
+      "body": [
+        {
+          "p": "Most Czech verbs come in **pairs**. The **imperfective** verb looks at an action as a process, a habit or something repeated. The **perfective** verb looks at one complete action with a result. Perfectives are often made with a prefix (psát → **na**psat) or a different suffix (kupovat → koupit)."
+        },
+        {
+          "table": [
+            [
+              "imperfective",
+              "perfective",
+              "English"
+            ],
+            [
+              "psát",
+              "napsat",
+              "write"
+            ],
+            [
+              "dělat",
+              "udělat",
+              "do, make"
+            ],
+            [
+              "číst",
+              "přečíst",
+              "read"
+            ],
+            [
+              "vařit",
+              "uvařit",
+              "cook"
+            ],
+            [
+              "pít",
+              "vypít",
+              "drink"
+            ],
+            [
+              "kupovat",
+              "koupit",
+              "buy"
+            ],
+            [
+              "zavírat",
+              "zavřít",
+              "close"
+            ]
+          ]
+        },
+        {
+          "p": "**Past:** Psal jsem dopis. (I was writing / I wrote a letter – no focus on finishing.) – Napsal jsem dopis. (I wrote the letter; it's done.) **Present:** only imperfective: Píšu dopis. (I'm writing a letter.) **Future:** Budu psát dopisy. (I'll be writing letters.) – Napíšu dopis. (I'll write the letter.)"
+        },
+        {
+          "ex": [
+            [
+              "Každý den čtu noviny.",
+              "I read the newspaper every day."
+            ],
+            [
+              "Konečně jsem přečetl tu knihu.",
+              "I've finally finished that book."
+            ],
+            [
+              "Celé odpoledne jsme vařili.",
+              "We cooked all afternoon."
+            ],
+            [
+              "Uvařila jsem polévku.",
+              "I've made some soup."
+            ],
+            [
+              "Zítra koupím chleba.",
+              "I'll buy bread tomorrow."
+            ]
+          ]
+        },
+        {
+          "tip": "Signal words help. Každý den, často, obvykle, dlouho, celý den → **imperfective**. Hned, už, konečně, do neděle (by Sunday), jednou (once) → usually **perfective**. Learn new verbs in pairs."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-02-g2-d1",
+          "kind": "choice",
+          "prompt": "Každý den ___ noviny.",
+          "cs": "I read the newspaper every day.",
+          "options": [
+            "čtu",
+            "přečtu"
+          ],
+          "answer": 0,
+          "explain": "A habit → imperfective."
+        },
+        {
+          "id": "a2-02-g2-d2",
+          "kind": "choice",
+          "prompt": "Konečně jsem ___ tu knihu.",
+          "cs": "I've finally finished that book.",
+          "options": [
+            "četl",
+            "přečetl"
+          ],
+          "answer": 1,
+          "explain": "Finished, with a result → perfective."
+        },
+        {
+          "id": "a2-02-g2-d3",
+          "kind": "choice",
+          "prompt": "Večer budu ___ dopisy.",
+          "cs": "In the evening I'll be writing letters.",
+          "options": [
+            "psát",
+            "napsat"
+          ],
+          "answer": 0,
+          "explain": "budu + infinitive only works with imperfective verbs."
+        },
+        {
+          "id": "a2-02-g2-d4",
+          "kind": "fill",
+          "prompt": "Chleba ___ zítra ráno. (koupit, já)",
+          "cs": "I'll buy the bread tomorrow morning.",
+          "answers": [
+            "koupím"
+          ],
+          "explain": "Perfective present = future: koupím."
+        },
+        {
+          "id": "a2-02-g2-d5",
+          "kind": "choice",
+          "prompt": "Celé odpoledne jsme ___ fotbal.",
+          "cs": "We played football all afternoon.",
+          "options": [
+            "hráli",
+            "zahráli"
+          ],
+          "answer": 0,
+          "explain": "Celé odpoledne = a long process → imperfective."
+        },
+        {
+          "id": "a2-02-g2-d6",
+          "kind": "fill",
+          "prompt": "Neboj, ___ to hned. (udělat, já)",
+          "cs": "Don't worry, I'll do it right away.",
+          "answers": [
+            "udělám"
+          ],
+          "explain": "One action, right away → perfective: udělám."
+        },
+        {
+          "id": "a2-02-g2-d7",
+          "kind": "order",
+          "words": [
+            "polévku",
+            "Uvařila",
+            "jsem"
+          ],
+          "answer": "Uvařila jsem polévku",
+          "cs": "I've made some soup. (woman speaking)"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a2-02-r1",
+      "title": "Plány na léto",
+      "text": "Ahoj Kláro,\npíšu ti, protože už plánujeme léto. V červenci budeme mít s Pavlem dva týdny dovolenou. Nejdřív pojedeme na týden na Šumavu. Budeme bydlet v malém penzionu v lese, budeme chodit na výlety a večer budeme odpočívat. Pavel chce jezdit na kole, já budu spíš číst a plavat. Potom se vrátíme do Prahy a pár dní zůstaneme doma. V srpnu k nám přijede na návštěvu moje sestra z Ostravy. Přijdeš taky? Uvaříme něco dobrého a budeme si povídat. Napiš mi, kdy se ti to hodí.\nTěším se na tebe!\nEva",
+      "glossary": [
+        {
+          "t": "penzion",
+          "s": "guesthouse, B&B"
+        },
+        {
+          "t": "spíš",
+          "s": "rather"
+        },
+        {
+          "t": "pár dní",
+          "s": "a few days"
+        },
+        {
+          "t": "hodit se",
+          "s": "suit, be convenient"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kdy budou mít Eva a Pavel dovolenou?",
+          "options": [
+            "V červnu",
+            "V červenci",
+            "V srpnu"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kam pojedou nejdřív?",
+          "options": [
+            "Na Šumavu",
+            "K moři",
+            "Do Ostravy"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Co bude dělat Pavel?",
+          "options": [
+            "Bude číst",
+            "Bude jezdit na kole",
+            "Bude vařit"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kdo přijede v srpnu?",
+          "options": [
+            "Klára",
+            "Evina sestra",
+            "Pavlův bratr"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Hi Klára,\nI'm writing because we're already planning the summer. In July Pavel and I will have two weeks off. First we'll go to Šumava for a week. We'll stay in a small guesthouse in the forest, we'll go walking and in the evenings we'll relax. Pavel wants to go cycling; I'll read and swim instead. Then we'll come back to Prague and stay at home for a few days. In August my sister from Ostrava is coming to visit us. Will you come too? We'll cook something nice and have a good chat. Let me know when suits you.\nLooking forward to seeing you!\nEva"
+    },
+    {
+      "id": "a2-02-r2",
+      "title": "Grilování v sobotu",
+      "text": "A: Ahoj, Tome, máš v sobotu čas?\nB: V sobotu dopoledne budu pracovat, ale odpoledne mám volno. Proč?\nA: Chystáme se grilovat na zahradě. Přijdou i Jitka a Ondra. Přijdeš taky?\nB: Rád! Mám něco přinést?\nA: Můžeš koupit pivo nebo limonádu. Maso a zeleninu připravím já.\nB: Dobře, koupím to cestou. V kolik začnete?\nA: Asi ve čtyři. Ale jestli bude pršet, grilování přesuneme na neděli.\nB: To nevadí, v neděli mám taky čas. Napíšu ti v sobotu ráno.\nA: Domluveno! Uvidíme se.",
+      "glossary": [
+        {
+          "t": "grilovat",
+          "s": "have a barbecue"
+        },
+        {
+          "t": "přinést",
+          "s": "bring"
+        },
+        {
+          "t": "cestou",
+          "s": "on the way"
+        },
+        {
+          "t": "To nevadí.",
+          "s": "That's fine. No problem."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Co bude Tom dělat v sobotu dopoledne?",
+          "options": [
+            "Bude pracovat",
+            "Bude grilovat",
+            "Bude spát"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Co koupí Tom?",
+          "options": [
+            "Maso",
+            "Pivo nebo limonádu",
+            "Zeleninu"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Co udělají, když bude pršet?",
+          "options": [
+            "Půjdou do restaurace",
+            "Přesunou grilování na neděli",
+            "Grilování zruší"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "A: Hi, Tom, are you free on Saturday?\nB: On Saturday morning I'll be working, but I'm free in the afternoon. Why?\nA: We're going to have a barbecue in the garden. Jitka and Ondra are coming too. Will you come as well?\nB: I'd love to! Shall I bring anything?\nA: You could buy some beer or lemonade. I'll do the meat and vegetables.\nB: OK, I'll buy it on the way. What time are you starting?\nA: Around four. But if it rains, we'll move the barbecue to Sunday.\nB: That's fine, I'm free on Sunday too. I'll text you on Saturday morning.\nA: It's a deal! See you."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a2-02-s1",
+      "task": "What are you going to do next weekend? Say at least four things. (4–5 sentences)",
+      "useful": [
+        "V sobotu budu …",
+        "V neděli půjdu / pojedu …",
+        "Možná …",
+        "Určitě …",
+        "Těším se na …"
+      ],
+      "model": "V sobotu ráno budu uklízet. Odpoledne pojedu s dětmi do bazénu. Večer možná půjdeme do kina. V neděli budu odpočívat a večer napíšu pár e-mailů. Těším se na klidný víkend."
+    },
+    {
+      "id": "a2-02-s2",
+      "task": "Describe your plans for the summer: where you'll go, how, who with, and what you'll do there. (5–6 sentences)",
+      "useful": [
+        "V létě pojedeme …",
+        "Budeme bydlet …",
+        "Budeme chodit …",
+        "Chystám se …",
+        "Zůstaneme tam …"
+      ],
+      "model": "V létě pojedeme s rodinou na deset dní do Krkonoš. Pojedeme autem. Budeme bydlet na horské chatě. Budeme chodit na výlety a večer budeme hrát karty. Chystám se taky přečíst dvě knihy. Moc se na to těším."
+    },
+    {
+      "id": "a2-02-s3",
+      "task": "Invite a friend for a coffee. Suggest a day, react to their answer and agree on a time. (Write both sides of a short dialogue.)",
+      "useful": [
+        "Máš v … čas?",
+        "Půjdeme na kafe?",
+        "Bohužel nemůžu.",
+        "Kdy se ti to hodí?",
+        "Domluveno!"
+      ],
+      "model": "A: Ahoj, máš ve středu čas? Půjdeme na kafe?\nB: Ve středu bohužel nemůžu. Budu pracovat dlouho.\nA: A ve čtvrtek? Kdy se ti to hodí?\nB: Ve čtvrtek ve čtyři.\nA: Domluveno! Uvidíme se v kavárně u náměstí."
+    }
+  ]
+}

@@ -1,0 +1,977 @@
+{
+  "id": "a2-08",
+  "level": "A2",
+  "order": 8,
+  "title": {
+    "t": "Nature and the countryside",
+    "s": "Příroda a venkov"
+  },
+  "intro": "Hory, jezera, řeky, zvířata a britský venkov – slovíčka na výlet i na vyprávění o něm. Z gramatiky: kdy použít present perfect (I have been) a kdy past simple (I went), a průběhový minulý čas (I was walking when …).",
+  "items": [
+    {
+      "id": "a2-08-001",
+      "kind": "word",
+      "t": "countryside",
+      "s": "venkov, krajina",
+      "pos": "noun",
+      "n": "Nepočitatelné, se členem: the countryside. Venkov jako opak města.",
+      "ex": {
+        "t": "We love walking in the countryside.",
+        "s": "Rádi chodíme na procházky do přírody na venkově."
+      },
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "a2-08-002",
+      "kind": "word",
+      "t": "nature",
+      "s": "příroda",
+      "pos": "noun",
+      "n": "Bez členu: I love nature.",
+      "ex": {
+        "t": "My children spend a lot of time in nature.",
+        "s": "Moje děti tráví hodně času v přírodě."
+      },
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "a2-08-004",
+      "kind": "word",
+      "t": "mountain",
+      "s": "hora",
+      "pos": "noun",
+      "ex": {
+        "t": "Ben Nevis is the highest mountain in Britain.",
+        "s": "Ben Nevis je nejvyšší hora Británie."
+      },
+      "tags": [
+        "landscape"
+      ]
+    },
+    {
+      "id": "a2-08-005",
+      "kind": "word",
+      "t": "top",
+      "s": "vrchol",
+      "pos": "noun",
+      "alt": [
+        "summit"
+      ],
+      "n": "at the top = nahoře, na vrcholu. Formálněji summit.",
+      "ex": {
+        "t": "We had lunch at the top of the hill.",
+        "s": "Na vrcholu kopce jsme obědvali."
+      },
+      "tags": [
+        "landscape"
+      ]
+    },
+    {
+      "id": "a2-08-006",
+      "kind": "word",
+      "t": "valley",
+      "s": "údolí",
+      "pos": "noun",
+      "ex": {
+        "t": "The village is in a green valley.",
+        "s": "Vesnice leží v zeleném údolí."
+      },
+      "tags": [
+        "landscape"
+      ]
+    },
+    {
+      "id": "a2-08-007",
+      "kind": "word",
+      "t": "river",
+      "s": "řeka",
+      "pos": "noun",
+      "ex": {
+        "t": "We walked along the river.",
+        "s": "Šli jsme podél řeky."
+      },
+      "tags": [
+        "water"
+      ]
+    },
+    {
+      "id": "a2-08-008",
+      "kind": "word",
+      "t": "stream",
+      "s": "potok",
+      "pos": "noun",
+      "ex": {
+        "t": "The children played in the stream.",
+        "s": "Děti si hrály v potoce."
+      },
+      "tags": [
+        "water"
+      ]
+    },
+    {
+      "id": "a2-08-009",
+      "kind": "word",
+      "t": "waterfall",
+      "s": "vodopád",
+      "pos": "noun",
+      "ex": {
+        "t": "The waterfall is twenty metres high.",
+        "s": "Vodopád je vysoký dvacet metrů."
+      },
+      "tags": [
+        "water"
+      ]
+    },
+    {
+      "id": "a2-08-011",
+      "kind": "word",
+      "t": "field",
+      "s": "pole",
+      "pos": "noun",
+      "ex": {
+        "t": "There are sheep in the field.",
+        "s": "Na poli jsou ovce."
+      },
+      "tags": [
+        "landscape",
+        "farm"
+      ]
+    },
+    {
+      "id": "a2-08-012",
+      "kind": "word",
+      "t": "meadow",
+      "s": "louka",
+      "pos": "noun",
+      "ex": {
+        "t": "The meadow is full of flowers in June.",
+        "s": "V červnu je louka plná květin."
+      },
+      "tags": [
+        "landscape"
+      ]
+    },
+    {
+      "id": "a2-08-013",
+      "kind": "word",
+      "t": "forest",
+      "s": "les",
+      "pos": "noun",
+      "alt": [
+        "wood",
+        "woods"
+      ],
+      "n": "Menší les = wood nebo the woods.",
+      "ex": {
+        "t": "We got lost in the forest.",
+        "s": "Zabloudili jsme v lese."
+      },
+      "tags": [
+        "landscape"
+      ]
+    },
+    {
+      "id": "a2-08-014",
+      "kind": "word",
+      "t": "cave",
+      "s": "jeskyně",
+      "pos": "noun",
+      "ex": {
+        "t": "It's cold inside the cave.",
+        "s": "V jeskyni je zima."
+      },
+      "tags": [
+        "landscape"
+      ]
+    },
+    {
+      "id": "a2-08-015",
+      "kind": "word",
+      "t": "coast",
+      "s": "pobřeží",
+      "pos": "noun",
+      "ex": {
+        "t": "We drove along the coast of Ireland.",
+        "s": "Jeli jsme autem podél irského pobřeží."
+      },
+      "tags": [
+        "water",
+        "landscape"
+      ]
+    },
+    {
+      "id": "a2-08-016",
+      "kind": "word",
+      "t": "beach",
+      "s": "pláž",
+      "pos": "noun",
+      "forms": "beach, beaches",
+      "ex": {
+        "t": "The beach was empty because it was raining.",
+        "s": "Pláž byla prázdná, protože pršelo."
+      },
+      "tags": [
+        "water"
+      ]
+    },
+    {
+      "id": "a2-08-017",
+      "kind": "word",
+      "t": "island",
+      "s": "ostrov",
+      "pos": "noun",
+      "n": "Výslovnost [ˈaɪlənd], s se nevyslovuje.",
+      "ex": {
+        "t": "We took a boat to the island.",
+        "s": "Na ostrov jsme jeli lodí."
+      },
+      "tags": [
+        "water"
+      ]
+    },
+    {
+      "id": "a2-08-018",
+      "kind": "word",
+      "t": "national park",
+      "s": "národní park",
+      "pos": "noun",
+      "ex": {
+        "t": "The Lake District is a national park.",
+        "s": "Lake District je národní park."
+      },
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "a2-08-019",
+      "kind": "word",
+      "t": "path",
+      "s": "cesta, stezka",
+      "pos": "noun",
+      "alt": [
+        "footpath",
+        "trail"
+      ],
+      "ex": {
+        "t": "Follow the path to the waterfall.",
+        "s": "Jděte po stezce k vodopádu."
+      },
+      "tags": [
+        "walking"
+      ]
+    },
+    {
+      "id": "a2-08-021",
+      "kind": "word",
+      "t": "steep",
+      "s": "strmý, příkrý",
+      "pos": "adj",
+      "forms": "steep, steeper, the steepest",
+      "ex": {
+        "t": "The last part of the path is very steep.",
+        "s": "Poslední část cesty je velmi strmá."
+      },
+      "tags": [
+        "walking"
+      ]
+    },
+    {
+      "id": "a2-08-022",
+      "kind": "word",
+      "t": "view",
+      "s": "výhled",
+      "pos": "noun",
+      "ex": {
+        "t": "The view from the top was amazing.",
+        "s": "Výhled z vrcholu byl úžasný."
+      },
+      "tags": [
+        "walking"
+      ]
+    },
+    {
+      "id": "a2-08-023",
+      "kind": "word",
+      "t": "village",
+      "s": "vesnice",
+      "pos": "noun",
+      "ex": {
+        "t": "There's a nice pub in the village.",
+        "s": "Ve vesnici je pěkná hospoda."
+      },
+      "tags": [
+        "countryside"
+      ]
+    },
+    {
+      "id": "a2-08-024",
+      "kind": "word",
+      "t": "farm",
+      "s": "statek, farma",
+      "pos": "noun",
+      "ex": {
+        "t": "My friend grew up on a farm in Wales.",
+        "s": "Můj kamarád vyrostl na statku ve Walesu."
+      },
+      "tags": [
+        "farm"
+      ]
+    },
+    {
+      "id": "a2-08-025",
+      "kind": "word",
+      "t": "sheep",
+      "s": "ovce",
+      "pos": "noun",
+      "forms": "sheep, sheep",
+      "n": "Množné číslo je stejné: one sheep, ten sheep.",
+      "ex": {
+        "t": "There are more sheep than people here.",
+        "s": "Je tu víc ovcí než lidí."
+      },
+      "tags": [
+        "animals",
+        "farm"
+      ]
+    },
+    {
+      "id": "a2-08-026",
+      "kind": "word",
+      "t": "cow",
+      "s": "kráva",
+      "pos": "noun",
+      "ex": {
+        "t": "Close the gate, the cows are in the field.",
+        "s": "Zavři bránu, na poli jsou krávy."
+      },
+      "tags": [
+        "animals",
+        "farm"
+      ]
+    },
+    {
+      "id": "a2-08-027",
+      "kind": "word",
+      "t": "bird",
+      "s": "pták",
+      "pos": "noun",
+      "ex": {
+        "t": "We heard a lot of birds in the morning.",
+        "s": "Ráno jsme slyšeli spoustu ptáků."
+      },
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "a2-08-028",
+      "kind": "word",
+      "t": "deer",
+      "s": "jelen, srnec; vysoká zvěř",
+      "pos": "noun",
+      "forms": "deer, deer",
+      "n": "Množné číslo je stejné: two deer.",
+      "ex": {
+        "t": "We saw some deer in the park.",
+        "s": "V parku jsme viděli jeleny."
+      },
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "a2-08-029",
+      "kind": "word",
+      "t": "fox",
+      "s": "liška",
+      "pos": "noun",
+      "forms": "fox, foxes",
+      "ex": {
+        "t": "Foxes often live in British towns too.",
+        "s": "Lišky často žijí i v britských městech."
+      },
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "a2-08-030",
+      "kind": "word",
+      "t": "flower",
+      "s": "květina",
+      "pos": "noun",
+      "ex": {
+        "t": "Please don't pick the flowers.",
+        "s": "Netrhejte prosím květiny."
+      },
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "a2-08-032",
+      "kind": "word",
+      "t": "climb",
+      "s": "lézt, vylézt, stoupat",
+      "pos": "verb",
+      "forms": "climb, climbed, climbed",
+      "n": "Výslovnost [klaɪm], b se nevyslovuje.",
+      "ex": {
+        "t": "We climbed the hill in two hours.",
+        "s": "Na kopec jsme vylezli za dvě hodiny."
+      },
+      "tags": [
+        "walking"
+      ]
+    },
+    {
+      "id": "a2-08-034",
+      "kind": "phrase",
+      "t": "get lost",
+      "s": "zabloudit, ztratit se",
+      "pos": "phrase",
+      "n": "Minulý čas: got lost.",
+      "ex": {
+        "t": "Take a map so you don't get lost.",
+        "s": "Vezmi si mapu, abys nezabloudil."
+      },
+      "tags": [
+        "walking"
+      ]
+    },
+    {
+      "id": "a2-08-036",
+      "kind": "phrase",
+      "t": "How long does the walk take?",
+      "s": "Jak dlouho ta túra trvá?",
+      "pos": "phrase",
+      "tags": [
+        "walking"
+      ]
+    },
+    {
+      "id": "a2-08-037",
+      "kind": "phrase",
+      "t": "How far is it to the village?",
+      "s": "Jak daleko je to do vesnice?",
+      "pos": "phrase",
+      "tags": [
+        "walking"
+      ]
+    },
+    {
+      "id": "a2-08-038",
+      "kind": "phrase",
+      "t": "Careful, the path is slippery!",
+      "s": "Pozor, cesta klouže!",
+      "pos": "phrase",
+      "alt": [
+        "Be careful, the path is slippery!"
+      ],
+      "tags": [
+        "walking"
+      ]
+    },
+    {
+      "id": "a2-08-039",
+      "kind": "phrase",
+      "t": "Let's go for a walk!",
+      "s": "Pojďme se projít!",
+      "pos": "phrase",
+      "tags": [
+        "walking"
+      ]
+    },
+    {
+      "id": "a2-08-040",
+      "kind": "phrase",
+      "t": "What a beautiful view!",
+      "s": "To je ale krásný výhled!",
+      "pos": "phrase",
+      "tags": [
+        "walking"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a2-08-g1",
+      "title": "Present perfect × past simple",
+      "body": [
+        {
+          "p": "Čeština má jeden minulý čas, angličtina dva. **Past simple** (I went, I saw) použij, když víš nebo říkáš **kdy**: yesterday, last week, in 2019, two years ago, When …?"
+        },
+        {
+          "p": "**Present perfect** (have / has + 3. tvar: I have been, she has seen) použij, když **čas neříkáš** a jde o zkušenost (ever, never), nebo když je výsledek důležitý **teď** (just, already, yet)."
+        },
+        {
+          "table": [
+            [
+              "past simple – kdy?",
+              "present perfect – bez času"
+            ],
+            [
+              "I went to Scotland last year.",
+              "I have been to Scotland."
+            ],
+            [
+              "Did you see the lake yesterday?",
+              "Have you ever seen a deer?"
+            ],
+            [
+              "We climbed it in 2020.",
+              "We have never climbed it."
+            ],
+            [
+              "She lost her map an hour ago.",
+              "She has lost her map. (teď ji nemá)"
+            ]
+          ]
+        },
+        {
+          "ex": [
+            [
+              "Have you ever been to Ireland? – Yes, I went there last summer.",
+              "Byl jsi někdy v Irsku? – Ano, byl jsem tam loni v létě."
+            ],
+            [
+              "I've just seen a fox!",
+              "Právě jsem viděla lišku!"
+            ],
+            [
+              "When did you climb Ben Nevis?",
+              "Kdy jsi vylezl na Ben Nevis?"
+            ]
+          ]
+        },
+        {
+          "tip": "Rozhovor často začíná v present perfect (Have you ever …?) a pokračuje v past simple, jakmile padne konkrétní čas nebo detail (When did you go? What did you see?). S yesterday, ago a last … nikdy nepoužívej present perfect."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-08-g1-d1",
+          "kind": "choice",
+          "prompt": "I ___ Scotland in 2019.",
+          "cs": "Skotsko jsem navštívila v roce 2019.",
+          "options": [
+            "have visited",
+            "visited"
+          ],
+          "answer": 1,
+          "explain": "Konkrétní čas (in 2019): past simple."
+        },
+        {
+          "id": "a2-08-g1-d2",
+          "kind": "fill",
+          "prompt": "Have you ever ___ a wild deer? (see)",
+          "cs": "Viděl jsi někdy divokého jelena?",
+          "answers": [
+            "seen"
+          ],
+          "explain": "Present perfect: have + 3. tvar (see, saw, seen)."
+        },
+        {
+          "id": "a2-08-g1-d3",
+          "kind": "choice",
+          "prompt": "We ___ to the lake yesterday.",
+          "cs": "Včera jsme šli k jezeru.",
+          "options": [
+            "have walked",
+            "walked"
+          ],
+          "answer": 1,
+          "explain": "Yesterday = past simple."
+        },
+        {
+          "id": "a2-08-g1-d4",
+          "kind": "choice",
+          "prompt": "Oh no, I ___ my phone! I can't find it anywhere.",
+          "cs": "Ale ne, ztratil jsem telefon! Nemůžu ho nikde najít.",
+          "options": [
+            "have lost",
+            "lost"
+          ],
+          "answer": 0,
+          "explain": "Výsledek je důležitý teď a čas neříkáme: britská angličtina tu dává present perfect."
+        },
+        {
+          "id": "a2-08-g1-d5",
+          "kind": "fill",
+          "prompt": "When ___ you climb Ben Nevis?",
+          "cs": "Kdy jsi vylezl na Ben Nevis?",
+          "answers": [
+            "did"
+          ],
+          "explain": "Otázka When …? se ptá na čas: past simple, did."
+        },
+        {
+          "id": "a2-08-g1-d6",
+          "kind": "fill",
+          "prompt": "Three years ago we ___ to Ireland. (go)",
+          "cs": "Před třemi lety jsme jeli do Irska.",
+          "answers": [
+            "went"
+          ],
+          "explain": "Ago = past simple; go, went, gone."
+        },
+        {
+          "id": "a2-08-g1-d7",
+          "kind": "order",
+          "words": [
+            "never",
+            "I",
+            "have",
+            "swum",
+            "a",
+            "in",
+            "lake"
+          ],
+          "answer": "I have never swum in a lake",
+          "cs": "Nikdy jsem se nekoupala v jezeře."
+        },
+        {
+          "id": "a2-08-g1-d8",
+          "kind": "order",
+          "words": [
+            "just",
+            "has",
+            "The",
+            "started",
+            "rain"
+          ],
+          "answer": "The rain has just started",
+          "cs": "Právě začalo pršet."
+        }
+      ]
+    },
+    {
+      "id": "a2-08-g2",
+      "title": "Průběhový minulý čas (past continuous)",
+      "body": [
+        {
+          "p": "**was / were + -ing** popisuje děj, který v minulosti **právě probíhal**: At ten o'clock I was walking along the river. = V deset jsem zrovna šla podél řeky."
+        },
+        {
+          "table": [
+            [
+              "",
+              "kladná věta",
+              "zápor",
+              "otázka"
+            ],
+            [
+              "I / he / she / it",
+              "was walking",
+              "wasn't walking",
+              "Was he walking?"
+            ],
+            [
+              "you / we / they",
+              "were walking",
+              "weren't walking",
+              "Were they walking?"
+            ]
+          ]
+        },
+        {
+          "p": "Často se kombinuje s past simple: delší probíhající děj (past continuous) přeruší krátký děj (past simple). Spojky **when** (když) a **while** (zatímco)."
+        },
+        {
+          "ex": [
+            [
+              "We were walking along the coast when it started to rain.",
+              "Šli jsme po pobřeží, když začalo pršet."
+            ],
+            [
+              "While they were swimming, someone took their towels.",
+              "Zatímco plavali, někdo jim vzal ručníky."
+            ],
+            [
+              "What were you doing at eight o'clock?",
+              "Co jsi dělal v osm hodin?"
+            ]
+          ]
+        },
+        {
+          "tip": "Česky to často poznáš podle nedokonavého slovesa (šli jsme, plavali) proti dokonavému (začalo, vzal). Nedokonavé pozadí → was / were + -ing, dokonavá událost → past simple."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-08-g2-d1",
+          "kind": "choice",
+          "prompt": "We ___ along the river when it started to rain.",
+          "cs": "Šli jsme podél řeky, když začalo pršet.",
+          "options": [
+            "were walking",
+            "walked",
+            "was walking"
+          ],
+          "answer": 0,
+          "explain": "Probíhající děj, we: were walking."
+        },
+        {
+          "id": "a2-08-g2-d2",
+          "kind": "fill",
+          "prompt": "At ten o'clock yesterday I ___ up the hill. (climb)",
+          "cs": "Včera v deset jsem zrovna lezla na kopec.",
+          "answers": [
+            "was climbing"
+          ],
+          "explain": "Děj probíhal v daný okamžik: was climbing."
+        },
+        {
+          "id": "a2-08-g2-d3",
+          "kind": "choice",
+          "prompt": "While they ___ in the lake, someone took their clothes.",
+          "cs": "Zatímco se koupali v jezeře, někdo jim vzal oblečení.",
+          "options": [
+            "were swimming",
+            "swam",
+            "was swimming"
+          ],
+          "answer": 0,
+          "explain": "While + probíhající děj: were swimming."
+        },
+        {
+          "id": "a2-08-g2-d4",
+          "kind": "fill",
+          "prompt": "What ___ you doing when I phoned?",
+          "cs": "Co jsi dělal, když jsem volala?",
+          "answers": [
+            "were"
+          ],
+          "explain": "Otázka: were you doing."
+        },
+        {
+          "id": "a2-08-g2-d5",
+          "kind": "choice",
+          "prompt": "The sun ___ when we reached the top.",
+          "cs": "Když jsme došli na vrchol, svítilo slunce.",
+          "options": [
+            "was shining",
+            "shined",
+            "were shining"
+          ],
+          "answer": 0,
+          "explain": "Pozadí děje: was shining (the sun = it)."
+        },
+        {
+          "id": "a2-08-g2-d6",
+          "kind": "order",
+          "words": [
+            "was",
+            "She",
+            "photos",
+            "taking",
+            "when",
+            "she",
+            "fell"
+          ],
+          "answer": "She was taking photos when she fell",
+          "cs": "Fotila, když upadla."
+        },
+        {
+          "id": "a2-08-g2-d7",
+          "kind": "order",
+          "words": [
+            "weren't",
+            "We",
+            "listening",
+            "guide",
+            "the",
+            "to"
+          ],
+          "answer": "We weren't listening to the guide",
+          "cs": "Neposlouchali jsme průvodce."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a2-08-r1",
+      "title": "A wet weekend in the Lake District",
+      "text": "Jana and Pavel are from Liberec, but they have lived in Manchester for two years. They love the countryside, and they have already visited many places in England. Last weekend they went to the Lake District for the first time. On Saturday morning they took a boat across a lake and then walked up a steep hill. The view from the top was amazing: lakes, green valleys and hundreds of sheep. While they were having lunch at the top, the weather suddenly changed. It started to rain and a strong wind was blowing. They walked down quickly, but the path was slippery and Pavel fell. Luckily, he only hurt his hand. In the evening they sat in a warm pub in the village and ate fish and chips. 'Have you ever been so wet?' asked Jana. 'Never!' laughed Pavel.",
+      "glossary": [
+        {
+          "t": "for the first time",
+          "s": "poprvé"
+        },
+        {
+          "t": "across",
+          "s": "přes, na druhou stranu"
+        },
+        {
+          "t": "hundreds of",
+          "s": "stovky"
+        },
+        {
+          "t": "suddenly",
+          "s": "najednou"
+        },
+        {
+          "t": "luckily",
+          "s": "naštěstí"
+        },
+        {
+          "t": "wet",
+          "s": "mokrý"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where do Jana and Pavel live?",
+          "options": [
+            "In Liberec",
+            "In Manchester",
+            "In the Lake District"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What did they do first on Saturday?",
+          "options": [
+            "They walked up a hill.",
+            "They took a boat across a lake.",
+            "They went to a pub."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What happened while they were having lunch?",
+          "options": [
+            "The weather changed.",
+            "Pavel fell.",
+            "They got lost."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What happened to Pavel?",
+          "options": [
+            "He broke his leg.",
+            "He hurt his hand.",
+            "He lost his phone."
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Jana a Pavel jsou z Liberce, ale už dva roky žijí v Manchesteru. Milují přírodu a venkov a navštívili už mnoho míst v Anglii. Minulý víkend jeli poprvé do Lake District. V sobotu ráno přejeli lodí přes jezero a pak vystoupali na strmý kopec. Výhled z vrcholu byl úžasný: jezera, zelená údolí a stovky ovcí. Zatímco nahoře obědvali, počasí se najednou změnilo. Začalo pršet a foukal silný vítr. Rychle sešli dolů, ale cesta klouzala a Pavel upadl. Naštěstí si poranil jen ruku. Večer seděli v teplé hospodě ve vesnici a jedli fish and chips. „Byl jsi někdy takhle mokrý?“ zeptala se Jana. „Nikdy!“ smál se Pavel."
+    },
+    {
+      "id": "a2-08-r2",
+      "title": "A week in the west of Ireland",
+      "text": "A: Hi Klára! Where were you last week? I called you twice.\nB: Hi Niamh! Sorry, I was in the west of Ireland with my sister. We were walking in Connemara.\nA: Lovely! Have you been there before?\nB: No, it was my first time. It's so beautiful: mountains, lakes, little white houses everywhere.\nA: And the weather?\nB: Terrible on the first day! We were walking along the coast when it started to rain. We got completely wet.\nA: That's the west of Ireland for you! Did you see the Cliffs of Moher?\nB: Yes, on the way back. We were standing at the top when the sun came out. It was amazing.\nA: Have you ever been to Kerry?\nB: Not yet. Maybe next summer.\nA: You should go. I've been there five times and I still love it.",
+      "glossary": [
+        {
+          "t": "completely",
+          "s": "úplně"
+        },
+        {
+          "t": "That's … for you!",
+          "s": "Takové už to (v …) je!"
+        },
+        {
+          "t": "cliffs",
+          "s": "útesy"
+        },
+        {
+          "t": "on the way back",
+          "s": "cestou zpátky"
+        },
+        {
+          "t": "came out",
+          "s": "vysvitlo, vyšlo (slunce)"
+        },
+        {
+          "t": "not yet",
+          "s": "ještě ne"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why didn't Klára answer the phone?",
+          "options": [
+            "She was in the west of Ireland.",
+            "She was ill.",
+            "She lost her phone."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Has Klára been to Connemara before?",
+          "options": [
+            "Yes, many times.",
+            "No, it was her first time.",
+            "Yes, once."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What happened on the first day?",
+          "options": [
+            "It rained while they were walking.",
+            "They got lost.",
+            "The sun was shining all day."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How many times has Niamh been to Kerry?",
+          "options": [
+            "Never",
+            "Twice",
+            "Five times"
+          ],
+          "answer": 2
+        }
+      ],
+      "translation": "A: Ahoj Kláro! Kde jsi byla minulý týden? Dvakrát jsem ti volala.\nB: Ahoj Niamh! Promiň, byla jsem se sestrou na západě Irska. Chodily jsme po Connemaře.\nA: Paráda! Byla jsi tam už někdy?\nB: Ne, byla jsem tam poprvé. Je to tak krásné: hory, jezera, všude malé bílé domky.\nA: A počasí?\nB: První den hrozné! Šly jsme po pobřeží, když začalo pršet. Úplně jsme zmokly.\nA: Takový už je západ Irska! Viděly jste Cliffs of Moher?\nB: Ano, cestou zpátky. Stály jsme nahoře, když vysvitlo slunce. Bylo to úžasné.\nA: Byla jsi někdy v Kerry?\nB: Ještě ne. Možná příští léto.\nA: Měla bys tam jet. Byla jsem tam pětkrát a pořád to tam miluju."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a2-08-s1",
+      "task": "Vyprávěj o výletu do přírody, který se ti nějak zkomplikoval (počasí, zabloudění, zranění). Použij past simple a past continuous. (5–7 vět)",
+      "useful": [
+        "Last summer we went to …",
+        "We were walking … when …",
+        "It started to rain.",
+        "We got lost.",
+        "In the end …"
+      ],
+      "model": "Last summer we went to the mountains in Scotland. On the second day we walked up a big hill. We were walking through the forest when it started to rain. We couldn't see the path, and we got lost. Luckily, we met a farmer and he showed us the way. In the end we were very wet, but we were happy."
+    },
+    {
+      "id": "a2-08-s2",
+      "task": "Zeptej se kamaráda na jeho zkušenosti s přírodou (Have you ever …?) a na jednu odpověď reaguj doplňující otázkou v past simple. (5–6 otázek a odpovědí)",
+      "useful": [
+        "Have you ever been to …?",
+        "Have you ever seen …?",
+        "When did you …?",
+        "Who did you go with?",
+        "What was it like?"
+      ],
+      "model": "Have you ever been to the Highlands? Oh really, when did you go? Who did you go with? Did you climb any mountains? Have you ever swum in a Scottish loch? I haven't, the water is too cold for me!"
+    },
+    {
+      "id": "a2-08-s3",
+      "task": "Popiš krajinu v okolí svého českého rodného města nebo vesnice a řekni, kam by tam měl jet turista z Británie. (5–6 vět)",
+      "useful": [
+        "There are …",
+        "It's famous for …",
+        "You can walk / swim / climb …",
+        "The view from … is …",
+        "You should …"
+      ],
+      "model": "I come from Liberec, in the north of the Czech Republic. There are a lot of forests, hills and little streams around the town. In winter you can go skiing, and in summer you can walk for hours. The view from the top of Ještěd is amazing. There are also lots of pretty old villages. You should go there in autumn, when the trees are red and yellow."
+    }
+  ]
+}

@@ -1,0 +1,1046 @@
+{
+  "id": "a2-09",
+  "level": "A2",
+  "order": 9,
+  "title": {
+    "t": "Pocity a názory",
+    "s": "Feelings and opinions"
+  },
+  "intro": "In this unit you learn to say how you feel, why, and what you think: to agree, disagree and react to good and bad news. Grammar: the linking words že, protože, když, jestli, and který (who, which, that).",
+  "items": [
+    {
+      "id": "a2-09-001",
+      "kind": "word",
+      "t": "pocit",
+      "s": "feeling",
+      "pos": "noun",
+      "g": "m",
+      "forms": "pocit, pocitu",
+      "ex": {
+        "t": "Mám z toho dobrý pocit.",
+        "s": "I have a good feeling about it."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-002",
+      "kind": "word",
+      "t": "názor",
+      "s": "opinion, view",
+      "pos": "noun",
+      "g": "m",
+      "forms": "názor, názoru",
+      "ex": {
+        "t": "Jaký je tvůj názor?",
+        "s": "What's your opinion?"
+      },
+      "tags": [
+        "opinions"
+      ]
+    },
+    {
+      "id": "a2-09-003",
+      "kind": "word",
+      "t": "nálada",
+      "s": "mood",
+      "pos": "noun",
+      "g": "f",
+      "forms": "nálada, nálady",
+      "ex": {
+        "t": "Petr má dnes špatnou náladu.",
+        "s": "Petr is in a bad mood today."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-004",
+      "kind": "word",
+      "t": "radost",
+      "s": "joy, pleasure",
+      "pos": "noun",
+      "g": "f",
+      "forms": "radost, radosti",
+      "n": "Mít radost = to be glad, pleased.",
+      "ex": {
+        "t": "Mám radost, že jsi přišel.",
+        "s": "I'm glad you came."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-005",
+      "kind": "word",
+      "t": "strach",
+      "s": "fear",
+      "pos": "noun",
+      "g": "m",
+      "forms": "strach, strachu",
+      "n": "Mít strach z + genitive = to be afraid of.",
+      "ex": {
+        "t": "Mám strach ze zkoušky.",
+        "s": "I'm scared of the exam."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-006",
+      "kind": "word",
+      "t": "starost",
+      "s": "worry, concern",
+      "pos": "noun",
+      "g": "f",
+      "forms": "starost, starosti",
+      "n": "Mít o někoho starost = to be worried about someone.",
+      "ex": {
+        "t": "Mám o tebe starost.",
+        "s": "I'm worried about you."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-007",
+      "kind": "word",
+      "t": "šťastný",
+      "s": "happy",
+      "pos": "adj",
+      "forms": "šťastný, šťastná, šťastné",
+      "ex": {
+        "t": "Jsem šťastná, že tady bydlíme.",
+        "s": "I'm happy that we live here."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-008",
+      "kind": "word",
+      "t": "smutný",
+      "s": "sad",
+      "pos": "adj",
+      "forms": "smutný, smutná, smutné",
+      "ex": {
+        "t": "Proč jsi tak smutný?",
+        "s": "Why are you so sad?"
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-009",
+      "kind": "word",
+      "t": "naštvaný",
+      "s": "annoyed, angry",
+      "pos": "adj",
+      "forms": "naštvaný, naštvaná, naštvané",
+      "n": "The everyday word. More formal: rozzlobený.",
+      "ex": {
+        "t": "Šéf je dnes naštvaný.",
+        "s": "The boss is annoyed today."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-010",
+      "kind": "word",
+      "t": "nervózní",
+      "s": "nervous",
+      "pos": "adj",
+      "forms": "nervózní, nervózní, nervózní",
+      "n": "A soft adjective: one form for all genders.",
+      "ex": {
+        "t": "Před zkouškou jsem vždycky nervózní.",
+        "s": "I'm always nervous before an exam."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-011",
+      "kind": "word",
+      "t": "spokojený",
+      "s": "satisfied, content",
+      "pos": "adj",
+      "forms": "spokojený, spokojená, spokojené",
+      "ex": {
+        "t": "Jste spokojený s novou prací?",
+        "s": "Are you happy with your new job?"
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-012",
+      "kind": "word",
+      "t": "zklamaný",
+      "s": "disappointed",
+      "pos": "adj",
+      "forms": "zklamaný, zklamaná, zklamané",
+      "ex": {
+        "t": "Byla zklamaná, že nepřišel.",
+        "s": "She was disappointed that he didn't come."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-013",
+      "kind": "word",
+      "t": "překvapený",
+      "s": "surprised",
+      "pos": "adj",
+      "forms": "překvapený, překvapená, překvapené",
+      "ex": {
+        "t": "Byl jsem překvapený, jak je to tady drahé.",
+        "s": "I was surprised how expensive it is here."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-014",
+      "kind": "word",
+      "t": "osamělý",
+      "s": "lonely",
+      "pos": "adj",
+      "forms": "osamělý, osamělá, osamělé",
+      "ex": {
+        "t": "V novém městě se cítila osamělá.",
+        "s": "She felt lonely in the new town."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-017",
+      "kind": "word",
+      "t": "myslet",
+      "s": "to think",
+      "pos": "verb",
+      "forms": "myslet, myslím",
+      "n": "Myslím, že … = I think (that) … Myslet na + accusative = to think of.",
+      "ex": {
+        "t": "Myslím, že zítra bude pršet.",
+        "s": "I think it'll rain tomorrow."
+      },
+      "tags": [
+        "opinions"
+      ]
+    },
+    {
+      "id": "a2-09-018",
+      "kind": "word",
+      "t": "souhlasit",
+      "s": "to agree",
+      "pos": "verb",
+      "forms": "souhlasit, souhlasím",
+      "n": "Souhlasit s + instrumental: souhlasím s tebou.",
+      "ex": {
+        "t": "Šéf s tím nesouhlasí.",
+        "s": "The boss doesn't agree with it."
+      },
+      "tags": [
+        "opinions"
+      ]
+    },
+    {
+      "id": "a2-09-019",
+      "kind": "word",
+      "t": "bát se",
+      "s": "to be afraid",
+      "pos": "verb",
+      "forms": "bát se, bojím se",
+      "n": "+ genitive: bojím se psů.",
+      "ex": {
+        "t": "Bojím se tmy.",
+        "s": "I'm afraid of the dark."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-021",
+      "kind": "word",
+      "t": "zlobit se",
+      "s": "to be angry",
+      "pos": "verb",
+      "forms": "zlobit se, zlobím se",
+      "n": "Zlobit se na + accusative. About children, zlobit (without se) = to be naughty.",
+      "ex": {
+        "t": "Nezlob se na mě.",
+        "s": "Don't be angry with me."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-022",
+      "kind": "word",
+      "t": "doufat",
+      "s": "to hope",
+      "pos": "verb",
+      "forms": "doufat, doufám",
+      "ex": {
+        "t": "Doufám, že přijdeš.",
+        "s": "I hope you'll come."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-023",
+      "kind": "word",
+      "t": "stěžovat si",
+      "s": "to complain",
+      "pos": "verb",
+      "forms": "stěžovat si, stěžuju si",
+      "n": "Formal 1sg: stěžuji si. Stěžovat si na + accusative.",
+      "ex": {
+        "t": "Soused si stěžoval na hluk.",
+        "s": "The neighbour complained about the noise."
+      },
+      "tags": [
+        "opinions"
+      ]
+    },
+    {
+      "id": "a2-09-024",
+      "kind": "word",
+      "t": "pravda",
+      "s": "truth",
+      "pos": "noun",
+      "g": "f",
+      "forms": "pravda, pravdy",
+      "n": "Mít pravdu = to be right.",
+      "ex": {
+        "t": "To není pravda!",
+        "s": "That's not true!"
+      },
+      "tags": [
+        "opinions"
+      ]
+    },
+    {
+      "id": "a2-09-025",
+      "kind": "word",
+      "t": "upřímně",
+      "s": "honestly, to be honest",
+      "pos": "adv",
+      "ex": {
+        "t": "Upřímně, ten film se mi nelíbil.",
+        "s": "To be honest, I didn't like the film."
+      },
+      "tags": [
+        "opinions"
+      ]
+    },
+    {
+      "id": "a2-09-026",
+      "kind": "phrase",
+      "t": "Máš pravdu.",
+      "s": "You're right.",
+      "pos": "phrase",
+      "n": "Formal: Máte pravdu.",
+      "tags": [
+        "opinions"
+      ]
+    },
+    {
+      "id": "a2-09-027",
+      "kind": "phrase",
+      "t": "Podle mě …",
+      "s": "In my opinion …",
+      "pos": "phrase",
+      "n": "Podle + genitive: podle tebe, podle něj, podle Jany.",
+      "tags": [
+        "opinions"
+      ]
+    },
+    {
+      "id": "a2-09-028",
+      "kind": "phrase",
+      "t": "Co si o tom myslíš?",
+      "s": "What do you think about it?",
+      "pos": "phrase",
+      "tags": [
+        "opinions"
+      ]
+    },
+    {
+      "id": "a2-09-029",
+      "kind": "phrase",
+      "t": "Souhlasím s tebou.",
+      "s": "I agree with you.",
+      "pos": "phrase",
+      "tags": [
+        "opinions"
+      ]
+    },
+    {
+      "id": "a2-09-030",
+      "kind": "phrase",
+      "t": "To si nemyslím.",
+      "s": "I don't think so.",
+      "pos": "phrase",
+      "tags": [
+        "opinions"
+      ]
+    },
+    {
+      "id": "a2-09-031",
+      "kind": "phrase",
+      "t": "Mrzí mě to.",
+      "s": "I'm sorry about that.",
+      "pos": "phrase",
+      "n": "Expresses regret, not an apology for bumping into someone (that is Promiňte).",
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-032",
+      "kind": "phrase",
+      "t": "To je škoda.",
+      "s": "That's a pity.",
+      "pos": "phrase",
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-033",
+      "kind": "phrase",
+      "t": "To mě těší.",
+      "s": "I'm glad to hear that.",
+      "pos": "phrase",
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-034",
+      "kind": "phrase",
+      "t": "To mi nevadí.",
+      "s": "I don't mind.",
+      "pos": "phrase",
+      "n": "Vadí ti to? = Does it bother you?",
+      "tags": [
+        "opinions"
+      ]
+    },
+    {
+      "id": "a2-09-035",
+      "kind": "phrase",
+      "t": "Je mi to jedno.",
+      "s": "I don't mind either way. It's all the same to me.",
+      "pos": "phrase",
+      "tags": [
+        "opinions"
+      ]
+    },
+    {
+      "id": "a2-09-036",
+      "kind": "phrase",
+      "t": "Nemám náladu.",
+      "s": "I'm not in the mood.",
+      "pos": "phrase",
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-037",
+      "kind": "phrase",
+      "t": "Co se děje?",
+      "s": "What's wrong? What's going on?",
+      "pos": "phrase",
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-038",
+      "kind": "phrase",
+      "t": "To mě štve.",
+      "s": "That annoys me.",
+      "pos": "phrase",
+      "n": "Informal. More neutral: To mě zlobí.",
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-039",
+      "kind": "phrase",
+      "t": "Vůbec ne.",
+      "s": "Not at all.",
+      "pos": "phrase",
+      "tags": [
+        "opinions"
+      ]
+    },
+    {
+      "id": "a2-09-040",
+      "kind": "phrase",
+      "t": "To je skvělé!",
+      "s": "That's great!",
+      "pos": "phrase",
+      "tags": [
+        "feelings"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a2-09-g1",
+      "title": "že, protože, když, jestli",
+      "body": [
+        {
+          "p": "These four words join two parts of a sentence. Czech always puts a **comma** before them."
+        },
+        {
+          "table": [
+            [
+              "Czech",
+              "English",
+              "example"
+            ],
+            [
+              "že",
+              "that",
+              "Myslím, že máš pravdu."
+            ],
+            [
+              "protože",
+              "because",
+              "Jsem smutná, protože odjíždíš."
+            ],
+            [
+              "když",
+              "when; if (real situations)",
+              "Když jsem nervózní, nemůžu spát."
+            ],
+            [
+              "jestli",
+              "if, whether",
+              "Nevím, jestli přijde."
+            ]
+          ]
+        },
+        {
+          "p": "**že** can never be left out. English says 'I think you're right'; Czech must say **Myslím, že** máš pravdu."
+        },
+        {
+          "p": "**když** is 'when' and also 'if' for things that really happen or may happen: Když bude pršet, zůstaneme doma. **jestli** is 'if / whether' in indirect questions (Zeptej se, jestli …), and also 'if' in conditions: Jestli budeš mít čas, zavolej mi."
+        },
+        {
+          "ex": [
+            [
+              "Doufám, že se ti tu líbí.",
+              "I hope you like it here."
+            ],
+            [
+              "Nepřišel, protože byl nemocný.",
+              "He didn't come because he was ill."
+            ],
+            [
+              "Když jsem smutná, volám mámě.",
+              "When I'm sad, I call my mum."
+            ],
+            [
+              "Zeptej se ho, jestli souhlasí.",
+              "Ask him if he agrees."
+            ]
+          ]
+        },
+        {
+          "tip": "Don't mix up **protože** (because) and **proto** (that's why): Byl nemocný, **proto** nepřišel. = He was ill, that's why he didn't come."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-09-g1-d1",
+          "kind": "choice",
+          "prompt": "Myslím, ___ to bude dobré.",
+          "cs": "I think it'll be fine.",
+          "options": [
+            "že",
+            "protože",
+            "jestli"
+          ],
+          "answer": 0,
+          "explain": "'I think (that)' = Myslím, že. The že cannot be left out."
+        },
+        {
+          "id": "a2-09-g1-d2",
+          "kind": "fill",
+          "prompt": "Jsem naštvaný, ___ mi nikdo nezavolal.",
+          "cs": "I'm annoyed because nobody called me.",
+          "answers": [
+            "protože"
+          ],
+          "explain": "Because = protože."
+        },
+        {
+          "id": "a2-09-g1-d3",
+          "kind": "choice",
+          "prompt": "Nevím, ___ má Jana čas.",
+          "cs": "I don't know if Jana has time.",
+          "options": [
+            "jestli",
+            "že",
+            "když"
+          ],
+          "answer": 0,
+          "explain": "Indirect question, 'if / whether' = jestli."
+        },
+        {
+          "id": "a2-09-g1-d4",
+          "kind": "fill",
+          "prompt": "___ jsem smutná, volám mámě.",
+          "cs": "When I'm sad, I call my mum.",
+          "answers": [
+            "když",
+            "Když"
+          ],
+          "explain": "When (every time) = když."
+        },
+        {
+          "id": "a2-09-g1-d5",
+          "kind": "order",
+          "words": [
+            "že",
+            "Doufám",
+            "přijdeš"
+          ],
+          "answer": "Doufám, že přijdeš.",
+          "cs": "I hope you'll come."
+        },
+        {
+          "id": "a2-09-g1-d6",
+          "kind": "choice",
+          "prompt": "Nepřišel, ___ byl nemocný.",
+          "cs": "He didn't come because he was ill.",
+          "options": [
+            "protože",
+            "že",
+            "jestli"
+          ],
+          "answer": 0,
+          "explain": "Because = protože."
+        },
+        {
+          "id": "a2-09-g1-d7",
+          "kind": "order",
+          "words": [
+            "jestli",
+            "Zeptej",
+            "se",
+            "ho",
+            "souhlasí"
+          ],
+          "answer": "Zeptej se ho, jestli souhlasí.",
+          "cs": "Ask him if he agrees."
+        },
+        {
+          "id": "a2-09-g1-d8",
+          "kind": "fill",
+          "prompt": "Je škoda, ___ nemůžeš přijít.",
+          "cs": "It's a pity you can't come.",
+          "answers": [
+            "že"
+          ],
+          "explain": "'(that) you can't come' = že. English drops 'that', Czech doesn't."
+        }
+      ]
+    },
+    {
+      "id": "a2-09-g2",
+      "title": "který (who, which, that)",
+      "body": [
+        {
+          "p": "**který** introduces a relative clause for both people and things: 'who', 'which' and 'that'. It declines like the adjective nový. Its **gender and number** come from the noun it refers to; its **case** comes from its role in its own clause."
+        },
+        {
+          "table": [
+            [
+              "",
+              "masculine",
+              "feminine",
+              "neuter"
+            ],
+            [
+              "nominative",
+              "který",
+              "která",
+              "které"
+            ],
+            [
+              "accusative",
+              "kterého (anim.) / který (inan.)",
+              "kterou",
+              "které"
+            ],
+            [
+              "genitive",
+              "kterého",
+              "které",
+              "kterého"
+            ],
+            [
+              "locative",
+              "o kterém",
+              "o které",
+              "o kterém"
+            ],
+            [
+              "instrumental",
+              "s kterým",
+              "s kterou",
+              "s kterým"
+            ],
+            [
+              "nominative plural",
+              "kteří (anim.) / které (inan.)",
+              "které",
+              "která"
+            ]
+          ]
+        },
+        {
+          "p": "Always put a comma before který, and another one after the clause if the sentence goes on: Film, **který** jsme viděli, byl smutný. With s, people often say **se** který: se kterou."
+        },
+        {
+          "ex": [
+            [
+              "To je kolega, který mi pomohl.",
+              "That's the colleague who helped me."
+            ],
+            [
+              "To je kniha, kterou jsem četla.",
+              "That's the book I read."
+            ],
+            [
+              "Lidé, kteří tu bydlí, jsou milí.",
+              "The people who live here are nice."
+            ],
+            [
+              "Film, o kterém jsem mluvil, je smutný.",
+              "The film I talked about is sad."
+            ],
+            [
+              "To je kamarádka, se kterou jezdím na výlety.",
+              "That's the friend I go on trips with."
+            ]
+          ]
+        },
+        {
+          "tip": "English can leave the relative word out ('the book I read'). Czech can't: kniha, **kterou** jsem četla. And the preposition goes before který, never at the end: the friend I go **with** = kamarádka, **se kterou** jezdím."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-09-g2-d1",
+          "kind": "choice",
+          "prompt": "To je ten muž, ___ mi pomohl.",
+          "cs": "That's the man who helped me.",
+          "options": [
+            "který",
+            "která",
+            "které"
+          ],
+          "answer": 0,
+          "explain": "Muž is masculine; který is the subject of pomohl: nominative."
+        },
+        {
+          "id": "a2-09-g2-d2",
+          "kind": "fill",
+          "prompt": "Kde je ta kniha, ___ jsem ti dal?",
+          "cs": "Where's the book I gave you?",
+          "answers": [
+            "kterou"
+          ],
+          "explain": "Kniha is feminine; dal jsem ji (accusative): kterou."
+        },
+        {
+          "id": "a2-09-g2-d3",
+          "kind": "choice",
+          "prompt": "Lidé, ___ tu bydlí, jsou moc milí.",
+          "cs": "The people who live here are very nice.",
+          "options": [
+            "kteří",
+            "který",
+            "kterou"
+          ],
+          "answer": 0,
+          "explain": "Masculine animate plural, nominative: kteří."
+        },
+        {
+          "id": "a2-09-g2-d4",
+          "kind": "fill",
+          "prompt": "To je kamarádka, se ___ jezdím na výlety.",
+          "cs": "That's the friend I go on trips with.",
+          "answers": [
+            "kterou"
+          ],
+          "explain": "Feminine, after s / se: instrumental kterou."
+        },
+        {
+          "id": "a2-09-g2-d5",
+          "kind": "order",
+          "words": [
+            "Film",
+            "který",
+            "jsme",
+            "viděli",
+            "byl",
+            "smutný"
+          ],
+          "answer": "Film, který jsme viděli, byl smutný.",
+          "cs": "The film we saw was sad."
+        },
+        {
+          "id": "a2-09-g2-d6",
+          "kind": "choice",
+          "prompt": "To je téma, o ___ nerad mluvím.",
+          "cs": "That's a topic I don't like talking about.",
+          "options": [
+            "kterém",
+            "který",
+            "kterou"
+          ],
+          "answer": 0,
+          "explain": "Téma is neuter; after o: locative o kterém."
+        },
+        {
+          "id": "a2-09-g2-d7",
+          "kind": "fill",
+          "prompt": "Pes, ___ se bojím, bydlí vedle.",
+          "cs": "The dog I'm afraid of lives next door.",
+          "answers": [
+            "kterého"
+          ],
+          "explain": "Bát se + genitive. Pes is masculine: kterého."
+        },
+        {
+          "id": "a2-09-g2-d8",
+          "kind": "order",
+          "words": [
+            "To",
+            "je",
+            "kolega",
+            "kterého",
+            "mám",
+            "rád"
+          ],
+          "answer": "To je kolega, kterého mám rád.",
+          "cs": "That's a colleague I like."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a2-09-r1",
+      "title": "Nový život v Plzni",
+      "text": "Emma je z Manchesteru a od září žije v Plzni, protože tady její manžel dostal práci. První týdny byly těžké. Emma se cítila osamělá, protože nikoho neznala a česky uměla jen pozdravit. Když šla do obchodu, byla nervózní, jestli bude rozumět. Někdy byla naštvaná sama na sebe, protože si nepamatovala slovíčka. Teď je to lepší. Chodí na kurz češtiny, kde poznala Sofii, která je z Itálie. Mají spolu radost z každého malého úspěchu. „Myslím, že čeština je těžká, ale krásná,“ říká Emma. „Lidé, kteří tu bydlí, jsou na začátku trochu zdrženliví, ale když je poznáte, jsou moc milí.“ Emma doufá, že za rok bude mluvit plynně.",
+      "glossary": [
+        {
+          "t": "manžel",
+          "s": "husband"
+        },
+        {
+          "t": "pamatovat si",
+          "s": "to remember"
+        },
+        {
+          "t": "slovíčko",
+          "s": "(vocabulary) word"
+        },
+        {
+          "t": "poznat",
+          "s": "to meet, to get to know"
+        },
+        {
+          "t": "úspěch",
+          "s": "success"
+        },
+        {
+          "t": "zdrženlivý",
+          "s": "reserved"
+        },
+        {
+          "t": "plynně",
+          "s": "fluently"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Proč Emma žije v Plzni?",
+          "options": [
+            "Studuje tam",
+            "Její manžel tam dostal práci",
+            "Má tam rodinu"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Jak se Emma cítila na začátku?",
+          "options": [
+            "Šťastná",
+            "Osamělá",
+            "Spokojená"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kde poznala Sofii?",
+          "options": [
+            "V obchodě",
+            "V práci",
+            "Na kurzu češtiny"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Co si Emma myslí o češtině?",
+          "options": [
+            "Že je těžká, ale krásná",
+            "Že je lehká",
+            "Že je ošklivá"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "Emma is from Manchester and since September she has lived in Plzeň, because her husband got a job here. The first weeks were hard. Emma felt lonely, because she didn't know anybody and could only say hello in Czech. When she went to a shop, she was nervous about whether she would understand. Sometimes she was annoyed with herself because she couldn't remember words. Now it's better. She goes to a Czech course, where she met Sofia, who is from Italy. Together they are happy about every small success. \"I think Czech is difficult but beautiful,\" says Emma. \"The people who live here are a bit reserved at first, but when you get to know them, they're very nice.\" Emma hopes that in a year she'll speak fluently."
+    },
+    {
+      "id": "a2-09-r2",
+      "title": "Po filmu",
+      "text": "A: Tak co, jak se ti líbil ten film?\nB: Upřímně? Byla jsem trochu zklamaná. Myslela jsem, že bude lepší.\nA: Opravdu? Mně se moc líbil. Podle mě byl vtipný a zároveň smutný.\nB: Herci byli dobří, s tím souhlasím. Ale ten konec mě naštval.\nA: Proč? Mně se ten konec líbil.\nB: Protože byl úplně jiný než v knize, kterou jsem četla.\nA: Aha, to chápu. Já jsem tu knihu nečetl.\nB: Měl bys. Je mnohem lepší než film.\nA: Dobře, půjčíš mi ji?\nB: Samozřejmě. Ale nezlob se, jestli se ti nebude líbit.\nA: Nebudu. Vrátím ti ji do konce měsíce.",
+      "glossary": [
+        {
+          "t": "vtipný",
+          "s": "funny"
+        },
+        {
+          "t": "zároveň",
+          "s": "at the same time"
+        },
+        {
+          "t": "herec",
+          "s": "actor"
+        },
+        {
+          "t": "konec",
+          "s": "ending, end"
+        },
+        {
+          "t": "chápat",
+          "s": "to understand"
+        },
+        {
+          "t": "půjčit",
+          "s": "to lend"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Jaký názor má B na film?",
+          "options": [
+            "Je zklamaná",
+            "Je nadšená",
+            "Neviděla ho"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "S čím B souhlasí?",
+          "options": [
+            "Že herci byli dobří",
+            "Že konec byl krásný",
+            "Že film byl lepší než kniha"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Proč B naštval konec?",
+          "options": [
+            "Byl moc dlouhý",
+            "Byl jiný než v knize",
+            "Byl smutný"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Co B půjčí A?",
+          "options": [
+            "Film",
+            "Knihu",
+            "Peníze"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "A: So, how did you like the film?\nB: Honestly? I was a bit disappointed. I thought it would be better.\nA: Really? I liked it a lot. In my opinion it was funny and sad at the same time.\nB: The actors were good, I agree with that. But the ending annoyed me.\nA: Why? I liked the ending.\nB: Because it was completely different from the book I read.\nA: Oh, I see. I haven't read the book.\nB: You should. It's much better than the film.\nA: OK, will you lend it to me?\nB: Of course. But don't be angry if you don't like it.\nA: I won't. I'll give it back to you by the end of the month."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a2-09-s1",
+      "task": "Say how you felt in a new situation (a new job, a new town, your first day somewhere) and why. Use protože and když. (4–5 sentences)",
+      "useful": [
+        "Cítil/a jsem se …",
+        "… protože …",
+        "Když jsem …",
+        "Teď jsem spokojený/á.",
+        "Doufám, že …"
+      ],
+      "model": "Když jsem začala v nové práci, byla jsem nervózní. Cítila jsem se trochu osamělá, protože jsem nikoho neznala. Kolegové byli ale moc sympatičtí. Teď jsem spokojená, protože mám nové kamarády. Doufám, že tam zůstanu dlouho."
+    },
+    {
+      "id": "a2-09-s2",
+      "task": "Give your opinion of a film, book or place, and say why. Then ask the other person what they think. (4–5 sentences)",
+      "useful": [
+        "Podle mě …",
+        "Myslím, že …",
+        "Líbilo se mi, protože …",
+        "Byl/a jsem zklamaný/á, protože …",
+        "Co si o tom myslíš?"
+      ],
+      "model": "Včera jsem viděl nový český film. Podle mě byl moc dobrý. Líbilo se mi, že byl vtipný i smutný. Jenom konec byl trochu dlouhý. Co si o tom myslíš ty?"
+    },
+    {
+      "id": "a2-09-s3",
+      "task": "Describe four people in your life using který / která. (4 sentences)",
+      "useful": [
+        "Mám kamarádku, která …",
+        "Mám souseda, který …",
+        "To je kolega, se kterým …",
+        "Je to člověk, o kterém …"
+      ],
+      "model": "Mám kamarádku, která bydlí v Brně. Mám souseda, který má tři psy. Mám kolegu, se kterým jezdím do práce. A mám tetu, o které ti často vyprávím."
+    }
+  ]
+}

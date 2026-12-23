@@ -1,0 +1,1075 @@
+{
+  "id": "a2-02",
+  "level": "A2",
+  "order": 2,
+  "title": {
+    "t": "Plans and the future",
+    "s": "Plány a budoucnost"
+  },
+  "intro": "Domlouvání, plány na víkend a na dovolenou. Naučíš se vyjádřit záměr pomocí going to a rozlišit ho od will (okamžité rozhodnutí, slib, odhad). Angličtina nemá jeden budoucí čas jako čeština „budu dělat / udělám“ – volba závisí na tom, kdy a jak ses rozhodl.",
+  "items": [
+    {
+      "id": "a2-02-001",
+      "kind": "word",
+      "t": "plan",
+      "s": "plán",
+      "pos": "noun",
+      "ex": {
+        "t": "Have you got any plans for the summer?",
+        "s": "Máš nějaké plány na léto?"
+      },
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-002",
+      "kind": "word",
+      "t": "plan",
+      "s": "plánovat",
+      "pos": "verb",
+      "forms": "plan, planned, planned",
+      "ex": {
+        "t": "We're planning a trip to Ireland.",
+        "s": "Plánujeme výlet do Irska."
+      },
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-003",
+      "kind": "word",
+      "t": "holiday",
+      "s": "dovolená, prázdniny",
+      "pos": "noun",
+      "alt": [
+        "vacation"
+      ],
+      "n": "Britsky holiday, americky vacation. Být na dovolené = be on holiday.",
+      "ex": {
+        "t": "We're going on holiday in August.",
+        "s": "V srpnu jedeme na dovolenou."
+      },
+      "tags": [
+        "holiday"
+      ]
+    },
+    {
+      "id": "a2-02-004",
+      "kind": "phrase",
+      "t": "the summer holidays",
+      "s": "letní prázdniny",
+      "pos": "phrase",
+      "ex": {
+        "t": "The children are at home for the summer holidays.",
+        "s": "Děti jsou o letních prázdninách doma."
+      },
+      "tags": [
+        "holiday"
+      ]
+    },
+    {
+      "id": "a2-02-005",
+      "kind": "phrase",
+      "t": "bank holiday",
+      "s": "státní svátek (v Británii)",
+      "pos": "phrase",
+      "n": "Ve Velké Británii se státní svátky, kdy se nepracuje, nazývají bank holidays.",
+      "ex": {
+        "t": "Monday is a bank holiday, so I don't have to work.",
+        "s": "V pondělí je svátek, takže nemusím do práce."
+      },
+      "tags": [
+        "holiday"
+      ]
+    },
+    {
+      "id": "a2-02-006",
+      "kind": "word",
+      "t": "free",
+      "s": "volný, mít čas; zdarma",
+      "pos": "adj",
+      "ex": {
+        "t": "Are you free on Saturday?",
+        "s": "Máš v sobotu čas?"
+      },
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-007",
+      "kind": "word",
+      "t": "arrange",
+      "s": "domluvit, zařídit",
+      "pos": "verb",
+      "forms": "arrange, arranged, arranged",
+      "ex": {
+        "t": "We arranged to meet at six.",
+        "s": "Domluvili jsme se, že se sejdeme v šest."
+      },
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-008",
+      "kind": "word",
+      "t": "appointment",
+      "s": "domluvená schůzka, termín (u lékaře, na úřadě)",
+      "pos": "noun",
+      "n": "Česky „mám termín u zubaře“ = I've got a dentist's appointment. Anglické term znamená pololetí nebo výraz.",
+      "ex": {
+        "t": "I've got a dentist's appointment on Tuesday.",
+        "s": "V úterý mám termín u zubaře."
+      },
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-009",
+      "kind": "word",
+      "t": "book",
+      "s": "rezervovat, zamluvit",
+      "pos": "verb",
+      "forms": "book, booked, booked",
+      "alt": [
+        "reserve"
+      ],
+      "ex": {
+        "t": "I booked a table for eight o'clock.",
+        "s": "Zarezervoval jsem stůl na osmou."
+      },
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-010",
+      "kind": "word",
+      "t": "journey",
+      "s": "cesta, jízda",
+      "pos": "noun",
+      "ex": {
+        "t": "The journey takes about four hours.",
+        "s": "Cesta trvá asi čtyři hodiny."
+      },
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "id": "a2-02-011",
+      "kind": "word",
+      "t": "next",
+      "s": "příští, další",
+      "pos": "adj",
+      "n": "next week, next year – bez předložky a bez členu.",
+      "ex": {
+        "t": "Next year we're going to move house.",
+        "s": "Příští rok se budeme stěhovat."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a2-02-012",
+      "kind": "word",
+      "t": "in",
+      "s": "za (časově)",
+      "pos": "prep",
+      "n": "in two weeks = za dva týdny (od teď).",
+      "ex": {
+        "t": "The train leaves in ten minutes.",
+        "s": "Vlak odjíždí za deset minut."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a2-02-013",
+      "kind": "phrase",
+      "t": "the day after tomorrow",
+      "s": "pozítří",
+      "pos": "phrase",
+      "ex": {
+        "t": "We're leaving the day after tomorrow.",
+        "s": "Odjíždíme pozítří."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a2-02-015",
+      "kind": "word",
+      "t": "tonight",
+      "s": "dnes večer",
+      "pos": "adv",
+      "ex": {
+        "t": "What are you doing tonight?",
+        "s": "Co děláš dnes večer?"
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a2-02-016",
+      "kind": "word",
+      "t": "soon",
+      "s": "brzy, zanedlouho",
+      "pos": "adv",
+      "ex": {
+        "t": "See you soon!",
+        "s": "Brzy na viděnou!"
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a2-02-017",
+      "kind": "word",
+      "t": "later",
+      "s": "později",
+      "pos": "adv",
+      "ex": {
+        "t": "I'll do it later.",
+        "s": "Udělám to později."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a2-02-018",
+      "kind": "word",
+      "t": "maybe",
+      "s": "možná",
+      "pos": "adv",
+      "alt": [
+        "perhaps"
+      ],
+      "ex": {
+        "t": "Maybe we'll go to the beach.",
+        "s": "Možná půjdeme na pláž."
+      },
+      "tags": [
+        "certainty"
+      ]
+    },
+    {
+      "id": "a2-02-019",
+      "kind": "word",
+      "t": "probably",
+      "s": "pravděpodobně, asi",
+      "pos": "adv",
+      "n": "S will stojí za will, se záporem před won't: It will probably rain. / It probably won't rain.",
+      "ex": {
+        "t": "It will probably be sunny tomorrow.",
+        "s": "Zítra bude asi slunečno."
+      },
+      "tags": [
+        "certainty"
+      ]
+    },
+    {
+      "id": "a2-02-020",
+      "kind": "word",
+      "t": "definitely",
+      "s": "určitě, rozhodně",
+      "pos": "adv",
+      "ex": {
+        "t": "I'll definitely come.",
+        "s": "Určitě přijdu."
+      },
+      "tags": [
+        "certainty"
+      ]
+    },
+    {
+      "id": "a2-02-021",
+      "kind": "word",
+      "t": "hope",
+      "s": "doufat",
+      "pos": "verb",
+      "forms": "hope, hoped, hoped",
+      "ex": {
+        "t": "I hope it won't rain.",
+        "s": "Doufám, že nebude pršet."
+      },
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-022",
+      "kind": "word",
+      "t": "promise",
+      "s": "slíbit",
+      "pos": "verb",
+      "forms": "promise, promised, promised",
+      "ex": {
+        "t": "I promise I'll call you.",
+        "s": "Slibuju, že ti zavolám."
+      },
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-023",
+      "kind": "word",
+      "t": "cancel",
+      "s": "zrušit",
+      "pos": "verb",
+      "forms": "cancel, cancelled, cancelled",
+      "n": "Britsky cancelled, americky canceled.",
+      "ex": {
+        "t": "They cancelled the concert because of the rain.",
+        "s": "Kvůli dešti koncert zrušili."
+      },
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-024",
+      "kind": "word",
+      "t": "postpone",
+      "s": "odložit, přesunout (termín)",
+      "pos": "verb",
+      "forms": "postpone, postponed, postponed",
+      "alt": [
+        "put off"
+      ],
+      "ex": {
+        "t": "We had to postpone the meeting.",
+        "s": "Museli jsme poradu odložit."
+      },
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-025",
+      "kind": "word",
+      "t": "diary",
+      "s": "diář; deník",
+      "pos": "noun",
+      "n": "Britsky diary = diář na schůzky i deník. Americky spíš planner nebo calendar.",
+      "ex": {
+        "t": "Let me check my diary.",
+        "s": "Podívám se do diáře."
+      },
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-026",
+      "kind": "word",
+      "t": "stay",
+      "s": "zůstat; bydlet (dočasně)",
+      "pos": "verb",
+      "forms": "stay, stayed, stayed",
+      "ex": {
+        "t": "We're going to stay with friends in Cork.",
+        "s": "Budeme bydlet u přátel v Corku."
+      },
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "id": "a2-02-027",
+      "kind": "word",
+      "t": "prepare",
+      "s": "připravit",
+      "pos": "verb",
+      "forms": "prepare, prepared, prepared",
+      "ex": {
+        "t": "I need to prepare for the exam.",
+        "s": "Musím se připravit na zkoušku."
+      },
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-028",
+      "kind": "word",
+      "t": "busy",
+      "s": "zaneprázdněný, mít hodně práce",
+      "pos": "adj",
+      "ex": {
+        "t": "Sorry, I'm busy this week.",
+        "s": "Promiň, tento týden nemám čas."
+      },
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-029",
+      "kind": "word",
+      "t": "actually",
+      "s": "vlastně, ve skutečnosti",
+      "pos": "adv",
+      "n": "Pozor: actually neznamená „aktuálně“. Aktuálně = currently, at the moment.",
+      "ff": {
+        "cs": "aktuálně",
+        "cs_means": "currently"
+      },
+      "ex": {
+        "t": "Actually, I'm busy on Friday.",
+        "s": "Vlastně mám v pátek program."
+      },
+      "tags": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "a2-02-030",
+      "kind": "phrase",
+      "t": "weather forecast",
+      "s": "předpověď počasí",
+      "pos": "phrase",
+      "ex": {
+        "t": "The weather forecast says it will rain tomorrow.",
+        "s": "Podle předpovědi bude zítra pršet."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a2-02-031",
+      "kind": "word",
+      "t": "future",
+      "s": "budoucnost",
+      "pos": "noun",
+      "ex": {
+        "t": "Nobody knows the future.",
+        "s": "Budoucnost nikdo nezná."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a2-02-032",
+      "kind": "phrase",
+      "t": "What are you doing at the weekend?",
+      "s": "Co budeš dělat o víkendu?",
+      "pos": "phrase",
+      "n": "Pro domluvené plány se často používá přítomný průběhový čas.",
+      "alt": [
+        "What are you doing this weekend?"
+      ],
+      "tags": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "a2-02-033",
+      "kind": "phrase",
+      "t": "Are you free on Saturday?",
+      "s": "Máš v sobotu čas?",
+      "pos": "phrase",
+      "tags": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "a2-02-034",
+      "kind": "phrase",
+      "t": "Shall we go for a coffee?",
+      "s": "Půjdeme na kafe?",
+      "pos": "phrase",
+      "n": "Shall we …? = návrh, česky „Půjdeme …? / Co kdybychom …?“",
+      "tags": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "a2-02-035",
+      "kind": "phrase",
+      "t": "I'd love to!",
+      "s": "Moc rád(a)!",
+      "pos": "phrase",
+      "alt": [
+        "I would love to!"
+      ],
+      "tags": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "a2-02-036",
+      "kind": "phrase",
+      "t": "Sorry, I can't.",
+      "s": "Bohužel nemůžu.",
+      "pos": "phrase",
+      "alt": [
+        "Sorry, I cannot."
+      ],
+      "tags": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "a2-02-037",
+      "kind": "phrase",
+      "t": "When is good for you?",
+      "s": "Kdy se ti to hodí?",
+      "pos": "phrase",
+      "alt": [
+        "When suits you?",
+        "When works for you?"
+      ],
+      "tags": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "a2-02-038",
+      "kind": "phrase",
+      "t": "Sounds good!",
+      "s": "Platí! To zní dobře!",
+      "pos": "phrase",
+      "alt": [
+        "Deal!"
+      ],
+      "tags": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "a2-02-039",
+      "kind": "phrase",
+      "t": "See you on Saturday!",
+      "s": "Uvidíme se v sobotu!",
+      "pos": "phrase",
+      "tags": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "a2-02-040",
+      "kind": "phrase",
+      "t": "I'm looking forward to it.",
+      "s": "Těším se na to.",
+      "pos": "phrase",
+      "n": "Po look forward to následuje podstatné jméno nebo tvar na -ing: I'm looking forward to seeing you.",
+      "tags": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "a2-02-041",
+      "kind": "phrase",
+      "t": "Have a nice holiday!",
+      "s": "Hezkou dovolenou!",
+      "pos": "phrase",
+      "alt": [
+        "Have a good holiday!"
+      ],
+      "tags": [
+        "conversation"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a2-02-g1",
+      "title": "be going to: plány a záměry",
+      "body": [
+        {
+          "p": "**be going to + infinitiv** vyjadřuje, co **už máme v plánu** nebo v úmyslu: I'm going to visit my grandma. = Chystám se navštívit babičku / Navštívím babičku."
+        },
+        {
+          "table": [
+            [
+              "",
+              "kladná věta",
+              "zápor",
+              "otázka"
+            ],
+            [
+              "I",
+              "I'm going to stay",
+              "I'm not going to stay",
+              "Am I going to stay?"
+            ],
+            [
+              "he / she / it",
+              "she's going to stay",
+              "she isn't going to stay",
+              "Is she going to stay?"
+            ],
+            [
+              "you / we / they",
+              "we're going to stay",
+              "we aren't going to stay",
+              "Are we going to stay?"
+            ]
+          ]
+        },
+        {
+          "p": "Druhé použití: **předpověď podle toho, co vidíme**. Look at those clouds! It's going to rain. = Podívej na ty mraky! Bude pršet."
+        },
+        {
+          "ex": [
+            [
+              "I'm going to look for a new job.",
+              "Budu si hledat novou práci."
+            ],
+            [
+              "They're going to buy a house in Bristol.",
+              "Chystají se koupit dům v Bristolu."
+            ],
+            [
+              "We aren't going to stay long.",
+              "Nezůstaneme dlouho."
+            ],
+            [
+              "What are you going to do tonight?",
+              "Co budeš dělat dnes večer?"
+            ]
+          ]
+        },
+        {
+          "tip": "Čeština tu má buď „budu + infinitiv“, nebo dokonavý přítomný tvar (navštívím). Angličtina vid nerozlišuje – rozhoduje, zda jde o plán (going to), nebo o okamžité rozhodnutí (will). V hovoru uslyšíš gonna, ale nepiš ho."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-02-g1-d1",
+          "kind": "choice",
+          "prompt": "I ___ going to visit my grandma.",
+          "cs": "Chystám se navštívit babičku.",
+          "options": [
+            "am",
+            "is",
+            "are"
+          ],
+          "answer": 0,
+          "explain": "I → am (I'm going to)."
+        },
+        {
+          "id": "a2-02-g1-d2",
+          "kind": "choice",
+          "prompt": "They ___ going to buy a new car.",
+          "cs": "Chystají se koupit nové auto.",
+          "options": [
+            "am",
+            "is",
+            "are"
+          ],
+          "answer": 2,
+          "explain": "they → are."
+        },
+        {
+          "id": "a2-02-g1-d3",
+          "kind": "fill",
+          "prompt": "She ___ going to study medicine.",
+          "cs": "Bude studovat medicínu.",
+          "answers": [
+            "is"
+          ],
+          "explain": "she → is."
+        },
+        {
+          "id": "a2-02-g1-d4",
+          "kind": "fill",
+          "prompt": "We ___ going to stay long.",
+          "cs": "Nezůstaneme dlouho.",
+          "answers": [
+            "aren't",
+            "are not"
+          ],
+          "explain": "Zápor: we aren't going to."
+        },
+        {
+          "id": "a2-02-g1-d5",
+          "kind": "choice",
+          "prompt": "___ you going to cook tonight?",
+          "cs": "Budeš dnes večer vařit?",
+          "options": [
+            "Are",
+            "Is",
+            "Do"
+          ],
+          "answer": 0,
+          "explain": "Otázka: tvar be před podmětem – Are you going to …?"
+        },
+        {
+          "id": "a2-02-g1-d6",
+          "kind": "order",
+          "words": [
+            "going",
+            "rain",
+            "It's",
+            "to"
+          ],
+          "answer": "It's going to rain.",
+          "cs": "Bude pršet."
+        },
+        {
+          "id": "a2-02-g1-d7",
+          "kind": "order",
+          "words": [
+            "are",
+            "What",
+            "going",
+            "you",
+            "do",
+            "to"
+          ],
+          "answer": "What are you going to do?",
+          "cs": "Co budeš dělat?"
+        },
+        {
+          "id": "a2-02-g1-d8",
+          "kind": "fill",
+          "prompt": "Look at those clouds! It's going to ___.",
+          "cs": "Podívej na ty mraky! Bude pršet.",
+          "answers": [
+            "rain"
+          ],
+          "explain": "Předpověď podle toho, co vidíme: going to + infinitiv."
+        }
+      ]
+    },
+    {
+      "id": "a2-02-g2",
+      "title": "will × going to",
+      "body": [
+        {
+          "p": "**will + infinitiv** (zkráceně **'ll**, zápor **won't**) má stejný tvar pro všechny osoby. Používá se pro **rozhodnutí v okamžiku mluvení**, **slib**, **nabídku** a **odhad / názor** o budoucnosti."
+        },
+        {
+          "table": [
+            [
+              "will",
+              "going to"
+            ],
+            [
+              "rozhodnutí teď: The phone's ringing. I'll get it.",
+              "plán už předem: I'm going to call Mum tonight."
+            ],
+            [
+              "slib, nabídka: I'll help you.",
+              "záměr: We're going to paint the kitchen."
+            ],
+            [
+              "názor: I think it'll be sunny.",
+              "předpověď podle důkazu: Look, it's going to rain."
+            ]
+          ]
+        },
+        {
+          "ex": [
+            [
+              "There's no milk. – Oh, I'll get some.",
+              "Nemáme mléko. – Aha, tak nějaké koupím."
+            ],
+            [
+              "I promise I won't be late.",
+              "Slibuju, že nepřijdu pozdě."
+            ],
+            [
+              "I think she'll like the present.",
+              "Myslím, že se jí dárek bude líbit."
+            ],
+            [
+              "We booked the tickets. We're going to fly to Dublin.",
+              "Koupili jsme letenky. Poletíme do Dublinu."
+            ]
+          ]
+        },
+        {
+          "tip": "Po when a if v budoucnosti stojí v angličtině přítomný čas, ne will: When I get home, I'll call you. = Až přijdu domů, zavolám ti. (Ne *When I will get home.)"
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-02-g2-d1",
+          "kind": "choice",
+          "prompt": "The phone is ringing. – ___ answer it.",
+          "cs": "Zvoní telefon. – Vezmu to.",
+          "options": [
+            "I'll",
+            "I'm going to",
+            "I"
+          ],
+          "answer": 0,
+          "explain": "Rozhodnutí v okamžiku mluvení → will."
+        },
+        {
+          "id": "a2-02-g2-d2",
+          "kind": "choice",
+          "prompt": "We booked the tickets last week. We ___ fly to Dublin in May.",
+          "cs": "Minulý týden jsme koupili letenky. V květnu poletíme do Dublinu.",
+          "options": [
+            "are going to",
+            "will",
+            "going"
+          ],
+          "answer": 0,
+          "explain": "Plán rozhodnutý předem → going to."
+        },
+        {
+          "id": "a2-02-g2-d3",
+          "kind": "fill",
+          "prompt": "I promise I ___ be late.",
+          "cs": "Slibuju, že nepřijdu pozdě.",
+          "answers": [
+            "won't",
+            "will not"
+          ],
+          "explain": "Slib → will, zápor won't."
+        },
+        {
+          "id": "a2-02-g2-d4",
+          "kind": "choice",
+          "prompt": "I think it ___ be sunny tomorrow.",
+          "cs": "Myslím, že zítra bude slunečno.",
+          "options": [
+            "will",
+            "is going",
+            "are"
+          ],
+          "answer": 0,
+          "explain": "Názor (I think …) → will."
+        },
+        {
+          "id": "a2-02-g2-d5",
+          "kind": "fill",
+          "prompt": "Those bags look heavy. I ___ help you.",
+          "cs": "Ty tašky jsou asi těžké. Pomůžu ti.",
+          "answers": [
+            "will",
+            "'ll"
+          ],
+          "explain": "Nabídka pomoci → will."
+        },
+        {
+          "id": "a2-02-g2-d6",
+          "kind": "order",
+          "words": [
+            "won't",
+            "She",
+            "come",
+            "probably"
+          ],
+          "answer": "She probably won't come.",
+          "cs": "Asi nepřijde."
+        },
+        {
+          "id": "a2-02-g2-d7",
+          "kind": "order",
+          "words": [
+            "going",
+            "I'm",
+            "to",
+            "new",
+            "a",
+            "job",
+            "look",
+            "for"
+          ],
+          "answer": "I'm going to look for a new job.",
+          "cs": "Budu si hledat novou práci."
+        },
+        {
+          "id": "a2-02-g2-d8",
+          "kind": "choice",
+          "prompt": "There's no bread. – Oh, ___ get some.",
+          "cs": "Není chleba. – Aha, tak nějaký koupím.",
+          "options": [
+            "I'll",
+            "I'm going to",
+            "I do"
+          ],
+          "answer": 0,
+          "explain": "Rozhodl ses právě teď → will."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a2-02-r1",
+      "title": "Plans for the summer",
+      "text": "Lucie is from Olomouc, but she lives in Bristol with her family. Next month she is finally going on holiday. They're going to spend two weeks in Cornwall. They booked a small cottage by the sea in January. Her husband, Dan, is going to drive, because Lucie doesn't like long journeys. The children are already looking forward to the beach. Lucie is going to read a lot and sleep late every morning. Dan is going to try surfing for the first time. The weather forecast says it will be warm and sunny, but Lucie isn't sure. \"In England you never know,\" she says. \"We'll take our raincoats too.\"",
+      "glossary": [
+        {
+          "t": "cottage",
+          "s": "chalupa, venkovský domek"
+        },
+        {
+          "t": "by the sea",
+          "s": "u moře"
+        },
+        {
+          "t": "sleep late",
+          "s": "dlouho spát, přispat si"
+        },
+        {
+          "t": "try",
+          "s": "zkusit"
+        },
+        {
+          "t": "raincoat",
+          "s": "pláštěnka"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How long is the holiday going to be?",
+          "options": [
+            "One week",
+            "Two weeks",
+            "A month"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Who is going to drive?",
+          "options": [
+            "Lucie",
+            "Dan",
+            "The children"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is Dan going to try?",
+          "options": [
+            "Surfing",
+            "Fishing",
+            "Cooking"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why are they going to take raincoats?",
+          "options": [
+            "The forecast says it will rain.",
+            "The weather in England can change.",
+            "The children like rain."
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Lucie je z Olomouce, ale žije s rodinou v Bristolu. Příští měsíc konečně pojede na dovolenou. Stráví dva týdny v Cornwallu. Malou chalupu u moře zarezervovali už v lednu. Manžel Dan bude řídit, protože Lucie nemá ráda dlouhé jízdy. Děti se už těší na pláž. Lucie bude hodně číst a každé ráno si přispí. Dan si poprvé zkusí surfování. Předpověď počasí slibuje teplo a slunce, ale Lucie si není jistá. „V Anglii člověk nikdy neví,“ říká. „Vezmeme si i pláštěnky.“"
+    },
+    {
+      "id": "a2-02-r2",
+      "title": "A birthday picnic",
+      "text": "A: Hi Tina, it's Eva. Are you free on Saturday?\nB: Hi! I'm working on Saturday morning, but I'm free in the afternoon. Why?\nA: It's my birthday on Saturday. I'm going to have a picnic in the park with some friends. Can you come?\nB: I'd love to! What time?\nA: At three. We're going to meet at the main gate.\nB: Great. Shall I bring something?\nA: Maybe a salad? I'm going to make a cake.\nB: OK, I'll make a potato salad. But what if it rains?\nA: Then we'll go to my flat. It's only ten minutes from the park.\nB: Sounds good! See you on Saturday!",
+      "glossary": [
+        {
+          "t": "main gate",
+          "s": "hlavní brána, hlavní vchod"
+        },
+        {
+          "t": "Shall I bring something?",
+          "s": "Mám něco přinést?"
+        },
+        {
+          "t": "what if …",
+          "s": "co když …"
+        },
+        {
+          "t": "potato salad",
+          "s": "bramborový salát"
+        }
+      ],
+      "questions": [
+        {
+          "q": "When is Tina working?",
+          "options": [
+            "On Saturday morning",
+            "On Saturday afternoon",
+            "On Sunday"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where are they going to meet?",
+          "options": [
+            "At Eva's flat",
+            "At the main gate of the park",
+            "At a café"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is Tina going to bring?",
+          "options": [
+            "A cake",
+            "A potato salad",
+            "Drinks"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What will they do if it rains?",
+          "options": [
+            "Cancel the picnic",
+            "Go to Eva's flat",
+            "Go to the cinema"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "A: Ahoj Tino, tady Eva. Máš v sobotu čas?\nB: Ahoj! V sobotu dopoledne pracuju, ale odpoledne mám volno. Proč?\nA: V sobotu mám narozeniny. Chystám se udělat s pár přáteli piknik v parku. Můžeš přijít?\nB: Moc ráda! V kolik?\nA: Ve tři. Sejdeme se u hlavní brány.\nB: Skvělé. Mám něco přinést?\nA: Třeba salát? Já upeču dort.\nB: Dobře, udělám bramborový salát. A co když bude pršet?\nA: Tak půjdeme ke mně do bytu. Je to jen deset minut od parku.\nB: To zní dobře! Uvidíme se v sobotu!"
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a2-02-s1",
+      "task": "Řekni, co plánuješ na příští víkend: kde budeš, s kým a co budete dělat. (4–5 vět)",
+      "useful": [
+        "Next weekend I'm going to …",
+        "On Saturday we're going to …",
+        "I'm not going to …",
+        "Maybe we'll …",
+        "I'm looking forward to it."
+      ],
+      "model": "Next weekend I'm going to visit my friends in Manchester. On Saturday we're going to go to a football match. In the evening we're going to cook dinner together. I'm not going to work at all. I'm really looking forward to it."
+    },
+    {
+      "id": "a2-02-s2",
+      "task": "Popiš své plány na léto: kam pojedeš, jak dlouho, kde budeš bydlet a co tam budeš dělat. (5–6 vět)",
+      "useful": [
+        "This summer we're going to …",
+        "We booked …",
+        "We're going to stay …",
+        "I think the weather will …",
+        "I hope …"
+      ],
+      "model": "This summer we're going to spend two weeks in Scotland. We booked a small cottage near a lake. We're going to drive there, because it's easier with the children. We're going to walk a lot and maybe go fishing. I think the weather will be cold, but I hope it won't rain every day."
+    },
+    {
+      "id": "a2-02-s3",
+      "task": "Zavolej kamarádce a pozvi ji na kávu. Domluvte se na dni a čase; jeden termín se jí nehodí. (dialog, 6–8 replik)",
+      "useful": [
+        "Are you free on …?",
+        "Shall we go for a coffee?",
+        "Sorry, I can't. I'm busy.",
+        "When is good for you?",
+        "Sounds good! See you on …"
+      ],
+      "model": "A: Hi Jo! Are you free on Thursday? Shall we go for a coffee?\nB: Sorry, I can't on Thursday. I've got a dentist's appointment.\nA: What about Friday?\nB: Friday is fine. When is good for you?\nA: After work, at about half past five?\nB: Sounds good! I'll meet you at the café near the station.\nA: Great. See you on Friday!"
+    }
+  ]
+}

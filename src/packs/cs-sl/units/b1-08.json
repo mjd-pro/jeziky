@@ -1,0 +1,1077 @@
+{
+  "id": "b1-08",
+  "level": "B1",
+  "order": 8,
+  "title": {
+    "t": "Odnosi",
+    "s": "Vztahy"
+  },
+  "intro": "Láska, přátelství, rodina a hádky – jak o vztazích mluvit přirozeně. Z gramatiky si upevníš dvojí zápor (nikoli ne, nihče ni, ničesar) a naučíš se budoucí čas ve větách s ko, preden a dokler (ko bom prišla …).",
+  "items": [
+    {
+      "id": "b1-08-001",
+      "kind": "word",
+      "t": "odnos",
+      "s": "vztah, postoj",
+      "pos": "noun",
+      "g": "m",
+      "forms": "odnos, odnosa",
+      "n": "odnos do koga/česa = vztah ke komu/čemu",
+      "ex": {
+        "t": "Z bratom imam dober odnos.",
+        "s": "S bratrem mám dobrý vztah."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-002",
+      "kind": "word",
+      "t": "zveza",
+      "s": "vztah (partnerský); spojení",
+      "pos": "noun",
+      "g": "f",
+      "forms": "zveza, zveze",
+      "ex": {
+        "t": "Sta v zvezi že pet let.",
+        "s": "Jsou spolu už pět let."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-003",
+      "kind": "word",
+      "t": "zaročenec",
+      "s": "snoubenec",
+      "pos": "noun",
+      "g": "m",
+      "forms": "zaročenec, zaročenca",
+      "n": "Ženský tvar: zaročenka.",
+      "alt": [
+        "zaročenka"
+      ],
+      "ex": {
+        "t": "Zaročenca sta poroko načrtovala celo leto.",
+        "s": "Snoubenci plánovali svatbu celý rok."
+      },
+      "tags": [
+        "relationships",
+        "family"
+      ]
+    },
+    {
+      "id": "b1-08-004",
+      "kind": "word",
+      "t": "zaročiti se",
+      "s": "zasnoubit se",
+      "pos": "verb",
+      "forms": "zaročiti se, zaročim se",
+      "ex": {
+        "t": "Zaročila sta se na vrhu Triglava.",
+        "s": "Zasnoubili se na vrcholu Triglavu."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-005",
+      "kind": "word",
+      "t": "poroka",
+      "s": "svatba",
+      "pos": "noun",
+      "g": "f",
+      "forms": "poroka, poroke",
+      "ex": {
+        "t": "Poroka bo junija na gradu.",
+        "s": "Svatba bude v červnu na hradě."
+      },
+      "tags": [
+        "relationships",
+        "family"
+      ]
+    },
+    {
+      "id": "b1-08-006",
+      "kind": "word",
+      "t": "poročiti se",
+      "s": "vzít se, oženit se, vdát se",
+      "pos": "verb",
+      "forms": "poročiti se, poročim se",
+      "ex": {
+        "t": "Poročila sta se lani poleti.",
+        "s": "Vzali se loni v létě."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-007",
+      "kind": "word",
+      "t": "ločiti se",
+      "s": "rozvést se; oddělit se",
+      "pos": "verb",
+      "forms": "ločiti se, ločim se",
+      "ex": {
+        "t": "Starši so se ločili, ko sem bila majhna.",
+        "s": "Rodiče se rozvedli, když jsem byla malá."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-008",
+      "kind": "word",
+      "t": "raziti se",
+      "s": "rozejít se",
+      "pos": "verb",
+      "forms": "raziti se, razidem se",
+      "n": "Minulý čas: razšel se, razšla se.",
+      "ex": {
+        "t": "Po treh letih sta se razšla.",
+        "s": "Po třech letech se rozešli."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-009",
+      "kind": "word",
+      "t": "prepir",
+      "s": "hádka",
+      "pos": "noun",
+      "g": "m",
+      "forms": "prepir, prepira",
+      "ex": {
+        "t": "Po prepiru se dva dni nisva pogovarjala.",
+        "s": "Po hádce jsme spolu dva dny nemluvili."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-010",
+      "kind": "word",
+      "t": "prepirati se",
+      "s": "hádat se",
+      "pos": "verb",
+      "forms": "prepirati se, prepiram se",
+      "ex": {
+        "t": "Zakaj se vedno prepirata zaradi denarja?",
+        "s": "Proč se pořád hádáte kvůli penězům?"
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-011",
+      "kind": "word",
+      "t": "pobotati se",
+      "s": "usmířit se",
+      "pos": "verb",
+      "forms": "pobotati se, pobotam se",
+      "ex": {
+        "t": "Na koncu sta se pobotala.",
+        "s": "Nakonec se usmířili."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-012",
+      "kind": "word",
+      "t": "zaupati",
+      "s": "důvěřovat; svěřit",
+      "pos": "verb",
+      "forms": "zaupati, zaupam",
+      "ex": {
+        "t": "Sestri zaupam bolj kot komur koli.",
+        "s": "Sestře věřím víc než komukoli jinému."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-013",
+      "kind": "word",
+      "t": "zaupanje",
+      "s": "důvěra",
+      "pos": "noun",
+      "g": "n",
+      "forms": "zaupanje, zaupanja",
+      "ex": {
+        "t": "Brez zaupanja zveza ne more trajati.",
+        "s": "Bez důvěry vztah nemůže vydržet."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-014",
+      "kind": "word",
+      "t": "ljubosumen",
+      "s": "žárlivý",
+      "pos": "adj",
+      "forms": "ljubosumen, ljubosumna, ljubosumno",
+      "ex": {
+        "t": "Ni ljubosumen, ko grem ven s prijateljicami.",
+        "s": "Nežárlí, když jdu ven s kamarádkami."
+      },
+      "tags": [
+        "relationships",
+        "feelings"
+      ]
+    },
+    {
+      "id": "b1-08-015",
+      "kind": "word",
+      "t": "zaljubiti se",
+      "s": "zamilovat se",
+      "pos": "verb",
+      "forms": "zaljubiti se, zaljubim se",
+      "ex": {
+        "t": "Zaljubila sem se v fanta iz Kranja.",
+        "s": "Zamilovala jsem se do kluka z Kranje."
+      },
+      "tags": [
+        "relationships",
+        "feelings"
+      ]
+    },
+    {
+      "id": "b1-08-018",
+      "kind": "word",
+      "t": "tašča",
+      "s": "tchyně",
+      "pos": "noun",
+      "g": "f",
+      "forms": "tašča, tašče",
+      "ex": {
+        "t": "S taščo se dobro razumem.",
+        "s": "S tchyní si dobře rozumím."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "b1-08-019",
+      "kind": "word",
+      "t": "tast",
+      "s": "tchán",
+      "pos": "noun",
+      "g": "m",
+      "forms": "tast, tasta",
+      "ex": {
+        "t": "Tast mi je pomagal pri selitvi.",
+        "s": "Tchán mi pomohl se stěhováním."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "b1-08-020",
+      "kind": "word",
+      "t": "snaha",
+      "s": "snacha",
+      "pos": "noun",
+      "g": "f",
+      "forms": "snaha, snahe",
+      "n": "České „snaha“ se slovinsky řekne trud nebo prizadevanje.",
+      "ex": {
+        "t": "Naša snaha je iz Celja.",
+        "s": "Naše snacha je z Celje."
+      },
+      "ff": {
+        "cs": "snaha",
+        "cs_means": "trud, prizadevanje"
+      },
+      "tags": [
+        "family",
+        "false-friend"
+      ]
+    },
+    {
+      "id": "b1-08-021",
+      "kind": "word",
+      "t": "prijateljstvo",
+      "s": "přátelství",
+      "pos": "noun",
+      "g": "n",
+      "forms": "prijateljstvo, prijateljstva",
+      "ex": {
+        "t": "Najino prijateljstvo traja že od osnovne šole.",
+        "s": "Naše přátelství trvá už od základní školy."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-022",
+      "kind": "word",
+      "t": "znanec",
+      "s": "známý (člověk)",
+      "pos": "noun",
+      "g": "m",
+      "forms": "znanec, znanca",
+      "n": "Ženský tvar: znanka.",
+      "alt": [
+        "znanka"
+      ],
+      "ex": {
+        "t": "Ni moj prijatelj, samo znanec.",
+        "s": "Není to můj přítel, jen známý."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-023",
+      "kind": "word",
+      "t": "razumeti se",
+      "s": "rozumět si",
+      "pos": "verb",
+      "forms": "razumeti se, razumem se",
+      "ex": {
+        "t": "Z novo sostanovalko se odlično razumem.",
+        "s": "S novou spolubydlící si skvěle rozumím."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-024",
+      "kind": "word",
+      "t": "sostanovalec",
+      "s": "spolubydlící",
+      "pos": "noun",
+      "g": "m",
+      "forms": "sostanovalec, sostanovalca",
+      "n": "Ženský tvar: sostanovalka.",
+      "alt": [
+        "sostanovalka"
+      ],
+      "ex": {
+        "t": "Sostanovalec nikoli ne pomije posode.",
+        "s": "Spolubydlící nikdy neumyje nádobí."
+      },
+      "tags": [
+        "relationships",
+        "home"
+      ]
+    },
+    {
+      "id": "b1-08-025",
+      "kind": "word",
+      "t": "osamljen",
+      "s": "osamělý",
+      "pos": "adj",
+      "forms": "osamljen, osamljena, osamljeno",
+      "ex": {
+        "t": "Po selitvi sem se počutila zelo osamljeno.",
+        "s": "Po přestěhování jsem se cítila velmi osaměle."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "b1-08-026",
+      "kind": "word",
+      "t": "objeti",
+      "s": "obejmout",
+      "pos": "verb",
+      "forms": "objeti, objamem",
+      "ex": {
+        "t": "Ob slovesu me je močno objela.",
+        "s": "Při loučení mě pevně objala."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-027",
+      "kind": "word",
+      "t": "poljub",
+      "s": "polibek",
+      "pos": "noun",
+      "g": "m",
+      "forms": "poljub, poljuba",
+      "ex": {
+        "t": "Dal mi je poljub na lice.",
+        "s": "Dal mi pusu na tvář."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-029",
+      "kind": "word",
+      "t": "opravičiti se",
+      "s": "omluvit se",
+      "pos": "verb",
+      "forms": "opravičiti se, opravičim se",
+      "ex": {
+        "t": "Opravičil se mi je za včerajšnje besede.",
+        "s": "Omluvil se mi za včerejší slova."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-031",
+      "kind": "word",
+      "t": "zameriti",
+      "s": "mít (komu) za zlé",
+      "pos": "verb",
+      "forms": "zameriti, zamerim",
+      "ex": {
+        "t": "Še vedno mi zameri, da sem pozabila na njen rojstni dan.",
+        "s": "Pořád mi má za zlé, že jsem zapomněla na její narozeniny."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-032",
+      "kind": "phrase",
+      "t": "Ne zameri, …",
+      "s": "Nezlob se, …",
+      "pos": "phrase",
+      "n": "Při vykání: Ne zamerite, …",
+      "ex": {
+        "t": "Ne zameri, ampak danes res ne morem priti.",
+        "s": "Nezlob se, ale dnes opravdu nemůžu přijít."
+      },
+      "tags": [
+        "relationships",
+        "polite"
+      ]
+    },
+    {
+      "id": "b1-08-033",
+      "kind": "word",
+      "t": "nikakor",
+      "s": "v žádném případě, nijak",
+      "pos": "adv",
+      "ex": {
+        "t": "Tega nikakor ne smeš povedati mami.",
+        "s": "Tohle v žádném případě nesmíš říct mámě."
+      },
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "id": "b1-08-034",
+      "kind": "word",
+      "t": "nobeden",
+      "s": "žádný, nikdo (z nich)",
+      "pos": "pron",
+      "forms": "nobeden, nobena, nobeno",
+      "ex": {
+        "t": "Nobeden od njiju ni hotel popustiti.",
+        "s": "Ani jeden z nich nechtěl ustoupit."
+      },
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "id": "b1-08-035",
+      "kind": "word",
+      "t": "preden",
+      "s": "než, dříve než",
+      "pos": "conj",
+      "ex": {
+        "t": "Preden boš odšel, zapri okno.",
+        "s": "Než odejdeš, zavři okno."
+      },
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "id": "b1-08-036",
+      "kind": "word",
+      "t": "dokler",
+      "s": "dokud",
+      "pos": "conj",
+      "n": "dokler ne = dokud ne, dokud (neudělá)",
+      "ex": {
+        "t": "Dokler se ne bo opravičil, ne bom govorila z njim.",
+        "s": "Dokud se neomluví, nebudu s ním mluvit."
+      },
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "id": "b1-08-037",
+      "kind": "phrase",
+      "t": "držati se za roke",
+      "s": "držet se za ruce",
+      "pos": "phrase",
+      "ex": {
+        "t": "Po parku sta hodila in se držala za roke.",
+        "s": "Procházeli se parkem a drželi se za ruce."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-038",
+      "kind": "phrase",
+      "t": "v dobrem in slabem",
+      "s": "v dobrém i ve zlém",
+      "pos": "phrase",
+      "ex": {
+        "t": "Prava prijateljica je s tabo v dobrem in slabem.",
+        "s": "Pravá kamarádka je s tebou v dobrém i ve zlém."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-039",
+      "kind": "phrase",
+      "t": "Nikoli ne reci nikoli.",
+      "s": "Nikdy neříkej nikdy.",
+      "pos": "phrase",
+      "tags": [
+        "relationships"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b1-08-g1",
+      "title": "Dvojí zápor: nikoli ne, nihče ni, ničesar",
+      "body": [
+        {
+          "p": "Stejně jako v češtině se ve slovinštině záporná zájmena a příslovce pojí se záporným slovesem: **Nihče ni prišel.** (Nikdo nepřišel.) **Nikoli ne lažem.** (Nikdy nelžu.) Rozdíl je v tom, že **ne** je samostatné slovo a u biti, imeti a hoteti se používají stažené tvary nisem, nimam, nočem."
+        },
+        {
+          "table": [
+            [
+              "kladné",
+              "záporné",
+              "příklad",
+              "česky"
+            ],
+            [
+              "nekdo",
+              "nihče (2. p. nikogar)",
+              "Nihče me ni poklical.",
+              "Nikdo mi nezavolal."
+            ],
+            [
+              "nekaj",
+              "nič (2. p. ničesar)",
+              "Ničesar ni rekla.",
+              "Nic neřekla."
+            ],
+            [
+              "kdaj",
+              "nikoli / nikdar",
+              "Nikoli nisem bila v Piranu.",
+              "Nikdy jsem nebyla v Piranu."
+            ],
+            [
+              "kje",
+              "nikjer",
+              "Nikjer ga ne najdem.",
+              "Nikde ho nemůžu najít."
+            ],
+            [
+              "kateri",
+              "nobeden",
+              "Nobeden ni hotel popustiti.",
+              "Ani jeden nechtěl ustoupit."
+            ],
+            [
+              "in … in",
+              "niti … niti",
+              "Nimam niti časa niti volje.",
+              "Nemám ani čas, ani chuť."
+            ]
+          ]
+        },
+        {
+          "p": "Předmět záporného slovesa je ve **2. pádě** (rodilnik zanikanja): Nikoli nisem videl **takega človeka**. Proto ve spisovném jazyce **ničesar**: Ničesar ne vidim. (V mluvě uslyšíš i: Nič ne vidim.)"
+        },
+        {
+          "p": "Pozor na slovosled: příklonky (mi, ga, se, sem …) stojí hned po prvním přízvučném slově, ne až za ne: **Nikoli mu tega ne bom odpustila.** (Nikdy mu to neodpustím.)"
+        },
+        {
+          "ex": [
+            [
+              "Nihče mi ni povedal resnice.",
+              "Nikdo mi neřekl pravdu."
+            ],
+            [
+              "Na zabavi nisem poznala nikogar.",
+              "Na večírku jsem nikoho neznala."
+            ],
+            [
+              "Nikoli mu tega ne bom odpustila.",
+              "Nikdy mu to neodpustím."
+            ]
+          ]
+        },
+        {
+          "tip": "Spisovně nikoli i nikdar – obojí znamená „nikdy“. České „nikoli“ (= ne) se slovinsky řekne ne, nikakor."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-08-g1-d1",
+          "kind": "choice",
+          "prompt": "Nikoli ___ bila v Piranu.",
+          "cs": "Nikdy jsem nebyla v Piranu.",
+          "options": [
+            "nisem",
+            "sem",
+            "ne"
+          ],
+          "answer": 0,
+          "explain": "Zápor slovesa biti: nisem."
+        },
+        {
+          "id": "b1-08-g1-d2",
+          "kind": "choice",
+          "prompt": "Nihče mi ___ povedal resnice.",
+          "cs": "Nikdo mi neřekl pravdu.",
+          "options": [
+            "ni",
+            "je",
+            "ne"
+          ],
+          "answer": 0,
+          "explain": "Dvojí zápor: nihče + ni. Předmět ve 2. pádě: resnice."
+        },
+        {
+          "id": "b1-08-g1-d3",
+          "kind": "choice",
+          "prompt": "Na zabavi nisem poznala ___ .",
+          "cs": "Na večírku jsem nikoho neznala.",
+          "options": [
+            "nikogar",
+            "nihče",
+            "nikomur"
+          ],
+          "answer": 0,
+          "explain": "Předmět záporného slovesa: 2. pád nikogar."
+        },
+        {
+          "id": "b1-08-g1-d4",
+          "kind": "fill",
+          "prompt": "Nikoli ti ___ bom lagal.",
+          "cs": "Nikdy ti nebudu lhát.",
+          "answers": [
+            "ne"
+          ],
+          "explain": "Budoucí čas v záporu: ne bom."
+        },
+        {
+          "id": "b1-08-g1-d5",
+          "kind": "fill",
+          "prompt": "Ves večer ni rekla ___ .",
+          "cs": "Celý večer nic neřekla.",
+          "answers": [
+            "ničesar",
+            "nič"
+          ],
+          "explain": "Spisovně 2. pád: ničesar (v mluvě i nič)."
+        },
+        {
+          "id": "b1-08-g1-d6",
+          "kind": "fill",
+          "prompt": "Nimam ___ časa niti volje.",
+          "cs": "Nemám ani čas, ani chuť.",
+          "answers": [
+            "niti"
+          ],
+          "explain": "niti … niti = ani … ani."
+        },
+        {
+          "id": "b1-08-g1-d7",
+          "kind": "order",
+          "words": [
+            "Nihče",
+            "ga",
+            "ni",
+            "poklical."
+          ],
+          "answer": "Nihče ga ni poklical.",
+          "cs": "Nikdo mu nezavolal."
+        },
+        {
+          "id": "b1-08-g1-d8",
+          "kind": "order",
+          "words": [
+            "Nikoli",
+            "mu",
+            "tega",
+            "ne",
+            "bom",
+            "odpustila."
+          ],
+          "answer": "Nikoli mu tega ne bom odpustila.",
+          "cs": "Nikdy mu to neodpustím."
+        }
+      ]
+    },
+    {
+      "id": "b1-08-g2",
+      "title": "Budoucí čas ve větách s ko, preden, dokler",
+      "body": [
+        {
+          "p": "Když mluvíš o budoucnosti, ve slovinštině má budoucí čas (**bom + příčestí na -l**) obvykle i věta s **ko** (když, až), **preden** (než), **dokler ne** (dokud ne) nebo **takoj ko** (jakmile)."
+        },
+        {
+          "table": [
+            [
+              "slovinsky",
+              "česky"
+            ],
+            [
+              "Ko bom prišla domov, te bom poklicala.",
+              "Až přijdu domů, zavolám ti."
+            ],
+            [
+              "Preden boš odšel, zapri okno.",
+              "Než odejdeš, zavři okno."
+            ],
+            [
+              "Dokler se ne bo opravičil, ne bom govorila z njim.",
+              "Dokud se neomluví, nebudu s ním mluvit."
+            ],
+            [
+              "Takoj ko bova imela čas, vas bova obiskala.",
+              "Jakmile budeme mít čas, navštívíme vás."
+            ]
+          ]
+        },
+        {
+          "p": "**Na rozdíl od češtiny** nemá slovinské dokonavé sloveso v přítomném tvaru význam budoucnosti. České „zavolám“ je slovinsky **bom poklicala**, ne „pokličem“."
+        },
+        {
+          "p": "V mluvené řeči se ve větě s ko někdy objeví i přítomný čas dokonavého slovesa (Ko pridem domov, te pokličem.). V psaném a neutrálním projevu použij budoucí čas."
+        },
+        {
+          "ex": [
+            [
+              "Ko bom končala študij, se bom preselila k njemu.",
+              "Až dostuduji, přestěhuji se k němu."
+            ],
+            [
+              "Ko se bosta poročila, bosta živela v Kranju.",
+              "Až se vezmou, budou bydlet v Kranji."
+            ]
+          ]
+        },
+        {
+          "tip": "České „až“ ve smyslu „když“ se slovinsky řekne ko. Slovinské „šele“ znamená „až teprve“: Prišel je šele ob desetih. (Přišel až v deset.)"
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-08-g2-d1",
+          "kind": "choice",
+          "prompt": "Ko ___ končala študij, se bom preselila k njemu.",
+          "cs": "Až dostuduji, přestěhuji se k němu.",
+          "options": [
+            "bom",
+            "sem",
+            "bi"
+          ],
+          "answer": 0,
+          "explain": "Věta s ko o budoucnosti: bom končala."
+        },
+        {
+          "id": "b1-08-g2-d2",
+          "kind": "choice",
+          "prompt": "Poklical te bom, takoj ko ___ prišel domov.",
+          "cs": "Zavolám ti, jakmile přijdu domů.",
+          "options": [
+            "bom",
+            "sem",
+            "bo"
+          ],
+          "answer": 0,
+          "explain": "Budoucí čas i ve vedlejší větě, 1. osoba: bom prišel."
+        },
+        {
+          "id": "b1-08-g2-d3",
+          "kind": "fill",
+          "prompt": "Dokler se ne ___ opravičil, ne bom govorila z njim.",
+          "cs": "Dokud se neomluví, nebudu s ním mluvit.",
+          "answers": [
+            "bo"
+          ],
+          "explain": "3. osoba budoucího času: bo."
+        },
+        {
+          "id": "b1-08-g2-d4",
+          "kind": "fill",
+          "prompt": "Ko se bosta poročila, ___ živela v Kranju.",
+          "cs": "Až se vezmou, budou bydlet v Kranji.",
+          "answers": [
+            "bosta"
+          ],
+          "explain": "Dvojné číslo, 3. osoba: bosta."
+        },
+        {
+          "id": "b1-08-g2-d5",
+          "kind": "choice",
+          "prompt": "Preden ___ odšla, ti bom pustila ključ.",
+          "cs": "Než odejdu, nechám ti klíč.",
+          "options": [
+            "bom",
+            "sem",
+            "bi"
+          ],
+          "answer": 0,
+          "explain": "preden + budoucí čas: bom odšla."
+        },
+        {
+          "id": "b1-08-g2-d6",
+          "kind": "fill",
+          "prompt": "Ko boš ___ mojo mamo, jo lepo pozdravi. (videti)",
+          "cs": "Až uvidíš mou mámu, pěkně ji pozdravuj.",
+          "answers": [
+            "videl",
+            "videla"
+          ],
+          "explain": "boš + příčestí na -l: videl / videla."
+        },
+        {
+          "id": "b1-08-g2-d7",
+          "kind": "order",
+          "words": [
+            "Ko",
+            "bova",
+            "imela",
+            "čas,",
+            "vas",
+            "bova",
+            "obiskala."
+          ],
+          "answer": "Ko bova imela čas, vas bova obiskala.",
+          "cs": "Až budeme mít čas, navštívíme vás."
+        },
+        {
+          "id": "b1-08-g2-d8",
+          "kind": "order",
+          "words": [
+            "Pokliči",
+            "me,",
+            "ko",
+            "boš",
+            "prišla",
+            "domov."
+          ],
+          "answer": "Pokliči me, ko boš prišla domov.",
+          "cs": "Zavolej mi, až přijdeš domů."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "b1-08-r1",
+      "title": "Velika novica",
+      "text": "A: Klara, moram ti nekaj povedati. Gašper me je v soboto zaprosil!\nB: Ne! Res? Čestitam! Kje pa?\nA: Na Šmarni gori, ob sončnem zahodu. Nikoli si ne bi mislila, da je tako romantičen.\nB: In kdaj bo poroka?\nA: Še ne veva točno. Ko bova oba končala študij, se bova poročila, verjetno naslednje poletje. Do takrat bova varčevala, ker si želiva majhno poroko na vrtu pri njegovih starših.\nB: Kako pa se razumeš z njegovo mamo? Lani si mi rekla, da je malo stroga.\nA: Zdaj je bolje. Na začetku me nihče od njegove družine ni ničesar vprašal, ves čas so se pogovarjali samo med sabo. Počutila sem se osamljeno. Ko pa sem njegovi mami pomagala pri peki potice, sva se končno začeli pogovarjati.\nB: Vidiš! Hrana vedno pomaga.\nA: Res je. Zdaj me kliče vsak teden in me sprašuje, kako sem. Gašper pravi, da njegove mame še nikoli nihče ni tako hitro osvojil.\nB: In tvoji starši? So že izvedeli?\nA: Ne še. V petek greva v Brno in jim bova povedala osebno. Ko bodo slišali novico, bo mama zagotovo jokala.\nB: Pozdravi jih, ko jih boš videla. In ne pozabi: jaz bom tvoja priča!\nA: Seveda, saj nikogar drugega niti ne bi vprašala.",
+      "glossary": [
+        {
+          "t": "zaprositi",
+          "s": "požádat o ruku"
+        },
+        {
+          "t": "sončni zahod",
+          "s": "západ slunce"
+        },
+        {
+          "t": "osvojiti",
+          "s": "získat si, dobýt"
+        },
+        {
+          "t": "izvedeti",
+          "s": "dozvědět se"
+        },
+        {
+          "t": "priča",
+          "s": "svědek, svědkyně"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kje je Gašper zaprosil Nino?",
+          "options": [
+            "Na Šmarni gori",
+            "V Brnu",
+            "Na vrtu pri starših"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kdaj se bosta poročila?",
+          "options": [
+            "Takoj",
+            "Ko bosta končala študij",
+            "Ko bosta kupila stanovanje"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kdaj se je odnos z Gašperjevo mamo izboljšal?",
+          "options": [
+            "Ko ji je Nina pomagala pri peki potice",
+            "Ko sta šli skupaj v Brno",
+            "Ko je Nina dobila službo"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kaj bo Klara na poroki?",
+          "options": [
+            "Kuharica",
+            "Priča",
+            "Fotografinja"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "A: Kláro, musím ti něco říct. Gašper mě v sobotu požádal o ruku!\nB: Ne! Vážně? Gratuluju! A kde?\nA: Na Šmarné hoře, při západu slunce. Nikdy bych si nepomyslela, že je tak romantický.\nB: A kdy bude svatba?\nA: Ještě přesně nevíme. Až oba dostudujeme, vezmeme se, asi příští léto. Do té doby budeme šetřit, protože chceme malou svatbu na zahradě u jeho rodičů.\nB: A jak si rozumíš s jeho mámou? Loni jsi mi říkala, že je trochu přísná.\nA: Teď je to lepší. Zpočátku se mě z jeho rodiny nikdo na nic nezeptal, pořád si povídali jen mezi sebou. Cítila jsem se osamělá. Ale když jsem jeho mámě pomohla s pečením potice, konečně jsme se spolu začaly bavit.\nB: Vidíš! Jídlo vždycky pomůže.\nA: To je pravda. Teď mi volá každý týden a ptá se, jak se mám. Gašper říká, že si jeho mámu ještě nikdo tak rychle nezískal.\nB: A tví rodiče? Už to vědí?\nA: Ještě ne. V pátek jedeme do Brna a řekneme jim to osobně. Až tu novinu uslyší, máma bude určitě plakat.\nB: Pozdravuj je, až je uvidíš. A nezapomeň: já budu tvoje svědkyně!\nA: Samozřejmě, vždyť nikoho jiného bych se ani nezeptala."
+    },
+    {
+      "id": "b1-08-r2",
+      "title": "Pismo bralke: Sama v novem mestu",
+      "text": "Spoštovana gospa Mojca,\n\npred dvema letoma sem se zaradi službe preselila iz Ostrave v Celje. Delo mi je všeč in sodelavci so prijazni, vendar se po službi vsi hitro odpravijo domov k družinam. V dveh letih me še nihče ni povabil na kavo, ob vikendih pa pogosto ne govorim z nikomer. Slovensko razumem dobro, a ko moram kaj povedati, se mi zdi, da me ljudje poslušajo samo iz vljudnosti. Pogrešam prijatelje in starše in včasih razmišljam, da bi se vrnila domov. Ali delam kaj narobe?\n\nPetra\n\nDraga Petra,\n\nniste edini. Veliko ljudi, ki se preselijo v drugo državo, doživi enako. Prijateljstva med odraslimi ne nastanejo sama od sebe, potrebujejo čas in skupne izkušnje. Predlagam vam, da se vpišete v kakšno društvo, planinsko, pevsko ali športno. Tam boste ljudi srečevali redno in pogovor bo stekel sam od sebe, ker boste imeli skupno temo. Ne čakajte, da vas bo kdo povabil: povabite vi sodelavko na kosilo. Slovenci smo morda na začetku zadržani, ko pa nekomu zaupamo, smo zvesti prijatelji.\n\nIn ne skrbite zaradi jezika. Ko boste govorili pogosteje, boste postali bolj sproščeni. Nihče ne pričakuje, da boste govorili brez napak.\n\nMojca",
+      "glossary": [
+        {
+          "t": "odpraviti se",
+          "s": "vydat se, vyrazit"
+        },
+        {
+          "t": "vljudnost",
+          "s": "zdvořilost"
+        },
+        {
+          "t": "nastati",
+          "s": "vzniknout"
+        },
+        {
+          "t": "steči",
+          "s": "rozběhnout se"
+        },
+        {
+          "t": "zadržan",
+          "s": "zdrženlivý, rezervovaný"
+        },
+        {
+          "t": "sproščen",
+          "s": "uvolněný"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Zakaj se je Petra preselila v Celje?",
+          "options": [
+            "Zaradi službe",
+            "Zaradi partnerja",
+            "Zaradi študija"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kaj Petro najbolj muči?",
+          "options": [
+            "Da je osamljena in nima prijateljev",
+            "Da je delo težko",
+            "Da sodelavci niso prijazni"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kaj ji svetuje Mojca?",
+          "options": [
+            "Naj se vrne domov",
+            "Naj se vpiše v društvo",
+            "Naj neha govoriti slovensko"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kaj pravi Mojca o jeziku?",
+          "options": [
+            "Nihče ne pričakuje, da bo govorila brez napak",
+            "Naj najprej konča tečaj",
+            "Naj s sodelavci govori angleško"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "Vážená paní Mojco,\n\npřed dvěma lety jsem se kvůli práci přestěhovala z Ostravy do Celje. Práce mě baví a kolegové jsou milí, ale po práci všichni rychle odcházejí domů k rodinám. Za dva roky mě ještě nikdo nepozval na kávu a o víkendech často s nikým nemluvím. Slovinsky rozumím dobře, ale když mám něco říct, zdá se mi, že mě lidé poslouchají jen ze zdvořilosti. Stýská se mi po přátelích a rodičích a někdy přemýšlím, že bych se vrátila domů. Dělám něco špatně?\n\nPetra\n\nMilá Petro,\n\nnejste sama. Mnoho lidí, kteří se přestěhují do jiné země, zažívá totéž. Přátelství mezi dospělými nevznikají sama od sebe, potřebují čas a společné zážitky. Navrhuji vám, abyste se přihlásila do nějakého spolku, turistického, pěveckého nebo sportovního. Tam budete lidi potkávat pravidelně a rozhovor se rozběhne sám, protože budete mít společné téma. Nečekejte, až vás někdo pozve: pozvěte vy kolegyni na oběd. My Slovinci jsme možná zpočátku zdrženliví, ale když někomu důvěřujeme, jsme věrní přátelé.\n\nA nedělejte si starosti s jazykem. Když budete mluvit častěji, budete uvolněnější. Nikdo nečeká, že budete mluvit bez chyb.\n\nMojca"
+    }
+  ],
+  "speaking": [
+    {
+      "id": "b1-08-s1",
+      "task": "Vyprávěj o člověku, který je pro tebe důležitý (kamarád, partner, člen rodiny): jak jste se poznali, proč si rozumíte a jestli jste se někdy pohádali. (7–9 vět)",
+      "useful": [
+        "Spoznala sva se …",
+        "Dobro se razumeva, ker …",
+        "Enkrat sva se sprla/prepirala zaradi …",
+        "Nikoli mi ni …",
+        "Zaupam ji/mu …"
+      ],
+      "model": "Moja najboljša prijateljica je Ivana. Spoznali sva se na prvem letniku fakultete v Olomoucu. Dobro se razumeva, ker imava podoben smisel za humor in obe radi hodiva v hribe. Enkrat sva se prepirali zaradi fanta, ki je bil všeč obema, in dva meseca nisva govorili. Potem sva se pobotali in ugotovili, da ga nobena od naju ni zares marala. Zdaj živi v Pragi, jaz pa v Sloveniji, zato jo zelo pogrešam. Zaupam ji bolj kot komur koli in vem, da me nikoli ne bo pustila na cedilu."
+    },
+    {
+      "id": "b1-08-s2",
+      "task": "Mluv o svých plánech: co uděláš, až dokončíš kurz, až budeš mít víc peněz, až se přestěhuješ… Použij aspoň čtyři věty s ko, preden nebo dokler. (6–8 vět)",
+      "useful": [
+        "Ko bom …, bom …",
+        "Preden bom …",
+        "Dokler ne bom …, ne bom …",
+        "Takoj ko bom …"
+      ],
+      "model": "Ko bom končala tečaj slovenščine, se bom prijavila na izpit. Preden bom šla na izpit, bom prebrala vsaj dve slovenski knjigi. Ko bova s partnerjem prihranila dovolj denarja, bova kupila majhno hišo blizu Radovljice. Dokler ne bova imela svoje hiše, bova živela v najemu. Takoj ko bomo imeli vrt, bom posadila jablano. Ko bodo prišli na obisk moji starši, jim bom razkazala vso Gorenjsko."
+    },
+    {
+      "id": "b1-08-s3",
+      "task": "Kamarádka ti napsala, že se pohádala s partnerem a už spolu tři dny nemluví. Napiš jí odpověď s radou. Použij dvojí zápor a budoucí čas. (6–8 vět)",
+      "useful": [
+        "Ne skrbi, …",
+        "Nihče ni popoln.",
+        "Ko se bosta pomirila, …",
+        "Nikoli ne pozabi, da …",
+        "Ne zameri, ampak …"
+      ],
+      "model": "Draga Ana,\n\nne skrbi, vsak par se kdaj prepira. Nihče ni popoln, niti ti niti on. Ne zameri, ampak mislim, da bi morala prva poklicati ti, saj si mu rekla nekaj grdega. Ko se bosta pomirila, se mirno pogovorita o denarju. Nikoli ne pozabi, da se imata rada. Če boš hotela, se jutri dobiva na kavi.\n\nObjem,\nKlara"
+    }
+  ]
+}

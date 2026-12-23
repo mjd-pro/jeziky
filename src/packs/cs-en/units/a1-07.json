@@ -1,0 +1,1050 @@
+{
+  "id": "a1-07",
+  "level": "A1",
+  "order": 7,
+  "title": {
+    "t": "My day",
+    "s": "Můj den"
+  },
+  "intro": "Naučíš se popsat svůj běžný den: kdy vstáváš, jíš, pracuješ a odpočíváš. V gramatice se naučíš přítomný čas ve 3. osobě (she works, does he …?) a příslovce frekvence (always, often, never).",
+  "items": [
+    {
+      "id": "a1-07-001",
+      "kind": "word",
+      "t": "get up",
+      "s": "vstávat, vstát",
+      "pos": "verb",
+      "forms": "get up, got up, got up",
+      "ex": {
+        "t": "I get up at seven.",
+        "s": "Vstávám v sedm."
+      },
+      "tags": [
+        "routine"
+      ]
+    },
+    {
+      "id": "a1-07-002",
+      "kind": "word",
+      "t": "wake up",
+      "s": "probudit se, budit se",
+      "pos": "verb",
+      "forms": "wake up, woke up, woken up",
+      "n": "Wake up = probudit se, get up = vstát z postele.",
+      "ex": {
+        "t": "I usually wake up before my alarm.",
+        "s": "Obvykle se probudím před budíkem."
+      },
+      "tags": [
+        "routine"
+      ]
+    },
+    {
+      "id": "a1-07-003",
+      "kind": "phrase",
+      "t": "have a shower",
+      "s": "osprchovat se, sprchovat se",
+      "pos": "phrase",
+      "alt": [
+        "take a shower"
+      ],
+      "n": "Britsky have a shower, americky take a shower. Podobně have a bath = vykoupat se.",
+      "ex": {
+        "t": "I have a shower every morning.",
+        "s": "Každé ráno se sprchuji."
+      },
+      "tags": [
+        "routine"
+      ]
+    },
+    {
+      "id": "a1-07-004",
+      "kind": "word",
+      "t": "wash",
+      "s": "mýt (se), umýt (se)",
+      "pos": "verb",
+      "forms": "wash, washed, washed",
+      "n": "Na rozdíl od češtiny bez zvratného zájmena: I wash = myju se. Wash your hands = umyj si ruce.",
+      "ex": {
+        "t": "Wash your hands, please.",
+        "s": "Umyj si ruce, prosím."
+      },
+      "tags": [
+        "routine"
+      ]
+    },
+    {
+      "id": "a1-07-005",
+      "kind": "phrase",
+      "t": "get dressed",
+      "s": "obléknout se, oblékat se",
+      "pos": "phrase",
+      "ex": {
+        "t": "The children get dressed after breakfast.",
+        "s": "Děti se oblékají po snídani."
+      },
+      "tags": [
+        "routine"
+      ]
+    },
+    {
+      "id": "a1-07-009",
+      "kind": "phrase",
+      "t": "go to work",
+      "s": "jít/jet do práce",
+      "pos": "phrase",
+      "n": "Bez členu: go to work, go to school, go to bed, go home.",
+      "ex": {
+        "t": "She goes to work by bus.",
+        "s": "Do práce jezdí autobusem."
+      },
+      "tags": [
+        "routine",
+        "work"
+      ]
+    },
+    {
+      "id": "a1-07-010",
+      "kind": "word",
+      "t": "work",
+      "s": "pracovat; práce",
+      "pos": "verb",
+      "forms": "work, worked, worked",
+      "ex": {
+        "t": "My husband works in a hospital.",
+        "s": "Můj manžel pracuje v nemocnici."
+      },
+      "tags": [
+        "routine",
+        "work"
+      ]
+    },
+    {
+      "id": "a1-07-011",
+      "kind": "word",
+      "t": "start",
+      "s": "začínat, začít",
+      "pos": "verb",
+      "forms": "start, started, started",
+      "alt": [
+        "begin"
+      ],
+      "ex": {
+        "t": "Work starts at nine.",
+        "s": "Práce začíná v devět."
+      },
+      "tags": [
+        "routine"
+      ]
+    },
+    {
+      "id": "a1-07-012",
+      "kind": "word",
+      "t": "finish",
+      "s": "končit, skončit",
+      "pos": "verb",
+      "forms": "finish, finished, finished",
+      "ex": {
+        "t": "I finish work at five.",
+        "s": "V práci končím v pět."
+      },
+      "tags": [
+        "routine"
+      ]
+    },
+    {
+      "id": "a1-07-013",
+      "kind": "word",
+      "t": "leave",
+      "s": "odejít, odjet; opustit",
+      "pos": "verb",
+      "forms": "leave, left, left",
+      "n": "leave home / leave the house = odejít z domu (bez from).",
+      "ex": {
+        "t": "I leave the house at eight.",
+        "s": "Z domu odcházím v osm."
+      },
+      "tags": [
+        "routine"
+      ]
+    },
+    {
+      "id": "a1-07-014",
+      "kind": "phrase",
+      "t": "come home",
+      "s": "přijít domů, vrátit se domů",
+      "pos": "phrase",
+      "alt": [
+        "get home"
+      ],
+      "n": "Bez předložky: come home, go home (ne to home).",
+      "ex": {
+        "t": "My son comes home at four.",
+        "s": "Můj syn přijde domů ve čtyři."
+      },
+      "tags": [
+        "routine"
+      ]
+    },
+    {
+      "id": "a1-07-016",
+      "kind": "word",
+      "t": "sleep",
+      "s": "spát",
+      "pos": "verb",
+      "forms": "sleep, slept, slept",
+      "ex": {
+        "t": "The baby sleeps in the afternoon.",
+        "s": "Miminko odpoledne spí."
+      },
+      "tags": [
+        "routine"
+      ]
+    },
+    {
+      "id": "a1-07-017",
+      "kind": "phrase",
+      "t": "go to bed",
+      "s": "jít spát, jít si lehnout",
+      "pos": "phrase",
+      "ex": {
+        "t": "I go to bed at eleven.",
+        "s": "Chodím spát v jedenáct."
+      },
+      "tags": [
+        "routine"
+      ]
+    },
+    {
+      "id": "a1-07-018",
+      "kind": "word",
+      "t": "relax",
+      "s": "odpočívat, relaxovat",
+      "pos": "verb",
+      "forms": "relax, relaxed, relaxed",
+      "alt": [
+        "rest"
+      ],
+      "ex": {
+        "t": "In the evening I relax at home.",
+        "s": "Večer odpočívám doma."
+      },
+      "tags": [
+        "routine"
+      ]
+    },
+    {
+      "id": "a1-07-019",
+      "kind": "word",
+      "t": "read",
+      "s": "číst",
+      "pos": "verb",
+      "forms": "read, read, read",
+      "n": "Minulý tvar se píše stejně, ale čte se [red].",
+      "ex": {
+        "t": "She reads in bed.",
+        "s": "Čte si v posteli."
+      },
+      "tags": [
+        "routine"
+      ]
+    },
+    {
+      "id": "a1-07-020",
+      "kind": "phrase",
+      "t": "watch TV",
+      "s": "dívat se na televizi",
+      "pos": "phrase",
+      "alt": [
+        "watch television"
+      ],
+      "n": "Na televizi se dívá watch, na obrázek look at.",
+      "ex": {
+        "t": "We watch TV after dinner.",
+        "s": "Po večeři se díváme na televizi."
+      },
+      "tags": [
+        "routine"
+      ]
+    },
+    {
+      "id": "a1-07-021",
+      "kind": "word",
+      "t": "morning",
+      "s": "ráno, dopoledne",
+      "pos": "noun",
+      "n": "in the morning = ráno i dopoledne (do 12 hodin).",
+      "ex": {
+        "t": "I work in the morning.",
+        "s": "Dopoledne pracuji."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-07-022",
+      "kind": "word",
+      "t": "afternoon",
+      "s": "odpoledne",
+      "pos": "noun",
+      "ex": {
+        "t": "In the afternoon I go shopping.",
+        "s": "Odpoledne chodím nakupovat."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-07-023",
+      "kind": "word",
+      "t": "evening",
+      "s": "večer",
+      "pos": "noun",
+      "ex": {
+        "t": "What do you do in the evening?",
+        "s": "Co děláš večer?"
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-07-024",
+      "kind": "phrase",
+      "t": "at night",
+      "s": "v noci",
+      "pos": "phrase",
+      "n": "in the morning / afternoon / evening, ale at night.",
+      "ex": {
+        "t": "My sister works at night.",
+        "s": "Moje sestra pracuje v noci."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-07-025",
+      "kind": "word",
+      "t": "always",
+      "s": "vždy, vždycky",
+      "pos": "adv",
+      "ex": {
+        "t": "I always have coffee in the morning.",
+        "s": "Ráno si vždycky dám kávu."
+      },
+      "tags": [
+        "frequency"
+      ]
+    },
+    {
+      "id": "a1-07-026",
+      "kind": "word",
+      "t": "usually",
+      "s": "obvykle, většinou",
+      "pos": "adv",
+      "ex": {
+        "t": "We usually have dinner at seven.",
+        "s": "Obvykle večeříme v sedm."
+      },
+      "tags": [
+        "frequency"
+      ]
+    },
+    {
+      "id": "a1-07-027",
+      "kind": "word",
+      "t": "often",
+      "s": "často",
+      "pos": "adv",
+      "ex": {
+        "t": "She often works late.",
+        "s": "Často pracuje dlouho."
+      },
+      "tags": [
+        "frequency"
+      ]
+    },
+    {
+      "id": "a1-07-028",
+      "kind": "word",
+      "t": "sometimes",
+      "s": "někdy, občas",
+      "pos": "adv",
+      "ex": {
+        "t": "I sometimes cook for my friends.",
+        "s": "Občas vařím pro kamarády."
+      },
+      "tags": [
+        "frequency"
+      ]
+    },
+    {
+      "id": "a1-07-029",
+      "kind": "word",
+      "t": "rarely",
+      "s": "zřídka, málokdy",
+      "pos": "adv",
+      "alt": [
+        "seldom",
+        "hardly ever"
+      ],
+      "n": "V mluvené řeči častěji hardly ever (skoro nikdy).",
+      "ex": {
+        "t": "He rarely watches TV.",
+        "s": "Málokdy se dívá na televizi."
+      },
+      "tags": [
+        "frequency"
+      ]
+    },
+    {
+      "id": "a1-07-030",
+      "kind": "word",
+      "t": "never",
+      "s": "nikdy",
+      "pos": "adv",
+      "n": "Na rozdíl od češtiny bez dalšího záporu: I never eat meat. (ne I don't never …)",
+      "ex": {
+        "t": "I never get up before six.",
+        "s": "Nikdy nevstávám před šestou."
+      },
+      "tags": [
+        "frequency"
+      ]
+    },
+    {
+      "id": "a1-07-031",
+      "kind": "word",
+      "t": "early",
+      "s": "brzy, časně",
+      "pos": "adv",
+      "ex": {
+        "t": "My father gets up very early.",
+        "s": "Můj táta vstává velmi brzy."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-07-032",
+      "kind": "word",
+      "t": "late",
+      "s": "pozdě",
+      "pos": "adv",
+      "n": "be late = mít zpoždění, přijít pozdě.",
+      "ex": {
+        "t": "Sorry, I'm late!",
+        "s": "Promiň, jdu pozdě!"
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-07-034",
+      "kind": "phrase",
+      "t": "at the weekend",
+      "s": "o víkendu",
+      "pos": "phrase",
+      "alt": [
+        "at weekends",
+        "on the weekend",
+        "on weekends"
+      ],
+      "n": "Britsky at the weekend, americky on the weekend.",
+      "ex": {
+        "t": "At the weekend we sleep late.",
+        "s": "O víkendu spíme dlouho."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-07-036",
+      "kind": "phrase",
+      "t": "It's seven o'clock.",
+      "s": "Je sedm hodin.",
+      "pos": "phrase",
+      "n": "O'clock jen u celých hodin.",
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-07-037",
+      "kind": "phrase",
+      "t": "at half past seven",
+      "s": "v půl osmé",
+      "pos": "phrase",
+      "n": "Pozor: half past seven = 7:30, tedy česky půl osmé! Angličtina počítá od minulé hodiny.",
+      "ex": {
+        "t": "The film starts at half past seven.",
+        "s": "Film začíná v půl osmé."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-07-038",
+      "kind": "phrase",
+      "t": "at quarter past eight",
+      "s": "ve čtvrt na devět",
+      "pos": "phrase",
+      "alt": [
+        "at a quarter past eight"
+      ],
+      "n": "quarter past eight = 8:15, quarter to nine = 8:45 (tři čtvrtě na devět).",
+      "ex": {
+        "t": "The bus leaves at quarter past eight.",
+        "s": "Autobus odjíždí ve čtvrt na devět."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-07-039",
+      "kind": "phrase",
+      "t": "What time do you get up?",
+      "s": "V kolik vstáváš?",
+      "pos": "phrase",
+      "alt": [
+        "When do you get up?"
+      ],
+      "tags": [
+        "time",
+        "routine"
+      ]
+    },
+    {
+      "id": "a1-07-040",
+      "kind": "phrase",
+      "t": "I haven't got time.",
+      "s": "Nemám čas.",
+      "pos": "phrase",
+      "alt": [
+        "I don't have time.",
+        "I've got no time."
+      ],
+      "tags": [
+        "routine"
+      ]
+    },
+    {
+      "id": "a1-07-041",
+      "kind": "phrase",
+      "t": "I'm in a hurry.",
+      "s": "Spěchám.",
+      "pos": "phrase",
+      "tags": [
+        "routine"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a1-07-g1",
+      "title": "Přítomný čas: he / she / it, do / does",
+      "body": [
+        {
+          "p": "Ve 3. osobě jednotného čísla (he, she, it, my mother, Tom …) přidáváme ke slovesu **-s**: I work → she work**s**. Je to jediná koncovka v anglickém přítomném čase – snadno se zapomíná!"
+        },
+        {
+          "table": [
+            [
+              "pravidlo",
+              "příklad"
+            ],
+            [
+              "většina sloves: -s",
+              "work → works, get → gets"
+            ],
+            [
+              "-s, -sh, -ch, -x, -o: -es",
+              "watch → watches, go → goes, do → does"
+            ],
+            [
+              "souhláska + y: -ies",
+              "study → studies"
+            ],
+            [
+              "nepravidelné",
+              "have → has"
+            ]
+          ]
+        },
+        {
+          "p": "**Zápor** a **otázka** se tvoří pomocným slovesem **do / does**. Ve 3. osobě je **does / doesn't** a hlavní sloveso už -s **nemá**: She doesn't work. Does she work?"
+        },
+        {
+          "ex": [
+            [
+              "She gets up at six.",
+              "Vstává v šest."
+            ],
+            [
+              "He doesn't work on Fridays.",
+              "V pátek nepracuje."
+            ],
+            [
+              "Does your son go to school?",
+              "Chodí tvůj syn do školy?"
+            ],
+            [
+              "What time does the shop open?",
+              "V kolik otevírá obchod?"
+            ]
+          ]
+        },
+        {
+          "tip": "Chyba typická pro Čechy: *Does she works?* Koncovka -s je jen jednou – buď u does, nebo u slovesa. Krátké odpovědi: Yes, she does. / No, she doesn't."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-07-g1-d1",
+          "kind": "choice",
+          "prompt": "My sister ___ in a bank.",
+          "cs": "Moje sestra pracuje v bance.",
+          "options": [
+            "work",
+            "works",
+            "working"
+          ],
+          "answer": 1,
+          "explain": "3. osoba jednotného čísla: works."
+        },
+        {
+          "id": "a1-07-g1-d2",
+          "kind": "choice",
+          "prompt": "Tom ___ have breakfast.",
+          "cs": "Tom nesnídá.",
+          "options": [
+            "don't",
+            "doesn't",
+            "isn't"
+          ],
+          "answer": 1,
+          "explain": "Zápor ve 3. osobě: doesn't + základní tvar."
+        },
+        {
+          "id": "a1-07-g1-d3",
+          "kind": "choice",
+          "prompt": "___ she get up early?",
+          "cs": "Vstává brzy?",
+          "options": [
+            "Do",
+            "Is",
+            "Does"
+          ],
+          "answer": 2,
+          "explain": "Otázka ve 3. osobě: Does … + základní tvar (get, ne gets)."
+        },
+        {
+          "id": "a1-07-g1-d4",
+          "kind": "fill",
+          "prompt": "He ___ TV every evening. (watch)",
+          "cs": "Každý večer se dívá na televizi.",
+          "answers": [
+            "watches"
+          ],
+          "explain": "Po -ch přidáváme -es: watches."
+        },
+        {
+          "id": "a1-07-g1-d5",
+          "kind": "fill",
+          "prompt": "My son ___ to bed at nine. (go)",
+          "cs": "Můj syn chodí spát v devět.",
+          "answers": [
+            "goes"
+          ],
+          "explain": "go → goes."
+        },
+        {
+          "id": "a1-07-g1-d6",
+          "kind": "fill",
+          "prompt": "Anna ___ two children. (have)",
+          "cs": "Anna má dvě děti.",
+          "answers": [
+            "has",
+            "has got"
+          ],
+          "explain": "Nepravidelné: have → has."
+        },
+        {
+          "id": "a1-07-g1-d7",
+          "kind": "order",
+          "words": [
+            "does",
+            "What",
+            "she",
+            "time",
+            "finish",
+            "work"
+          ],
+          "answer": "What time does she finish work",
+          "cs": "V kolik končí v práci?"
+        },
+        {
+          "id": "a1-07-g1-d8",
+          "kind": "order",
+          "words": [
+            "doesn't",
+            "He",
+            "weekend",
+            "at",
+            "work",
+            "the"
+          ],
+          "answer": "He doesn't work at the weekend",
+          "cs": "O víkendu nepracuje."
+        }
+      ]
+    },
+    {
+      "id": "a1-07-g2",
+      "title": "Příslovce frekvence (always, often, never)",
+      "body": [
+        {
+          "p": "Příslovce frekvence říkají, jak často něco děláme. Na rozdíl od češtiny mají v angličtině **pevné místo**: **před plnovýznamovým slovesem**, ale **za slovesem be**."
+        },
+        {
+          "table": [
+            [
+              "příslovce",
+              "česky",
+              "jak často"
+            ],
+            [
+              "always",
+              "vždycky",
+              "100 %"
+            ],
+            [
+              "usually",
+              "obvykle",
+              "90 %"
+            ],
+            [
+              "often",
+              "často",
+              "70 %"
+            ],
+            [
+              "sometimes",
+              "někdy",
+              "50 %"
+            ],
+            [
+              "rarely",
+              "zřídka",
+              "10 %"
+            ],
+            [
+              "never",
+              "nikdy",
+              "0 %"
+            ]
+          ]
+        },
+        {
+          "ex": [
+            [
+              "I always get up at seven.",
+              "Vždycky vstávám v sedm."
+            ],
+            [
+              "She is often late.",
+              "Často chodí pozdě."
+            ],
+            [
+              "We never watch TV in the morning.",
+              "Ráno se nikdy nedíváme na televizi."
+            ],
+            [
+              "How often do you cook?",
+              "Jak často vaříš?"
+            ]
+          ]
+        },
+        {
+          "p": "Delší výrazy (every day, once a week, at the weekend) stojí obvykle **na konci** věty: I go swimming once a week."
+        },
+        {
+          "tip": "Never je samo o sobě záporné. Česky říkáme dvojí zápor (nikdy **ne**vstávám), anglicky jen jeden: I **never** get up late. Ne *I don't never*."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-07-g2-d1",
+          "kind": "choice",
+          "prompt": "I ___ have coffee in the morning.",
+          "cs": "Ráno si vždycky dám kávu.",
+          "options": [
+            "always",
+            "never",
+            "rarely"
+          ],
+          "answer": 0,
+          "explain": "vždycky = always."
+        },
+        {
+          "id": "a1-07-g2-d2",
+          "kind": "choice",
+          "prompt": "She ___ late for work.",
+          "cs": "Nikdy nechodí do práce pozdě.",
+          "options": [
+            "never is",
+            "is never",
+            "doesn't never"
+          ],
+          "answer": 1,
+          "explain": "Příslovce stojí za slovesem be: is never."
+        },
+        {
+          "id": "a1-07-g2-d3",
+          "kind": "choice",
+          "prompt": "We ___ go to the cinema.",
+          "cs": "Do kina chodíme zřídka.",
+          "options": [
+            "often",
+            "rarely",
+            "usually"
+          ],
+          "answer": 1,
+          "explain": "zřídka = rarely."
+        },
+        {
+          "id": "a1-07-g2-d4",
+          "kind": "fill",
+          "prompt": "He ___ cooks dinner. (někdy)",
+          "cs": "Někdy vaří večeři.",
+          "answers": [
+            "sometimes"
+          ],
+          "explain": "někdy, občas = sometimes."
+        },
+        {
+          "id": "a1-07-g2-d5",
+          "kind": "fill",
+          "prompt": "I ___ eat meat. I'm a vegetarian. (nikdy)",
+          "cs": "Nikdy nejím maso. Jsem vegetarián.",
+          "answers": [
+            "never"
+          ],
+          "explain": "Never bez dalšího záporu."
+        },
+        {
+          "id": "a1-07-g2-d6",
+          "kind": "fill",
+          "prompt": "How ___ do you go to the gym? (často)",
+          "cs": "Jak často chodíš do posilovny?",
+          "answers": [
+            "often"
+          ],
+          "explain": "Jak často? = How often?"
+        },
+        {
+          "id": "a1-07-g2-d7",
+          "kind": "order",
+          "words": [
+            "usually",
+            "I",
+            "at",
+            "get",
+            "seven",
+            "up"
+          ],
+          "answer": "I usually get up at seven",
+          "cs": "Obvykle vstávám v sedm."
+        },
+        {
+          "id": "a1-07-g2-d8",
+          "kind": "order",
+          "words": [
+            "always",
+            "is",
+            "tired",
+            "She",
+            "Monday",
+            "on"
+          ],
+          "answer": "She is always tired on Monday",
+          "cs": "V pondělí je vždycky unavená."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a1-07-r1",
+      "title": "Tomáš in Dublin",
+      "text": "Tomáš is from Brno, but he lives and works in Dublin. He is a nurse in a big hospital. He usually gets up at six o'clock. He has a shower and a quick breakfast. He leaves the house at quarter to seven and goes to work by bus. Work starts at half past seven. Tomáš has lunch at the hospital. He finishes work at four. In the evening he often cooks dinner with his flatmate Ciara. He never goes to bed late. At the weekend he sometimes plays football in the park.",
+      "glossary": [
+        {
+          "t": "nurse",
+          "s": "zdravotní sestra, ošetřovatel"
+        },
+        {
+          "t": "quick",
+          "s": "rychlý"
+        },
+        {
+          "t": "quarter to seven",
+          "s": "tři čtvrtě na sedm"
+        },
+        {
+          "t": "flatmate",
+          "s": "spolubydlící"
+        },
+        {
+          "t": "play football",
+          "s": "hrát fotbal"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Tomáš's job?",
+          "options": [
+            "He is a doctor.",
+            "He is a nurse.",
+            "He is a bus driver."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What time does he usually get up?",
+          "options": [
+            "At six",
+            "At half past seven",
+            "At four"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How does he go to work?",
+          "options": [
+            "On foot",
+            "By car",
+            "By bus"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does he sometimes do at the weekend?",
+          "options": [
+            "He plays football.",
+            "He works.",
+            "He cooks for his parents."
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "Tomáš je z Brna, ale žije a pracuje v Dublinu. Je zdravotní bratr ve velké nemocnici. Obvykle vstává v šest hodin. Osprchuje se a rychle se nasnídá. Z domu odchází ve tři čtvrtě na sedm a do práce jezdí autobusem. Práce začíná v půl osmé. Tomáš obědvá v nemocnici. Z práce odchází ve čtyři. Večer často vaří večeři se svou spolubydlící Ciarou. Nikdy nechodí spát pozdě. O víkendu občas hraje v parku fotbal."
+    },
+    {
+      "id": "a1-07-r2",
+      "title": "A busy morning",
+      "text": "A: Morning, Jana! Are you OK? You look tired.\nB: I am tired. I get up at five every day.\nA: At five? Why?\nB: My train leaves at quarter to six. I work in Leeds and I live in York.\nA: Wow. What time do you get home?\nB: At about seven. Then I cook dinner and go to bed at ten.\nA: Do you work on Saturdays too?\nB: No, never. At the weekend I sleep late and relax.",
+      "glossary": [
+        {
+          "t": "You look tired.",
+          "s": "Vypadáš unaveně."
+        },
+        {
+          "t": "get home",
+          "s": "dostat se domů, přijít domů"
+        },
+        {
+          "t": "at about seven",
+          "s": "kolem sedmé"
+        },
+        {
+          "t": "sleep late",
+          "s": "dlouho spát, přispat si"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What time does Jana get up?",
+          "options": [
+            "At five",
+            "At six",
+            "At seven"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where does Jana work?",
+          "options": [
+            "In York",
+            "In Leeds",
+            "At home"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does she do in the evening?",
+          "options": [
+            "She goes to the gym.",
+            "She cooks dinner.",
+            "She watches films."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Does she work on Saturdays?",
+          "options": [
+            "Yes, always.",
+            "Yes, sometimes.",
+            "No, never."
+          ],
+          "answer": 2
+        }
+      ],
+      "translation": "A: Dobré ráno, Jano! Jsi v pořádku? Vypadáš unaveně.\nB: Jsem unavená. Každý den vstávám v pět.\nA: V pět? Proč?\nB: Vlak mi jede ve tři čtvrtě na šest. Pracuju v Leedsu a bydlím v Yorku.\nA: Páni. V kolik se dostaneš domů?\nB: Kolem sedmé. Pak uvařím večeři a v deset jdu spát.\nA: Pracuješ i v sobotu?\nB: Ne, nikdy. O víkendu si přispím a odpočívám."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a1-07-s1",
+      "task": "Popiš svůj běžný pracovní den od rána do večera. Použij časy a aspoň dvě příslovce frekvence. (5–6 vět)",
+      "useful": [
+        "I get up at …",
+        "I usually …",
+        "I go to work by …",
+        "In the evening I …",
+        "I never …"
+      ],
+      "model": "I usually get up at half past six. I have a shower and breakfast. I leave the house at quarter to eight and go to work by bus. I have lunch at work. I finish work at four and I often go shopping. In the evening I cook dinner and I sometimes watch TV. I never go to bed late."
+    },
+    {
+      "id": "a1-07-s2",
+      "task": "Popiš den někoho z rodiny (partnera, dítěte, rodiče) ve 3. osobě. Nezapomeň na koncovku -s. (4–5 vět)",
+      "useful": [
+        "He / She gets up at …",
+        "He / She works …",
+        "He / She doesn't …",
+        "In the evening he / she …"
+      ],
+      "model": "My husband gets up very early, at five o'clock. He works in a factory. He has lunch at twelve. He finishes work at two and comes home. In the evening he reads or watches football. He doesn't cook!"
+    },
+    {
+      "id": "a1-07-s3",
+      "task": "Zeptej se kamaráda na jeho den: kdy vstává, kdy chodí do práce a co dělá o víkendu. (4 otázky)",
+      "useful": [
+        "What time do you …?",
+        "How do you go to …?",
+        "What do you do at the weekend?",
+        "How often do you …?"
+      ],
+      "model": "What time do you get up? How do you go to work? What time do you get home? What do you do at the weekend? How often do you go to the gym?"
+    }
+  ]
+}

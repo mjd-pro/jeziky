@@ -1,0 +1,1082 @@
+{
+  "id": "a2-03",
+  "level": "A2",
+  "order": 3,
+  "title": {
+    "t": "Travel",
+    "s": "Cestování"
+  },
+  "intro": "Nádraží, letiště a hotel: jízdenky, přestupy, zpoždění a rezervace. Naučíš se ptát v minulém čase (Did you …?), tvořit zápor (didn't) a správně říct, čím cestuješ: by bus, on foot, on the train, in a taxi.",
+  "items": [
+    {
+      "id": "a2-03-001",
+      "kind": "phrase",
+      "t": "return ticket",
+      "s": "zpáteční jízdenka",
+      "pos": "phrase",
+      "alt": [
+        "round-trip ticket",
+        "return"
+      ],
+      "n": "Britsky return, americky round-trip.",
+      "ex": {
+        "t": "A return ticket to Oxford, please.",
+        "s": "Zpáteční jízdenku do Oxfordu, prosím."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-002",
+      "kind": "phrase",
+      "t": "single ticket",
+      "s": "jednosměrná jízdenka",
+      "pos": "phrase",
+      "alt": [
+        "one-way ticket",
+        "single"
+      ],
+      "n": "Britsky single, americky one-way.",
+      "ex": {
+        "t": "Is a single ticket much cheaper?",
+        "s": "Je jednosměrná jízdenka o hodně levnější?"
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-003",
+      "kind": "word",
+      "t": "platform",
+      "s": "nástupiště",
+      "pos": "noun",
+      "ex": {
+        "t": "The train to York leaves from platform 4.",
+        "s": "Vlak do Yorku odjíždí z nástupiště 4."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-004",
+      "kind": "word",
+      "t": "delay",
+      "s": "zpoždění",
+      "pos": "noun",
+      "ex": {
+        "t": "There's a delay of twenty minutes.",
+        "s": "Je dvacetiminutové zpoždění."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-005",
+      "kind": "word",
+      "t": "delayed",
+      "s": "zpožděný, mít zpoždění",
+      "pos": "adj",
+      "ex": {
+        "t": "Our flight was delayed by two hours.",
+        "s": "Náš let měl dvě hodiny zpoždění."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-006",
+      "kind": "word",
+      "t": "miss",
+      "s": "zmeškat; chybět (komu)",
+      "pos": "verb",
+      "forms": "miss, missed, missed",
+      "n": "I miss you = stýská se mi po tobě.",
+      "ex": {
+        "t": "I missed the last bus.",
+        "s": "Zmeškal jsem poslední autobus."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-007",
+      "kind": "word",
+      "t": "change",
+      "s": "přestoupit; změnit",
+      "pos": "verb",
+      "forms": "change, changed, changed",
+      "n": "change trains = přestoupit na jiný vlak.",
+      "ex": {
+        "t": "You have to change in Birmingham.",
+        "s": "Musíte přestoupit v Birminghamu."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-008",
+      "kind": "word",
+      "t": "departure",
+      "s": "odjezd, odlet",
+      "pos": "noun",
+      "ex": {
+        "t": "Check the departure time on the board.",
+        "s": "Podívej se na tabuli na čas odjezdu."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-009",
+      "kind": "word",
+      "t": "arrival",
+      "s": "příjezd, přílet",
+      "pos": "noun",
+      "ex": {
+        "t": "Our arrival time is half past six.",
+        "s": "Přijíždíme v půl sedmé."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-010",
+      "kind": "word",
+      "t": "timetable",
+      "s": "jízdní řád; rozvrh",
+      "pos": "noun",
+      "alt": [
+        "schedule"
+      ],
+      "ex": {
+        "t": "I checked the timetable online.",
+        "s": "Jízdní řád jsem si ověřila na internetu."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-011",
+      "kind": "word",
+      "t": "seat",
+      "s": "sedadlo, místo k sezení",
+      "pos": "noun",
+      "ex": {
+        "t": "I'd like a window seat, please.",
+        "s": "Chtěl bych místo u okna, prosím."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-012",
+      "kind": "word",
+      "t": "driver",
+      "s": "řidič",
+      "pos": "noun",
+      "ex": {
+        "t": "You can buy a ticket from the driver.",
+        "s": "Jízdenku si můžete koupit u řidiče."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-013",
+      "kind": "word",
+      "t": "passenger",
+      "s": "cestující",
+      "pos": "noun",
+      "ex": {
+        "t": "All passengers must show their tickets.",
+        "s": "Všichni cestující musí ukázat jízdenky."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-014",
+      "kind": "word",
+      "t": "airport",
+      "s": "letiště",
+      "pos": "noun",
+      "ex": {
+        "t": "How do I get to the airport?",
+        "s": "Jak se dostanu na letiště?"
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-015",
+      "kind": "word",
+      "t": "plane",
+      "s": "letadlo",
+      "pos": "noun",
+      "alt": [
+        "aeroplane",
+        "airplane"
+      ],
+      "ex": {
+        "t": "The plane landed on time.",
+        "s": "Letadlo přistálo včas."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-016",
+      "kind": "word",
+      "t": "flight",
+      "s": "let",
+      "pos": "noun",
+      "ex": {
+        "t": "How was your flight?",
+        "s": "Jaký byl let?"
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-017",
+      "kind": "word",
+      "t": "luggage",
+      "s": "zavazadla",
+      "pos": "noun",
+      "alt": [
+        "baggage"
+      ],
+      "n": "Nepočitatelné: my luggage is heavy; jedno zavazadlo = a piece of luggage nebo a bag.",
+      "ex": {
+        "t": "Where can I leave my luggage?",
+        "s": "Kde si můžu nechat zavazadla?"
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-018",
+      "kind": "word",
+      "t": "suitcase",
+      "s": "kufr",
+      "pos": "noun",
+      "ex": {
+        "t": "My suitcase is too heavy.",
+        "s": "Můj kufr je moc těžký."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-019",
+      "kind": "word",
+      "t": "rucksack",
+      "s": "batoh",
+      "pos": "noun",
+      "alt": [
+        "backpack"
+      ],
+      "ex": {
+        "t": "I only took a small rucksack.",
+        "s": "Vzal jsem si jen malý batoh."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-020",
+      "kind": "word",
+      "t": "passport",
+      "s": "cestovní pas",
+      "pos": "noun",
+      "ex": {
+        "t": "Don't forget your passport!",
+        "s": "Nezapomeň pas!"
+      },
+      "tags": [
+        "documents"
+      ]
+    },
+    {
+      "id": "a2-03-021",
+      "kind": "phrase",
+      "t": "ID card",
+      "s": "občanský průkaz",
+      "pos": "phrase",
+      "alt": [
+        "identity card"
+      ],
+      "ex": {
+        "t": "Can I see your passport or ID card, please?",
+        "s": "Můžu vidět váš pas nebo občanský průkaz?"
+      },
+      "tags": [
+        "documents"
+      ]
+    },
+    {
+      "id": "a2-03-022",
+      "kind": "word",
+      "t": "border",
+      "s": "hranice",
+      "pos": "noun",
+      "ex": {
+        "t": "We crossed the border at night.",
+        "s": "Hranici jsme přejeli v noci."
+      },
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "id": "a2-03-023",
+      "kind": "word",
+      "t": "booking",
+      "s": "rezervace",
+      "pos": "noun",
+      "alt": [
+        "reservation"
+      ],
+      "ex": {
+        "t": "I made a booking online.",
+        "s": "Udělala jsem rezervaci přes internet."
+      },
+      "tags": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "a2-03-024",
+      "kind": "phrase",
+      "t": "double room",
+      "s": "dvoulůžkový pokoj (s manželskou postelí)",
+      "pos": "phrase",
+      "n": "double room = jedna velká postel; twin room = dvě oddělené postele.",
+      "ex": {
+        "t": "We'd like a double room for two nights.",
+        "s": "Chtěli bychom dvoulůžkový pokoj na dvě noci."
+      },
+      "tags": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "a2-03-025",
+      "kind": "phrase",
+      "t": "stay the night",
+      "s": "přenocovat",
+      "pos": "phrase",
+      "ex": {
+        "t": "We stayed the night in a small hotel.",
+        "s": "Přenocovali jsme v malém hotelu."
+      },
+      "tags": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "a2-03-026",
+      "kind": "word",
+      "t": "travel",
+      "s": "cestovat",
+      "pos": "verb",
+      "forms": "travel, travelled, travelled",
+      "n": "Britsky travelled, americky traveled.",
+      "ex": {
+        "t": "We travelled around Ireland by car.",
+        "s": "Cestovali jsme po Irsku autem."
+      },
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "id": "a2-03-028",
+      "kind": "word",
+      "t": "motorway",
+      "s": "dálnice",
+      "pos": "noun",
+      "alt": [
+        "highway"
+      ],
+      "n": "Britsky motorway, americky highway nebo freeway.",
+      "ex": {
+        "t": "There was a lot of traffic on the motorway.",
+        "s": "Na dálnici byl velký provoz."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-029",
+      "kind": "word",
+      "t": "lift",
+      "s": "výtah",
+      "pos": "noun",
+      "alt": [
+        "elevator"
+      ],
+      "n": "Britsky lift, americky elevator.",
+      "ex": {
+        "t": "The lift is next to reception.",
+        "s": "Výtah je vedle recepce."
+      },
+      "tags": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "a2-03-030",
+      "kind": "word",
+      "t": "arrive",
+      "s": "dorazit, přijet, přiletět",
+      "pos": "verb",
+      "forms": "arrive, arrived, arrived",
+      "n": "arrive in + město nebo země, arrive at + budova nebo místo. Nikdy *arrive to.",
+      "ex": {
+        "t": "We arrived in Dublin late at night.",
+        "s": "Do Dublinu jsme dorazili pozdě v noci."
+      },
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "id": "a2-03-032",
+      "kind": "word",
+      "t": "take",
+      "s": "jet (čím), vzít (si)",
+      "pos": "verb",
+      "forms": "take, took, taken",
+      "n": "take the bus / the train = jet autobusem / vlakem.",
+      "ex": {
+        "t": "I took the bus to the airport.",
+        "s": "Na letiště jsem jela autobusem."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-033",
+      "kind": "word",
+      "t": "coach",
+      "s": "dálkový (zájezdový) autobus",
+      "pos": "noun",
+      "n": "bus = městský nebo místní autobus, coach = dálkový autobus.",
+      "ex": {
+        "t": "The coach to London is cheaper than the train.",
+        "s": "Dálkový autobus do Londýna je levnější než vlak."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-034",
+      "kind": "phrase",
+      "t": "the Underground",
+      "s": "metro (v Londýně)",
+      "pos": "phrase",
+      "alt": [
+        "the Tube"
+      ],
+      "n": "Hovorově the Tube. Americky subway; ve Velké Británii je subway podchod.",
+      "ex": {
+        "t": "We took the Underground to the museum.",
+        "s": "K muzeu jsme jeli metrem."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-035",
+      "kind": "phrase",
+      "t": "How much is a return to Manchester?",
+      "s": "Kolik stojí zpáteční jízdenka do Manchesteru?",
+      "pos": "phrase",
+      "tags": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "a2-03-036",
+      "kind": "phrase",
+      "t": "When's the next train to Leeds?",
+      "s": "Kdy jede další vlak do Leedsu?",
+      "pos": "phrase",
+      "alt": [
+        "When is the next train to Leeds?"
+      ],
+      "tags": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "a2-03-037",
+      "kind": "phrase",
+      "t": "Where do I have to change?",
+      "s": "Kde musím přestoupit?",
+      "pos": "phrase",
+      "tags": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "a2-03-038",
+      "kind": "phrase",
+      "t": "Is this seat free?",
+      "s": "Je toto místo volné?",
+      "pos": "phrase",
+      "n": "Také: Is this seat taken? = Je tu obsazeno?",
+      "tags": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "a2-03-039",
+      "kind": "phrase",
+      "t": "I've got a booking under the name …",
+      "s": "Mám rezervaci na jméno …",
+      "pos": "phrase",
+      "alt": [
+        "I have a reservation under the name …",
+        "I have a booking under the name …"
+      ],
+      "tags": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "a2-03-040",
+      "kind": "phrase",
+      "t": "Is breakfast included?",
+      "s": "Je snídaně v ceně?",
+      "pos": "phrase",
+      "tags": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "a2-03-041",
+      "kind": "phrase",
+      "t": "Have a good trip!",
+      "s": "Šťastnou cestu!",
+      "pos": "phrase",
+      "alt": [
+        "Have a safe journey!",
+        "Have a nice trip!"
+      ],
+      "tags": [
+        "conversation"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a2-03-g1",
+      "title": "Otázky a zápor v minulém čase: did / didn't",
+      "body": [
+        {
+          "p": "Otázky a zápor v minulém čase prostém se tvoří pomocí **did**. Hlavní sloveso se pak vrací do **základního tvaru**: Did you **buy** a ticket? (ne *Did you bought). I didn't **go**. (ne *I didn't went)."
+        },
+        {
+          "table": [
+            [
+              "",
+              "příklad"
+            ],
+            [
+              "kladná věta",
+              "She took the train."
+            ],
+            [
+              "zápor",
+              "She didn't take the train."
+            ],
+            [
+              "otázka",
+              "Did she take the train?"
+            ],
+            [
+              "krátké odpovědi",
+              "Yes, she did. / No, she didn't."
+            ],
+            [
+              "otázka s tázacím slovem",
+              "Where did she go?"
+            ]
+          ]
+        },
+        {
+          "ex": [
+            [
+              "Did you sleep on the plane?",
+              "Spal jsi v letadle?"
+            ],
+            [
+              "We didn't have time to visit the castle.",
+              "Neměli jsme čas navštívit hrad."
+            ],
+            [
+              "When did the train leave?",
+              "Kdy odjel vlak?"
+            ],
+            [
+              "How did you get to the airport?",
+              "Jak ses dostal na letiště?"
+            ]
+          ]
+        },
+        {
+          "tip": "Sloveso **be** did nepotřebuje: Were you tired? (ne *Did you be tired?). A když se ptáš na podmět, did také odpadá: Who drove? = Kdo řídil? What happened? = Co se stalo?"
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-03-g1-d1",
+          "kind": "choice",
+          "prompt": "___ you buy a return ticket?",
+          "cs": "Koupil sis zpáteční jízdenku?",
+          "options": [
+            "Did",
+            "Were",
+            "Was"
+          ],
+          "answer": 0,
+          "explain": "Otázka s plnovýznamovým slovesem v minulém čase → Did."
+        },
+        {
+          "id": "a2-03-g1-d2",
+          "kind": "choice",
+          "prompt": "I didn't ___ the bus.",
+          "cs": "Nezmeškal jsem autobus.",
+          "options": [
+            "miss",
+            "missed",
+            "misses"
+          ],
+          "answer": 0,
+          "explain": "Po didn't následuje základní tvar slovesa."
+        },
+        {
+          "id": "a2-03-g1-d3",
+          "kind": "fill",
+          "prompt": "Where ___ you stay in Dublin?",
+          "cs": "Kde jste v Dublinu bydleli?",
+          "answers": [
+            "did"
+          ],
+          "explain": "Tázací slovo + did + podmět + základní tvar."
+        },
+        {
+          "id": "a2-03-g1-d4",
+          "kind": "fill",
+          "prompt": "We ___ have time to visit the castle.",
+          "cs": "Neměli jsme čas navštívit hrad.",
+          "answers": [
+            "didn't",
+            "did not"
+          ],
+          "explain": "Zápor v minulém čase: didn't + have."
+        },
+        {
+          "id": "a2-03-g1-d5",
+          "kind": "choice",
+          "prompt": "Did she ___ by plane?",
+          "cs": "Letěla letadlem?",
+          "options": [
+            "go",
+            "went",
+            "gone"
+          ],
+          "answer": 0,
+          "explain": "Po did základní tvar: go."
+        },
+        {
+          "id": "a2-03-g1-d6",
+          "kind": "order",
+          "words": [
+            "did",
+            "When",
+            "arrive",
+            "you"
+          ],
+          "answer": "When did you arrive?",
+          "cs": "Kdy jsi přijel?"
+        },
+        {
+          "id": "a2-03-g1-d7",
+          "kind": "order",
+          "words": [
+            "didn't",
+            "seat",
+            "get",
+            "a",
+            "I"
+          ],
+          "answer": "I didn't get a seat.",
+          "cs": "Nedostal jsem místo k sezení."
+        },
+        {
+          "id": "a2-03-g1-d8",
+          "kind": "choice",
+          "prompt": "Did you enjoy the trip? – Yes, I ___.",
+          "cs": "Užil sis výlet? – Ano.",
+          "options": [
+            "did",
+            "enjoyed",
+            "was"
+          ],
+          "answer": 0,
+          "explain": "Krátká odpověď opakuje pomocné sloveso: Yes, I did."
+        }
+      ]
+    },
+    {
+      "id": "a2-03-g2",
+      "title": "Doprava: by bus, on foot, in / on",
+      "body": [
+        {
+          "p": "Způsob dopravy obecně: **by + dopravní prostředek bez členu**: by bus, by train, by car, by plane, by bike, by coach. Výjimka: **on foot** = pěšky."
+        },
+        {
+          "p": "Když mluvíš o konkrétním vozidle, použij člen a předložku: **in** u menších vozidel, do kterých nastupuješ jako do auta (in a car, in a taxi, in my car), **on** u veřejné dopravy a vozidel, na kterých sedíš (on the bus, on the train, on a plane, on my bike)."
+        },
+        {
+          "table": [
+            [
+              "",
+              "nastoupit",
+              "vystoupit"
+            ],
+            [
+              "car, taxi",
+              "get in / into",
+              "get out of"
+            ],
+            [
+              "bus, train, plane, bike",
+              "get on",
+              "get off"
+            ]
+          ]
+        },
+        {
+          "ex": [
+            [
+              "I go to work by bus.",
+              "Do práce jezdím autobusem."
+            ],
+            [
+              "She came on foot.",
+              "Přišla pěšky."
+            ],
+            [
+              "I read a book on the train.",
+              "Ve vlaku jsem četl knihu."
+            ],
+            [
+              "We got out of the taxi at the hotel.",
+              "U hotelu jsme vystoupili z taxíku."
+            ]
+          ]
+        },
+        {
+          "tip": "Čeština tu má 7. pád (autobusem, vlakem). Anglicky nikdy *with the bus – vždy **by bus**. A pozor: ve vlaku = **on** the train, ne *in the train."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-03-g2-d1",
+          "kind": "choice",
+          "prompt": "I go to work ___ bus.",
+          "cs": "Do práce jezdím autobusem.",
+          "options": [
+            "by",
+            "with",
+            "on"
+          ],
+          "answer": 0,
+          "explain": "Obecně o dopravě: by + bez členu."
+        },
+        {
+          "id": "a2-03-g2-d2",
+          "kind": "choice",
+          "prompt": "We came ___ foot.",
+          "cs": "Přišli jsme pěšky.",
+          "options": [
+            "on",
+            "by",
+            "with"
+          ],
+          "answer": 0,
+          "explain": "Pěšky = on foot."
+        },
+        {
+          "id": "a2-03-g2-d3",
+          "kind": "fill",
+          "prompt": "She left her umbrella ___ the train.",
+          "cs": "Nechala deštník ve vlaku.",
+          "answers": [
+            "on"
+          ],
+          "explain": "Veřejná doprava: on the train, on the bus."
+        },
+        {
+          "id": "a2-03-g2-d4",
+          "kind": "fill",
+          "prompt": "We got ___ a taxi at the station.",
+          "cs": "Na nádraží jsme nasedli do taxíku.",
+          "answers": [
+            "into",
+            "in"
+          ],
+          "explain": "Do auta a taxíku: get in / into."
+        },
+        {
+          "id": "a2-03-g2-d5",
+          "kind": "choice",
+          "prompt": "Get ___ the bus at the next stop.",
+          "cs": "Vystup z autobusu na příští zastávce.",
+          "options": [
+            "off",
+            "out of",
+            "from"
+          ],
+          "answer": 0,
+          "explain": "Z autobusu, vlaku a letadla: get off."
+        },
+        {
+          "id": "a2-03-g2-d6",
+          "kind": "order",
+          "words": [
+            "by",
+            "travelled",
+            "We",
+            "coach"
+          ],
+          "answer": "We travelled by coach.",
+          "cs": "Cestovali jsme dálkovým autobusem."
+        },
+        {
+          "id": "a2-03-g2-d7",
+          "kind": "choice",
+          "prompt": "There was no room ___ my car for all the luggage.",
+          "cs": "V mém autě nebylo místo na všechna zavazadla.",
+          "options": [
+            "in",
+            "on",
+            "by"
+          ],
+          "answer": 0,
+          "explain": "Konkrétní auto: in my car."
+        },
+        {
+          "id": "a2-03-g2-d8",
+          "kind": "fill",
+          "prompt": "I go to school ___ bike.",
+          "cs": "Do školy jezdím na kole.",
+          "answers": [
+            "by"
+          ],
+          "explain": "Obecně: by bike. (Konkrétně: on my bike.)"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a2-03-r1",
+      "title": "Going home for the weekend",
+      "text": "Marta is from Brno, but she lives and works in London. Last month she went home to visit her parents. On Friday afternoon she took the Underground to the airport. She only had a small rucksack, so she didn't need to check in any luggage. Unfortunately, her flight to Prague was delayed by an hour. In Prague she took a bus to the main station and then a train to Brno. The train was full and at first she didn't get a seat. She arrived in Brno at eleven at night. Her dad was at the station with the car. \"Did you have a good trip?\" he asked. \"It was long,\" said Marta, \"but I'm happy to be home.\"",
+      "glossary": [
+        {
+          "t": "check in luggage",
+          "s": "odbavit zavazadla"
+        },
+        {
+          "t": "unfortunately",
+          "s": "bohužel"
+        },
+        {
+          "t": "main station",
+          "s": "hlavní nádraží"
+        },
+        {
+          "t": "at first",
+          "s": "zpočátku, nejdřív"
+        },
+        {
+          "t": "full",
+          "s": "plný"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How did Marta get to the airport?",
+          "options": [
+            "By taxi",
+            "On the Underground",
+            "By coach"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why didn't she check in any luggage?",
+          "options": [
+            "She only had a small rucksack.",
+            "It was too expensive.",
+            "She forgot her suitcase."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What was the problem with the flight?",
+          "options": [
+            "It was cancelled.",
+            "It was delayed.",
+            "It was full."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Who met Marta in Brno?",
+          "options": [
+            "Her mum",
+            "Her friend",
+            "Her dad"
+          ],
+          "answer": 2
+        }
+      ],
+      "translation": "Marta je z Brna, ale žije a pracuje v Londýně. Minulý měsíc jela domů navštívit rodiče. V pátek odpoledne jela metrem na letiště. Měla jen malý batoh, takže nemusela odbavovat žádná zavazadla. Její let do Prahy měl bohužel hodinu zpoždění. V Praze jela autobusem na hlavní nádraží a potom vlakem do Brna. Vlak byl plný a zpočátku nedostala místo k sezení. Do Brna dorazila v jedenáct večer. Táta na ni čekal na nádraží s autem. „Měla jsi dobrou cestu?“ zeptal se. „Byla dlouhá,“ řekla Marta, „ale jsem ráda, že jsem doma.“"
+    },
+    {
+      "id": "a2-03-r2",
+      "title": "At the hotel reception",
+      "text": "A: Good evening. I've got a booking under the name Horáková.\nB: Good evening. Just a moment, please … Yes, a double room for two nights. Can I see your passport or ID card, please?\nA: Of course. Here you are.\nB: Thank you. Your room is on the third floor, number 304. The lift is on the left.\nA: Is breakfast included?\nB: Yes, it is. Breakfast is from seven to ten in the restaurant.\nA: Great. And where can we park the car?\nB: There's a car park behind the hotel. It's free for guests.\nA: Thank you. Oh, and what's the Wi-Fi password?\nB: It's on this card, with your key. Enjoy your stay!",
+      "glossary": [
+        {
+          "t": "Here you are.",
+          "s": "Tady máte. Prosím."
+        },
+        {
+          "t": "floor",
+          "s": "patro"
+        },
+        {
+          "t": "car park",
+          "s": "parkoviště"
+        },
+        {
+          "t": "guest",
+          "s": "host"
+        },
+        {
+          "t": "Enjoy your stay!",
+          "s": "Příjemný pobyt!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How long is the booking?",
+          "options": [
+            "One night",
+            "Two nights",
+            "A week"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where is the room?",
+          "options": [
+            "On the ground floor",
+            "On the second floor",
+            "On the third floor"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How much does the car park cost for guests?",
+          "options": [
+            "Nothing",
+            "Ten pounds a night",
+            "It isn't open to guests."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where is the Wi-Fi password?",
+          "options": [
+            "On the door",
+            "On a card with the key",
+            "In the restaurant"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "A: Dobrý večer. Mám rezervaci na jméno Horáková.\nB: Dobrý večer. Moment, prosím … Ano, dvoulůžkový pokoj na dvě noci. Můžu vidět váš pas nebo občanský průkaz?\nA: Samozřejmě. Tady je.\nB: Děkuji. Váš pokoj je ve třetím patře, číslo 304. Výtah je vlevo.\nA: Je snídaně v ceně?\nB: Ano. Snídaně je od sedmi do deseti v restauraci.\nA: Výborně. A kde můžeme zaparkovat auto?\nB: Za hotelem je parkoviště. Pro hosty je zdarma.\nA: Děkuji. A jaké je heslo k wi-fi?\nB: Je na této kartičce, spolu s klíčem. Příjemný pobyt!"
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a2-03-s1",
+      "task": "Vyprávěj o své poslední cestě: kam jsi jel, čím, jestli bylo zpoždění nebo přestup, a kdy jsi dorazil. (5–6 vět)",
+      "useful": [
+        "Last … I went to …",
+        "I went by … / I took the …",
+        "I had to change in …",
+        "The train was delayed …",
+        "I arrived in … at …"
+      ],
+      "model": "Last summer I went to Glasgow to see a friend. I took the coach from London because it was cheaper than the train. The journey was very long, about eight hours. There was a delay on the motorway. I arrived in Glasgow late at night, but my friend was waiting for me at the bus station."
+    },
+    {
+      "id": "a2-03-s2",
+      "task": "Jsi na nádraží u pokladny. Kup si zpáteční jízdenku, zeptej se na odjezd, nástupiště a přestup. (dialog, 6–8 replik)",
+      "useful": [
+        "How much is a return to …?",
+        "When's the next train?",
+        "Which platform does it leave from?",
+        "Where do I have to change?",
+        "Is it direct?"
+      ],
+      "model": "A: Hello. How much is a return to Manchester, please?\nB: That's forty-five pounds.\nA: OK, one return, please. When's the next train?\nB: At 10.15 from platform 6.\nA: Do I have to change?\nB: No, it's direct.\nA: Great, thank you.\nB: Have a good trip!"
+    },
+    {
+      "id": "a2-03-s3",
+      "task": "Kamarád se vrátil z dovolené. Zeptej se ho na co nejvíc věcí v minulém čase (kam, jak, kde bydlel, co viděl, jaké bylo počasí). Napiš aspoň 5 otázek.",
+      "useful": [
+        "Where did you go?",
+        "How did you get there?",
+        "Where did you stay?",
+        "What did you see?",
+        "Was the weather good?",
+        "Did you have a good time?"
+      ],
+      "model": "Where did you go? How did you get there – did you fly? Where did you stay – in a hotel? What did you see? Was the weather good? Did you have a good time?"
+    }
+  ]
+}

@@ -1,0 +1,1093 @@
+{
+  "id": "a1-10",
+  "level": "A1",
+  "order": 10,
+  "title": {
+    "t": "Tělo a jak se cítíš",
+    "s": "The body and how you feel"
+  },
+  "intro": "You will learn the parts of the body, how to say what hurts and how you feel, and what to say at the doctor’s. In grammar you will practise the short pronouns in Bolí mě hlava and Je mi zima, and how to say what you like: rád + verb and líbí se mi.",
+  "items": [
+    {
+      "id": "a1-10-001",
+      "kind": "word",
+      "t": "tělo",
+      "s": "body",
+      "pos": "noun",
+      "g": "n",
+      "forms": "tělo, těla",
+      "ex": {
+        "t": "Po běhu mě bolí celé tělo.",
+        "s": "After running my whole body aches."
+      },
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "a1-10-002",
+      "kind": "word",
+      "t": "hlava",
+      "s": "head",
+      "pos": "noun",
+      "g": "f",
+      "forms": "hlava, hlavy",
+      "ex": {
+        "t": "Bolí mě hlava.",
+        "s": "I have a headache."
+      },
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "a1-10-003",
+      "kind": "word",
+      "t": "obličej",
+      "s": "face",
+      "pos": "noun",
+      "g": "m",
+      "forms": "obličej, obličeje",
+      "ex": {
+        "t": "Má hezký obličej.",
+        "s": "She has a pretty face."
+      },
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "a1-10-004",
+      "kind": "word",
+      "t": "oko",
+      "s": "eye",
+      "pos": "noun",
+      "g": "n",
+      "forms": "oko, oka",
+      "n": "Irregular plural: oči (eyes), and it is feminine in the plural: modré oči.",
+      "ex": {
+        "t": "Eva má modré oči.",
+        "s": "Eva has blue eyes."
+      },
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "a1-10-005",
+      "kind": "word",
+      "t": "ucho",
+      "s": "ear",
+      "pos": "noun",
+      "g": "n",
+      "forms": "ucho, ucha",
+      "n": "Irregular plural: uši (ears).",
+      "ex": {
+        "t": "Bolí mě ucho.",
+        "s": "I have earache."
+      },
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "a1-10-006",
+      "kind": "word",
+      "t": "nos",
+      "s": "nose",
+      "pos": "noun",
+      "g": "m",
+      "forms": "nos, nosu",
+      "ex": {
+        "t": "Mám rýmu a červený nos.",
+        "s": "I have a cold and a red nose."
+      },
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "a1-10-007",
+      "kind": "word",
+      "t": "ústa",
+      "s": "mouth",
+      "pos": "noun",
+      "g": "pl",
+      "forms": "ústa, úst",
+      "n": "Plural only: ta ústa. Otevřete ústa = Open your mouth.",
+      "ex": {
+        "t": "Otevřete ústa, prosím.",
+        "s": "Open your mouth, please."
+      },
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "a1-10-008",
+      "kind": "word",
+      "t": "zub",
+      "s": "tooth",
+      "pos": "noun",
+      "g": "m",
+      "forms": "zub, zubu",
+      "ex": {
+        "t": "Bolí mě zub.",
+        "s": "I have toothache."
+      },
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "a1-10-009",
+      "kind": "word",
+      "t": "krk",
+      "s": "neck; throat",
+      "pos": "noun",
+      "g": "m",
+      "forms": "krk, krku",
+      "n": "Bolí mě v krku = I have a sore throat. Bolí mě krk = my neck hurts.",
+      "ex": {
+        "t": "Bolí mě v krku.",
+        "s": "I have a sore throat."
+      },
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "a1-10-010",
+      "kind": "word",
+      "t": "ruka",
+      "s": "hand; arm",
+      "pos": "noun",
+      "g": "f",
+      "forms": "ruka, ruky",
+      "n": "One word for hand and arm. Irregular plural: ruce.",
+      "ex": {
+        "t": "Myju si ruce.",
+        "s": "I wash my hands."
+      },
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "a1-10-011",
+      "kind": "word",
+      "t": "prst",
+      "s": "finger; toe",
+      "pos": "noun",
+      "g": "m",
+      "forms": "prst, prstu",
+      "n": "No vowel in it: the r carries the syllable. Say it slowly: p-r-st.",
+      "ex": {
+        "t": "Bolí mě prst.",
+        "s": "My finger hurts."
+      },
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "a1-10-012",
+      "kind": "word",
+      "t": "noha",
+      "s": "leg; foot",
+      "pos": "noun",
+      "g": "f",
+      "forms": "noha, nohy",
+      "n": "One word for leg and foot.",
+      "ex": {
+        "t": "Po výletě mě bolí nohy.",
+        "s": "My legs ache after the trip."
+      },
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "a1-10-013",
+      "kind": "word",
+      "t": "koleno",
+      "s": "knee",
+      "pos": "noun",
+      "g": "n",
+      "forms": "koleno, kolena",
+      "ex": {
+        "t": "Marii bolí koleno.",
+        "s": "Marie's knee hurts."
+      },
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "a1-10-014",
+      "kind": "word",
+      "t": "záda",
+      "s": "back",
+      "pos": "noun",
+      "g": "pl",
+      "forms": "záda, zad",
+      "n": "Plural only: ta záda. Bolí mě záda.",
+      "ex": {
+        "t": "Dnes mě bolí záda.",
+        "s": "My back hurts today."
+      },
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "a1-10-015",
+      "kind": "word",
+      "t": "břicho",
+      "s": "stomach, tummy",
+      "pos": "noun",
+      "g": "n",
+      "forms": "břicho, břicha",
+      "ex": {
+        "t": "Dítě bolí břicho.",
+        "s": "The child has a stomach ache."
+      },
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "a1-10-016",
+      "kind": "word",
+      "t": "srdce",
+      "s": "heart",
+      "pos": "noun",
+      "g": "n",
+      "forms": "srdce, srdce",
+      "ex": {
+        "t": "Má dobré srdce.",
+        "s": "He has a good heart."
+      },
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "a1-10-017",
+      "kind": "word",
+      "t": "doktor",
+      "s": "doctor",
+      "pos": "noun",
+      "g": "m",
+      "forms": "doktor, doktora",
+      "alt": [
+        "lékař"
+      ],
+      "n": "lékař is the more formal word. A woman: doktorka, lékařka. Going to the doctor: jít k doktorovi.",
+      "ex": {
+        "t": "Doktor je dnes do dvou.",
+        "s": "The doctor is in until two today."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a1-10-018",
+      "kind": "word",
+      "t": "lék",
+      "s": "medicine",
+      "pos": "noun",
+      "g": "m",
+      "forms": "lék, léku",
+      "n": "Tablets: prášky.",
+      "ex": {
+        "t": "Tenhle lék berte třikrát denně.",
+        "s": "Take this medicine three times a day."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a1-10-019",
+      "kind": "word",
+      "t": "nemocný",
+      "s": "ill, sick",
+      "pos": "adj",
+      "forms": "nemocný, nemocná, nemocné",
+      "ex": {
+        "t": "Petr je dnes nemocný.",
+        "s": "Petr is ill today."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a1-10-020",
+      "kind": "word",
+      "t": "zdravý",
+      "s": "healthy",
+      "pos": "adj",
+      "forms": "zdravý, zdravá, zdravé",
+      "ex": {
+        "t": "Děti jsou zdravé.",
+        "s": "The children are healthy."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a1-10-021",
+      "kind": "word",
+      "t": "unavený",
+      "s": "tired",
+      "pos": "adj",
+      "forms": "unavený, unavená, unavené",
+      "ex": {
+        "t": "Večer jsem unavená.",
+        "s": "I'm tired in the evening. (a woman speaking)"
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a1-10-022",
+      "kind": "word",
+      "t": "nachlazení",
+      "s": "a cold",
+      "pos": "noun",
+      "g": "n",
+      "forms": "nachlazení, nachlazení",
+      "n": "Jsem nachlazený / nachlazená = I have a cold. A runny nose: rýma.",
+      "ex": {
+        "t": "Je to jen nachlazení.",
+        "s": "It's only a cold."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a1-10-023",
+      "kind": "word",
+      "t": "chřipka",
+      "s": "flu",
+      "pos": "noun",
+      "g": "f",
+      "forms": "chřipka, chřipky",
+      "ex": {
+        "t": "V zimě má hodně lidí chřipku.",
+        "s": "In winter a lot of people have flu."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a1-10-024",
+      "kind": "word",
+      "t": "horečka",
+      "s": "fever, high temperature",
+      "pos": "noun",
+      "g": "f",
+      "forms": "horečka, horečky",
+      "ex": {
+        "t": "Dítě má horečku.",
+        "s": "The child has a temperature."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a1-10-025",
+      "kind": "word",
+      "t": "bolest",
+      "s": "pain",
+      "pos": "noun",
+      "g": "f",
+      "forms": "bolest, bolesti",
+      "n": "Feminine, though it ends in a consonant.",
+      "ex": {
+        "t": "Mám bolesti zad.",
+        "s": "I have back pain."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a1-10-026",
+      "kind": "word",
+      "t": "bolet",
+      "s": "hurt, ache",
+      "pos": "verb",
+      "forms": "bolet, bolí",
+      "n": "Used in the 3rd person: the body part is the subject and the person is in the accusative: Bolí mě hlava.",
+      "ex": {
+        "t": "Bolí tě něco?",
+        "s": "Does anything hurt?"
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a1-10-027",
+      "kind": "word",
+      "t": "kašlat",
+      "s": "cough",
+      "pos": "verb",
+      "forms": "kašlat, kašlu",
+      "ex": {
+        "t": "V noci hodně kašlu.",
+        "s": "I cough a lot at night."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a1-10-028",
+      "kind": "word",
+      "t": "kýchat",
+      "s": "sneeze",
+      "pos": "verb",
+      "forms": "kýchat, kýchám",
+      "ex": {
+        "t": "Na jaře často kýchám.",
+        "s": "I often sneeze in spring."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a1-10-029",
+      "kind": "word",
+      "t": "cítit se",
+      "s": "feel",
+      "pos": "verb",
+      "forms": "cítit se, cítím se",
+      "ex": {
+        "t": "Dnes se cítím dobře.",
+        "s": "I feel good today."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a1-10-030",
+      "kind": "word",
+      "t": "líbit se",
+      "s": "please, be liked",
+      "pos": "verb",
+      "forms": "líbit se, líbím se",
+      "n": "The thing you like is the subject: Líbí se mi Praha = I like Prague (Prague pleases me).",
+      "ex": {
+        "t": "Ten film se mi líbí.",
+        "s": "I like that film."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a1-10-031",
+      "kind": "word",
+      "t": "rád",
+      "s": "glad; (with a verb) like to",
+      "pos": "adj",
+      "forms": "rád, ráda, rádo",
+      "n": "Rád plavu = I like swimming (a man). A woman says ráda, a group rádi.",
+      "ex": {
+        "t": "Rád čtu.",
+        "s": "I like reading."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a1-10-032",
+      "kind": "phrase",
+      "t": "mít rád",
+      "s": "like (someone, something)",
+      "pos": "phrase",
+      "n": "mít rád + accusative: Mám rád kávu. A woman: Mám ráda kávu.",
+      "ex": {
+        "t": "Mám ráda čaj.",
+        "s": "I like tea. (a woman speaking)"
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a1-10-033",
+      "kind": "word",
+      "t": "špatně",
+      "s": "badly; unwell",
+      "pos": "adv",
+      "ex": {
+        "t": "V noci špatně spím.",
+        "s": "I sleep badly at night."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a1-10-034",
+      "kind": "phrase",
+      "t": "Jak se cítíš?",
+      "s": "How do you feel?",
+      "pos": "phrase",
+      "n": "Polite: Jak se cítíte?",
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a1-10-035",
+      "kind": "phrase",
+      "t": "Necítím se dobře.",
+      "s": "I don't feel well.",
+      "pos": "phrase",
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a1-10-036",
+      "kind": "phrase",
+      "t": "Bolí mě hlava.",
+      "s": "I have a headache.",
+      "pos": "phrase",
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a1-10-037",
+      "kind": "phrase",
+      "t": "Je mi špatně.",
+      "s": "I feel sick.",
+      "pos": "phrase",
+      "n": "Means nausea or feeling generally unwell.",
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a1-10-038",
+      "kind": "phrase",
+      "t": "Mám horečku.",
+      "s": "I have a temperature.",
+      "pos": "phrase",
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a1-10-039",
+      "kind": "phrase",
+      "t": "Co vás bolí?",
+      "s": "Where does it hurt?",
+      "pos": "phrase",
+      "n": "What the doctor asks; literally \"What hurts you?\"",
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a1-10-040",
+      "kind": "phrase",
+      "t": "Brzy se uzdrav!",
+      "s": "Get well soon!",
+      "pos": "phrase",
+      "n": "Polite or to more people: Brzy se uzdravte!",
+      "tags": [
+        "health"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a1-10-g1",
+      "title": "Short pronouns: bolí mě, je mi zima",
+      "body": [
+        {
+          "p": "In Czech, many feelings are said **about** the person, not by the person. The pain is the subject and the person is an object: **Bolí mě hlava** = \"the head hurts me\". Feeling cold or sick uses the dative: **Je mi zima** = \"it is cold to me\"."
+        },
+        {
+          "table": [
+            [
+              "",
+              "accusative (bolí …)",
+              "dative (je … zima)"
+            ],
+            [
+              "já",
+              "mě",
+              "mi"
+            ],
+            [
+              "ty",
+              "tě",
+              "ti"
+            ],
+            [
+              "on",
+              "ho",
+              "mu"
+            ],
+            [
+              "ona",
+              "ji",
+              "jí"
+            ],
+            [
+              "my",
+              "nás",
+              "nám"
+            ],
+            [
+              "vy",
+              "vás",
+              "vám"
+            ],
+            [
+              "oni",
+              "je",
+              "jim"
+            ]
+          ]
+        },
+        {
+          "p": "These short pronouns go in the **second position**, like se and si: Dnes **mě** bolí záda. Ráno **mi** není dobře."
+        },
+        {
+          "ex": [
+            [
+              "Bolí mě zub.",
+              "I have toothache."
+            ],
+            [
+              "Je mu špatně.",
+              "He feels sick."
+            ],
+            [
+              "Bolí vás něco?",
+              "Does anything hurt? (polite)"
+            ]
+          ]
+        },
+        {
+          "tip": "Do not mix up ji (her, accusative) and jí (to her, dative): Bolí ji hlava. Je jí zima."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-10-g1-d1",
+          "kind": "choice",
+          "prompt": "Bolí ___ hlava.",
+          "cs": "I have a headache.",
+          "options": [
+            "mě",
+            "mi",
+            "já"
+          ],
+          "answer": 0,
+          "explain": "bolet + accusative: mě."
+        },
+        {
+          "id": "a1-10-g1-d2",
+          "kind": "choice",
+          "prompt": "Je ___ špatně.",
+          "cs": "I feel sick.",
+          "options": [
+            "mě",
+            "mi",
+            "já"
+          ],
+          "answer": 1,
+          "explain": "je … špatně + dative: mi."
+        },
+        {
+          "id": "a1-10-g1-d3",
+          "kind": "fill",
+          "prompt": "Bolí ___ zub?",
+          "cs": "Have you got toothache? (ty)",
+          "answers": [
+            "tě"
+          ],
+          "explain": "Accusative of ty: tě."
+        },
+        {
+          "id": "a1-10-g1-d4",
+          "kind": "fill",
+          "prompt": "Petr je nemocný. Bolí ___ v krku.",
+          "cs": "Petr is ill. He has a sore throat.",
+          "answers": [
+            "ho"
+          ],
+          "explain": "Accusative of on: ho."
+        },
+        {
+          "id": "a1-10-g1-d5",
+          "kind": "choice",
+          "prompt": "Maminka má studené ruce. Je ___ zima.",
+          "cs": "Mum has cold hands. She is cold.",
+          "options": [
+            "ji",
+            "jí",
+            "jim"
+          ],
+          "answer": 1,
+          "explain": "Dative of ona: jí (long í)."
+        },
+        {
+          "id": "a1-10-g1-d6",
+          "kind": "order",
+          "words": [
+            "mě",
+            "Dnes",
+            "záda",
+            "bolí"
+          ],
+          "answer": "Dnes mě bolí záda.",
+          "cs": "My back hurts today."
+        },
+        {
+          "id": "a1-10-g1-d7",
+          "kind": "choice",
+          "prompt": "Co ___ bolí?",
+          "cs": "Where does it hurt? (polite)",
+          "options": [
+            "vás",
+            "vám",
+            "vy"
+          ],
+          "answer": 0,
+          "explain": "bolet + accusative: vás."
+        }
+      ]
+    },
+    {
+      "id": "a1-10-g2",
+      "title": "Saying what you like: rád + verb, líbí se mi",
+      "body": [
+        {
+          "p": "To say you like **doing** something, put **rád** next to the verb. Rád agrees with the speaker: **rád** (man), **ráda** (woman), **rádi** (group). The negative is **nerad / nerada / neradi**."
+        },
+        {
+          "table": [
+            [
+              "",
+              "like",
+              "don't like"
+            ],
+            [
+              "man",
+              "Rád plavu.",
+              "Nerad plavu."
+            ],
+            [
+              "woman",
+              "Ráda plavu.",
+              "Nerada plavu."
+            ],
+            [
+              "we, they",
+              "Rádi plaveme.",
+              "Neradi plaveme."
+            ]
+          ]
+        },
+        {
+          "p": "To like a **thing or person** in general, use **mít rád**: Mám rád kávu. To say something **pleases** you (a film, a town, clothes), use **líbit se**: the thing is the subject and you are in the dative: **Líbí se mi Praha.**"
+        },
+        {
+          "ex": [
+            [
+              "Eva ráda chodí na hory.",
+              "Eva likes going to the mountains."
+            ],
+            [
+              "Mám rád zimu.",
+              "I like winter."
+            ],
+            [
+              "Líbí se ti ty boty?",
+              "Do you like those shoes?"
+            ],
+            [
+              "Ten film se mi nelíbí.",
+              "I don't like that film."
+            ]
+          ]
+        },
+        {
+          "tip": "English \"I like\" becomes three different things in Czech. Activities → rád + verb. Food, people, things you love → mít rád. First impressions, looks → líbí se mi."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-10-g2-d1",
+          "kind": "choice",
+          "prompt": "Eva ___ plave.",
+          "cs": "Eva likes swimming.",
+          "options": [
+            "rád",
+            "ráda",
+            "rádi"
+          ],
+          "answer": 1,
+          "explain": "Eva is a woman → ráda."
+        },
+        {
+          "id": "a1-10-g2-d2",
+          "kind": "choice",
+          "prompt": "Petr ___ vaří.",
+          "cs": "Petr likes cooking.",
+          "options": [
+            "rád",
+            "ráda",
+            "rádo"
+          ],
+          "answer": 0,
+          "explain": "Petr is a man → rád."
+        },
+        {
+          "id": "a1-10-g2-d3",
+          "kind": "fill",
+          "prompt": "My ___ chodíme na hory.",
+          "cs": "We like going to the mountains.",
+          "answers": [
+            "rádi"
+          ],
+          "explain": "A group → rádi."
+        },
+        {
+          "id": "a1-10-g2-d4",
+          "kind": "choice",
+          "prompt": "Ta bunda se ___ líbí.",
+          "cs": "I like that jacket.",
+          "options": [
+            "mě",
+            "mi",
+            "já"
+          ],
+          "answer": 1,
+          "explain": "líbit se + dative: mi."
+        },
+        {
+          "id": "a1-10-g2-d5",
+          "kind": "fill",
+          "prompt": "Líbí se ___ Praha?",
+          "cs": "Do you like Prague? (ty)",
+          "answers": [
+            "ti"
+          ],
+          "explain": "Dative of ty: ti."
+        },
+        {
+          "id": "a1-10-g2-d6",
+          "kind": "order",
+          "words": [
+            "rád",
+            "Nemám",
+            "kávu"
+          ],
+          "answer": "Nemám rád kávu.",
+          "cs": "I don't like coffee. (a man speaking)"
+        },
+        {
+          "id": "a1-10-g2-d7",
+          "kind": "choice",
+          "prompt": "Tomáš ___ běhá.",
+          "cs": "Tomáš doesn't like running.",
+          "options": [
+            "nerad",
+            "nerada",
+            "neradi"
+          ],
+          "answer": 0,
+          "explain": "A man → nerad."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a1-10-r1",
+      "title": "U doktora",
+      "text": "A: Dobrý den. Posaďte se, prosím. Co vás bolí?\nB: Dobrý den. Už tři dny mě bolí v krku a hlava.\nA: Máte horečku?\nB: Ano, dnes ráno mám třicet osm. V noci hodně kašlu a špatně spím.\nA: Otevřete ústa, prosím… Krk je červený. Je to nachlazení, ne chřipka.\nB: Co mám dělat?\nA: Pijte hodně čaje a odpočívejte. Tenhle lék berte třikrát denně.\nB: Děkuju. Na shledanou.\nA: Na shledanou a brzy se uzdravte!",
+      "glossary": [
+        {
+          "t": "posaďte se",
+          "s": "sit down (polite)"
+        },
+        {
+          "t": "už tři dny",
+          "s": "for three days now"
+        },
+        {
+          "t": "třicet osm",
+          "s": "thirty-eight (degrees)"
+        },
+        {
+          "t": "třikrát denně",
+          "s": "three times a day"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Co pacienta bolí?",
+          "options": [
+            "Krk a hlava",
+            "Záda",
+            "Koleno"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Jakou má teplotu?",
+          "options": [
+            "Třicet šest",
+            "Třicet osm",
+            "Čtyřicet"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Co pacient má?",
+          "options": [
+            "Chřipku",
+            "Nachlazení",
+            "Nic"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kolikrát denně má brát lék?",
+          "options": [
+            "Jednou",
+            "Dvakrát",
+            "Třikrát"
+          ],
+          "answer": 2
+        }
+      ],
+      "translation": "A: Hello. Please sit down. Where does it hurt?\nB: Hello. For three days now I've had a sore throat and a headache.\nA: Do you have a temperature?\nB: Yes, this morning I've got thirty-eight. At night I cough a lot and sleep badly.\nA: Open your mouth, please… Your throat is red. It's a cold, not flu.\nB: What should I do?\nA: Drink lots of tea and rest. Take this medicine three times a day.\nB: Thank you. Goodbye.\nA: Goodbye, and get well soon!"
+    },
+    {
+      "id": "a1-10-r2",
+      "title": "Co ráda dělá Marie",
+      "text": "Marie bydlí v Kolíně a pracuje v Praze. Každý den jezdí vlakem, a proto je večer často unavená. O víkendu se ale cítí výborně. Ráda chodí na hory a ráda plave. Její muž Pavel nemá rád hory, raději jezdí na kole. Oba rádi vaří. V neděli večer se spolu dívají na film. Dnes Marie nejde na hory, protože ji bolí koleno. Nelíbí se jí to, ale odpočívá doma a čte knihu.",
+      "glossary": [
+        {
+          "t": "a proto",
+          "s": "and so"
+        },
+        {
+          "t": "výborně",
+          "s": "great, excellent"
+        },
+        {
+          "t": "raději",
+          "s": "rather, preferably"
+        },
+        {
+          "t": "jezdit na kole",
+          "s": "cycle, ride a bike"
+        },
+        {
+          "t": "oba",
+          "s": "both"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Proč je Marie večer unavená?",
+          "options": [
+            "Každý den jezdí vlakem",
+            "Málo spí",
+            "Hodně běhá"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Co rád dělá Pavel?",
+          "options": [
+            "Chodí na hory",
+            "Jezdí na kole",
+            "Plave"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Co dělají oba rádi?",
+          "options": [
+            "Vaří",
+            "Plavou",
+            "Běhají"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Proč dnes Marie nejde na hory?",
+          "options": [
+            "Bolí ji koleno",
+            "Prší",
+            "Pavel je nemocný"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "Marie lives in Kolín and works in Prague. Every day she goes by train, and so she's often tired in the evening. At the weekend, though, she feels great. She likes going to the mountains and she likes swimming. Her husband Pavel doesn't like the mountains; he prefers cycling. They both like cooking. On Sunday evenings they watch a film together. Today Marie isn't going to the mountains because her knee hurts. She doesn't like it, but she's resting at home and reading a book."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a1-10-s1",
+      "task": "At the doctor's: say what hurts, since when, whether you have a temperature and how you sleep. (4–5 sentences)",
+      "useful": [
+        "Bolí mě …",
+        "Už … dny …",
+        "Mám horečku.",
+        "Je mi špatně.",
+        "V noci špatně spím."
+      ],
+      "model": "Dobrý den. Bolí mě hlava a v krku. Už dva dny kašlu. Mám horečku, třicet osm. V noci špatně spím a jsem unavený."
+    },
+    {
+      "id": "a1-10-s2",
+      "task": "Say what you like and don’t like doing at the weekend. Use rád / ráda and nerad / nerada. (4–5 sentences)",
+      "useful": [
+        "O víkendu rád(a) …",
+        "Nerad(a) …",
+        "Mám rád(a) …",
+        "Raději …"
+      ],
+      "model": "O víkendu ráda spím dlouho. Ráda chodím na procházky a ráda vařím. Nerada uklízím. Mám ráda kávu a dobré knihy."
+    },
+    {
+      "id": "a1-10-s3",
+      "task": "Say what you like and don’t like about your town. Use líbí se mi / nelíbí se mi. (4–5 sentences)",
+      "useful": [
+        "Líbí se mi …",
+        "Nelíbí se mi …",
+        "Moc se mi líbí …",
+        "V našem městě …"
+      ],
+      "model": "V našem městě se mi líbí náměstí a staré domy. Líbí se mi taky park u řeky. Nelíbí se mi, že je tady hodně aut. Moc se mi líbí naše kavárna."
+    }
+  ]
+}

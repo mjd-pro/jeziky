@@ -1,0 +1,1104 @@
+{
+  "id": "a1-04",
+  "level": "A1",
+  "order": 4,
+  "title": {
+    "t": "Food and drink",
+    "s": "Jídlo a pití"
+  },
+  "intro": "Naučíš se objednat si v kavárně, nakoupit a mluvit o jídle. V gramatice přijde přítomný čas prostý s pomocným do a rozdíl mezi počitatelnými a nepočitatelnými podstatnými jmény (some / any).",
+  "items": [
+    {
+      "id": "a1-04-001",
+      "kind": "word",
+      "t": "food",
+      "s": "jídlo, potraviny",
+      "pos": "noun",
+      "ex": {
+        "t": "The food here is very good.",
+        "s": "Jídlo je tady moc dobré."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-002",
+      "kind": "word",
+      "t": "bread",
+      "s": "chléb, chleba",
+      "pos": "noun",
+      "n": "Nepočitatelné: some bread, a loaf of bread (bochník), a slice of bread (krajíc) – nikdy „a bread“.",
+      "ex": {
+        "t": "We need some bread.",
+        "s": "Potřebujeme chleba."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-003",
+      "kind": "word",
+      "t": "water",
+      "s": "voda",
+      "pos": "noun",
+      "ex": {
+        "t": "A glass of water, please.",
+        "s": "Sklenici vody, prosím."
+      },
+      "tags": [
+        "drink"
+      ]
+    },
+    {
+      "id": "a1-04-004",
+      "kind": "word",
+      "t": "coffee",
+      "s": "káva",
+      "pos": "noun",
+      "n": "Při objednávání se počítá: a coffee, two coffees.",
+      "ex": {
+        "t": "Two coffees, please.",
+        "s": "Dvě kávy, prosím."
+      },
+      "tags": [
+        "drink"
+      ]
+    },
+    {
+      "id": "a1-04-005",
+      "kind": "word",
+      "t": "tea",
+      "s": "čaj",
+      "pos": "noun",
+      "n": "V Británii se čaj běžně pije s mlékem.",
+      "ex": {
+        "t": "Tea with milk, please.",
+        "s": "Čaj s mlékem, prosím."
+      },
+      "tags": [
+        "drink"
+      ]
+    },
+    {
+      "id": "a1-04-006",
+      "kind": "word",
+      "t": "milk",
+      "s": "mléko",
+      "pos": "noun",
+      "ex": {
+        "t": "Have we got any milk?",
+        "s": "Máme mléko?"
+      },
+      "tags": [
+        "drink"
+      ]
+    },
+    {
+      "id": "a1-04-007",
+      "kind": "word",
+      "t": "beer",
+      "s": "pivo",
+      "pos": "noun",
+      "n": "V hospodě se pivo čepuje na pinty (pint, asi 0,57 l) nebo půlpinty (a half).",
+      "ex": {
+        "t": "A pint of beer, please.",
+        "s": "Pintu piva, prosím."
+      },
+      "tags": [
+        "drink"
+      ]
+    },
+    {
+      "id": "a1-04-008",
+      "kind": "word",
+      "t": "wine",
+      "s": "víno",
+      "pos": "noun",
+      "ex": {
+        "t": "Red or white wine?",
+        "s": "Červené, nebo bílé víno?"
+      },
+      "tags": [
+        "drink"
+      ]
+    },
+    {
+      "id": "a1-04-009",
+      "kind": "word",
+      "t": "juice",
+      "s": "džus, šťáva",
+      "pos": "noun",
+      "ex": {
+        "t": "Orange juice, please.",
+        "s": "Pomerančový džus, prosím."
+      },
+      "tags": [
+        "drink"
+      ]
+    },
+    {
+      "id": "a1-04-010",
+      "kind": "word",
+      "t": "meat",
+      "s": "maso",
+      "pos": "noun",
+      "ex": {
+        "t": "I don't eat meat.",
+        "s": "Nejím maso."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-011",
+      "kind": "word",
+      "t": "fish",
+      "s": "ryba",
+      "pos": "noun",
+      "forms": "fish, fish",
+      "n": "Množné číslo bývá stejné: two fish.",
+      "ex": {
+        "t": "Fish and chips, please.",
+        "s": "Rybu s hranolky, prosím."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-012",
+      "kind": "word",
+      "t": "chicken",
+      "s": "kuře; kuřecí maso",
+      "pos": "noun",
+      "ex": {
+        "t": "Chicken with rice, please.",
+        "s": "Kuře s rýží, prosím."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-013",
+      "kind": "word",
+      "t": "cheese",
+      "s": "sýr",
+      "pos": "noun",
+      "ex": {
+        "t": "A cheese sandwich, please.",
+        "s": "Sýrový sendvič, prosím."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-014",
+      "kind": "word",
+      "t": "egg",
+      "s": "vejce",
+      "pos": "noun",
+      "ex": {
+        "t": "I eat two eggs for breakfast.",
+        "s": "K snídani jím dvě vejce."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-015",
+      "kind": "word",
+      "t": "fruit",
+      "s": "ovoce",
+      "pos": "noun",
+      "n": "Obvykle nepočitatelné: some fruit, a piece of fruit.",
+      "ex": {
+        "t": "I eat fruit every day.",
+        "s": "Jím ovoce každý den."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-016",
+      "kind": "word",
+      "t": "vegetables",
+      "s": "zelenina",
+      "pos": "noun",
+      "alt": [
+        "veg",
+        "vegetable"
+      ],
+      "n": "Hovorově britsky veg.",
+      "ex": {
+        "t": "We buy vegetables at the market.",
+        "s": "Zeleninu kupujeme na trhu."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-017",
+      "kind": "word",
+      "t": "potato",
+      "s": "brambora",
+      "pos": "noun",
+      "forms": "potato, potatoes",
+      "ex": {
+        "t": "Meat with potatoes, please.",
+        "s": "Maso s bramborami, prosím."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-018",
+      "kind": "word",
+      "t": "soup",
+      "s": "polévka",
+      "pos": "noun",
+      "ex": {
+        "t": "The soup is very hot.",
+        "s": "Polévka je hodně horká."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-019",
+      "kind": "word",
+      "t": "chips",
+      "s": "hranolky",
+      "pos": "noun",
+      "alt": [
+        "fries"
+      ],
+      "n": "Britské chips jsou hranolky (americky fries). Brambůrky jsou crisps.",
+      "ex": {
+        "t": "Chips or rice?",
+        "s": "Hranolky, nebo rýži?"
+      },
+      "ff": {
+        "cs": "chipsy",
+        "cs_means": "crisps"
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-020",
+      "kind": "word",
+      "t": "crisps",
+      "s": "brambůrky, chipsy",
+      "pos": "noun",
+      "n": "Americky chips.",
+      "ex": {
+        "t": "A packet of crisps, please.",
+        "s": "Sáček brambůrek, prosím."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-021",
+      "kind": "word",
+      "t": "sandwich",
+      "s": "sendvič, obložený chléb",
+      "pos": "noun",
+      "ex": {
+        "t": "I have a sandwich for lunch.",
+        "s": "K obědu mám sendvič."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-022",
+      "kind": "word",
+      "t": "cake",
+      "s": "dort, koláč, zákusek",
+      "pos": "noun",
+      "ex": {
+        "t": "This chocolate cake is great.",
+        "s": "Tenhle čokoládový dort je skvělý."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-023",
+      "kind": "word",
+      "t": "breakfast",
+      "s": "snídaně",
+      "pos": "noun",
+      "ex": {
+        "t": "Breakfast is at eight.",
+        "s": "Snídaně je v osm."
+      },
+      "tags": [
+        "meal"
+      ]
+    },
+    {
+      "id": "a1-04-024",
+      "kind": "word",
+      "t": "lunch",
+      "s": "oběd",
+      "pos": "noun",
+      "ex": {
+        "t": "We have lunch at one o'clock.",
+        "s": "Obědváme v jednu."
+      },
+      "tags": [
+        "meal"
+      ]
+    },
+    {
+      "id": "a1-04-025",
+      "kind": "word",
+      "t": "dinner",
+      "s": "večeře",
+      "pos": "noun",
+      "n": "Na severu Anglie a ve Skotsku se večeři často říká tea a dinner tam může znamenat oběd.",
+      "ex": {
+        "t": "What's for dinner?",
+        "s": "Co je k večeři?"
+      },
+      "tags": [
+        "meal"
+      ]
+    },
+    {
+      "id": "a1-04-026",
+      "kind": "word",
+      "t": "eat",
+      "s": "jíst",
+      "pos": "verb",
+      "forms": "eat, ate, eaten",
+      "ex": {
+        "t": "We eat at home.",
+        "s": "Jíme doma."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-027",
+      "kind": "word",
+      "t": "drink",
+      "s": "pít; nápoj",
+      "pos": "verb",
+      "forms": "drink, drank, drunk",
+      "n": "Také podstatné jméno: a drink = nápoj, něco k pití.",
+      "ex": {
+        "t": "I drink coffee in the morning.",
+        "s": "Ráno piju kávu."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-028",
+      "kind": "word",
+      "t": "cook",
+      "s": "vařit; kuchař",
+      "pos": "verb",
+      "forms": "cook, cooked, cooked",
+      "n": "Vařit vodu je boil. A cook = kuchař.",
+      "ex": {
+        "t": "I cook every day.",
+        "s": "Vařím každý den."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-029",
+      "kind": "word",
+      "t": "hungry",
+      "s": "hladový",
+      "pos": "adj",
+      "n": "Mám hlad = I'm hungry (sloveso be, ne have).",
+      "ex": {
+        "t": "Are you hungry?",
+        "s": "Máš hlad?"
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-030",
+      "kind": "word",
+      "t": "thirsty",
+      "s": "žíznivý",
+      "pos": "adj",
+      "n": "Mám žízeň = I'm thirsty.",
+      "ex": {
+        "t": "I'm thirsty. Have we got any water?",
+        "s": "Mám žízeň. Máme vodu?"
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-031",
+      "kind": "phrase",
+      "t": "I'd like a coffee, please.",
+      "s": "Chtěl(a) bych kávu, prosím.",
+      "pos": "phrase",
+      "alt": [
+        "I would like a coffee, please.",
+        "Can I have a coffee, please?"
+      ],
+      "tags": [
+        "restaurant"
+      ]
+    },
+    {
+      "id": "a1-04-032",
+      "kind": "phrase",
+      "t": "Can I have the bill, please?",
+      "s": "Můžu poprosit o účet?, Zaplatím, prosím.",
+      "pos": "phrase",
+      "alt": [
+        "The bill, please.",
+        "Could I have the bill, please?",
+        "Can I have the check, please?"
+      ],
+      "n": "Americky check.",
+      "tags": [
+        "restaurant"
+      ]
+    },
+    {
+      "id": "a1-04-033",
+      "kind": "phrase",
+      "t": "Enjoy your meal!",
+      "s": "Dobrou chuť!",
+      "pos": "phrase",
+      "n": "Angličtina nemá ustálené „dobrou chuť“; Enjoy your meal říká hlavně obsluha. Doma se často neříká nic.",
+      "tags": [
+        "restaurant"
+      ]
+    },
+    {
+      "id": "a1-04-034",
+      "kind": "phrase",
+      "t": "Cheers!",
+      "s": "Na zdraví!",
+      "pos": "phrase",
+      "n": "V britské hovorové angličtině znamená také díky nebo ahoj.",
+      "tags": [
+        "restaurant"
+      ]
+    },
+    {
+      "id": "a1-04-035",
+      "kind": "phrase",
+      "t": "What do you recommend?",
+      "s": "Co doporučujete?",
+      "pos": "phrase",
+      "tags": [
+        "restaurant"
+      ]
+    },
+    {
+      "id": "a1-04-036",
+      "kind": "word",
+      "t": "menu",
+      "s": "jídelní lístek",
+      "pos": "noun",
+      "n": "Pozor: menu je celý jídelní lístek. České polední menu se dá říct set lunch.",
+      "ex": {
+        "t": "Can I see the menu, please?",
+        "s": "Můžu vidět jídelní lístek, prosím?"
+      },
+      "tags": [
+        "restaurant"
+      ]
+    },
+    {
+      "id": "a1-04-037",
+      "kind": "phrase",
+      "t": "How much is it?",
+      "s": "Kolik to stojí?",
+      "pos": "phrase",
+      "alt": [
+        "How much is this?",
+        "How much does it cost?"
+      ],
+      "tags": [
+        "shop"
+      ]
+    },
+    {
+      "id": "a1-04-038",
+      "kind": "word",
+      "t": "bag",
+      "s": "taška, sáček",
+      "pos": "noun",
+      "ex": {
+        "t": "Do you need a bag?",
+        "s": "Potřebujete tašku?"
+      },
+      "tags": [
+        "shop"
+      ]
+    },
+    {
+      "id": "a1-04-039",
+      "kind": "phrase",
+      "t": "Here you are.",
+      "s": "Prosím (tady máte).",
+      "pos": "phrase",
+      "n": "Když něco podáváš. Na poděkování se odpovídá You're welcome.",
+      "tags": [
+        "shop"
+      ]
+    },
+    {
+      "id": "a1-04-040",
+      "kind": "phrase",
+      "t": "Anything else?",
+      "s": "Ještě něco?",
+      "pos": "phrase",
+      "n": "Odpověď: No, that's all, thanks.",
+      "tags": [
+        "shop"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a1-04-g1",
+      "title": "Přítomný čas prostý (I / you / we / they)",
+      "body": [
+        {
+          "p": "Pro to, co děláme obvykle, pravidelně nebo vždy, slouží **přítomný čas prostý** (present simple). U I, you, we, they je to prostě **základní tvar slovesa**: I drink, you eat, we cook, they live."
+        },
+        {
+          "table": [
+            [
+              "",
+              "tvar",
+              "příklad"
+            ],
+            [
+              "kladně",
+              "I / you / we / they + sloveso",
+              "I drink tea."
+            ],
+            [
+              "zápor",
+              "don't (do not) + sloveso",
+              "We don't eat meat."
+            ],
+            [
+              "otázka",
+              "Do + podmět + sloveso?",
+              "Do you like fish?"
+            ],
+            [
+              "krátká odpověď",
+              "Yes, I do. / No, I don't.",
+              "Do they cook? – Yes, they do."
+            ]
+          ]
+        },
+        {
+          "p": "Čeština tvoří zápor předponou ne- a otázku jen intonací („Piješ kávu?“). Angličtina k tomu potřebuje **pomocné sloveso do**: **Do** you drink coffee? I **don't** drink coffee. Hlavní sloveso zůstává v základním tvaru."
+        },
+        {
+          "ex": [
+            [
+              "I drink coffee in the morning.",
+              "Ráno piju kávu."
+            ],
+            [
+              "We don't eat fish.",
+              "Nejíme ryby."
+            ],
+            [
+              "Do you cook at home? – Yes, I do.",
+              "Vaříš doma? – Ano."
+            ]
+          ]
+        },
+        {
+          "tip": "Nejčastější česká chyba: „You like tea?“ nebo „I not eat meat.“ Správně Do you like tea? a I don't eat meat. Se slovesem be se do nepoužívá: Are you hungry? (ne Do you be …)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-04-g1-d1",
+          "kind": "choice",
+          "prompt": "I ___ coffee in the morning.",
+          "cs": "Ráno piju kávu.",
+          "options": [
+            "drink",
+            "drinks",
+            "am drink"
+          ],
+          "answer": 0,
+          "explain": "I + základní tvar: drink."
+        },
+        {
+          "id": "a1-04-g1-d2",
+          "kind": "choice",
+          "prompt": "___ you eat meat?",
+          "cs": "Jíš maso?",
+          "options": [
+            "Are",
+            "Do",
+            "Have"
+          ],
+          "answer": 1,
+          "explain": "Otázka v present simple: Do you …?"
+        },
+        {
+          "id": "a1-04-g1-d3",
+          "kind": "fill",
+          "prompt": "We ___ eat fish.",
+          "cs": "Nejíme ryby.",
+          "answers": [
+            "don't",
+            "do not"
+          ],
+          "explain": "Zápor: don't + sloveso."
+        },
+        {
+          "id": "a1-04-g1-d4",
+          "kind": "choice",
+          "prompt": "Do you like tea? – Yes, I ___.",
+          "cs": "Máš rád čaj? – Ano.",
+          "options": [
+            "do",
+            "am",
+            "like"
+          ],
+          "answer": 0,
+          "explain": "Krátká odpověď opakuje pomocné sloveso: Yes, I do."
+        },
+        {
+          "id": "a1-04-g1-d5",
+          "kind": "fill",
+          "prompt": "They ___ in a restaurant on Fridays.",
+          "cs": "V pátek jedí v restauraci.",
+          "answers": [
+            "eat"
+          ],
+          "explain": "They + základní tvar: eat."
+        },
+        {
+          "id": "a1-04-g1-d6",
+          "kind": "choice",
+          "prompt": "Do your children drink milk? – No, they ___.",
+          "cs": "Pijí tvoje děti mléko? – Ne.",
+          "options": [
+            "don't",
+            "aren't",
+            "not"
+          ],
+          "answer": 0,
+          "explain": "No, they don't."
+        },
+        {
+          "id": "a1-04-g1-d7",
+          "kind": "order",
+          "words": [
+            "at",
+            "you",
+            "Do",
+            "cook",
+            "home"
+          ],
+          "answer": "Do you cook at home?",
+          "cs": "Vaříš doma?"
+        },
+        {
+          "id": "a1-04-g1-d8",
+          "kind": "order",
+          "words": [
+            "meat",
+            "don't",
+            "I",
+            "eat"
+          ],
+          "answer": "I don't eat meat.",
+          "cs": "Nejím maso."
+        }
+      ]
+    },
+    {
+      "id": "a1-04-g2",
+      "title": "Počitatelná a nepočitatelná podstatná jména; some / any",
+      "body": [
+        {
+          "p": "**Počitatelná** podstatná jména mají jednotné i množné číslo: an egg, two eggs; a potato, three potatoes. **Nepočitatelná** (látky, tekutiny) množné číslo ani člen a/an nemají: water, milk, bread, cheese, meat, fruit."
+        },
+        {
+          "p": "Když chceš nepočitatelnou věc „spočítat“, použij nádobu nebo kus: **a cup of** tea, **a glass of** water, **a bottle of** wine, **a piece of** cake, **a loaf of** bread."
+        },
+        {
+          "table": [
+            [
+              "",
+              "počitatelná",
+              "nepočitatelná"
+            ],
+            [
+              "kladná věta",
+              "some eggs",
+              "some milk"
+            ],
+            [
+              "zápor",
+              "not any eggs",
+              "not any milk"
+            ],
+            [
+              "otázka",
+              "any eggs?",
+              "any milk?"
+            ],
+            [
+              "nabídka, prosba",
+              "Would you like some eggs?",
+              "Can I have some water?"
+            ]
+          ]
+        },
+        {
+          "p": "**Some** (nějaký, trochu) patří do kladných vět, nabídek a proseb. **Any** patří do záporů a otázek. Česky se často nepřekládá: Have we got any milk? = Máme mléko?"
+        },
+        {
+          "ex": [
+            [
+              "We need some eggs and some cheese.",
+              "Potřebujeme vejce a sýr."
+            ],
+            [
+              "We haven't got any bread.",
+              "Nemáme chleba."
+            ],
+            [
+              "Would you like some tea?",
+              "Dáte si čaj?"
+            ]
+          ]
+        },
+        {
+          "tip": "Na rozdíl od češtiny nejde říct „a bread“ ani „breads“. Chceš-li bochník, řekni a loaf of bread; chceš-li prostě chleba, řekni some bread."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-04-g2-d1",
+          "kind": "choice",
+          "prompt": "Can I have ___ water, please?",
+          "cs": "Můžu dostat vodu, prosím?",
+          "options": [
+            "a",
+            "some",
+            "any"
+          ],
+          "answer": 1,
+          "explain": "Prosba + nepočitatelné: some."
+        },
+        {
+          "id": "a1-04-g2-d2",
+          "kind": "choice",
+          "prompt": "We haven't got ___ milk.",
+          "cs": "Nemáme mléko.",
+          "options": [
+            "some",
+            "any",
+            "a"
+          ],
+          "answer": 1,
+          "explain": "Zápor: any."
+        },
+        {
+          "id": "a1-04-g2-d3",
+          "kind": "choice",
+          "prompt": "I'd like ___ egg.",
+          "cs": "Dal bych si vejce.",
+          "options": [
+            "a",
+            "an",
+            "some"
+          ],
+          "answer": 1,
+          "explain": "Egg je počitatelné a začíná samohláskou: an egg."
+        },
+        {
+          "id": "a1-04-g2-d4",
+          "kind": "fill",
+          "prompt": "Have you got ___ bread?",
+          "cs": "Máš chleba?",
+          "answers": [
+            "any"
+          ],
+          "explain": "Otázka: any."
+        },
+        {
+          "id": "a1-04-g2-d5",
+          "kind": "choice",
+          "prompt": "I'd like ___ bread, please.",
+          "cs": "Chtěl bych chleba, prosím.",
+          "options": [
+            "a",
+            "some",
+            "an"
+          ],
+          "answer": 1,
+          "explain": "Bread je nepočitatelné, nemá a: some bread nebo a loaf of bread."
+        },
+        {
+          "id": "a1-04-g2-d6",
+          "kind": "fill",
+          "prompt": "I need ___ cheese for the sandwiches.",
+          "cs": "Potřebuju sýr na sendviče.",
+          "answers": [
+            "some"
+          ],
+          "explain": "Kladná věta + nepočitatelné: some."
+        },
+        {
+          "id": "a1-04-g2-d7",
+          "kind": "choice",
+          "prompt": "a ___ of tea",
+          "cs": "šálek čaje",
+          "options": [
+            "cup",
+            "glass",
+            "bottle"
+          ],
+          "answer": 0,
+          "explain": "Šálek = cup."
+        },
+        {
+          "id": "a1-04-g2-d8",
+          "kind": "order",
+          "words": [
+            "some",
+            "eggs",
+            "need",
+            "We",
+            "some",
+            "and",
+            "cheese"
+          ],
+          "answer": "We need some eggs and some cheese.",
+          "cs": "Potřebujeme vejce a sýr."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a1-04-r1",
+      "title": "In a café in Bath",
+      "text": "A: Hello! What can I get you?\nB: Hello. I'd like a coffee with milk and a glass of water, please.\nA: Of course. Would you like a piece of cake too? The carrot cake is very good.\nB: Yes, please. How much is it?\nA: The cake is four pounds and the coffee is three fifty.\nB: OK. Can I pay by card?\nA: Yes, of course. That's seven pounds fifty, please.\nB: Here you are. Thank you!\nA: Thanks. Have a nice day!",
+      "glossary": [
+        {
+          "t": "What can I get you?",
+          "s": "Co si dáte?"
+        },
+        {
+          "t": "a glass of",
+          "s": "sklenice"
+        },
+        {
+          "t": "a piece of",
+          "s": "kousek"
+        },
+        {
+          "t": "carrot",
+          "s": "mrkev"
+        },
+        {
+          "t": "pay by card",
+          "s": "platit kartou"
+        },
+        {
+          "t": "Here you are.",
+          "s": "Tady máte."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does the woman order to drink?",
+          "options": [
+            "Tea and water",
+            "Coffee with milk and water",
+            "Orange juice"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What cake is very good?",
+          "options": [
+            "Carrot cake",
+            "Chocolate cake",
+            "Cheesecake"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How much is it all?",
+          "options": [
+            "£4.00",
+            "£3.50",
+            "£7.50"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How does she pay?",
+          "options": [
+            "By card",
+            "In cash",
+            "She doesn't pay."
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "A: Dobrý den! Co si dáte?\nB: Dobrý den. Chtěla bych kávu s mlékem a sklenici vody, prosím.\nA: Samozřejmě. Dáte si i kousek dortu? Mrkvový dort je moc dobrý.\nB: Ano, prosím. Kolik to stojí?\nA: Dort stojí čtyři libry a káva tři padesát.\nB: Dobře. Můžu platit kartou?\nA: Ano, samozřejmě. To je sedm liber padesát, prosím.\nB: Tady máte. Děkuji!\nA: Díky. Hezký den!"
+    },
+    {
+      "id": "a1-04-r2",
+      "title": "Sunday lunch",
+      "text": "On Sundays Jana and Mark often go to Mark's parents for lunch. Mark's mum is a very good cook. Lunch is a traditional Sunday roast: roast beef with potatoes, vegetables and gravy. Mark's dad drinks red wine, the children drink juice and Jana has water. For dessert there is apple crumble with custard. Jana loves it. ‘Have some more, Jana!’ says Mark's mum. Jana laughs: ‘Thank you, but I'm not hungry now.’",
+      "glossary": [
+        {
+          "t": "often",
+          "s": "často"
+        },
+        {
+          "t": "cook",
+          "s": "kuchař, kuchařka"
+        },
+        {
+          "t": "roast beef",
+          "s": "hovězí pečeně"
+        },
+        {
+          "t": "gravy",
+          "s": "omáčka z výpeku"
+        },
+        {
+          "t": "dessert",
+          "s": "dezert, moučník"
+        },
+        {
+          "t": "apple crumble",
+          "s": "zapečená jablka s drobenkou"
+        },
+        {
+          "t": "custard",
+          "s": "vanilkový krém"
+        },
+        {
+          "t": "Have some more!",
+          "s": "Dej si ještě!"
+        },
+        {
+          "t": "laughs",
+          "s": "směje se"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where do they have lunch on Sundays?",
+          "options": [
+            "At a restaurant",
+            "At Mark's parents' house",
+            "At home"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Mark's dad drink?",
+          "options": [
+            "Juice",
+            "Water",
+            "Red wine"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What is for dessert?",
+          "options": [
+            "Apple crumble",
+            "Carrot cake",
+            "Ice cream"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Is Jana hungry at the end?",
+          "options": [
+            "Yes, she is.",
+            "No, she isn't."
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "V neděli jezdí Jana a Mark často na oběd k Markovým rodičům. Markova maminka moc dobře vaří. K obědu je tradiční nedělní pečeně: hovězí s bramborami, zeleninou a omáčkou z výpeku. Markův táta pije červené víno, děti pijí džus a Jana vodu. Jako dezert jsou zapečená jablka s drobenkou a vanilkovým krémem. Jana je má moc ráda. „Dej si ještě, Jano!“ říká Markova maminka. Jana se směje: „Děkuji, ale už nemám hlad.“"
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a1-04-s1",
+      "task": "Jsi v kavárně v Yorku. Objednej si pití a něco k jídlu, zeptej se na cenu a požádej o účet.",
+      "useful": [
+        "I'd like …, please.",
+        "How much is it?",
+        "Can I have the bill, please?",
+        "Can I pay by card?"
+      ],
+      "model": "Hello. I'd like a tea with milk and a cheese sandwich, please. How much is it? Thank you. Can I have the bill, please? Can I pay by card?"
+    },
+    {
+      "id": "a1-04-s2",
+      "task": "Řekni, co obvykle jíš a piješ k snídani, k obědu a k večeři. (5–6 vět)",
+      "useful": [
+        "For breakfast I have …",
+        "For lunch I eat …",
+        "For dinner we …",
+        "I don't eat / drink …"
+      ],
+      "model": "For breakfast I have bread with butter and a cup of coffee. For lunch I eat soup or a sandwich. For dinner we cook at home: meat or fish with vegetables. I don't drink beer, but I like wine."
+    },
+    {
+      "id": "a1-04-s3",
+      "task": "V obchodě v Leedsu: kup chléb, mléko a sýr, zeptej se na cenu a odmítni tašku.",
+      "useful": [
+        "I'd like …, please.",
+        "How much is it?",
+        "No bag, thanks.",
+        "That's all, thanks."
+      ],
+      "model": "Hello. I'd like a loaf of bread, a bottle of milk and some cheese, please. How much is it? No bag, thanks. That's all, thanks."
+    }
+  ]
+}

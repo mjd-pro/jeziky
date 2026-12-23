@@ -1,0 +1,1043 @@
+{
+  "id": "b1-04",
+  "level": "B1",
+  "order": 4,
+  "title": {
+    "t": "Zdraví a životní styl",
+    "s": "Health and lifestyle"
+  },
+  "intro": "Food, exercise, sleep, stress and check-ups at the doctor's. You will learn the instrumental plural (s kamarády, s dětmi) and the locative plural (v horách, o jídlech), so you can say who you do things with and where.",
+  "items": [
+    {
+      "id": "b1-04-001",
+      "kind": "word",
+      "t": "životní styl",
+      "s": "lifestyle",
+      "pos": "noun",
+      "g": "m",
+      "forms": "životní styl, životního stylu",
+      "ex": {
+        "t": "Snažím se vést zdravý životní styl.",
+        "s": "I try to lead a healthy lifestyle."
+      },
+      "tags": [
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "b1-04-002",
+      "kind": "word",
+      "t": "strava",
+      "s": "diet, food (what you eat)",
+      "pos": "noun",
+      "g": "f",
+      "forms": "strava, stravy",
+      "n": "Your usual food. A special diet you go on = dieta.",
+      "ex": {
+        "t": "Důležitá je pestrá strava.",
+        "s": "A varied diet is important."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "b1-04-003",
+      "kind": "word",
+      "t": "vyvážený",
+      "s": "balanced",
+      "pos": "adj",
+      "forms": "vyvážený, vyvážená, vyvážené",
+      "ex": {
+        "t": "Děti potřebují vyváženou stravu.",
+        "s": "Children need a balanced diet."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "b1-04-005",
+      "kind": "word",
+      "t": "luštěniny",
+      "s": "pulses (lentils, beans, peas)",
+      "pos": "noun",
+      "g": "pl",
+      "forms": "luštěniny, luštěnin",
+      "ex": {
+        "t": "Luštěniny jsou zdravým zdrojem bílkovin.",
+        "s": "Pulses are a healthy source of protein."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "b1-04-006",
+      "kind": "word",
+      "t": "cukr",
+      "s": "sugar",
+      "pos": "noun",
+      "g": "m",
+      "forms": "cukr, cukru",
+      "ex": {
+        "t": "Piju kávu bez cukru.",
+        "s": "I drink my coffee without sugar."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "b1-04-007",
+      "kind": "word",
+      "t": "pohyb",
+      "s": "exercise, physical activity; movement",
+      "pos": "noun",
+      "g": "m",
+      "forms": "pohyb, pohybu",
+      "ex": {
+        "t": "Při sedavé práci potřebujete hodně pohybu.",
+        "s": "With a desk job you need plenty of exercise."
+      },
+      "tags": [
+        "exercise"
+      ]
+    },
+    {
+      "id": "b1-04-008",
+      "kind": "word",
+      "t": "cvičit",
+      "s": "to exercise, to work out",
+      "pos": "verb",
+      "forms": "cvičit, cvičím",
+      "n": "Imperfective; perfective zacvičit si (to do a bit of exercise).",
+      "ex": {
+        "t": "Cvičím třikrát týdně.",
+        "s": "I work out three times a week."
+      },
+      "tags": [
+        "exercise"
+      ]
+    },
+    {
+      "id": "b1-04-011",
+      "kind": "word",
+      "t": "kondice",
+      "s": "fitness, (good) shape",
+      "pos": "noun",
+      "g": "f",
+      "forms": "kondice, kondice",
+      "n": "Být v dobré kondici = to be fit.",
+      "ex": {
+        "t": "Po zimě nejsem v kondici.",
+        "s": "After the winter I'm out of shape."
+      },
+      "tags": [
+        "exercise"
+      ]
+    },
+    {
+      "id": "b1-04-012",
+      "kind": "word",
+      "t": "zhubnout",
+      "s": "to lose weight",
+      "pos": "verb",
+      "forms": "zhubnout, zhubnu",
+      "n": "Perfective; imperfective hubnout.",
+      "ex": {
+        "t": "Zhubla jsem pět kilo.",
+        "s": "I've lost five kilos."
+      },
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "b1-04-013",
+      "kind": "word",
+      "t": "přibrat",
+      "s": "to put on weight",
+      "pos": "verb",
+      "forms": "přibrat, přiberu",
+      "n": "Perfective; imperfective přibírat.",
+      "ex": {
+        "t": "Přes Vánoce jsem přibral tři kila.",
+        "s": "I put on three kilos over Christmas."
+      },
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "b1-04-014",
+      "kind": "word",
+      "t": "spánek",
+      "s": "sleep",
+      "pos": "noun",
+      "g": "m",
+      "forms": "spánek, spánku",
+      "ex": {
+        "t": "Málo spánku škodí zdraví.",
+        "s": "Too little sleep is bad for your health."
+      },
+      "tags": [
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "b1-04-015",
+      "kind": "word",
+      "t": "stres",
+      "s": "stress",
+      "pos": "noun",
+      "g": "m",
+      "forms": "stres, stresu",
+      "n": "Být ve stresu = to be stressed.",
+      "ex": {
+        "t": "Před zkouškami jsem ve stresu.",
+        "s": "I'm stressed before exams."
+      },
+      "tags": [
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "b1-04-016",
+      "kind": "word",
+      "t": "odpočinek",
+      "s": "rest",
+      "pos": "noun",
+      "g": "m",
+      "forms": "odpočinek, odpočinku",
+      "ex": {
+        "t": "Po nemoci potřebujete hlavně odpočinek.",
+        "s": "After an illness you mainly need rest."
+      },
+      "tags": [
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "b1-04-017",
+      "kind": "word",
+      "t": "kouřit",
+      "s": "to smoke",
+      "pos": "verb",
+      "forms": "kouřit, kouřím",
+      "n": "Imperfective; perfective vykouřit (one cigarette). Přestat kouřit = to give up smoking.",
+      "ex": {
+        "t": "Táta přestal kouřit před rokem.",
+        "s": "Dad gave up smoking a year ago."
+      },
+      "tags": [
+        "habits"
+      ]
+    },
+    {
+      "id": "b1-04-018",
+      "kind": "word",
+      "t": "závislost",
+      "s": "addiction, dependence",
+      "pos": "noun",
+      "g": "f",
+      "forms": "závislost, závislosti",
+      "n": "Závislost na + locative: závislost na mobilu.",
+      "ex": {
+        "t": "Závislost na mobilu je dnes častá.",
+        "s": "Phone addiction is common today."
+      },
+      "tags": [
+        "habits"
+      ]
+    },
+    {
+      "id": "b1-04-019",
+      "kind": "word",
+      "t": "prevence",
+      "s": "prevention",
+      "pos": "noun",
+      "g": "f",
+      "forms": "prevence, prevence",
+      "ex": {
+        "t": "Prevence je levnější než léčba.",
+        "s": "Prevention is cheaper than treatment."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "b1-04-020",
+      "kind": "word",
+      "t": "preventivní prohlídka",
+      "s": "check-up",
+      "pos": "noun",
+      "g": "f",
+      "forms": "preventivní prohlídka, preventivní prohlídky",
+      "ex": {
+        "t": "Na preventivní prohlídku chodím jednou za dva roky.",
+        "s": "I go for a check-up once every two years."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "b1-04-024",
+      "kind": "word",
+      "t": "doplněk stravy",
+      "s": "food supplement",
+      "pos": "noun",
+      "g": "m",
+      "forms": "doplněk stravy, doplňku stravy",
+      "ex": {
+        "t": "Doplňky stravy nenahradí zdravé jídlo.",
+        "s": "Food supplements won't replace healthy food."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "b1-04-025",
+      "kind": "word",
+      "t": "vitamín",
+      "s": "vitamin",
+      "pos": "noun",
+      "g": "m",
+      "forms": "vitamín, vitamínu",
+      "alt": [
+        "vitamin"
+      ],
+      "n": "Both spellings are correct.",
+      "ex": {
+        "t": "V zimě beru vitamín D.",
+        "s": "In winter I take vitamin D."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "b1-04-027",
+      "kind": "word",
+      "t": "škodit",
+      "s": "to harm, to be bad for",
+      "pos": "verb",
+      "forms": "škodit, škodím",
+      "n": "Imperfective; perfective uškodit. Takes the dative: škodit zdraví.",
+      "ex": {
+        "t": "Kouření škodí zdraví.",
+        "s": "Smoking damages your health."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "b1-04-028",
+      "kind": "word",
+      "t": "zdravotní pojišťovna",
+      "s": "health insurance company",
+      "pos": "noun",
+      "g": "f",
+      "forms": "zdravotní pojišťovna, zdravotní pojišťovny",
+      "n": "Everyone in the Czech system is registered with one. Kartička pojištěnce = health insurance card.",
+      "ex": {
+        "t": "U které zdravotní pojišťovny jste?",
+        "s": "Which health insurance company are you with?"
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "b1-04-029",
+      "kind": "word",
+      "t": "vegetarián",
+      "s": "vegetarian",
+      "pos": "noun",
+      "g": "m",
+      "forms": "vegetarián, vegetariána",
+      "n": "Female: vegetariánka. Adjective: vegetariánský.",
+      "ex": {
+        "t": "Můj bratr je už deset let vegetarián.",
+        "s": "My brother has been a vegetarian for ten years."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "b1-04-030",
+      "kind": "word",
+      "t": "dieta",
+      "s": "(special) diet",
+      "pos": "noun",
+      "g": "f",
+      "forms": "dieta, diety",
+      "n": "Držet dietu = to be on a diet.",
+      "ex": {
+        "t": "Lékař mi doporučil dietu bez lepku.",
+        "s": "The doctor recommended a gluten-free diet."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "b1-04-032",
+      "kind": "word",
+      "t": "aktivní",
+      "s": "active",
+      "pos": "adj",
+      "forms": "aktivní, aktivní, aktivní",
+      "n": "Soft adjective: one form for all genders.",
+      "ex": {
+        "t": "Babička je i v osmdesáti velmi aktivní.",
+        "s": "Even at eighty, Grandma is very active."
+      },
+      "tags": [
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "b1-04-033",
+      "kind": "phrase",
+      "t": "Jsem v dobré kondici.",
+      "s": "I'm fit.",
+      "pos": "phrase",
+      "tags": [
+        "exercise"
+      ]
+    },
+    {
+      "id": "b1-04-034",
+      "kind": "phrase",
+      "t": "Držím dietu.",
+      "s": "I'm on a diet.",
+      "pos": "phrase",
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "b1-04-035",
+      "kind": "phrase",
+      "t": "Přestal jsem kouřit.",
+      "s": "I've given up smoking.",
+      "pos": "phrase",
+      "alt": [
+        "Přestala jsem kouřit."
+      ],
+      "n": "A woman says: Přestala jsem kouřit.",
+      "tags": [
+        "habits"
+      ]
+    },
+    {
+      "id": "b1-04-036",
+      "kind": "phrase",
+      "t": "Škodí to zdraví.",
+      "s": "It's bad for your health.",
+      "pos": "phrase",
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "b1-04-037",
+      "kind": "phrase",
+      "t": "Jak se udržuješ v kondici?",
+      "s": "How do you keep fit?",
+      "pos": "phrase",
+      "n": "Formal: Jak se udržujete v kondici?",
+      "tags": [
+        "exercise"
+      ]
+    },
+    {
+      "id": "b1-04-038",
+      "kind": "phrase",
+      "t": "Mám toho moc.",
+      "s": "I've got too much on.",
+      "pos": "phrase",
+      "n": "A common way to say you are overloaded or stressed.",
+      "tags": [
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "b1-04-039",
+      "kind": "phrase",
+      "t": "Co vás ke mně přivádí?",
+      "s": "What brings you here?",
+      "pos": "phrase",
+      "n": "What a doctor typically asks at the start of a visit.",
+      "tags": [
+        "health"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b1-04-g1",
+      "title": "The instrumental plural (s kým? s čím?)",
+      "body": [
+        {
+          "p": "You use the instrumental after **s** (with), **před**, **za**, **pod**, **nad**, **mezi**, and on its own for the means of doing something (platit kartou). In the plural there are only a few endings:"
+        },
+        {
+          "table": [
+            [
+              "type",
+              "singular",
+              "instrumental plural"
+            ],
+            [
+              "masculine hard",
+              "kamarád, kluk, knedlík",
+              "s kamarády, s kluky, s knedlíky"
+            ],
+            [
+              "masculine soft",
+              "muž, lékař, stroj",
+              "s muži, s lékaři, se stroji"
+            ],
+            [
+              "feminine -a",
+              "žena, kamarádka, jahoda",
+              "se ženami, s kamarádkami, s jahodami"
+            ],
+            [
+              "feminine -e",
+              "růže, ulice",
+              "s růžemi, s ulicemi"
+            ],
+            [
+              "feminine consonant",
+              "kost, píseň",
+              "s kostmi, s písněmi"
+            ],
+            [
+              "neuter -o",
+              "město, jídlo",
+              "s městy, s jídly"
+            ],
+            [
+              "neuter -e, -í",
+              "moře, náměstí",
+              "s moři, s náměstími"
+            ]
+          ]
+        },
+        {
+          "p": "**Adjectives** end in **-ými** (hard) or **-ími** (soft): s novými kamarády, s cizími lidmi, s lehkými činkami."
+        },
+        {
+          "p": "**Irregular forms you need every day:** lidé → s **lidmi**, děti → s **dětmi**, přátelé → s **přáteli**, oči → s **očima**, ruce → s **rukama**, peníze → s **penězi**."
+        },
+        {
+          "ex": [
+            [
+              "Chodím běhat s kamarádkami.",
+              "I go running with my (female) friends."
+            ],
+            [
+              "Mluvila jsem s lékaři.",
+              "I spoke to the doctors."
+            ],
+            [
+              "Rád jsem mezi lidmi.",
+              "I like being among people."
+            ]
+          ]
+        },
+        {
+          "tip": "In spoken Czech you will hear -ama / -ma for almost everything: s kamarádama, s holkama, s lidma. Understand it, but use -y / -i / -ami / -mi in writing."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-04-g1-d1",
+          "kind": "choice",
+          "prompt": "Chodím běhat s ___.",
+          "cs": "I go running with my (female) friends.",
+          "options": [
+            "kamarádkami",
+            "kamarádky",
+            "kamarádkách"
+          ],
+          "answer": 0,
+          "explain": "Feminine -a → -ami: s kamarádkami."
+        },
+        {
+          "id": "b1-04-g1-d2",
+          "kind": "fill",
+          "prompt": "Mluvila jsem s ___ o zdravé stravě.",
+          "cs": "I talked with doctors about a healthy diet.",
+          "answers": [
+            "lékaři"
+          ],
+          "explain": "Soft masculine → -i: s lékaři."
+        },
+        {
+          "id": "b1-04-g1-d3",
+          "kind": "choice",
+          "prompt": "Rád si hraju s ___.",
+          "cs": "I like playing with the children.",
+          "options": [
+            "dětmi",
+            "dětech",
+            "děti"
+          ],
+          "answer": 0,
+          "explain": "Irregular: děti → s dětmi."
+        },
+        {
+          "id": "b1-04-g1-d4",
+          "kind": "fill",
+          "prompt": "Snídám jogurt s ___.",
+          "cs": "I have yoghurt with strawberries for breakfast.",
+          "answers": [
+            "jahodami"
+          ],
+          "explain": "jahoda → s jahodami."
+        },
+        {
+          "id": "b1-04-g1-d5",
+          "kind": "choice",
+          "prompt": "Cvičíme s ___ činkami.",
+          "cs": "We exercise with light dumbbells.",
+          "options": [
+            "lehkými",
+            "lehkých",
+            "lehké"
+          ],
+          "answer": 0,
+          "explain": "Hard adjective, instrumental plural → -ými."
+        },
+        {
+          "id": "b1-04-g1-d6",
+          "kind": "order",
+          "words": [
+            "mezi",
+            "Rád",
+            "lidmi",
+            "jsem"
+          ],
+          "answer": "Rád jsem mezi lidmi",
+          "cs": "I like being among people.",
+          "explain": "mezi + instrumental; lidé → lidmi."
+        },
+        {
+          "id": "b1-04-g1-d7",
+          "kind": "fill",
+          "prompt": "Vepřové maso s ___ není moc zdravé jídlo.",
+          "cs": "Pork with dumplings isn't a very healthy meal.",
+          "answers": [
+            "knedlíky"
+          ],
+          "explain": "Hard masculine → -y: s knedlíky."
+        },
+        {
+          "id": "b1-04-g1-d8",
+          "kind": "choice",
+          "prompt": "Seznámila jsem se s novými ___.",
+          "cs": "I got to know my new colleagues.",
+          "options": [
+            "kolegy",
+            "kolegů",
+            "kolegech"
+          ],
+          "answer": 0,
+          "explain": "kolega → s kolegy."
+        }
+      ]
+    },
+    {
+      "id": "b1-04-g2",
+      "title": "The locative plural (kde? o kom? o čem?)",
+      "body": [
+        {
+          "p": "The locative comes after **v**, **na**, **o** (about), **po** and **při**. In the plural the main endings are **-ech**, **-ích** and **-ách**:"
+        },
+        {
+          "table": [
+            [
+              "type",
+              "singular",
+              "locative plural"
+            ],
+            [
+              "masculine hard",
+              "obchod, automat",
+              "v obchodech, v automatech"
+            ],
+            [
+              "masculine -k, -h, -ch",
+              "park, kluk",
+              "v parcích, o klucích (k → c)"
+            ],
+            [
+              "masculine soft",
+              "lékař, stroj",
+              "o lékařích, na strojích"
+            ],
+            [
+              "feminine -a",
+              "hora, posilovna",
+              "v horách, v posilovnách"
+            ],
+            [
+              "feminine -e",
+              "ulice, ložnice",
+              "v ulicích, v ložnicích"
+            ],
+            [
+              "neuter -o",
+              "město, jídlo",
+              "ve městech, o jídlech"
+            ],
+            [
+              "neuter -ko",
+              "jablko",
+              "v jablkách"
+            ],
+            [
+              "neuter -e, -í",
+              "moře, náměstí",
+              "v mořích, na náměstích"
+            ]
+          ]
+        },
+        {
+          "p": "**Adjectives** end in **-ých** (hard) or **-ích** (soft): v nových posilovnách, o zdravých jídlech, v cizích zemích."
+        },
+        {
+          "p": "**Irregular and place names:** lidé → o **lidech**, děti → o **dětech**, Vánoce → o **Vánocích**, Beskydy → v **Beskydech**, Krkonoše → v **Krkonoších**."
+        },
+        {
+          "ex": [
+            [
+              "O víkendech chodíme po horách.",
+              "At weekends we go walking in the mountains."
+            ],
+            [
+              "Čtu články o zdravých jídlech.",
+              "I read articles about healthy meals."
+            ],
+            [
+              "Ve velkých městech je hodně stresu.",
+              "There is a lot of stress in big cities."
+            ]
+          ]
+        },
+        {
+          "tip": "Feminine nouns ending in a consonant vary: kost → v kostech, but píseň → v písních. Learn them as you meet them."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-04-g2-d1",
+          "kind": "choice",
+          "prompt": "Ve ___ je spousta cukru.",
+          "cs": "There's a lot of sugar in sweets.",
+          "options": [
+            "sladkostech",
+            "sladkostí",
+            "sladkostmi"
+          ],
+          "answer": 0,
+          "explain": "sladkost → ve sladkostech (locative plural -ech)."
+        },
+        {
+          "id": "b1-04-g2-d2",
+          "kind": "fill",
+          "prompt": "O víkendech chodíme po ___.",
+          "cs": "At weekends we go walking in the mountains.",
+          "answers": [
+            "horách"
+          ],
+          "explain": "Feminine -a → -ách: po horách."
+        },
+        {
+          "id": "b1-04-g2-d3",
+          "kind": "choice",
+          "prompt": "Hodně vlákniny je v ___.",
+          "cs": "There's a lot of fibre in apples.",
+          "options": [
+            "jablkách",
+            "jablkech",
+            "jablek"
+          ],
+          "answer": 0,
+          "explain": "Neuter -ko → -ách: v jablkách."
+        },
+        {
+          "id": "b1-04-g2-d4",
+          "kind": "fill",
+          "prompt": "Čtu články o zdravých ___.",
+          "cs": "I read articles about healthy meals.",
+          "answers": [
+            "jídlech"
+          ],
+          "explain": "Neuter -o → -ech: o jídlech."
+        },
+        {
+          "id": "b1-04-g2-d5",
+          "kind": "choice",
+          "prompt": "Ve velkých ___ je hodně stresu.",
+          "cs": "There's a lot of stress in big cities.",
+          "options": [
+            "městech",
+            "městách",
+            "města"
+          ],
+          "answer": 0,
+          "explain": "město → ve městech."
+        },
+        {
+          "id": "b1-04-g2-d6",
+          "kind": "fill",
+          "prompt": "Doplňky stravy koupíte v ___.",
+          "cs": "You can buy food supplements in pharmacies.",
+          "answers": [
+            "lékárnách"
+          ],
+          "explain": "lékárna → v lékárnách."
+        },
+        {
+          "id": "b1-04-g2-d7",
+          "kind": "order",
+          "words": [
+            "v",
+            "Běhám",
+            "parcích",
+            "různých"
+          ],
+          "answer": "Běhám v různých parcích",
+          "cs": "I run in various parks.",
+          "explain": "park → v parcích (k → c); adjective -ých."
+        },
+        {
+          "id": "b1-04-g2-d8",
+          "kind": "choice",
+          "prompt": "Celý večer jsme mluvili o ___.",
+          "cs": "We talked about the children all evening.",
+          "options": [
+            "dětech",
+            "dětmi",
+            "dětí"
+          ],
+          "answer": 0,
+          "explain": "Irregular: děti → o dětech."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "b1-04-r1",
+      "title": "Jak jsem změnil životní styl",
+      "text": "Ještě před dvěma lety jsem vážil skoro sto kilo. Pracoval jsem jako programátor v Ostravě, celý den jsem seděl u počítače a večer jsem seděl u televize. Jedl jsem hlavně v rychlých občerstveních a z automatů v práci a sportoval jsem jen na dovolených. Na preventivní prohlídce mi praktická lékařka řekla, že mám vysoký tlak a že bych měl začít něco dělat.\n\nNejdřív jsem se naštval, ale pak jsem si uvědomil, že má pravdu. Začal jsem pomalu. Do práce jsem přestal jezdit autem a chodil jsem pěšky, tam a zpátky to bylo skoro šest kilometrů. Místo sladkostí jsem si do kanceláře nosil ovoce a oříšky. O víkendech jsem s kamarády jezdil na kole po Beskydech.\n\nPo půl roce jsem zhubl dvanáct kilo. Pak jsem se přihlásil do posilovny a začal jsem chodit plavat. Nejtěžší bylo vydržet v zimě, kdy je venku tma a člověku se nic nechce. Pomohlo mi, že jsem cvičil s kolegy a nechtěl jsem je zklamat.\n\nDnes vážím osmdesát pět kilo, spím lépe a mám víc energie. Nedržím žádnou přísnou dietu, jen jím pravidelně a s rozumem. A tlak? Ten mám podle lékařky v pořádku.",
+      "glossary": [
+        {
+          "t": "vážit",
+          "s": "to weigh"
+        },
+        {
+          "t": "rychlé občerstvení",
+          "s": "fast-food place, snack bar"
+        },
+        {
+          "t": "automat",
+          "s": "vending machine"
+        },
+        {
+          "t": "tlak",
+          "s": "blood pressure"
+        },
+        {
+          "t": "naštvat se",
+          "s": "to get annoyed"
+        },
+        {
+          "t": "uvědomit si",
+          "s": "to realise"
+        },
+        {
+          "t": "vydržet",
+          "s": "to keep going, to stick it out"
+        },
+        {
+          "t": "zklamat",
+          "s": "to let down, to disappoint"
+        },
+        {
+          "t": "s rozumem",
+          "s": "sensibly"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kde autor dřív nejčastěji jedl?",
+          "options": [
+            "Doma",
+            "V rychlých občerstveních",
+            "U babičky"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Co mu řekla lékařka?",
+          "options": [
+            "Že má vysoký tlak",
+            "Že musí přestat kouřit",
+            "Že je úplně zdravý"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Jak se pak dostával do práce?",
+          "options": [
+            "Autem",
+            "Na kole",
+            "Pěšky"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Co mu pomohlo v zimě?",
+          "options": [
+            "Cvičil s kolegy",
+            "Jezdil na hory",
+            "Bral vitamíny"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "Just two years ago I weighed almost a hundred kilos. I worked as a programmer in Ostrava, I sat at the computer all day and in front of the TV in the evening. I ate mainly at fast-food places and from the vending machines at work, and I only did sport on holiday. At a check-up my GP told me I had high blood pressure and that I should start doing something about it.\n\nAt first I was annoyed, but then I realised she was right. I started slowly. I stopped driving to work and walked instead; there and back it was almost six kilometres. Instead of sweets I took fruit and nuts to the office. At weekends I went cycling with friends in the Beskydy mountains.\n\nAfter six months I had lost twelve kilos. Then I joined a gym and started going swimming. The hardest thing was keeping it up in winter, when it's dark outside and you don't feel like doing anything. It helped that I trained with colleagues and didn't want to let them down.\n\nToday I weigh eighty-five kilos, I sleep better and I have more energy. I'm not on any strict diet, I just eat regularly and sensibly. And my blood pressure? According to my doctor, it's fine."
+    },
+    {
+      "id": "b1-04-r2",
+      "title": "U praktického lékaře",
+      "text": "A: Dobrý den, paní Králová, posaďte se. Co vás ke mně přivádí?\nB: Dobrý den, pane doktore. Přišla jsem na preventivní prohlídku. A poslední dobou jsem pořád unavená.\nA: Jak spíte?\nB: Špatně. Chodím spát pozdě, protože večer ještě odpovídám na e-maily. V práci mám toho moc.\nA: Kolik hodin denně sedíte?\nB: Asi deset. V kanceláři i doma.\nA: A kolik kávy denně vypijete?\nB: Čtyři, někdy pět šálků. Bez kávy bych to nezvládla.\nA: A pohyb? Sportujete?\nB: Dřív jsem chodila na jógu, ale teď na to nemám čas.\nA: Rozumím. Výsledky krve máte dobré, jen máte trochu málo železa. Předepíšu vám železo na tři měsíce. Ale hlavní lék je jinde.\nB: Myslíte spánek?\nA: Ano. Zkuste chodit spát před jedenáctou a hodinu před spaním nesahejte na mobil. A každý den aspoň půl hodiny chůze, klidně cestou z práce. A kávu pijte jen dopoledne.\nB: To zkusím. A můžu brát nějaké vitamíny?\nA: Můžete, ale doplňky stravy zdravou stravu nenahradí. Jezte víc zeleniny a luštěnin.\nB: Dobře. Děkuji, pane doktore.\nA: Za tři měsíce se přijďte ukázat a uvidíme, jak se cítíte.",
+      "glossary": [
+        {
+          "t": "poslední dobou",
+          "s": "lately"
+        },
+        {
+          "t": "krev",
+          "s": "blood"
+        },
+        {
+          "t": "železo",
+          "s": "iron"
+        },
+        {
+          "t": "předepsat",
+          "s": "to prescribe"
+        },
+        {
+          "t": "lék",
+          "s": "medicine, cure"
+        },
+        {
+          "t": "sahat na",
+          "s": "to touch"
+        },
+        {
+          "t": "chůze",
+          "s": "walking"
+        },
+        {
+          "t": "nahradit",
+          "s": "to replace"
+        },
+        {
+          "t": "přijít se ukázat",
+          "s": "to come back for a check"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Proč přišla paní Králová k lékaři?",
+          "options": [
+            "Na preventivní prohlídku",
+            "Kvůli alergii",
+            "Pro nové brýle"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Čeho má v krvi málo?",
+          "options": [
+            "Cukru",
+            "Železa",
+            "Vitamínu C"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Co jí lékař doporučil?",
+          "options": [
+            "Chodit spát před jedenáctou",
+            "Přestat pracovat",
+            "Jet k moři"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kdy má přijít znovu?",
+          "options": [
+            "Za týden",
+            "Za rok",
+            "Za tři měsíce"
+          ],
+          "answer": 2
+        }
+      ],
+      "translation": "A: Good morning, Ms Králová, have a seat. What brings you here?\nB: Good morning, doctor. I've come for a check-up. And lately I've been tired all the time.\nA: How are you sleeping?\nB: Badly. I go to bed late because in the evening I'm still answering e-mails. I've got too much on at work.\nA: How many hours a day do you spend sitting?\nB: About ten. At the office and at home.\nA: And how much coffee do you drink a day?\nB: Four, sometimes five cups. I couldn't manage without coffee.\nA: And exercise? Do you do any sport?\nB: I used to go to yoga, but now I don't have time.\nA: I see. Your blood results are good, you're just a little low on iron. I'll prescribe you iron for three months. But the main cure is elsewhere.\nB: You mean sleep?\nA: Yes. Try going to bed before eleven, and don't touch your phone for an hour before you sleep. And at least half an hour of walking every day, on your way home from work, for example. And only drink coffee in the morning.\nB: I'll try. And can I take some vitamins?\nA: You can, but food supplements won't replace a healthy diet. Eat more vegetables and pulses.\nB: All right. Thank you, doctor.\nA: Come back in three months and we'll see how you feel."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "b1-04-s1",
+      "task": "Describe your lifestyle: what you eat, how much you move and sleep, and what you would like to change. (6–8 sentences)",
+      "useful": [
+        "Snažím se …",
+        "Většinou jím …",
+        "Cvičím / běhám …",
+        "Málo spím, protože …",
+        "Chtěl/a bych …"
+      ],
+      "model": "Snažím se žít zdravě, ale ne vždycky se mi to daří. Většinou jím doma a vařím hodně zeleniny a luštěnin. Bohužel mám rád sladkosti, hlavně večer u televize. Dvakrát týdně chodím plavat a o víkendech jezdím na kole. V práci ale sedím celý den u počítače. Málo spím, protože chodím spát po půlnoci. Chtěl bych chodit spát dřív a přestat pít tolik kávy."
+    },
+    {
+      "id": "b1-04-s2",
+      "task": "A friend is stressed and always tired. Give them advice: what they should do and what they should stop doing. (5–7 sentences)",
+      "useful": [
+        "Měl/a bys …",
+        "Zkus …",
+        "Nemusíš …",
+        "Na tvém místě bych …",
+        "Škodí to zdraví."
+      ],
+      "model": "Měla bys víc spát, aspoň sedm hodin denně. Zkus večer vypnout mobil a nepracovat. Na tvém místě bych začala chodit na jógu nebo aspoň na procházky. Pohyb na čerstvém vzduchu pomáhá proti stresu. Nepij tolik kávy, škodí to spánku. A když toho máš v práci moc, řekni to vedoucí."
+    },
+    {
+      "id": "b1-04-s3",
+      "task": "Tell where and with whom you do sport or relax: use the instrumental and locative plural (s kamarády, s dětmi; v parcích, v horách). (5–6 sentences)",
+      "useful": [
+        "s kamarády / s kolegy / s dětmi",
+        "v horách / v parcích / v bazénech",
+        "O víkendech …",
+        "Nejradši …"
+      ],
+      "model": "O víkendech chodím s kamarády po horách, nejčastěji v Jeseníkách. V zimě tam jezdíme na běžkách. Ve všední dny běhám s kolegyněmi v parcích kolem řeky. S dětmi chodíme plavat do bazénu, děti tam mají tobogány. Nejradši ale odpočívám doma s knihou."
+    }
+  ]
+}

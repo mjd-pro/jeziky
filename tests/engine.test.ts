@@ -9,11 +9,11 @@ const pack = getPack('cs-sl')!;
 const course: Course = { id: 'c1', person: 'p1', pack: 'cs-sl', level: 'A1', newPerDay: 8, minutes: 15, weeklyGoal: 5, created: Date.parse('2026-09-01T10:00:00') };
 
 describe('pack', () => {
-  it('loads 20 units with unique ids', () => {
-    expect(pack.units.length).toBe(20);
+  it('loads 30 units (A1–B1) with unique ids', () => {
+    expect(pack.units.length).toBe(30);
     const ids = new Set<string>();
     for (const u of pack.units) for (const i of u.items) { expect(ids.has(i.id)).toBe(false); ids.add(i.id); }
-    expect(ids.size).toBeGreaterThan(700);
+    expect(ids.size).toBeGreaterThan(1000);
     expect(pack.resources.length).toBeGreaterThan(30);
   });
   it('drills are well-formed', () => {
@@ -109,7 +109,8 @@ describe('progress + tips', () => {
     const v = computeView(course, pack, []);
     const lp = levelProgress(v);
     expect(lp.find((l) => l.level === 'A1')!.total).toBeGreaterThan(300);
-    expect(lp.find((l) => l.level === 'B1')!.total).toBe(0);
+    expect(lp.find((l) => l.level === 'B1')!.total).toBeGreaterThan(300);
+    expect(lp.find((l) => l.level === 'B2')?.total ?? 0).toBe(0);
     const types = new Set([0, 1, 2, 3].map((d) => pickResource(v, Date.parse('2026-10-03T10:00:00') + d * 86400_000)!.type));
     expect(types.size).toBeGreaterThanOrEqual(3);
   });

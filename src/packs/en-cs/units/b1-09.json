@@ -1,0 +1,1093 @@
+{
+  "id": "b1-09",
+  "level": "B1",
+  "order": 9,
+  "title": {
+    "t": "Peníze a služby",
+    "s": "Money and services"
+  },
+  "intro": "Bank accounts, cards, loans, insurance and complaints. You learn verbs that take the genitive (bát se, zeptat se) and how to understand everyday spoken Czech, which differs from the written standard. The second text is deliberately colloquial.",
+  "items": [
+    {
+      "id": "b1-09-001",
+      "kind": "word",
+      "t": "účet",
+      "s": "(bank) account; bill",
+      "pos": "noun",
+      "g": "m",
+      "forms": "účet, účtu",
+      "n": "Both \"bank account\" and \"the bill\" in a restaurant: Zaplatím účet.",
+      "ex": {
+        "t": "Chci si otevřít účet.",
+        "s": "I want to open an account."
+      },
+      "tags": [
+        "bank"
+      ]
+    },
+    {
+      "id": "b1-09-002",
+      "kind": "word",
+      "t": "platební karta",
+      "s": "payment card",
+      "pos": "noun",
+      "g": "f",
+      "forms": "platební karta, platební karty",
+      "n": "Debit card = debetní karta, credit card = kreditní karta.",
+      "ex": {
+        "t": "Platební kartu mám v mobilu.",
+        "s": "I have my payment card on my phone."
+      },
+      "tags": [
+        "bank"
+      ]
+    },
+    {
+      "id": "b1-09-004",
+      "kind": "word",
+      "t": "bankomat",
+      "s": "cash machine, ATM",
+      "pos": "noun",
+      "g": "m",
+      "forms": "bankomat, bankomatu",
+      "ex": {
+        "t": "Bankomat je hned vedle pošty.",
+        "s": "The cash machine is right next to the post office."
+      },
+      "tags": [
+        "bank"
+      ]
+    },
+    {
+      "id": "b1-09-005",
+      "kind": "word",
+      "t": "vybrat",
+      "s": "to withdraw (money); to choose",
+      "pos": "verb",
+      "forms": "vybrat, vyberu",
+      "n": "Perfective; imperfective vybírat. Vybrat peníze z bankomatu.",
+      "ex": {
+        "t": "Musím vybrat peníze.",
+        "s": "I need to get some cash out."
+      },
+      "tags": [
+        "bank"
+      ]
+    },
+    {
+      "id": "b1-09-006",
+      "kind": "word",
+      "t": "převést",
+      "s": "to transfer (money)",
+      "pos": "verb",
+      "forms": "převést, převedu",
+      "n": "Perfective; imperfective převádět.",
+      "ex": {
+        "t": "Peníze vám převedu na účet.",
+        "s": "I'll transfer the money to your account."
+      },
+      "tags": [
+        "bank"
+      ]
+    },
+    {
+      "id": "b1-09-007",
+      "kind": "word",
+      "t": "převod",
+      "s": "(bank) transfer",
+      "pos": "noun",
+      "g": "m",
+      "forms": "převod, převodu",
+      "n": "Platba převodem = payment by bank transfer.",
+      "ex": {
+        "t": "Zaplatil jsem převodem.",
+        "s": "I paid by bank transfer."
+      },
+      "tags": [
+        "bank"
+      ]
+    },
+    {
+      "id": "b1-09-008",
+      "kind": "word",
+      "t": "spořit",
+      "s": "to save (money)",
+      "pos": "verb",
+      "forms": "spořit, spořím",
+      "n": "Imperfective; perfective naspořit. Spořit na něco = to save up for something.",
+      "ex": {
+        "t": "Spoříme na nové auto.",
+        "s": "We're saving up for a new car."
+      },
+      "tags": [
+        "bank"
+      ]
+    },
+    {
+      "id": "b1-09-009",
+      "kind": "word",
+      "t": "půjčka",
+      "s": "loan",
+      "pos": "noun",
+      "g": "f",
+      "forms": "půjčka, půjčky",
+      "n": "Hypotéka = mortgage.",
+      "ex": {
+        "t": "Na kuchyň jsme si vzali půjčku.",
+        "s": "We took out a loan for the kitchen."
+      },
+      "tags": [
+        "bank"
+      ]
+    },
+    {
+      "id": "b1-09-010",
+      "kind": "word",
+      "t": "splátka",
+      "s": "instalment, repayment",
+      "pos": "noun",
+      "g": "f",
+      "forms": "splátka, splátky",
+      "n": "Na splátky = in instalments.",
+      "ex": {
+        "t": "Měsíční splátka je dost vysoká.",
+        "s": "The monthly repayment is quite high."
+      },
+      "tags": [
+        "bank"
+      ]
+    },
+    {
+      "id": "b1-09-011",
+      "kind": "word",
+      "t": "úrok",
+      "s": "interest (on money)",
+      "pos": "noun",
+      "g": "m",
+      "forms": "úrok, úroku",
+      "n": "Úroková sazba = interest rate.",
+      "ex": {
+        "t": "Jaký je úrok z půjčky?",
+        "s": "What is the interest on the loan?"
+      },
+      "tags": [
+        "bank"
+      ]
+    },
+    {
+      "id": "b1-09-013",
+      "kind": "word",
+      "t": "dluh",
+      "s": "debt",
+      "pos": "noun",
+      "g": "m",
+      "forms": "dluh, dluhu",
+      "n": "Mít dluhy = to be in debt.",
+      "ex": {
+        "t": "Konečně jsme splatili všechny dluhy.",
+        "s": "We've finally paid off all our debts."
+      },
+      "tags": [
+        "bank"
+      ]
+    },
+    {
+      "id": "b1-09-014",
+      "kind": "word",
+      "t": "dlužit",
+      "s": "to owe",
+      "pos": "verb",
+      "forms": "dlužit, dlužím",
+      "n": "Imperfective; no direct perfective partner. Dlužit někomu (dative) něco.",
+      "ex": {
+        "t": "Kolik ti dlužím?",
+        "s": "How much do I owe you?"
+      },
+      "tags": [
+        "bank"
+      ]
+    },
+    {
+      "id": "b1-09-015",
+      "kind": "word",
+      "t": "miliarda",
+      "s": "billion (a thousand million)",
+      "pos": "noun",
+      "g": "f",
+      "forms": "miliarda, miliardy",
+      "n": "English billion = miliarda.",
+      "ex": {
+        "t": "Stavba stála dvě miliardy korun.",
+        "s": "The building cost two billion crowns."
+      },
+      "tags": [
+        "bank"
+      ]
+    },
+    {
+      "id": "b1-09-016",
+      "kind": "word",
+      "t": "bilion",
+      "s": "trillion (a million million)",
+      "pos": "noun",
+      "g": "m",
+      "forms": "bilion, bilionu",
+      "n": "Not an English billion! Czech bilion = 10¹².",
+      "ex": {
+        "t": "Bilion je tisíc miliard.",
+        "s": "A trillion is a thousand billion."
+      },
+      "ff": {
+        "cs": "billion",
+        "cs_means": "miliarda"
+      },
+      "tags": [
+        "bank"
+      ]
+    },
+    {
+      "id": "b1-09-017",
+      "kind": "word",
+      "t": "pobočka",
+      "s": "branch (of a bank, firm)",
+      "pos": "noun",
+      "g": "f",
+      "forms": "pobočka, pobočky",
+      "ex": {
+        "t": "Na pobočce jsem čekal půl hodiny.",
+        "s": "I waited half an hour at the branch."
+      },
+      "tags": [
+        "services"
+      ]
+    },
+    {
+      "id": "b1-09-018",
+      "kind": "word",
+      "t": "pojištění",
+      "s": "insurance",
+      "pos": "noun",
+      "g": "n",
+      "forms": "pojištění, pojištění",
+      "n": "Cestovní pojištění = travel insurance; pojistit (se) = to insure.",
+      "ex": {
+        "t": "Máte cestovní pojištění?",
+        "s": "Do you have travel insurance?"
+      },
+      "tags": [
+        "insurance"
+      ]
+    },
+    {
+      "id": "b1-09-019",
+      "kind": "word",
+      "t": "pojišťovna",
+      "s": "insurance company",
+      "pos": "noun",
+      "g": "f",
+      "forms": "pojišťovna, pojišťovny",
+      "n": "Zdravotní pojišťovna = health insurance fund.",
+      "ex": {
+        "t": "Zavolal jsem do pojišťovny.",
+        "s": "I rang the insurance company."
+      },
+      "tags": [
+        "insurance"
+      ]
+    },
+    {
+      "id": "b1-09-020",
+      "kind": "word",
+      "t": "škoda",
+      "s": "damage; a pity",
+      "pos": "noun",
+      "g": "f",
+      "forms": "škoda, škody",
+      "n": "To je škoda = that's a pity. Způsobit škodu = to cause damage.",
+      "ex": {
+        "t": "Pojišťovna škodu zaplatila.",
+        "s": "The insurance company paid for the damage."
+      },
+      "tags": [
+        "insurance"
+      ]
+    },
+    {
+      "id": "b1-09-024",
+      "kind": "word",
+      "t": "reklamace",
+      "s": "complaint about faulty goods, warranty claim",
+      "pos": "noun",
+      "g": "f",
+      "forms": "reklamace, reklamace",
+      "n": "The formal procedure for returning faulty goods; a complaint about service is stížnost.",
+      "ex": {
+        "t": "Reklamaci vyřídíme do třiceti dnů.",
+        "s": "We'll deal with the claim within thirty days."
+      },
+      "tags": [
+        "complaints"
+      ]
+    },
+    {
+      "id": "b1-09-025",
+      "kind": "word",
+      "t": "reklamovat",
+      "s": "to return (faulty goods) under warranty",
+      "pos": "verb",
+      "forms": "reklamovat, reklamuji",
+      "n": "Works as both imperfective and perfective; zareklamovat is also common.",
+      "ex": {
+        "t": "Boty jsem reklamoval po měsíci.",
+        "s": "I took the shoes back as faulty after a month."
+      },
+      "tags": [
+        "complaints"
+      ]
+    },
+    {
+      "id": "b1-09-026",
+      "kind": "word",
+      "t": "záruka",
+      "s": "guarantee, warranty",
+      "pos": "noun",
+      "g": "f",
+      "forms": "záruka, záruky",
+      "n": "V záruce = under warranty.",
+      "ex": {
+        "t": "Na pračku je záruka dva roky.",
+        "s": "The washing machine has a two-year warranty."
+      },
+      "tags": [
+        "complaints"
+      ]
+    },
+    {
+      "id": "b1-09-028",
+      "kind": "word",
+      "t": "stížnost",
+      "s": "complaint (about service, behaviour)",
+      "pos": "noun",
+      "g": "f",
+      "forms": "stížnost, stížnosti",
+      "n": "Podat stížnost = to make a formal complaint.",
+      "ex": {
+        "t": "Podal jsem stížnost na řidiče.",
+        "s": "I made a complaint about the driver."
+      },
+      "tags": [
+        "complaints"
+      ]
+    },
+    {
+      "id": "b1-09-031",
+      "kind": "word",
+      "t": "zeptat se",
+      "s": "to ask (a question)",
+      "pos": "verb",
+      "forms": "zeptat se, zeptám se",
+      "n": "Perfective; imperfective ptát se. Zeptat se koho (genitive) na co (accusative).",
+      "ex": {
+        "t": "Zeptejte se na pobočce.",
+        "s": "Ask at the branch."
+      },
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "id": "b1-09-032",
+      "kind": "word",
+      "t": "vážit si",
+      "s": "to value, to appreciate",
+      "pos": "verb",
+      "forms": "vážit si, vážím si",
+      "n": "Imperfective; no perfective. Takes the genitive: vážím si vaší pomoci. Vážit (without si) = to weigh.",
+      "ex": {
+        "t": "Vážím si vaší trpělivosti.",
+        "s": "I appreciate your patience."
+      },
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "id": "b1-09-033",
+      "kind": "phrase",
+      "t": "Můžu platit kartou?",
+      "s": "Can I pay by card?",
+      "pos": "phrase",
+      "n": "Formal: Mohu platit kartou?",
+      "tags": [
+        "phrases"
+      ]
+    },
+    {
+      "id": "b1-09-034",
+      "kind": "phrase",
+      "t": "Zaplatím v hotovosti.",
+      "s": "I'll pay in cash.",
+      "pos": "phrase",
+      "tags": [
+        "phrases"
+      ]
+    },
+    {
+      "id": "b1-09-035",
+      "kind": "phrase",
+      "t": "Chtěl bych si stěžovat.",
+      "s": "I'd like to make a complaint.",
+      "pos": "phrase",
+      "n": "A woman says: Chtěla bych si stěžovat.",
+      "tags": [
+        "complaints"
+      ]
+    },
+    {
+      "id": "b1-09-036",
+      "kind": "phrase",
+      "t": "Je to ještě v záruce?",
+      "s": "Is it still under warranty?",
+      "pos": "phrase",
+      "tags": [
+        "complaints"
+      ]
+    },
+    {
+      "id": "b1-09-037",
+      "kind": "phrase",
+      "t": "nahlásit pojistnou událost",
+      "s": "to report an insurance claim",
+      "pos": "phrase",
+      "n": "pojistná událost = an insured event (accident, theft, damage).",
+      "ex": {
+        "t": "Pojistnou událost můžete nahlásit online.",
+        "s": "You can report the claim online."
+      },
+      "tags": [
+        "insurance"
+      ]
+    },
+    {
+      "id": "b1-09-038",
+      "kind": "phrase",
+      "t": "zákaznická linka",
+      "s": "customer helpline",
+      "pos": "phrase",
+      "n": "Also infolinka.",
+      "ex": {
+        "t": "Zavolejte na zákaznickou linku.",
+        "s": "Call the customer helpline."
+      },
+      "tags": [
+        "services"
+      ]
+    },
+    {
+      "id": "b1-09-039",
+      "kind": "phrase",
+      "t": "vrátit peníze",
+      "s": "to refund (money)",
+      "pos": "phrase",
+      "n": "vrátit, vrátím = to give back, to return.",
+      "ex": {
+        "t": "Peníze vám vrátíme na účet.",
+        "s": "We'll refund the money to your account."
+      },
+      "tags": [
+        "complaints"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b1-09-g1",
+      "title": "Verbs with the genitive: bát se, zeptat se …",
+      "body": [
+        {
+          "p": "Some common Czech verbs take a **genitive** object where English has a direct object or a preposition. Learn them together with the case: bát se **koho / čeho**, zeptat se **koho**."
+        },
+        {
+          "table": [
+            [
+              "verb",
+              "English",
+              "example"
+            ],
+            [
+              "bát se",
+              "to be afraid of",
+              "Bojím se psa. Bojí se dluhů."
+            ],
+            [
+              "zeptat se / ptát se",
+              "to ask (someone)",
+              "Zeptej se úřednice."
+            ],
+            [
+              "vážit si",
+              "to value, to appreciate",
+              "Vážím si vaší pomoci."
+            ],
+            [
+              "všimnout si",
+              "to notice",
+              "Všiml jsem si chyby."
+            ],
+            [
+              "týkat se",
+              "to concern",
+              "Týká se to všech klientů."
+            ],
+            [
+              "zbavit se",
+              "to get rid of",
+              "Chci se zbavit dluhu."
+            ],
+            [
+              "účastnit se",
+              "to take part in",
+              "Účastnil se schůze."
+            ],
+            [
+              "dosáhnout",
+              "to reach, to achieve",
+              "Dosáhli jsme dohody."
+            ]
+          ]
+        },
+        {
+          "p": "**zeptat se** vs **požádat**: zeptat se koho (gen) **na** co (acc) = to ask a question: Zeptal jsem se paní na cestu. **požádat** koho (acc) **o** co (acc) = to ask for, to request: Požádal jsem banku o půjčku."
+        },
+        {
+          "ex": [
+            [
+              "Nebojte se zeptat, je to zdarma.",
+              "Don't be afraid to ask, it's free."
+            ],
+            [
+              "Zeptejte se pracovníka na pobočce.",
+              "Ask the member of staff at the branch."
+            ],
+            [
+              "Změna se týká jen nových smluv.",
+              "The change only concerns new contracts."
+            ]
+          ]
+        },
+        {
+          "tip": "Pronouns in the genitive: mě, tebe / tě, jeho / ho, jí, nás, vás, jich. Zeptám se jí. Nebojte se nás."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-09-g1-d1",
+          "kind": "choice",
+          "prompt": "Bojím se ___ v cizí měně.",
+          "cs": "I'm afraid of a loan in a foreign currency.",
+          "options": [
+            "půjčku",
+            "půjčky",
+            "půjčce"
+          ],
+          "answer": 1,
+          "explain": "bát se + genitive: půjčky."
+        },
+        {
+          "id": "b1-09-g1-d2",
+          "kind": "fill",
+          "prompt": "Zeptej se ___, kolik to stojí.",
+          "cs": "Ask Petr how much it costs.",
+          "answers": [
+            "Petra"
+          ],
+          "explain": "zeptat se + genitive: Petr → Petra."
+        },
+        {
+          "id": "b1-09-g1-d3",
+          "kind": "choice",
+          "prompt": "Všimla jsem si ___ na účtu.",
+          "cs": "I noticed a strange fee on the account.",
+          "options": [
+            "divný poplatek",
+            "divného poplatku",
+            "divnému poplatku"
+          ],
+          "answer": 1,
+          "explain": "všimnout si + genitive."
+        },
+        {
+          "id": "b1-09-g1-d4",
+          "kind": "choice",
+          "prompt": "Ta změna se ___ netýká.",
+          "cs": "That change doesn't concern you.",
+          "options": [
+            "vás",
+            "vám",
+            "vy"
+          ],
+          "answer": 0,
+          "explain": "týkat se + genitive: vás."
+        },
+        {
+          "id": "b1-09-g1-d5",
+          "kind": "choice",
+          "prompt": "Požádal jsem banku o ___.",
+          "cs": "I asked the bank for a loan.",
+          "options": [
+            "půjčky",
+            "půjčku",
+            "půjčce"
+          ],
+          "answer": 1,
+          "explain": "požádat o + accusative: o půjčku."
+        },
+        {
+          "id": "b1-09-g1-d6",
+          "kind": "fill",
+          "prompt": "Chceme se zbavit ___.",
+          "cs": "We want to get rid of the debt.",
+          "answers": [
+            "dluhu"
+          ],
+          "explain": "zbavit se + genitive: dluh → dluhu."
+        },
+        {
+          "id": "b1-09-g1-d7",
+          "kind": "order",
+          "words": [
+            "Vážím",
+            "si",
+            "vaší",
+            "pomoci"
+          ],
+          "answer": "Vážím si vaší pomoci",
+          "cs": "I appreciate your help.",
+          "explain": "vážit si + genitive: vaše pomoc → vaší pomoci."
+        },
+        {
+          "id": "b1-09-g1-d8",
+          "kind": "choice",
+          "prompt": "Zeptala se ___ na cestu.",
+          "cs": "She asked him the way.",
+          "options": [
+            "ho",
+            "mu",
+            "on"
+          ],
+          "answer": 0,
+          "explain": "zeptat se + genitive: ho (= jeho)."
+        }
+      ]
+    },
+    {
+      "id": "b1-09-g2",
+      "title": "Spoken Czech: recognise it, write the standard",
+      "body": [
+        {
+          "p": "What you hear in shops, on the phone and on TV, especially in Bohemia, is often **obecná čeština** (common Czech), not the written standard. You don't need to speak it, but you need to understand it. A few patterns cover most of it:"
+        },
+        {
+          "table": [
+            [
+              "standard",
+              "spoken",
+              "pattern"
+            ],
+            [
+              "dobrý, nový",
+              "dobrej, novej",
+              "-ý → -ej"
+            ],
+            [
+              "být, mýt, sýr",
+              "bejt, mejt, sejr",
+              "ý → ej in the stem"
+            ],
+            [
+              "dobrého, nového",
+              "dobrýho, novýho",
+              "-ého → -ýho"
+            ],
+            [
+              "mléko, létat",
+              "mlíko, lítat",
+              "é → í"
+            ],
+            [
+              "dobré ženy, malé děti",
+              "dobrý ženy, malý děti",
+              "plural adjectives → -ý"
+            ],
+            [
+              "s dětmi, s kamarády",
+              "s dětma, s kamarádama",
+              "instrumental plural -ma"
+            ],
+            [
+              "dělají, nezaplatí",
+              "dělaj, nezaplatěj",
+              "3rd person plural shortened"
+            ],
+            [
+              "okno, oběd",
+              "vokno, voběd",
+              "v- before o- at the start"
+            ]
+          ]
+        },
+        {
+          "p": "**-ej-**: long ý often becomes **ej**: bejt (být), novej (nový). In adjective endings it is everywhere: To je dobrej nápad = To je dobrý nápad."
+        },
+        {
+          "p": "**-ma**: the instrumental plural ends in **-ma** in speech for all genders: s klukama, s holkama, s našima (with my parents). In writing always -y / -ami / -mi."
+        },
+        {
+          "ex": [
+            [
+              "Máte tam novej poplatek.",
+              "You've got a new fee there. (standard: nový)"
+            ],
+            [
+              "Byli jsme tam s klukama.",
+              "We were there with the boys. (standard: s kluky)"
+            ],
+            [
+              "Zavolej mi, až budeš doma, jo?",
+              "Call me when you're home, OK? (jo = ano)"
+            ]
+          ]
+        },
+        {
+          "tip": "Other words you will hear all the time: jo (ano), furt (pořád), dyť (vždyť), teda (tedy), čau (ahoj). Moravian speakers use these patterns much less. In anything you write (e-mails, forms, complaints), use the standard forms."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-09-g2-d1",
+          "kind": "choice",
+          "prompt": "„Máte tam starej účet.“ = Máte tam ___ účet.",
+          "cs": "You've got an old account there.",
+          "options": [
+            "starý",
+            "stará",
+            "staré"
+          ],
+          "answer": 0,
+          "explain": "Spoken -ej = standard -ý."
+        },
+        {
+          "id": "b1-09-g2-d2",
+          "kind": "choice",
+          "prompt": "„Byla jsem tam s holkama.“ = Byla jsem tam s ___.",
+          "cs": "I was there with the girls.",
+          "options": [
+            "holky",
+            "holkami",
+            "holkách"
+          ],
+          "answer": 1,
+          "explain": "Spoken -ma = standard -ami."
+        },
+        {
+          "id": "b1-09-g2-d3",
+          "kind": "fill",
+          "prompt": "„Musíte bejt doma.“ = Musíte ___ doma.",
+          "cs": "You have to be at home.",
+          "answers": [
+            "být"
+          ],
+          "explain": "bejt = být."
+        },
+        {
+          "id": "b1-09-g2-d4",
+          "kind": "choice",
+          "prompt": "„Dělaj to furt.“ = ___ to pořád.",
+          "cs": "They do it all the time.",
+          "options": [
+            "Dělá",
+            "Dělají",
+            "Dělali"
+          ],
+          "answer": 1,
+          "explain": "dělaj = dělají; furt = pořád."
+        },
+        {
+          "id": "b1-09-g2-d5",
+          "kind": "fill",
+          "prompt": "„Chci mlíko.“ = Chci ___.",
+          "cs": "I want milk.",
+          "answers": [
+            "mléko"
+          ],
+          "explain": "Spoken í often stands for standard é."
+        },
+        {
+          "id": "b1-09-g2-d6",
+          "kind": "choice",
+          "prompt": "„Šli jsme s dětma.“ = Šli jsme s ___.",
+          "cs": "We went with the children.",
+          "options": [
+            "dětmi",
+            "děti",
+            "dětem"
+          ],
+          "answer": 0,
+          "explain": "Standard instrumental plural: s dětmi."
+        },
+        {
+          "id": "b1-09-g2-d7",
+          "kind": "order",
+          "words": [
+            "Byli",
+            "jsme",
+            "tam",
+            "s",
+            "kamarády"
+          ],
+          "answer": "Byli jsme tam s kamarády",
+          "cs": "We were there with friends. (spoken: s kamarádama)",
+          "explain": "In writing: s kamarády."
+        },
+        {
+          "id": "b1-09-g2-d8",
+          "kind": "choice",
+          "prompt": "„Voběd je v jednu.“ = ___ je v jednu.",
+          "cs": "Lunch is at one.",
+          "options": [
+            "Oběd",
+            "Obědy",
+            "Obědem"
+          ],
+          "answer": 0,
+          "explain": "Spoken v- before o- disappears in the standard: oběd."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "b1-09-r1",
+      "title": "Reklamace kávovaru",
+      "text": "Předmět: Reklamace kávovaru – objednávka č. 24518\n\nDobrý den,\ndne 3. října jsem si ve vašem e-shopu koupil kávovar, který jsem zaplatil předem kartou. Po pěti týdnech používání přestal ohřívat vodu: káva je studená a na displeji svítí chyba E4. Stejný problém se objeví i po vypnutí a novém zapnutí přístroje. Postupoval jsem podle návodu, přístroj jsem odvápnil a vyčistil, ale nepomohlo to. Na vaší zákaznické lince mi řekli, že jde o vadu, na kterou se vztahuje záruka.\nKávovar jsem vám minulé pondělí poslal zpět i s účtenkou a popisem závady. Od té doby jsem od vás nedostal žádnou zprávu, ačkoli jsem dvakrát volal. Pokaždé mi pracovník slíbil, že se mi do druhého dne ozve, ale nikdo se neozval. Nerad bych zůstal bez kávovaru několik týdnů, protože ho denně používám i pro práci z domova.\nRád bych se proto zeptal, v jakém stavu je moje reklamace a kdy ji vyřídíte. Pokud kávovar nepůjde opravit, žádám o výměnu za nový kus, nebo o vrácení peněz na můj účet. Číslo účtu vám rád pošlu.\nV příloze posílám fotografii displeje. Potvrďte mi prosím přijetí tohoto e-mailu.\n\nDěkuji za odpověď.\nS pozdravem\nJakub Novotný",
+      "glossary": [
+        {
+          "t": "kávovar",
+          "s": "coffee machine"
+        },
+        {
+          "t": "předem",
+          "s": "in advance"
+        },
+        {
+          "t": "ohřívat",
+          "s": "to heat"
+        },
+        {
+          "t": "odvápnit",
+          "s": "to descale"
+        },
+        {
+          "t": "vada, závada",
+          "s": "fault, defect"
+        },
+        {
+          "t": "vztahovat se na",
+          "s": "to apply to"
+        },
+        {
+          "t": "vyřídit",
+          "s": "to deal with, to settle"
+        },
+        {
+          "t": "výměna",
+          "s": "exchange, replacement"
+        },
+        {
+          "t": "kus",
+          "s": "item, piece"
+        },
+        {
+          "t": "přijetí",
+          "s": "receipt (of a message)"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Co je s kávovarem?",
+          "options": [
+            "Neohřívá vodu",
+            "Nejde zapnout",
+            "Teče z něj voda"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Co Jakub poslal spolu s kávovarem?",
+          "options": [
+            "Účtenku a popis závady",
+            "Jen návod",
+            "Fotografie"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Proč Jakub píše e-mail?",
+          "options": [
+            "Nikdo se mu neozval",
+            "Chce koupit další kávovar",
+            "Chce zrušit objednávku"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Co chce, když kávovar nepůjde opravit?",
+          "options": [
+            "Výměnu nebo vrácení peněz",
+            "Slevu na další nákup",
+            "Jiný model za příplatek"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "Subject: Complaint about a coffee machine – order no. 24518\n\nHello,\non 3 October I bought a coffee machine in your online shop and paid for it in advance by card. After five weeks of use it stopped heating the water: the coffee is cold and error E4 shows on the display. The same problem appears even after switching the machine off and on again. I followed the instructions and descaled and cleaned the machine, but it didn't help. Your customer helpline told me it was a fault covered by the warranty.\nLast Monday I sent the coffee machine back to you with the receipt and a description of the fault. Since then I haven't received any message from you, although I have called twice. Each time a member of staff promised to get back to me by the next day, but nobody did. I wouldn't like to be without the coffee machine for several weeks, as I use it every day, also when working from home.\nI would therefore like to ask what the state of my claim is and when you will settle it. If the coffee machine cannot be repaired, I request an exchange for a new one, or a refund to my account. I will gladly send you my account number.\nI am attaching a photo of the display. Please confirm that you have received this e-mail.\n\nThank you for your reply.\nKind regards,\nJakub Novotný"
+    },
+    {
+      "id": "b1-09-r2",
+      "title": "Nabourané auto",
+      "text": "Honza: Čau Míšo, máš chvilku? Potřebuju poradit.\nMíša: Jasně, co se děje?\nHonza: Včera mi někdo na parkovišti u obchoďáku naboural auto. Celej zadní nárazník je rozbitej a ten člověk prostě odjel.\nMíša: To je blbý. Viděl to někdo?\nHonza: Jo, jedna paní si všimla jeho značky a nechala mi lísteček za stěračem. Ale bojím se, že pojišťovna stejně nebude chtít nic platit.\nMíša: Máš havarijní pojištění?\nHonza: Mám jenom povinný ručení.\nMíša: Tak z toho ti nic nezaplatěj. Ale když znáš jeho značku, zavolej policii. Pak to zaplatí jeho pojišťovna, ne tvoje.\nHonza: Myslíš? Nechci se s nikým soudit.\nMíša: Nebudeš. Policie zjistí, komu to auto patří, a ty pak nahlásíš pojistnou událost u jeho pojišťovny. My jsme to loni řešili s našima, trvalo to asi měsíc, ale peníze nakonec dostali.\nHonza: Dobře, tak zavolám. A ten lísteček si schovám. Je na něm i telefon té paní, prý to klidně dosvědčí.\nMíša: Určitě. A než dáš auto do opravy, vyfoť si ho ze všech stran. Pojišťovna se bude ptát na fotky.\nHonza: Díky moc, jsi zlatá.\nMíša: Není zač. Dej vědět, jak to dopadlo.",
+      "glossary": [
+        {
+          "t": "obchoďák (coll.)",
+          "s": "= obchodní centrum, shopping centre"
+        },
+        {
+          "t": "nabourat",
+          "s": "to crash into"
+        },
+        {
+          "t": "nárazník",
+          "s": "bumper"
+        },
+        {
+          "t": "celej, rozbitej (coll.)",
+          "s": "= celý, rozbitý (whole, broken)"
+        },
+        {
+          "t": "blbý (coll.)",
+          "s": "stupid; annoying"
+        },
+        {
+          "t": "značka",
+          "s": "number plate; brand"
+        },
+        {
+          "t": "stěrač",
+          "s": "windscreen wiper"
+        },
+        {
+          "t": "havarijní pojištění",
+          "s": "comprehensive car insurance"
+        },
+        {
+          "t": "povinný ručení (coll.)",
+          "s": "= povinné ručení, compulsory third-party insurance"
+        },
+        {
+          "t": "nezaplatěj (coll.)",
+          "s": "= nezaplatí"
+        },
+        {
+          "t": "soudit se",
+          "s": "to go to court"
+        },
+        {
+          "t": "s našima (coll.)",
+          "s": "= s našimi, with my parents"
+        },
+        {
+          "t": "dosvědčit",
+          "s": "to testify, to confirm as a witness"
+        },
+        {
+          "t": "dopadnout",
+          "s": "to turn out"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Co se stalo Honzovi?",
+          "options": [
+            "Někdo mu naboural auto",
+            "Ukradli mu auto",
+            "Ztratil klíče"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Jak Honza zjistí, kdo to byl?",
+          "options": [
+            "Jedna paní si všimla značky",
+            "Viděl to sám",
+            "Má v autě kameru"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Co mu Míša radí?",
+          "options": [
+            "Zavolat policii",
+            "Koupit si havarijní pojištění",
+            "Nic nedělat"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kdo nakonec zaplatí opravu?",
+          "options": [
+            "Pojišťovna toho řidiče",
+            "Honzova pojišťovna",
+            "Obchodní centrum"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "Honza: Hi Míša, have you got a minute? I need some advice.\nMíša: Sure, what's up?\nHonza: Yesterday somebody crashed into my car in the car park at the shopping centre. The whole rear bumper is smashed and the guy just drove off.\nMíša: That's annoying. Did anybody see it?\nHonza: Yes, a lady noticed his number plate and left me a note under the windscreen wiper. But I'm afraid the insurance company won't want to pay anything anyway.\nMíša: Have you got comprehensive insurance?\nHonza: Only third-party.\nMíša: Then they won't pay you anything from that. But if you know his number plate, call the police. Then his insurance company will pay, not yours.\nHonza: You think so? I don't want to go to court with anybody.\nMíša: You won't. The police will find out who the car belongs to, and then you report the claim to his insurance company. We dealt with this last year with my parents; it took about a month, but in the end they got the money.\nHonza: OK, I'll call them. And I'll keep that note. The lady's phone number is on it too; she says she's happy to be a witness.\nMíša: Definitely. And before you take the car in for repair, photograph it from all sides. The insurance company will ask for photos.\nHonza: Thanks a lot, you're a star.\nMíša: You're welcome. Let me know how it turns out."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "b1-09-s1",
+      "task": "You are at a bank branch: ask about opening an account, the card and the fees. Use zeptat se or bát se where natural. (5–6 sentences)",
+      "useful": [
+        "Dobrý den, chtěl/a bych si otevřít účet.",
+        "Chtěl/a bych se zeptat na …",
+        "Platí se nějaký poplatek za …?",
+        "Bojím se, že …"
+      ],
+      "model": "Dobrý den, chtěl bych si otevřít běžný účet. Chtěl bych se zeptat na poplatky. Platí se něco za vedení účtu nebo za výběr z bankomatu? Potřebuji také platební kartu, ideálně v mobilu. Bojím se trochu internetového bankovnictví, můžete mi ho ukázat? Děkuji, smlouvu si nejdřív přečtu doma."
+    },
+    {
+      "id": "b1-09-s2",
+      "task": "Phone customer service to complain about a product that stopped working: say what, when, what you have tried and what you want. Use standard Czech. (6 sentences)",
+      "useful": [
+        "Dobrý den, volám kvůli reklamaci.",
+        "Koupil/a jsem u vás …",
+        "Přestal/a fungovat po …",
+        "Chtěl/a bych výměnu / vrácení peněz."
+      ],
+      "model": "Dobrý den, volám kvůli reklamaci. Před měsícem jsem si u vás koupila vysavač. Minulý týden přestal fungovat, nejde vůbec zapnout. Zkusila jsem jinou zásuvku, ale nepomohlo to. Účtenku mám a vysavač je v záruce. Chtěla bych ho vyměnit za nový, nebo vrátit peníze."
+    },
+    {
+      "id": "b1-09-s3",
+      "task": "Retell Honza's story in standard Czech, replacing the colloquial forms. (5–6 sentences)",
+      "useful": [
+        "Honzovi někdo naboural auto …",
+        "Jedna paní si všimla …",
+        "Míša mu poradila, aby …",
+        "Opravu zaplatí …"
+      ],
+      "model": "Honzovi někdo naboural auto na parkovišti u obchodního centra. Celý zadní nárazník byl rozbitý a řidič odjel. Jedna paní si všimla jeho značky a nechala Honzovi lísteček. Honza má jen povinné ručení, takže jeho pojišťovna nic nezaplatí. Míša mu poradila, aby zavolal policii. Opravu pak zaplatí pojišťovna toho řidiče."
+    }
+  ]
+}

@@ -1,0 +1,1068 @@
+{
+  "id": "b1-05",
+  "level": "B1",
+  "order": 5,
+  "title": {
+    "t": "Stanovanje in sosedje",
+    "s": "Bydlení a sousedé"
+  },
+  "intro": "Naučíš se mluvit o nájmu, poplatcích, domovním řádu a vztazích se sousedy – jak o něco požádat, jak si zdvořile postěžovat. Z gramatiky si zopakuješ dvojné číslo ve všech pádech a zájmeno svoj.",
+  "items": [
+    {
+      "id": "b1-05-002",
+      "kind": "word",
+      "t": "najemnik",
+      "s": "nájemník",
+      "pos": "noun",
+      "g": "m",
+      "forms": "najemnik, najemnika",
+      "n": "Ženský tvar: najemnica.",
+      "alt": [
+        "najemnica"
+      ],
+      "ex": {
+        "t": "Prejšnji najemniki so pustili stanovanje v slabem stanju.",
+        "s": "Předchozí nájemníci nechali byt ve špatném stavu."
+      },
+      "tags": [
+        "housing"
+      ]
+    },
+    {
+      "id": "b1-05-003",
+      "kind": "word",
+      "t": "najemodajalec",
+      "s": "pronajímatel",
+      "pos": "noun",
+      "g": "m",
+      "forms": "najemodajalec, najemodajalca",
+      "ex": {
+        "t": "Najemodajalec je obljubil, da bo popravil pipo.",
+        "s": "Pronajímatel slíbil, že opraví kohoutek."
+      },
+      "tags": [
+        "housing"
+      ]
+    },
+    {
+      "id": "b1-05-005",
+      "kind": "word",
+      "t": "oddati",
+      "s": "pronajmout (komu), odevzdat",
+      "pos": "verb",
+      "forms": "oddati, oddam",
+      "n": "Nedokonavé: oddajati. Oddaja se stanovanje = Pronajme se byt.",
+      "ex": {
+        "t": "Lastnica je stanovanje oddala mladi družini.",
+        "s": "Majitelka pronajala byt mladé rodině."
+      },
+      "tags": [
+        "housing"
+      ]
+    },
+    {
+      "id": "b1-05-006",
+      "kind": "word",
+      "t": "lastnik",
+      "s": "majitel",
+      "pos": "noun",
+      "g": "m",
+      "forms": "lastnik, lastnika",
+      "n": "Ženský tvar: lastnica.",
+      "alt": [
+        "lastnica"
+      ],
+      "ex": {
+        "t": "Lastnik stanovanja živi v Avstriji.",
+        "s": "Majitel bytu žije v Rakousku."
+      },
+      "tags": [
+        "housing"
+      ]
+    },
+    {
+      "id": "b1-05-007",
+      "kind": "word",
+      "t": "stroški",
+      "s": "náklady, poplatky",
+      "pos": "noun",
+      "g": "pl",
+      "forms": "stroški, stroškov",
+      "n": "obratovalni stroški = provozní náklady (voda, odpad, úklid …).",
+      "ex": {
+        "t": "Najemnina je brez stroškov.",
+        "s": "Nájemné je bez poplatků."
+      },
+      "tags": [
+        "housing",
+        "money"
+      ]
+    },
+    {
+      "id": "b1-05-009",
+      "kind": "word",
+      "t": "varščina",
+      "s": "kauce",
+      "pos": "noun",
+      "g": "f",
+      "forms": "varščina, varščine",
+      "ex": {
+        "t": "Ko smo se izselili, so nam vrnili varščino.",
+        "s": "Když jsme se vystěhovali, vrátili nám kauci."
+      },
+      "tags": [
+        "housing",
+        "money"
+      ]
+    },
+    {
+      "id": "b1-05-010",
+      "kind": "word",
+      "t": "vseliti se",
+      "s": "nastěhovat se",
+      "pos": "verb",
+      "forms": "vseliti se, vselim se",
+      "n": "Opak: izseliti se = vystěhovat se.",
+      "ex": {
+        "t": "V stanovanje se lahko vselite s prvim marcem.",
+        "s": "Do bytu se můžete nastěhovat od prvního března."
+      },
+      "tags": [
+        "housing"
+      ]
+    },
+    {
+      "id": "b1-05-011",
+      "kind": "word",
+      "t": "blok",
+      "s": "panelák, bytový dům",
+      "pos": "noun",
+      "g": "m",
+      "forms": "blok, bloka",
+      "ex": {
+        "t": "Odraščala sem v bloku na robu mesta.",
+        "s": "Vyrůstala jsem v paneláku na okraji města."
+      },
+      "tags": [
+        "housing"
+      ]
+    },
+    {
+      "id": "b1-05-012",
+      "kind": "word",
+      "t": "stopnišče",
+      "s": "schodiště",
+      "pos": "noun",
+      "g": "n",
+      "forms": "stopnišče, stopnišča",
+      "ex": {
+        "t": "Na stopnišču vedno diši po kavi.",
+        "s": "Na schodišti vždycky voní káva."
+      },
+      "tags": [
+        "housing"
+      ]
+    },
+    {
+      "id": "b1-05-014",
+      "kind": "word",
+      "t": "upravnik",
+      "s": "správce (domu)",
+      "pos": "noun",
+      "g": "m",
+      "forms": "upravnik, upravnika",
+      "ex": {
+        "t": "Okvaro smo takoj sporočili upravniku.",
+        "s": "Poruchu jsme hned nahlásili správci."
+      },
+      "tags": [
+        "housing"
+      ]
+    },
+    {
+      "id": "b1-05-015",
+      "kind": "word",
+      "t": "okvara",
+      "s": "porucha, závada",
+      "pos": "noun",
+      "g": "f",
+      "forms": "okvara, okvare",
+      "ex": {
+        "t": "Zaradi okvare na ogrevanju smo bili dva dni brez tople vode.",
+        "s": "Kvůli poruše topení jsme byli dva dny bez teplé vody."
+      },
+      "tags": [
+        "housing"
+      ]
+    },
+    {
+      "id": "b1-05-016",
+      "kind": "word",
+      "t": "prenoviti",
+      "s": "zrenovovat, zrekonstruovat",
+      "pos": "verb",
+      "forms": "prenoviti, prenovim",
+      "ex": {
+        "t": "Lani smo prenovili kopalnico.",
+        "s": "Loni jsme zrekonstruovali koupelnu."
+      },
+      "tags": [
+        "housing"
+      ]
+    },
+    {
+      "id": "b1-05-017",
+      "kind": "word",
+      "t": "ogrevanje",
+      "s": "topení, vytápění",
+      "pos": "noun",
+      "g": "n",
+      "forms": "ogrevanje, ogrevanja",
+      "ex": {
+        "t": "Stanovanje ima centralno ogrevanje.",
+        "s": "Byt má ústřední topení."
+      },
+      "tags": [
+        "housing"
+      ]
+    },
+    {
+      "id": "b1-05-018",
+      "kind": "word",
+      "t": "opremljen",
+      "s": "zařízený (nábytkem)",
+      "pos": "adj",
+      "forms": "opremljen, opremljena, opremljeno",
+      "ex": {
+        "t": "Iščem delno opremljeno stanovanje.",
+        "s": "Hledám částečně zařízený byt."
+      },
+      "tags": [
+        "housing"
+      ]
+    },
+    {
+      "id": "b1-05-019",
+      "kind": "word",
+      "t": "garsonjera",
+      "s": "garsoniéra",
+      "pos": "noun",
+      "g": "f",
+      "forms": "garsonjera, garsonjere",
+      "ex": {
+        "t": "Med študijem sem živela v majhni garsonjeri.",
+        "s": "Během studia jsem bydlela v malé garsoniéře."
+      },
+      "tags": [
+        "housing"
+      ]
+    },
+    {
+      "id": "b1-05-020",
+      "kind": "phrase",
+      "t": "dvosobno stanovanje",
+      "s": "byt se dvěma pokoji (2+1)",
+      "pos": "phrase",
+      "n": "Podobně: enosobno, trisobno stanovanje.",
+      "ex": {
+        "t": "Oddajamo svetlo dvosobno stanovanje z balkonom.",
+        "s": "Pronajmeme světlý byt 2+1 s balkonem."
+      },
+      "tags": [
+        "housing"
+      ]
+    },
+    {
+      "id": "b1-05-022",
+      "kind": "word",
+      "t": "hrup",
+      "s": "hluk",
+      "pos": "noun",
+      "g": "m",
+      "forms": "hrup, hrupa",
+      "ex": {
+        "t": "Hrup z gradbišča se sliši že od sedmih zjutraj.",
+        "s": "Hluk ze staveniště je slyšet už od sedmi ráno."
+      },
+      "tags": [
+        "neighbours"
+      ]
+    },
+    {
+      "id": "b1-05-023",
+      "kind": "word",
+      "t": "hrupen",
+      "s": "hlučný",
+      "pos": "adj",
+      "forms": "hrupen, hrupna, hrupno",
+      "ex": {
+        "t": "Naši sosedje so prijazni, a precej hrupni.",
+        "s": "Naši sousedé jsou milí, ale dost hluční."
+      },
+      "tags": [
+        "neighbours"
+      ]
+    },
+    {
+      "id": "b1-05-024",
+      "kind": "phrase",
+      "t": "nočni mir",
+      "s": "noční klid",
+      "pos": "phrase",
+      "ex": {
+        "t": "Nočni mir velja od desetih zvečer.",
+        "s": "Noční klid platí od deseti večer."
+      },
+      "tags": [
+        "neighbours"
+      ]
+    },
+    {
+      "id": "b1-05-025",
+      "kind": "word",
+      "t": "motiti",
+      "s": "rušit, vadit",
+      "pos": "verb",
+      "forms": "motiti, motim",
+      "ex": {
+        "t": "Ali vas moti, če malo odprem okno?",
+        "s": "Vadí vám, když trochu otevřu okno?"
+      },
+      "tags": [
+        "neighbours"
+      ]
+    },
+    {
+      "id": "b1-05-026",
+      "kind": "word",
+      "t": "pritožiti se",
+      "s": "stěžovat si",
+      "pos": "verb",
+      "forms": "pritožiti se, pritožim se",
+      "n": "pritožba = stížnost.",
+      "ex": {
+        "t": "Soseda se je pritožila zaradi našega psa.",
+        "s": "Sousedka si stěžovala na našeho psa."
+      },
+      "tags": [
+        "neighbours"
+      ]
+    },
+    {
+      "id": "b1-05-027",
+      "kind": "phrase",
+      "t": "hišni red",
+      "s": "domovní řád",
+      "pos": "phrase",
+      "ex": {
+        "t": "Hišni red visi na oglasni deski v pritličju.",
+        "s": "Domovní řád visí na nástěnce v přízemí."
+      },
+      "tags": [
+        "neighbours"
+      ]
+    },
+    {
+      "id": "b1-05-028",
+      "kind": "phrase",
+      "t": "skupni prostori",
+      "s": "společné prostory",
+      "pos": "phrase",
+      "ex": {
+        "t": "Skupne prostore čistimo po razporedu.",
+        "s": "Společné prostory uklízíme podle rozpisu."
+      },
+      "tags": [
+        "neighbours"
+      ]
+    },
+    {
+      "id": "b1-05-029",
+      "kind": "phrase",
+      "t": "ločevanje odpadkov",
+      "s": "třídění odpadu",
+      "pos": "phrase",
+      "ex": {
+        "t": "Pri ločevanju odpadkov so Slovenci zelo natančni.",
+        "s": "Při třídění odpadu jsou Slovinci velmi pečliví."
+      },
+      "tags": [
+        "neighbours"
+      ]
+    },
+    {
+      "id": "b1-05-030",
+      "kind": "word",
+      "t": "zabojnik",
+      "s": "kontejner, popelnice",
+      "pos": "noun",
+      "g": "m",
+      "forms": "zabojnik, zabojnika",
+      "ex": {
+        "t": "Rumeni zabojnik je za embalažo.",
+        "s": "Žlutý kontejner je na obaly."
+      },
+      "tags": [
+        "neighbours"
+      ]
+    },
+    {
+      "id": "b1-05-031",
+      "kind": "word",
+      "t": "posoditi",
+      "s": "půjčit (komu)",
+      "pos": "verb",
+      "forms": "posoditi, posodim",
+      "n": "Pozor, nezaměňuj s českým „posadit“ (= posaditi, posesti).",
+      "ex": {
+        "t": "Ali mi lahko posodite vrtalnik?",
+        "s": "Můžete mi půjčit vrtačku?"
+      },
+      "tags": [
+        "neighbours"
+      ]
+    },
+    {
+      "id": "b1-05-032",
+      "kind": "word",
+      "t": "izposoditi si",
+      "s": "vypůjčit si, půjčit si (od koho)",
+      "pos": "verb",
+      "forms": "izposoditi si, izposodim si",
+      "ex": {
+        "t": "Pri sosedih sem si izposodila lestev.",
+        "s": "Od sousedů jsem si půjčila žebřík."
+      },
+      "tags": [
+        "neighbours"
+      ]
+    },
+    {
+      "id": "b1-05-033",
+      "kind": "word",
+      "t": "sosedski",
+      "s": "sousedský",
+      "pos": "adj",
+      "forms": "sosedski, sosedska, sosedsko",
+      "ex": {
+        "t": "Dobri sosedski odnosi so vredni zlata.",
+        "s": "Dobré sousedské vztahy jsou k nezaplacení."
+      },
+      "tags": [
+        "neighbours"
+      ]
+    },
+    {
+      "id": "b1-05-034",
+      "kind": "word",
+      "t": "ustrežljiv",
+      "s": "ochotný, úslužný",
+      "pos": "adj",
+      "forms": "ustrežljiv, ustrežljiva, ustrežljivo",
+      "ex": {
+        "t": "Hišnik je zelo ustrežljiv in vedno pomaga.",
+        "s": "Domovník je velmi ochotný a vždycky pomůže."
+      },
+      "tags": [
+        "neighbours"
+      ]
+    },
+    {
+      "id": "b1-05-035",
+      "kind": "word",
+      "t": "zalivati",
+      "s": "zalévat",
+      "pos": "verb",
+      "forms": "zalivati, zalivam",
+      "ex": {
+        "t": "Ali mi lahko med dopustom zalivate rože?",
+        "s": "Mohl byste mi během dovolené zalévat květiny?"
+      },
+      "tags": [
+        "neighbours"
+      ]
+    },
+    {
+      "id": "b1-05-036",
+      "kind": "phrase",
+      "t": "Oprostite, ker vas motim.",
+      "s": "Promiňte, že vás ruším.",
+      "pos": "phrase",
+      "tags": [
+        "neighbours",
+        "polite"
+      ]
+    },
+    {
+      "id": "b1-05-037",
+      "kind": "phrase",
+      "t": "Ali bi lahko malo utišali glasbo?",
+      "s": "Mohli byste trochu ztišit hudbu?",
+      "pos": "phrase",
+      "tags": [
+        "neighbours",
+        "polite"
+      ]
+    },
+    {
+      "id": "b1-05-038",
+      "kind": "phrase",
+      "t": "Kdo je na vrsti za čiščenje stopnišča?",
+      "s": "Kdo je na řadě s úklidem schodiště?",
+      "pos": "phrase",
+      "tags": [
+        "neighbours"
+      ]
+    },
+    {
+      "id": "b1-05-039",
+      "kind": "phrase",
+      "t": "Če kaj potrebujete, kar pozvonite.",
+      "s": "Kdybyste něco potřebovali, klidně zazvoňte.",
+      "pos": "phrase",
+      "tags": [
+        "neighbours",
+        "polite"
+      ]
+    },
+    {
+      "id": "b1-05-040",
+      "kind": "phrase",
+      "t": "Oddaja se stanovanje.",
+      "s": "Pronajmu byt. (inzerát)",
+      "pos": "phrase",
+      "tags": [
+        "housing"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b1-05-g1",
+      "title": "Dvojné číslo ve všech pádech",
+      "body": [
+        {
+          "p": "Dvojné číslo (dvojina) se používá pro **dvě** osoby nebo věci – ve všech pádech, u podstatných jmen, přídavných jmen, zájmen i sloves. Dobrá zpráva: **2. a 6. pád** jsou stejné jako v množném čísle a **3. a 7. pád** mají společnou koncovku **-ma**."
+        },
+        {
+          "table": [
+            [
+              "pád",
+              "mužský (sosed)",
+              "ženský (sestra)",
+              "střední (okno)"
+            ],
+            [
+              "1.",
+              "dva soseda",
+              "dve sestri",
+              "dve okni"
+            ],
+            [
+              "2.",
+              "dveh sosedov",
+              "dveh sester",
+              "dveh oken"
+            ],
+            [
+              "3.",
+              "dvema sosedoma",
+              "dvema sestrama",
+              "dvema oknoma"
+            ],
+            [
+              "4.",
+              "dva soseda",
+              "dve sestri",
+              "dve okni"
+            ],
+            [
+              "6.",
+              "pri dveh sosedih",
+              "pri dveh sestrah",
+              "v dveh oknih"
+            ],
+            [
+              "7.",
+              "z dvema sosedoma",
+              "z dvema sestrama",
+              "z dvema oknoma"
+            ]
+          ]
+        },
+        {
+          "table": [
+            [
+              "pád",
+              "my dva",
+              "vy dva",
+              "oni dva"
+            ],
+            [
+              "1.",
+              "midva / midve",
+              "vidva / vidve",
+              "onadva / onidve"
+            ],
+            [
+              "2. a 4.",
+              "naju",
+              "vaju",
+              "njiju / ju"
+            ],
+            [
+              "3.",
+              "nama",
+              "vama",
+              "njima / jima"
+            ],
+            [
+              "6.",
+              "pri naju",
+              "pri vaju",
+              "pri njiju"
+            ],
+            [
+              "7.",
+              "z nama",
+              "z vama",
+              "z njima"
+            ]
+          ]
+        },
+        {
+          "p": "Přídavná jména v dvojném čísle: 1. pád *nova soseda* (m), *novi sosedi* (ž), 2. a 6. pád *novih*, 3. a 7. pád *novima*. Slovesa: *midva živiva, vidva živita, onadva živita*."
+        },
+        {
+          "ex": [
+            [
+              "Z obema sosedoma se dobro razumeva.",
+              "S oběma sousedy se dobře snášíme."
+            ],
+            [
+              "Ali nama lahko pomagaš?",
+              "Můžeš nám (dvěma) pomoct?"
+            ],
+            [
+              "Včeraj sem ju videla na stopnišču.",
+              "Včera jsem je (dva) viděla na schodišti."
+            ],
+            [
+              "Midva z ženo živiva v Kranju.",
+              "Já s manželkou bydlíme v Kranji."
+            ]
+          ]
+        },
+        {
+          "tip": "**Midva z ženo** = já a manželka (doslova „my dva se ženou“). Česky „my s manželkou“, slovinsky vždy dvojné číslo zájmena i slovesa."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-05-g1-d1",
+          "kind": "choice",
+          "prompt": "Z ___ sosedoma se dobro razumeva.",
+          "cs": "S oběma sousedy si dobře rozumíme.",
+          "options": [
+            "obema",
+            "obeh",
+            "oba"
+          ],
+          "answer": 0,
+          "explain": "Z + 7. pád dvojného čísla: obema sosedoma."
+        },
+        {
+          "id": "b1-05-g1-d2",
+          "kind": "choice",
+          "prompt": "Ali ___ lahko pomagaš pri selitvi?",
+          "cs": "Můžeš nám (dvěma) pomoct se stěhováním?",
+          "options": [
+            "nama",
+            "naju",
+            "nam"
+          ],
+          "answer": 0,
+          "explain": "Pomagati komu → 3. pád dvojného čísla: nama."
+        },
+        {
+          "id": "b1-05-g1-d3",
+          "kind": "fill",
+          "prompt": "Sosedi Ana in Maja sta prišli k ___ na kavo.",
+          "cs": "Sousedky Ana a Maja k nám (dvěma) přišly na kávu.",
+          "answers": [
+            "nama"
+          ],
+          "explain": "K + 3. pád: k nama."
+        },
+        {
+          "id": "b1-05-g1-d4",
+          "kind": "fill",
+          "prompt": "V stanovanju sta dve sobi z velikima ___. (okno)",
+          "cs": "V bytě jsou dva pokoje se dvěma velkými okny.",
+          "answers": [
+            "oknoma"
+          ],
+          "explain": "Z + 7. pád dvojného čísla: velikima oknoma."
+        },
+        {
+          "id": "b1-05-g1-d5",
+          "kind": "choice",
+          "prompt": "Ne poznam ___ novih sosedov.",
+          "cs": "Neznám ty dva nové sousedy.",
+          "options": [
+            "tistih dveh",
+            "tista dva",
+            "tistima dvema"
+          ],
+          "answer": 0,
+          "explain": "Zápor → 2. pád; v dvojném čísle je stejný jako v množném: tistih dveh novih sosedov."
+        },
+        {
+          "id": "b1-05-g1-d6",
+          "kind": "choice",
+          "prompt": "Včeraj sem ___ videla na stopnišču.",
+          "cs": "Včera jsem je (dva) viděla na schodišti.",
+          "options": [
+            "ju",
+            "jih",
+            "ga"
+          ],
+          "answer": 0,
+          "explain": "Krátký tvar 4. pádu dvojného čísla: ju (množné číslo: jih)."
+        },
+        {
+          "id": "b1-05-g1-d7",
+          "kind": "order",
+          "words": [
+            "živiva",
+            "z",
+            "Midva",
+            "Kranju",
+            "v",
+            "ženo"
+          ],
+          "answer": "Midva z ženo živiva v Kranju.",
+          "cs": "Já s manželkou bydlíme v Kranji."
+        }
+      ]
+    },
+    {
+      "id": "b1-05-g2",
+      "title": "Zájmeno svoj",
+      "body": [
+        {
+          "p": "**Svoj** odkazuje na **podmět** věty – ve všech osobách, stejně jako české „svůj“: *Imam svojo sobo. Ali si pospravil svojo sobo? Sosedje skrbijo za svoj vrt.*"
+        },
+        {
+          "p": "Ve slovinštině je pravidlo ještě **přísnější** než v češtině: když vlastník je zároveň podmět, píše se vždy *svoj*, ne *moj, tvoj, njegov*. Věta *Marta živi z njenim fantom* je chybná, správně: *Marta živi s **svojim** fantom.*"
+        },
+        {
+          "p": "Svoj **nemůže stát v podmětu** a neodkazuje na jiného člověka než na podmět: *Peter je prišel, **njegova** žena pa je ostala doma.* / *Sosed je parkiral na **mojem** mestu* (místo patří mně, ne sousedovi)."
+        },
+        {
+          "table": [
+            [
+              "",
+              "slovinsky",
+              "česky"
+            ],
+            [
+              "podmět = vlastník",
+              "Vsak skrbi za svoje parkirno mesto.",
+              "Každý se stará o své parkovací místo."
+            ],
+            [
+              "podmět ≠ vlastník",
+              "Sosed je parkiral na mojem mestu.",
+              "Soused parkoval na mém místě."
+            ],
+            [
+              "v podmětu",
+              "Njena hči živi v Kranju.",
+              "Její dcera bydlí v Kranji."
+            ],
+            [
+              "„vlastní“",
+              "Končno imava svoje stanovanje.",
+              "Konečně máme vlastní byt."
+            ]
+          ]
+        },
+        {
+          "tip": "Ustálené obraty: **vsak po svoje** (každý po svém), **priti k sebi** (přijít k sobě), **biti svoj** (být svůj, samostatný)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-05-g2-d1",
+          "kind": "choice",
+          "prompt": "Vsak stanovalec mora skrbeti za ___ parkirno mesto.",
+          "cs": "Každý obyvatel se musí starat o své parkovací místo.",
+          "options": [
+            "svoje",
+            "njegovo",
+            "moje"
+          ],
+          "answer": 0,
+          "explain": "Vlastníkem je podmět (vsak stanovalec) → svoje."
+        },
+        {
+          "id": "b1-05-g2-d2",
+          "kind": "choice",
+          "prompt": "Marta živi s ___ fantom v Kamniku.",
+          "cs": "Marta žije se svým přítelem v Kamniku.",
+          "options": [
+            "svojim",
+            "njenim",
+            "njegovim"
+          ],
+          "answer": 0,
+          "explain": "Přítel patří podmětu (Marta) → svojim. Njenim by bylo chybně."
+        },
+        {
+          "id": "b1-05-g2-d3",
+          "kind": "choice",
+          "prompt": "Peter je prišel, ___ žena pa je ostala doma.",
+          "cs": "Petr přišel, ale jeho žena zůstala doma.",
+          "options": [
+            "njegova",
+            "svoja",
+            "njena"
+          ],
+          "answer": 0,
+          "explain": "Žena je podmět druhé věty → svoj nelze použít; njegova."
+        },
+        {
+          "id": "b1-05-g2-d4",
+          "kind": "fill",
+          "prompt": "Ali si že pospravil ___ sobo?",
+          "cs": "Už sis uklidil svůj pokoj?",
+          "answers": [
+            "svojo"
+          ],
+          "explain": "Pokoj patří podmětu (ti) → svojo (4. pád ž. r.)."
+        },
+        {
+          "id": "b1-05-g2-d5",
+          "kind": "fill",
+          "prompt": "Sosedje so nam posodili ___ lestev.",
+          "cs": "Sousedé nám půjčili svůj žebřík.",
+          "answers": [
+            "svojo"
+          ],
+          "explain": "Žebřík patří podmětu (sosedje) → svojo (lestev je ženského rodu)."
+        },
+        {
+          "id": "b1-05-g2-d6",
+          "kind": "choice",
+          "prompt": "Sosed je parkiral na ___ mestu, zato nisem mogla parkirati.",
+          "cs": "Soused parkoval na mém místě, takže jsem nemohla zaparkovat.",
+          "options": [
+            "mojem",
+            "svojem",
+            "njegovem"
+          ],
+          "answer": 0,
+          "explain": "Místo patří mně, ne podmětu (sosed) → mojem."
+        },
+        {
+          "id": "b1-05-g2-d7",
+          "kind": "order",
+          "words": [
+            "stanovanje",
+            "imava",
+            "Končno",
+            "svoje"
+          ],
+          "answer": "Končno imava svoje stanovanje.",
+          "cs": "Konečně máme (my dva) vlastní byt."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "b1-05-r1",
+      "title": "Obvestilo stanovalcem",
+      "text": "OBVESTILO STANOVALCEM\n\nSpoštovani stanovalci,\n\nobveščam vas, da dvigalo zaradi okvare od ponedeljka do srede ne bo obratovalo. Serviser bo v torek zamenjal motor. Starejšim stanovalcem in družinam z majhnimi otroki svetujem, da se za pomoč pri nošenju težjih stvari obrnejo na sosede ali na hišnika.\n\nOb tej priložnosti vas želim spomniti tudi na nekaj pravil hišnega reda. Nočni mir velja od desetih zvečer do šestih zjutraj. V tem času prosim, da ne vrtate, ne poslušate glasne glasbe in ne perete perila. V zadnjem času sem prejel več pritožb zaradi hrupa v poznih urah. Prosim, da ste do sosedov obzirni, posebno ob vikendih, ko marsikdo želi dlje spati.\n\nProsim vas tudi, da kolesa in otroške vozičke shranjujete v kolesarnici in ne na stopnišču, saj ovirajo prehod. Odpadke ločujte in jih odlagajte v ustrezne zabojnike za blokom. Kosovne odpadke lahko odpeljete v zbirni center.\n\nSkupne prostore čistimo po razporedu, ki visi na oglasni deski v pritličju. Kdor v svojem tednu ne bo mogel očistiti stopnišča, naj se dogovori s sosedi.\n\nZa vprašanja sem dosegljiv po telefonu ali e-pošti.\n\nHvala za razumevanje in lep pozdrav,\nupravnik Tomaž Kranjc",
+      "glossary": [
+        {
+          "t": "obratovati",
+          "s": "být v provozu"
+        },
+        {
+          "t": "obrniti se na koga",
+          "s": "obrátit se na někoho"
+        },
+        {
+          "t": "vrtati",
+          "s": "vrtat"
+        },
+        {
+          "t": "kolesarnica",
+          "s": "kolárna"
+        },
+        {
+          "t": "ovirati",
+          "s": "překážet, bránit"
+        },
+        {
+          "t": "kosovni odpadki",
+          "s": "velkoobjemový odpad"
+        },
+        {
+          "t": "dosegljiv",
+          "s": "k zastižení"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Zakaj dvigalo ne bo obratovalo?",
+          "options": [
+            "Zaradi okvare",
+            "Zaradi čiščenja",
+            "Zaradi selitve"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kdaj velja nočni mir?",
+          "options": [
+            "Od desetih zvečer do šestih zjutraj",
+            "Od polnoči do sedmih",
+            "Ves vikend"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kje naj stanovalci shranjujejo kolesa?",
+          "options": [
+            "Na stopnišču",
+            "V kolesarnici",
+            "Na balkonu"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kje visi razpored čiščenja?",
+          "options": [
+            "Na vratih dvigala",
+            "Na oglasni deski v pritličju",
+            "Na spletu"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "OZNÁMENÍ OBYVATELŮM DOMU\n\nVážení obyvatelé,\n\noznamuji vám, že výtah kvůli poruše nebude od pondělí do středy v provozu. Servisní technik v úterý vymění motor. Starším obyvatelům a rodinám s malými dětmi doporučuji, aby se s nošením těžších věcí obrátili o pomoc na sousedy nebo na domovníka.\n\nPři této příležitosti vám chci připomenout také několik pravidel domovního řádu. Noční klid platí od deseti večer do šesti ráno. V této době prosím nevrtejte, neposlouchejte hlasitou hudbu a neperte prádlo. V poslední době jsem dostal několik stížností na hluk v pozdních hodinách. Prosím, buďte k sousedům ohleduplní, zvlášť o víkendech, kdy si mnozí chtějí déle pospat.\n\nProsím vás také, abyste kola a dětské kočárky ukládali v kolárně, a ne na schodišti, protože překážejí v průchodu. Odpad třiďte a odkládejte do příslušných kontejnerů za domem. Velkoobjemový odpad můžete odvézt do sběrného dvora.\n\nSpolečné prostory uklízíme podle rozpisu, který visí na nástěnce v přízemí. Kdo ve svém týdnu nebude moci uklidit schodiště, ať se domluví se sousedy.\n\nS dotazy jsem k zastižení telefonicky nebo e-mailem.\n\nDěkuji za pochopení a srdečně zdravím\nsprávce Tomaž Kranjc"
+    },
+    {
+      "id": "b1-05-r2",
+      "title": "Soseda nad nama",
+      "text": "Pred dvema letoma sta se v stanovanje nad nama vselila nova soseda, Gregor in Nina. Z možem sva ju prvič srečala na stopnišču, ko sta nosila škatle. Ponudila sva jima pomoč in skupaj smo v dveh urah znosili vse stvari v tretje nadstropje, ker dvigalo seveda ni delovalo.\n\nZvečer sta nama v zahvalo prinesla steklenico vina in domače pecivo. Izkazalo se je, da sta oba učitelja in da imata dvojčka. Fanta sta stara pet let in zelo živahna. Prve tedne sva slišala vsak njun korak in včasih sem bila na tihem jezna. Potem pa sem pomislila, da tudi midva nisva bila vedno tiha, ko je bil najin sin majhen.\n\nZdaj se z njima odlično razumeva. Ko greva na dopust, nama zalivata rože in praznita poštni nabiralnik, midva pa včasih popaziva na njuna fanta. Ob nedeljah dvojčka rada prideta k nama, ker jima mož pokaže, kako se dela z orodjem. Lani poleti smo na skupnem vrtu pripravili piknik za vse stanovalce bloka. Prišli so skoraj vsi, celo starejša gospa iz pritličja, ki jo sicer redko vidimo.\n\nMislim, da dobri sosedje niso samo stvar sreče. Nekdo mora narediti prvi korak.",
+      "glossary": [
+        {
+          "t": "znositi",
+          "s": "snosit, vynosit"
+        },
+        {
+          "t": "v zahvalo",
+          "s": "jako poděkování"
+        },
+        {
+          "t": "dvojčka",
+          "s": "dvojčata"
+        },
+        {
+          "t": "na tihem",
+          "s": "potichu, v duchu"
+        },
+        {
+          "t": "popaziti na koga",
+          "s": "pohlídat někoho"
+        },
+        {
+          "t": "orodje",
+          "s": "nářadí"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kdaj sta se Gregor in Nina vselila?",
+          "options": [
+            "Pred dvema letoma",
+            "Lani poleti",
+            "Pred dvema tednoma"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kaj sta prinesla v zahvalo?",
+          "options": [
+            "Rože",
+            "Vino in pecivo",
+            "Orodje"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kaj naredita soseda, ko gresta pripovedovalka in mož na dopust?",
+          "options": [
+            "Zalivata rože in praznita nabiralnik",
+            "Skrbita za psa",
+            "Čistita stopnišče"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kaj so pripravili lani poleti?",
+          "options": [
+            "Piknik za stanovalce",
+            "Rojstni dan za dvojčka",
+            "Prenovo vrta"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "Před dvěma lety se do bytu nad námi nastěhovali noví sousedé, Gregor a Nina. S manželem jsme je poprvé potkali na schodišti, když nosili krabice. Nabídli jsme jim pomoc a společně jsme za dvě hodiny vynosili všechny věci do třetího patra, protože výtah samozřejmě nejel.\n\nVečer nám jako poděkování přinesli láhev vína a domácí pečivo. Ukázalo se, že jsou oba učitelé a že mají dvojčata. Klukům je pět let a jsou velmi živí. První týdny jsme slyšeli každý jejich krok a občas jsem se v duchu zlobila. Pak mě ale napadlo, že ani my jsme nebyli vždycky potichu, když byl náš syn malý.\n\nTeď si s nimi skvěle rozumíme. Když jedeme na dovolenou, zalévají nám květiny a vybírají poštovní schránku a my zase občas pohlídáme jejich kluky. V neděli dvojčata rádi chodí k nám, protože jim manžel ukazuje, jak se pracuje s nářadím. Loni v létě jsme na společné zahradě připravili piknik pro všechny obyvatele domu. Přišli skoro všichni, dokonce i starší paní z přízemí, kterou jinak vídáme jen zřídka.\n\nMyslím, že dobří sousedé nejsou jen věcí štěstí. Někdo musí udělat první krok."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "b1-05-s1",
+      "task": "Zazvoň u souseda a zdvořile si postěžuj na hluk pozdě večer. Navrhni řešení. (4–6 replik)",
+      "useful": [
+        "Oprostite, ker vas motim.",
+        "Ali bi lahko …?",
+        "Nočni mir velja od …",
+        "Zjutraj moram zgodaj vstati.",
+        "Hvala za razumevanje."
+      ],
+      "model": "Dober večer, oprostite, ker vas motim. Sem vaša soseda iz drugega nadstropja. Ali bi lahko malo utišali glasbo? Ura je že enajst, nočni mir pa velja od desetih. Zjutraj moram ob petih vstati v službo. Hvala za razumevanje in lahko noč."
+    },
+    {
+      "id": "b1-05-s2",
+      "task": "Popiš svůj byt nebo dům a sousedy. Mluv o sobě a partnerovi/kamarádovi ve dvojném čísle (midva, nama, najin). (5–7 vět)",
+      "useful": [
+        "Midva z … živiva …",
+        "Najino stanovanje ima …",
+        "Soseda nad nama …",
+        "Z njima se …",
+        "Najemnina je …"
+      ],
+      "model": "Midva z možem živiva v dvosobnem stanovanju v bloku. Najino stanovanje je majhno, a svetlo, balkon je obrnjen proti zahodu. Nad nama živita starejša soseda, gospod in gospa Kos. Z njima se dobro razumeva, včasih nama prineseta jabolka z vrta. Pod nama pa živi mlad par, ki je precej hrupen. Kljub temu sva v bloku zadovoljna."
+    },
+    {
+      "id": "b1-05-s3",
+      "task": "Napiš krátký inzerát, ve kterém pronajímáš byt: velikost, vybavení, nájemné bez konkrétní částky, od kdy je volný a koho hledáš. Použij zájmeno svoj aspoň jednou. (5–6 vět)",
+      "useful": [
+        "Oddaja se …",
+        "Stanovanje je opremljeno …",
+        "Najemnina je brez stroškov.",
+        "Prosto od …",
+        "Iščemo zanesljive najemnike.",
+        "Kontakt: …"
+      ],
+      "model": "Oddaja se svetlo dvosobno stanovanje v Radovljici, v tretjem nadstropju bloka z dvigalom. Stanovanje je opremljeno, ima centralno ogrevanje in balkon. Vsak najemnik ima svoje parkirno mesto in svojo shrambo v kleti. Najemnina je po dogovoru, stroški niso vključeni. Prosto od prvega septembra. Iščemo zanesljive najemnike brez živali."
+    }
+  ]
+}

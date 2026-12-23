@@ -1,0 +1,1103 @@
+{
+  "id": "b1-01",
+  "level": "B1",
+  "order": 1,
+  "title": {
+    "t": "Zgodbe in spomini",
+    "s": "Příběhy a vzpomínky"
+  },
+  "intro": "Naučíš se vyprávět o dětství, zážitcích a rodinné historii. Z gramatiky se podrobněji podíváš na vid (dokonavá a nedokonavá slovesa) a na trpný rod – je bil zgrajen, se gradi.",
+  "items": [
+    {
+      "id": "b1-01-001",
+      "kind": "word",
+      "t": "spomin",
+      "s": "vzpomínka",
+      "pos": "noun",
+      "g": "m",
+      "forms": "spomin, spomina",
+      "ex": {
+        "t": "Na otroštvo imam same lepe spomine.",
+        "s": "Na dětství mám samé hezké vzpomínky."
+      },
+      "tags": [
+        "memories"
+      ]
+    },
+    {
+      "id": "b1-01-002",
+      "kind": "word",
+      "t": "spominjati se",
+      "s": "vzpomínat (si)",
+      "pos": "verb",
+      "forms": "spominjati se, spominjam se",
+      "n": "Nedokonavé. Vazba s 2. pádem: spominjati se česa / koga.",
+      "ex": {
+        "t": "Še danes se rada spominjam tistega poletja.",
+        "s": "Ještě dnes ráda vzpomínám na to léto."
+      },
+      "tags": [
+        "memories"
+      ]
+    },
+    {
+      "id": "b1-01-003",
+      "kind": "word",
+      "t": "spomniti se",
+      "s": "vzpomenout si",
+      "pos": "verb",
+      "forms": "spomniti se, spomnim se",
+      "n": "Dokonavé. Vazba s 2. pádem: spomniti se imena = vzpomenout si na jméno.",
+      "ex": {
+        "t": "Nisem se mogla spomniti njegovega imena.",
+        "s": "Nemohla jsem si vzpomenout na jeho jméno."
+      },
+      "tags": [
+        "memories"
+      ]
+    },
+    {
+      "id": "b1-01-004",
+      "kind": "word",
+      "t": "otroštvo",
+      "s": "dětství",
+      "pos": "noun",
+      "g": "n",
+      "forms": "otroštvo, otroštva",
+      "ex": {
+        "t": "Otroštvo sem preživela na vasi blizu Škofje Loke.",
+        "s": "Dětství jsem prožila na vesnici nedaleko Škofje Loky."
+      },
+      "tags": [
+        "memories"
+      ]
+    },
+    {
+      "id": "b1-01-005",
+      "kind": "word",
+      "t": "mladost",
+      "s": "mládí",
+      "pos": "noun",
+      "g": "f",
+      "forms": "mladost, mladosti",
+      "ex": {
+        "t": "V mladosti je oče veliko potoval.",
+        "s": "Otec v mládí hodně cestoval."
+      },
+      "tags": [
+        "memories"
+      ]
+    },
+    {
+      "id": "b1-01-007",
+      "kind": "word",
+      "t": "doživetje",
+      "s": "zážitek",
+      "pos": "noun",
+      "g": "n",
+      "forms": "doživetje, doživetja",
+      "ex": {
+        "t": "Vzpon na Triglav je bil zame nepozabno doživetje.",
+        "s": "Výstup na Triglav byl pro mě nezapomenutelný zážitek."
+      },
+      "tags": [
+        "memories"
+      ]
+    },
+    {
+      "id": "b1-01-008",
+      "kind": "word",
+      "t": "doživeti",
+      "s": "zažít",
+      "pos": "verb",
+      "forms": "doživeti, doživim",
+      "ex": {
+        "t": "Na tem potovanju smo doživeli marsikaj.",
+        "s": "Na té cestě jsme zažili leccos."
+      },
+      "tags": [
+        "memories"
+      ]
+    },
+    {
+      "id": "b1-01-009",
+      "kind": "word",
+      "t": "dogodek",
+      "s": "událost",
+      "pos": "noun",
+      "g": "m",
+      "forms": "dogodek, dogodka",
+      "ex": {
+        "t": "Sestrina poroka je bila največji dogodek tistega leta.",
+        "s": "Sestřina svatba byla největší událostí toho roku."
+      },
+      "tags": [
+        "memories"
+      ]
+    },
+    {
+      "id": "b1-01-010",
+      "kind": "word",
+      "t": "pripetiti se",
+      "s": "přihodit se, stát se",
+      "pos": "verb",
+      "forms": "pripetiti se, pripetim se",
+      "ex": {
+        "t": "Lani se mi je pripetila čudna stvar.",
+        "s": "Loni se mi přihodila zvláštní věc."
+      },
+      "tags": [
+        "memories"
+      ]
+    },
+    {
+      "id": "b1-01-011",
+      "kind": "word",
+      "t": "pripovedovati",
+      "s": "vyprávět",
+      "pos": "verb",
+      "forms": "pripovedovati, pripovedujem",
+      "ex": {
+        "t": "Dedek je rad pripovedoval o svoji mladosti.",
+        "s": "Dědeček rád vyprávěl o svém mládí."
+      },
+      "tags": [
+        "memories"
+      ]
+    },
+    {
+      "id": "b1-01-012",
+      "kind": "word",
+      "t": "dogodivščina",
+      "s": "příhoda, dobrodružství",
+      "pos": "noun",
+      "g": "f",
+      "forms": "dogodivščina, dogodivščine",
+      "ex": {
+        "t": "Na taboru smo imeli veliko dogodivščin.",
+        "s": "Na táboře jsme zažili spoustu dobrodružství."
+      },
+      "tags": [
+        "memories"
+      ]
+    },
+    {
+      "id": "b1-01-014",
+      "kind": "word",
+      "t": "odraščati",
+      "s": "vyrůstat",
+      "pos": "verb",
+      "forms": "odraščati, odraščam",
+      "ex": {
+        "t": "Odraščala sem v majhnem kraju pod gorami.",
+        "s": "Vyrůstala jsem v malém místě pod horami."
+      },
+      "tags": [
+        "memories"
+      ]
+    },
+    {
+      "id": "b1-01-015",
+      "kind": "word",
+      "t": "odrasel",
+      "s": "dospělý",
+      "pos": "adj",
+      "forms": "odrasel, odrasla, odraslo",
+      "n": "Jako podstatné jméno: odrasli = dospělí.",
+      "ex": {
+        "t": "Ko sem bila majhna, so se mi odrasli zdeli zelo stari.",
+        "s": "Když jsem byla malá, dospělí mi připadali hrozně staří."
+      },
+      "tags": [
+        "memories",
+        "people"
+      ]
+    },
+    {
+      "id": "b1-01-016",
+      "kind": "word",
+      "t": "najstnik",
+      "s": "dospívající, teenager",
+      "pos": "noun",
+      "g": "m",
+      "forms": "najstnik, najstnika",
+      "n": "Ženský tvar: najstnica.",
+      "alt": [
+        "najstnica"
+      ],
+      "ex": {
+        "t": "Kot najstnica sem vsak večer pisala dnevnik.",
+        "s": "Jako puberťačka jsem si každý večer psala deník."
+      },
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "b1-01-017",
+      "kind": "word",
+      "t": "dnevnik",
+      "s": "deník; večerní zprávy (TV)",
+      "pos": "noun",
+      "g": "m",
+      "forms": "dnevnik, dnevnika",
+      "ex": {
+        "t": "Našla sem svoj stari dnevnik iz srednje šole.",
+        "s": "Našla jsem svůj starý deník ze střední školy."
+      },
+      "tags": [
+        "memories"
+      ]
+    },
+    {
+      "id": "b1-01-018",
+      "kind": "word",
+      "t": "sorodnik",
+      "s": "příbuzný",
+      "pos": "noun",
+      "g": "m",
+      "forms": "sorodnik, sorodnika",
+      "n": "Ženský tvar: sorodnica.",
+      "alt": [
+        "sorodnica"
+      ],
+      "ex": {
+        "t": "Za praznike pride k nam veliko sorodnikov.",
+        "s": "O svátcích k nám přijede spousta příbuzných."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "b1-01-019",
+      "kind": "word",
+      "t": "prednik",
+      "s": "předek",
+      "pos": "noun",
+      "g": "m",
+      "forms": "prednik, prednika",
+      "ex": {
+        "t": "Moji predniki so bili kmetje.",
+        "s": "Moji předkové byli sedláci."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "b1-01-020",
+      "kind": "word",
+      "t": "pradedek",
+      "s": "pradědeček",
+      "pos": "noun",
+      "g": "m",
+      "forms": "pradedek, pradedka",
+      "ex": {
+        "t": "Pradedek je delal v rudniku.",
+        "s": "Pradědeček pracoval v dole."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "b1-01-021",
+      "kind": "word",
+      "t": "preseliti se",
+      "s": "přestěhovat se",
+      "pos": "verb",
+      "forms": "preseliti se, preselim se",
+      "ex": {
+        "t": "Pred desetimi leti smo se preselili v Kranj.",
+        "s": "Před deseti lety jsme se přestěhovali do Kranje."
+      },
+      "tags": [
+        "memories"
+      ]
+    },
+    {
+      "id": "b1-01-022",
+      "kind": "word",
+      "t": "pogrešati",
+      "s": "postrádat, stýskat se (po kom)",
+      "pos": "verb",
+      "forms": "pogrešati, pogrešam",
+      "n": "Pogrešam te = Stýská se mi po tobě. Podmětem je ten, komu se stýská (na rozdíl od českého „chybíš mi“).",
+      "ex": {
+        "t": "Včasih zelo pogrešam prijatelje iz Brna.",
+        "s": "Někdy se mi moc stýská po přátelích z Brna."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "b1-01-023",
+      "kind": "word",
+      "t": "obžalovati",
+      "s": "litovat",
+      "pos": "verb",
+      "forms": "obžalovati, obžalujem",
+      "ex": {
+        "t": "Nikoli nisem obžalovala, da sem prišla v Slovenijo.",
+        "s": "Nikdy jsem nelitovala, že jsem přišla do Slovinska."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "b1-01-024",
+      "kind": "word",
+      "t": "priložnost",
+      "s": "příležitost",
+      "pos": "noun",
+      "g": "f",
+      "forms": "priložnost, priložnosti",
+      "ex": {
+        "t": "Takšne priložnosti ne smeš zamuditi.",
+        "s": "Takovou příležitost si nesmíš nechat ujít."
+      },
+      "tags": [
+        "memories"
+      ]
+    },
+    {
+      "id": "b1-01-025",
+      "kind": "word",
+      "t": "nepozaben",
+      "s": "nezapomenutelný",
+      "pos": "adj",
+      "forms": "nepozaben, nepozabna, nepozabno",
+      "ex": {
+        "t": "To je bil nepozaben večer.",
+        "s": "Byl to nezapomenutelný večer."
+      },
+      "tags": [
+        "memories"
+      ]
+    },
+    {
+      "id": "b1-01-026",
+      "kind": "word",
+      "t": "ganljiv",
+      "s": "dojemný",
+      "pos": "adj",
+      "forms": "ganljiv, ganljiva, ganljivo",
+      "ex": {
+        "t": "Dedkov govor na praznovanju je bil zelo ganljiv.",
+        "s": "Dědečkova řeč na oslavě byla velmi dojemná."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "b1-01-027",
+      "kind": "word",
+      "t": "zadrega",
+      "s": "rozpaky, trapná situace",
+      "pos": "noun",
+      "g": "f",
+      "forms": "zadrega, zadrege",
+      "n": "biti v zadregi = být v rozpacích; spraviti koga v zadrego = uvést někoho do rozpaků.",
+      "ex": {
+        "t": "Ko sem pozabila njegovo ime, sem bila v hudi zadregi.",
+        "s": "Když jsem zapomněla jeho jméno, byla jsem v pěkných rozpacích."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "b1-01-028",
+      "kind": "word",
+      "t": "nekoč",
+      "s": "kdysi; jednou (v budoucnu)",
+      "pos": "adv",
+      "ex": {
+        "t": "Nekoč je tu stal mlin.",
+        "s": "Kdysi tu stál mlýn."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "b1-01-029",
+      "kind": "word",
+      "t": "nenadoma",
+      "s": "náhle, najednou",
+      "pos": "adv",
+      "ex": {
+        "t": "Nenadoma je začelo močno deževati.",
+        "s": "Najednou začalo silně pršet."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "b1-01-030",
+      "kind": "word",
+      "t": "sčasoma",
+      "s": "postupně, časem",
+      "pos": "adv",
+      "ex": {
+        "t": "Sčasoma sem se navadila na novo okolje.",
+        "s": "Časem jsem si zvykla na nové prostředí."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "b1-01-031",
+      "kind": "phrase",
+      "t": "medtem ko",
+      "s": "zatímco",
+      "pos": "conj",
+      "ex": {
+        "t": "Medtem ko je mama kuhala, je oče bral časopis.",
+        "s": "Zatímco máma vařila, táta četl noviny."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "b1-01-032",
+      "kind": "phrase",
+      "t": "rojstna hiša",
+      "s": "rodný dům",
+      "pos": "phrase",
+      "ex": {
+        "t": "Mamina rojstna hiša stoji še danes.",
+        "s": "Mámin rodný dům stojí dodnes."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "b1-01-033",
+      "kind": "phrase",
+      "t": "Ko sem bila majhna, …",
+      "s": "Když jsem byla malá, …",
+      "pos": "phrase",
+      "n": "Muž: Ko sem bil majhen, …",
+      "alt": [
+        "Ko sem bil majhen, …"
+      ],
+      "tags": [
+        "memories"
+      ]
+    },
+    {
+      "id": "b1-01-034",
+      "kind": "phrase",
+      "t": "Spomnim se, kot da bi bilo včeraj.",
+      "s": "Pamatuju si to, jako by to bylo včera.",
+      "pos": "phrase",
+      "tags": [
+        "memories"
+      ]
+    },
+    {
+      "id": "b1-01-035",
+      "kind": "phrase",
+      "t": "Kolikor se spomnim, …",
+      "s": "Pokud si vzpomínám, …",
+      "pos": "phrase",
+      "tags": [
+        "memories"
+      ]
+    },
+    {
+      "id": "b1-01-036",
+      "kind": "phrase",
+      "t": "Če se prav spomnim, …",
+      "s": "Jestli si dobře vzpomínám, …",
+      "pos": "phrase",
+      "tags": [
+        "memories"
+      ]
+    },
+    {
+      "id": "b1-01-037",
+      "kind": "phrase",
+      "t": "To me spominja na …",
+      "s": "To mi připomíná …",
+      "pos": "phrase",
+      "n": "spominjati koga na kaj = připomínat někomu něco (4. pád).",
+      "ex": {
+        "t": "Ta vonj me spominja na babičino kuhinjo.",
+        "s": "Tahle vůně mi připomíná babiččinu kuchyni."
+      },
+      "tags": [
+        "memories"
+      ]
+    },
+    {
+      "id": "b1-01-038",
+      "kind": "phrase",
+      "t": "Tega ne bom nikoli pozabila.",
+      "s": "Na to nikdy nezapomenu.",
+      "pos": "phrase",
+      "n": "Muž: … pozabil. Všimni si 2. pádu po záporu: tega.",
+      "alt": [
+        "Tega ne bom nikoli pozabil."
+      ],
+      "tags": [
+        "memories"
+      ]
+    },
+    {
+      "id": "b1-01-039",
+      "kind": "phrase",
+      "t": "Nekoč je živel …",
+      "s": "Byl jednou jeden …",
+      "pos": "phrase",
+      "n": "Typický začátek pohádky.",
+      "tags": [
+        "memories"
+      ]
+    },
+    {
+      "id": "b1-01-040",
+      "kind": "phrase",
+      "t": "Kar je bilo, je bilo.",
+      "s": "Co bylo, bylo.",
+      "pos": "phrase",
+      "tags": [
+        "memories"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b1-01-g1",
+      "title": "Vid podrobněji (dokonavé × nedokonavé)",
+      "body": [
+        {
+          "p": "Slovinský vid funguje v zásadě **stejně jako český**: dokonavé sloveso (dovršni glagol) vyjadřuje ukončený, jednorázový děj, nedokonavé (nedovršni) průběh, opakování nebo zvyk. Dvojice se tvoří podobně: předponou (pisati → napisati), příponou (kupiti → kupovati, dati → dajati) nebo jiným kmenem (reči → govoriti, vzeti → jemati)."
+        },
+        {
+          "table": [
+            [
+              "nedokonavé",
+              "dokonavé",
+              "česky"
+            ],
+            [
+              "brati",
+              "prebrati",
+              "číst – přečíst"
+            ],
+            [
+              "pisati",
+              "napisati",
+              "psát – napsat"
+            ],
+            [
+              "kupovati",
+              "kupiti",
+              "kupovat – koupit"
+            ],
+            [
+              "vračati",
+              "vrniti",
+              "vracet – vrátit"
+            ],
+            [
+              "preživljati",
+              "preživeti",
+              "trávit – strávit"
+            ],
+            [
+              "spominjati se",
+              "spomniti se",
+              "vzpomínat – vzpomenout si"
+            ]
+          ]
+        },
+        {
+          "p": "**Hlavní rozdíl oproti češtině je budoucí čas.** Ve slovinštině se *bom + příčestí na -l* tvoří od obou vidů: **bom pisala** (budu psát) i **bom napisala** (napíšu). Česky „budu napsat“ nejde, slovinsky je *bom napisal* normální budoucí čas dokonavého slovesa."
+        },
+        {
+          "p": "Přítomný tvar dokonavého slovesa (napišem, kupim) se ve slovinštině používá hlavně ve vedlejších větách (ko pridem, če kupiš), v otázkách a návrzích (Ti kupim kavo? = Mám ti koupit kávu?). Pro samostatnou budoucnost je běžnější *bom + -l*."
+        },
+        {
+          "ex": [
+            [
+              "Jutri bom napisala pismo.",
+              "Zítra napíšu dopis."
+            ],
+            [
+              "Vse poletje bom pisala diplomo.",
+              "Celé léto budu psát diplomku."
+            ],
+            [
+              "Ko sem bila majhna, sem vsak dan brala.",
+              "Když jsem byla malá, četla jsem každý den."
+            ],
+            [
+              "Včeraj sem prebrala celo knjigo.",
+              "Včera jsem přečetla celou knihu."
+            ],
+            [
+              "Ravno sem kuhala, ko je zazvonil telefon.",
+              "Zrovna jsem vařila, když zazvonil telefon."
+            ]
+          ]
+        },
+        {
+          "tip": "Při vyprávění platí totéž co v češtině: pozadí a opakované děje nedokonavě (sem kuhala, smo hodili), jednotlivé posuny děje dokonavě (je zazvonil, sem odprla)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-01-g1-d1",
+          "kind": "choice",
+          "prompt": "Včeraj sem ___ celo knjigo.",
+          "cs": "Včera jsem přečetla celou knihu.",
+          "options": [
+            "prebrala",
+            "brala",
+            "berem"
+          ],
+          "answer": 0,
+          "explain": "Ukončený děj s výsledkem (celou knihu) → dokonavé prebrala."
+        },
+        {
+          "id": "b1-01-g1-d2",
+          "kind": "choice",
+          "prompt": "Ko sem bila majhna, sem vsako poletje ___ pri babici.",
+          "cs": "Když jsem byla malá, trávila jsem každé léto u babičky.",
+          "options": [
+            "preživljala",
+            "preživela",
+            "preživim"
+          ],
+          "answer": 0,
+          "explain": "Opakovaný děj (každé léto) → nedokonavé preživljala."
+        },
+        {
+          "id": "b1-01-g1-d3",
+          "kind": "fill",
+          "prompt": "Jutri ti bom ___ denar.",
+          "cs": "Zítra ti vrátím peníze.",
+          "answers": [
+            "vrnil",
+            "vrnila"
+          ],
+          "explain": "Budoucí čas dokonavého slovesa: bom vrnil/vrnila. Česky „vrátím“, slovinsky bom + -l."
+        },
+        {
+          "id": "b1-01-g1-d4",
+          "kind": "fill",
+          "prompt": "Ravno sem ___ večerjo, ko je zazvonil telefon.",
+          "cs": "Zrovna jsem vařila večeři, když zazvonil telefon.",
+          "answers": [
+            "kuhala",
+            "kuhal"
+          ],
+          "explain": "Probíhající děj na pozadí → nedokonavé kuhala."
+        },
+        {
+          "id": "b1-01-g1-d5",
+          "kind": "choice",
+          "prompt": "Ali si že ___ pismo babici?",
+          "cs": "Už jsi napsal babičce dopis?",
+          "options": [
+            "napisal",
+            "pisal",
+            "pišeš"
+          ],
+          "answer": 0,
+          "explain": "Ptáme se na výsledek (už je hotový?) → dokonavé napisal."
+        },
+        {
+          "id": "b1-01-g1-d6",
+          "kind": "choice",
+          "prompt": "Vse poletje bom ___ diplomsko nalogo.",
+          "cs": "Celé léto budu psát diplomovou práci.",
+          "options": [
+            "pisala",
+            "napisala",
+            "napišem"
+          ],
+          "answer": 0,
+          "explain": "Dlouhotrvající děj (celé léto) → nedokonavé: bom pisala."
+        },
+        {
+          "id": "b1-01-g1-d7",
+          "kind": "order",
+          "words": [
+            "pripovedovala",
+            "babica",
+            "Vsak",
+            "mi",
+            "je",
+            "pravljice",
+            "večer"
+          ],
+          "answer": "Vsak večer mi je babica pripovedovala pravljice.",
+          "cs": "Každý večer mi babička vyprávěla pohádky."
+        },
+        {
+          "id": "b1-01-g1-d8",
+          "kind": "order",
+          "words": [
+            "v",
+            "preselila",
+            "bom",
+            "Ljubljano",
+            "Ko",
+            "končala",
+            "se",
+            "študij,",
+            "bom"
+          ],
+          "answer": "Ko bom končala študij, se bom preselila v Ljubljano.",
+          "cs": "Až dokončím studium, přestěhuji se do Lublaně."
+        }
+      ]
+    },
+    {
+      "id": "b1-01-g2",
+      "title": "Trpný rod (je bil zgrajen, se gradi)",
+      "body": [
+        {
+          "p": "Trpný rod má ve slovinštině dvě podoby, stejně jako v češtině: **opisný** (biti + trpné příčestí: hiša je bila zgrajena) a **zvratný** se (tukaj se gradi nov vrtec)."
+        },
+        {
+          "p": "Trpné příčestí končí na **-n, -en, -t** a shoduje se s podmětem v rodě a čísle: zgrajen, zgrajena, zgrajeno, zgrajeni … Pozor na hláskové změny: graditi → **zgrajen**, prenoviti → **prenovljen**, ustanoviti → **ustanovljen**, odpreti → **odprt**, zapreti → **zaprt**, napisati → **napisan**."
+        },
+        {
+          "table": [
+            [
+              "čas",
+              "slovinsky",
+              "česky"
+            ],
+            [
+              "přítomný",
+              "Trgovina je zaprta.",
+              "Obchod je zavřený."
+            ],
+            [
+              "minulý",
+              "Hiša je bila zgrajena leta 1925.",
+              "Dům byl postaven v roce 1925."
+            ],
+            [
+              "budoucí",
+              "Cesta bo zaprta do petka.",
+              "Silnice bude uzavřená do pátku."
+            ],
+            [
+              "zvratný",
+              "V naši ulici se gradi vrtec.",
+              "V naší ulici se staví školka."
+            ]
+          ]
+        },
+        {
+          "p": "**Na rozdíl od češtiny** má minulý čas i v trpném rodě pomocné sloveso: *hiša **je** bila zgrajena* (česky jen „dům byl postaven“). Původce (kým) se vyjadřuje předložkou *od*, ale zní to úředně – v běžné řeči raději použij činný rod: *Hišo je zgradil moj pradedek.*"
+        },
+        {
+          "ex": [
+            [
+              "Grad je bil prenovljen pred petimi leti.",
+              "Hrad byl zrenovován před pěti lety."
+            ],
+            [
+              "Pisma so bila napisana v nemščini.",
+              "Dopisy byly napsány německy."
+            ],
+            [
+              "Muzej je ob ponedeljkih zaprt.",
+              "Muzeum je v pondělí zavřené."
+            ],
+            [
+              "Kako se to reče po slovensko?",
+              "Jak se to řekne slovinsky?"
+            ]
+          ]
+        },
+        {
+          "tip": "Střední rod v množném čísle končí na **-a**: okna so bila poškodovana, pisma so bila napisana (česky „okna byla poškozena“ – shodně)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-01-g2-d1",
+          "kind": "choice",
+          "prompt": "Grad ___ bil prenovljen pred petimi leti.",
+          "cs": "Hrad byl zrenovován před pěti lety.",
+          "options": [
+            "je",
+            "se",
+            "so"
+          ],
+          "answer": 0,
+          "explain": "Minulý čas: je bil + trpné příčestí (pomocné sloveso je nutné)."
+        },
+        {
+          "id": "b1-01-g2-d2",
+          "kind": "choice",
+          "prompt": "Knjiga je bila ___ pred sto leti.",
+          "cs": "Kniha byla napsána před sto lety.",
+          "options": [
+            "napisana",
+            "napisan",
+            "napisano"
+          ],
+          "answer": 0,
+          "explain": "Knjiga je ženského rodu → napisana."
+        },
+        {
+          "id": "b1-01-g2-d3",
+          "kind": "fill",
+          "prompt": "Muzej je ob ponedeljkih ___. (zapreti)",
+          "cs": "Muzeum je v pondělí zavřené.",
+          "answers": [
+            "zaprt"
+          ],
+          "explain": "Muzej je mužského rodu → zaprt."
+        },
+        {
+          "id": "b1-01-g2-d4",
+          "kind": "fill",
+          "prompt": "V naši ulici ___ gradi nova hiša.",
+          "cs": "V naší ulici se staví nový dům.",
+          "answers": [
+            "se"
+          ],
+          "explain": "Zvratný trpný rod: se gradi = staví se."
+        },
+        {
+          "id": "b1-01-g2-d5",
+          "kind": "choice",
+          "prompt": "Okna so bila v neurju ___.",
+          "cs": "Okna byla v bouřce poškozena.",
+          "options": [
+            "poškodovana",
+            "poškodovani",
+            "poškodovane"
+          ],
+          "answer": 0,
+          "explain": "Střední rod, množné číslo → -a: poškodovana."
+        },
+        {
+          "id": "b1-01-g2-d6",
+          "kind": "fill",
+          "prompt": "Cesta bo ___ do konca meseca. (zapreti)",
+          "cs": "Silnice bude uzavřená do konce měsíce.",
+          "answers": [
+            "zaprta"
+          ],
+          "explain": "Cesta je ženského rodu → zaprta; budoucí čas: bo zaprta."
+        },
+        {
+          "id": "b1-01-g2-d7",
+          "kind": "order",
+          "words": [
+            "bila",
+            "Hiša",
+            "pred",
+            "je",
+            "leti",
+            "zgrajena",
+            "sto"
+          ],
+          "answer": "Hiša je bila zgrajena pred sto leti.",
+          "cs": "Dům byl postaven před sto lety."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "b1-01-r1",
+      "title": "Babičina skrinja",
+      "text": "Ko je lani umrla moja babica, smo morali izprazniti njeno hišo v Škofji Loki. Hiša je bila zgrajena pred skoraj sto leti in v njej je živelo pet generacij naše družine. Na podstrešju sem našla staro leseno skrinjo. Bila je zaklenjena, ključ pa je visel na žebljičku tik ob njej.\n\nV skrinji so bila pisma, ki jih je dedek pisal babici, ko je delal v Nemčiji. Bilo jih je več kot sto. Brala sem jih vso noč. Dedek je pisal o delu v tovarni, o hrani, ki mu ni bila všeč, in o tem, kako zelo pogreša dom. V vsakem pismu je vprašal, ali je hčerka že shodila in ali je krava še zdrava.\n\nBabica nam o tistem času ni nikoli veliko pripovedovala. Šele zdaj sem razumela, kako težko je bilo zanjo: sama je skrbela za otroka, kmetijo in bolno taščo. Spominjam se, da je vedno rekla: »Kar je bilo, je bilo.«\n\nPisma sem skrbno zložila v škatlo in jih odnesla domov. Mama je predlagala, da bi jih nekoč izdali kot knjigo. Mogoče bomo to res naredili, saj so del družinske zgodovine, ki je ne bi smeli pozabiti.",
+      "glossary": [
+        {
+          "t": "izprazniti",
+          "s": "vyklidit, vyprázdnit"
+        },
+        {
+          "t": "podstrešje",
+          "s": "půda (pod střechou)"
+        },
+        {
+          "t": "skrinja",
+          "s": "truhla"
+        },
+        {
+          "t": "zaklenjen",
+          "s": "zamčený"
+        },
+        {
+          "t": "shoditi",
+          "s": "začít chodit (o dítěti)"
+        },
+        {
+          "t": "tašča",
+          "s": "tchyně (manželova matka)"
+        },
+        {
+          "t": "izdati",
+          "s": "vydat (knihu)"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kje je pripovedovalka našla skrinjo?",
+          "options": [
+            "V kleti",
+            "Na podstrešju",
+            "V garaži"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kdo je pisal pisma?",
+          "options": [
+            "Babica",
+            "Dedek",
+            "Mama"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Zakaj je bilo babici težko?",
+          "options": [
+            "Sama je skrbela za otroka, kmetijo in taščo",
+            "Živela je v Nemčiji",
+            "Ni znala brati"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kaj je predlagala mama?",
+          "options": [
+            "Da bi pisma zažgali",
+            "Da bi pisma izdali kot knjigo",
+            "Da bi prodali hišo"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Když loni zemřela moje babička, museli jsme vyklidit její dům ve Škofje Loce. Dům byl postaven skoro před sto lety a žilo v něm pět generací naší rodiny. Na půdě jsem našla starou dřevěnou truhlu. Byla zamčená, ale klíč visel na hřebíčku hned vedle ní.\n\nV truhle byly dopisy, které dědeček psal babičce, když pracoval v Německu. Bylo jich přes sto. Četla jsem je celou noc. Dědeček psal o práci v továrně, o jídle, které mu nechutnalo, a o tom, jak moc se mu stýská po domově. V každém dopise se ptal, jestli dcera už začala chodit a jestli je kráva ještě zdravá.\n\nBabička nám o té době nikdy moc nevyprávěla. Teprve teď jsem pochopila, jak těžké to pro ni bylo: sama se starala o dítě, hospodářství a nemocnou tchyni. Vzpomínám si, že vždycky říkala: „Co bylo, bylo.“\n\nDopisy jsem pečlivě složila do krabice a odnesla je domů. Máma navrhla, že bychom je jednou mohli vydat jako knihu. Možná to opravdu uděláme, protože jsou součástí rodinné historie, na kterou bychom neměli zapomenout."
+    },
+    {
+      "id": "b1-01-r2",
+      "title": "Se spomniš?",
+      "text": "A: Se spomniš najinega prvega srečanja?\nB: Seveda! Bilo je na tečaju slovenščine v Radovljici, pred šestimi leti. Sedela si v zadnji vrsti in nisi si upala nič reči.\nA: Res je, bila sem v hudi zadregi. Takrat sem znala samo »dober dan« in »hvala«. Ko me je učiteljica nekaj vprašala, sem odgovorila po češko.\nB: In vsi so se smejali, ampak prijazno. Po tečaju smo šli na kavo in si nam pripovedovala o Brnu.\nA: Kolikor se spomnim, si me ti prva povabila na izlet na Pokljuko.\nB: Ja, in zašli smo, ker sem bila prepričana, da poznam pot. Hodili smo tri ure namesto ene.\nA: Tega ne bom nikoli pozabila! Bila sem utrujena in lačna, ampak srečna. Takrat sem prvič začutila, da tu nisem več tujka.\nB: Ali kdaj obžaluješ, da si se preselila v Slovenijo?\nA: Včasih pogrešam družino in češko hrano, ampak ne obžalujem. Tu sem doživela veliko lepega. Če bi ostala doma, ne bi spoznala tebe.\nB: Kako ganljivo! Veš kaj? Pojdiva spet na Pokljuko, tokrat z zemljevidom.\nA: Dogovorjeno. In tokrat bom pot izbrala jaz.",
+      "glossary": [
+        {
+          "t": "srečanje",
+          "s": "setkání"
+        },
+        {
+          "t": "upati si",
+          "s": "troufnout si"
+        },
+        {
+          "t": "zaiti",
+          "s": "zabloudit (zašli smo = zabloudili jsme)"
+        },
+        {
+          "t": "tujka",
+          "s": "cizinka"
+        },
+        {
+          "t": "zemljevid",
+          "s": "mapa"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kje sta se prijateljici spoznali?",
+          "options": [
+            "Na tečaju slovenščine",
+            "Na Pokljuki",
+            "V Brnu"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Zakaj so na izletu hodili tri ure?",
+          "options": [
+            "Ker je deževalo",
+            "Ker so zašli",
+            "Ker so čakali na avtobus"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kaj prijateljica A včasih pogreša?",
+          "options": [
+            "Družino in češko hrano",
+            "Tečaj slovenščine",
+            "Pokljuko"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kaj predlaga B na koncu?",
+          "options": [
+            "Nov tečaj",
+            "Izlet na Pokljuko z zemljevidom",
+            "Kavo v Brnu"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "A: Vzpomínáš si na naše první setkání?\nB: Samozřejmě! Bylo to na kurzu slovinštiny v Radovljici, před šesti lety. Seděla jsi v poslední řadě a netroufla sis nic říct.\nA: To je pravda, byla jsem v hrozných rozpacích. Tehdy jsem uměla jen „dober dan“ a „hvala“. Když se mě učitelka na něco zeptala, odpověděla jsem česky.\nB: A všichni se smáli, ale přátelsky. Po kurzu jsme šli na kávu a vyprávěla jsi nám o Brně.\nA: Pokud si vzpomínám, tys mě první pozvala na výlet na Pokljuku.\nB: Jo, a zabloudili jsme, protože jsem byla přesvědčená, že cestu znám. Šli jsme tři hodiny místo jedné.\nA: Na to nikdy nezapomenu! Byla jsem unavená a hladová, ale šťastná. Tehdy jsem poprvé ucítila, že tady už nejsem cizinka.\nB: Lituješ někdy, že ses přestěhovala do Slovinska?\nA: Někdy se mi stýská po rodině a po českém jídle, ale nelituju. Zažila jsem tu spoustu krásného. Kdybych zůstala doma, nepoznala bych tebe.\nB: To je dojemné! Víš co? Pojďme zase na Pokljuku, tentokrát s mapou.\nA: Platí. A tentokrát cestu vyberu já."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "b1-01-s1",
+      "task": "Vyprávěj zážitek z dětství, na který rád(a) vzpomínáš. Střídej nedokonavá slovesa (pozadí, opakování) a dokonavá (jednotlivé události). (6–8 vět)",
+      "useful": [
+        "Ko sem bil/bila majhen/majhna, …",
+        "Vsako poletje smo …",
+        "Nekoč …",
+        "Nenadoma …",
+        "Spomnim se, kot da bi bilo včeraj.",
+        "Tega ne bom nikoli pozabil/pozabila."
+      ],
+      "model": "Ko sem bila majhna, smo vsako poletje preživljali pri babici na vasi. Vsak dan sva z bratom hodila k potoku in lovila ribe. Nekoč sva šla čisto sama v gozd. Nenadoma se je stemnilo in začelo je grmeti. Zelo sva se prestrašila in tekla domov. Babica naju je čakala pred hišo in ni rekla niti besede, samo objela naju je. Spomnim se, kot da bi bilo včeraj. Tega ne bom nikoli pozabila."
+    },
+    {
+      "id": "b1-01-s2",
+      "task": "Popiš starý dům, ve kterém bydlíš ty nebo tvoje rodina: kdy byl postaven, co se na něm měnilo, co se tam děje dnes. Použij trpný rod. (5–6 vět)",
+      "useful": [
+        "Hiša je bila zgrajena …",
+        "… je bil/bila prenovljen/prenovljena …",
+        "Zamenjana so bila okna.",
+        "Zdaj se tam …",
+        "pred … leti"
+      ],
+      "model": "Hiša, v kateri živimo, je bila zgrajena pred približno sto leti. Po vojni je bila razdeljena na tri stanovanja. Pred desetimi leti je bila prenovljena: zamenjana so bila okna in streha. Stara peč je bila ohranjena, ker je bila mojemu možu všeč. Zdaj se v pritličju ureja majhna delavnica."
+    },
+    {
+      "id": "b1-01-s3",
+      "task": "Porovnej, jak se žilo v době tvých prarodičů a jak se žije dnes (práce, cestování, volný čas). (5–7 vět)",
+      "useful": [
+        "Nekoč so ljudje …",
+        "danes pa …",
+        "Moji stari starši so …",
+        "Medtem ko …",
+        "Takrat ni bilo …"
+      ],
+      "model": "Nekoč so ljudje veliko delali na polju, danes pa večina dela v pisarnah. Moji stari starši niso nikoli potovali v tujino. Medtem ko so oni hodili povsod peš, imamo mi danes vsak svoj avto. Takrat ni bilo televizije, zato so si zvečer pripovedovali zgodbe. Mislim, da so imeli manj stvari, ampak več časa drug za drugega."
+    }
+  ]
+}

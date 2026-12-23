@@ -1,0 +1,1063 @@
+{
+  "id": "a2-08",
+  "level": "A2",
+  "order": 8,
+  "title": {
+    "t": "Příroda a venkov",
+    "s": "Nature and the countryside"
+  },
+  "intro": "In this unit you talk about the countryside, trips and walks: forests, ponds, hills, animals and the Czech love of the weekend cottage. Grammar: plural nouns in the main cases, and the two pairs of verbs of motion, jít / chodit and jet / jezdit.",
+  "items": [
+    {
+      "id": "a2-08-001",
+      "kind": "word",
+      "t": "příroda",
+      "s": "nature",
+      "pos": "noun",
+      "g": "f",
+      "forms": "příroda, přírody",
+      "n": "V přírodě = in nature, outdoors.",
+      "ex": {
+        "t": "Rád trávím víkendy v přírodě.",
+        "s": "I like spending weekends out in nature."
+      },
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "a2-08-002",
+      "kind": "word",
+      "t": "venkov",
+      "s": "countryside",
+      "pos": "noun",
+      "g": "m",
+      "forms": "venkov, venkova",
+      "n": "Na venkově = in the countryside.",
+      "ex": {
+        "t": "Babička bydlí na venkově.",
+        "s": "Grandma lives in the countryside."
+      },
+      "tags": [
+        "nature",
+        "places"
+      ]
+    },
+    {
+      "id": "a2-08-003",
+      "kind": "word",
+      "t": "vesnice",
+      "s": "village",
+      "pos": "noun",
+      "g": "f",
+      "forms": "vesnice, vesnice",
+      "ex": {
+        "t": "Naše vesnice má jen tři sta obyvatel.",
+        "s": "Our village has only three hundred inhabitants."
+      },
+      "tags": [
+        "places"
+      ]
+    },
+    {
+      "id": "a2-08-004",
+      "kind": "word",
+      "t": "les",
+      "s": "forest, wood",
+      "pos": "noun",
+      "g": "m",
+      "forms": "les, lesa",
+      "n": "Masculine inanimate. V lese = in the forest.",
+      "ex": {
+        "t": "V lese jsme sbírali borůvky.",
+        "s": "We were picking blueberries in the forest."
+      },
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "a2-08-006",
+      "kind": "word",
+      "t": "kopec",
+      "s": "hill",
+      "pos": "noun",
+      "g": "m",
+      "forms": "kopec, kopce",
+      "ex": {
+        "t": "Za vesnicí je vysoký kopec.",
+        "s": "There's a high hill behind the village."
+      },
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "a2-08-008",
+      "kind": "word",
+      "t": "rybník",
+      "s": "pond, fishpond",
+      "pos": "noun",
+      "g": "m",
+      "forms": "rybník, rybníka",
+      "n": "Large man-made fishponds are typical of South Bohemia. A natural lake is jezero.",
+      "ex": {
+        "t": "V létě se koupeme v rybníce.",
+        "s": "In summer we swim in the pond."
+      },
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "a2-08-009",
+      "kind": "word",
+      "t": "jezero",
+      "s": "lake",
+      "pos": "noun",
+      "g": "n",
+      "forms": "jezero, jezera",
+      "ex": {
+        "t": "Jezero je hluboké a studené.",
+        "s": "The lake is deep and cold."
+      },
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "a2-08-010",
+      "kind": "word",
+      "t": "louka",
+      "s": "meadow",
+      "pos": "noun",
+      "g": "f",
+      "forms": "louka, louky",
+      "ex": {
+        "t": "Na louce rostou květiny.",
+        "s": "Flowers grow in the meadow."
+      },
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "a2-08-011",
+      "kind": "word",
+      "t": "pole",
+      "s": "field",
+      "pos": "noun",
+      "g": "n",
+      "forms": "pole, pole",
+      "n": "Plural: pole, genitive plural polí.",
+      "ex": {
+        "t": "Kolem vesnice jsou pole.",
+        "s": "There are fields around the village."
+      },
+      "ff": {
+        "cs": "pole",
+        "cs_means": "tyč"
+      },
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "a2-08-012",
+      "kind": "word",
+      "t": "strom",
+      "s": "tree",
+      "pos": "noun",
+      "g": "m",
+      "forms": "strom, stromu",
+      "ex": {
+        "t": "Ten strom je starý sto let.",
+        "s": "That tree is a hundred years old."
+      },
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "a2-08-013",
+      "kind": "word",
+      "t": "květina",
+      "s": "flower",
+      "pos": "noun",
+      "g": "f",
+      "forms": "květina, květiny",
+      "ex": {
+        "t": "Na zahradě máme hodně květin.",
+        "s": "We have a lot of flowers in the garden."
+      },
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "a2-08-014",
+      "kind": "word",
+      "t": "houba",
+      "s": "mushroom",
+      "pos": "noun",
+      "g": "f",
+      "forms": "houba, houby",
+      "n": "Jít na houby = to go mushroom picking, a favourite Czech pastime.",
+      "ex": {
+        "t": "Po dešti rostou v lese houby.",
+        "s": "Mushrooms grow in the forest after rain."
+      },
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "a2-08-015",
+      "kind": "word",
+      "t": "zvíře",
+      "s": "animal",
+      "pos": "noun",
+      "g": "n",
+      "forms": "zvíře, zvířete",
+      "n": "Plural: zvířata.",
+      "ex": {
+        "t": "V lese žije hodně zvířat.",
+        "s": "A lot of animals live in the forest."
+      },
+      "tags": [
+        "nature",
+        "animals"
+      ]
+    },
+    {
+      "id": "a2-08-016",
+      "kind": "word",
+      "t": "pták",
+      "s": "bird",
+      "pos": "noun",
+      "g": "m",
+      "forms": "pták, ptáka",
+      "n": "Masculine animate. Plural: ptáci.",
+      "ex": {
+        "t": "Ráno zpívají ptáci.",
+        "s": "Birds sing in the morning."
+      },
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "a2-08-017",
+      "kind": "word",
+      "t": "kráva",
+      "s": "cow",
+      "pos": "noun",
+      "g": "f",
+      "forms": "kráva, krávy",
+      "ex": {
+        "t": "Na louce se pasou krávy.",
+        "s": "Cows are grazing in the meadow."
+      },
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "a2-08-018",
+      "kind": "word",
+      "t": "kůň",
+      "s": "horse",
+      "pos": "noun",
+      "g": "m",
+      "forms": "kůň, koně",
+      "n": "Masculine animate. Plural: koně. Jezdit na koni = to ride a horse.",
+      "ex": {
+        "t": "Moje dcera jezdí na koni.",
+        "s": "My daughter rides horses."
+      },
+      "tags": [
+        "animals"
+      ]
+    },
+    {
+      "id": "a2-08-020",
+      "kind": "word",
+      "t": "chalupa",
+      "s": "country cottage (old farmhouse)",
+      "pos": "noun",
+      "g": "f",
+      "forms": "chalupa, chalupy",
+      "ex": {
+        "t": "Dědeček má chalupu v Beskydech.",
+        "s": "Grandpa has a cottage in the Beskydy mountains."
+      },
+      "tags": [
+        "places",
+        "free time"
+      ]
+    },
+    {
+      "id": "a2-08-021",
+      "kind": "word",
+      "t": "cesta",
+      "s": "path, way; journey",
+      "pos": "noun",
+      "g": "f",
+      "forms": "cesta, cesty",
+      "ex": {
+        "t": "Tahle cesta vede do lesa.",
+        "s": "This path leads into the forest."
+      },
+      "tags": [
+        "nature",
+        "travel"
+      ]
+    },
+    {
+      "id": "a2-08-022",
+      "kind": "word",
+      "t": "značka",
+      "s": "trail marker; sign; brand",
+      "pos": "noun",
+      "g": "f",
+      "forms": "značka, značky",
+      "n": "Czech hiking trails are marked with red, blue, green and yellow stripes (turistické značky).",
+      "ex": {
+        "t": "Jděte po červené značce.",
+        "s": "Follow the red trail."
+      },
+      "tags": [
+        "nature",
+        "travel"
+      ]
+    },
+    {
+      "id": "a2-08-024",
+      "kind": "word",
+      "t": "výhled",
+      "s": "view",
+      "pos": "noun",
+      "g": "m",
+      "forms": "výhled, výhledu",
+      "ex": {
+        "t": "Z kopce je krásný výhled.",
+        "s": "There's a beautiful view from the hill."
+      },
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "a2-08-025",
+      "kind": "word",
+      "t": "chodit",
+      "s": "to walk, to go (on foot, regularly)",
+      "pos": "verb",
+      "forms": "chodit, chodím",
+      "n": "Repeated or habitual. One trip now: jít, jdu.",
+      "ex": {
+        "t": "Rádi chodíme po horách.",
+        "s": "We like hiking in the mountains."
+      },
+      "tags": [
+        "motion"
+      ]
+    },
+    {
+      "id": "a2-08-026",
+      "kind": "word",
+      "t": "jezdit",
+      "s": "to go, to travel (by vehicle, regularly); to ride",
+      "pos": "verb",
+      "forms": "jezdit, jezdím",
+      "n": "Repeated or habitual. One trip now: jet, jedu.",
+      "ex": {
+        "t": "Každý víkend jezdíme na chatu.",
+        "s": "We go to the cottage every weekend."
+      },
+      "tags": [
+        "motion"
+      ]
+    },
+    {
+      "id": "a2-08-027",
+      "kind": "word",
+      "t": "procházet se",
+      "s": "to go for a walk, to stroll",
+      "pos": "verb",
+      "forms": "procházet se, procházím se",
+      "n": "Noun: procházka (a walk).",
+      "ex": {
+        "t": "Večer se procházíme kolem rybníka.",
+        "s": "In the evening we walk around the pond."
+      },
+      "tags": [
+        "free time"
+      ]
+    },
+    {
+      "id": "a2-08-028",
+      "kind": "word",
+      "t": "koupat se",
+      "s": "to swim, to bathe",
+      "pos": "verb",
+      "forms": "koupat se, koupu se",
+      "n": "1sg also koupám se. Plavat = to swim (the movement).",
+      "ex": {
+        "t": "Děti se koupaly v řece.",
+        "s": "The children were swimming in the river."
+      },
+      "tags": [
+        "free time"
+      ]
+    },
+    {
+      "id": "a2-08-029",
+      "kind": "word",
+      "t": "sbírat",
+      "s": "to pick, to collect",
+      "pos": "verb",
+      "forms": "sbírat, sbírám",
+      "ex": {
+        "t": "Babička sbírá bylinky na čaj.",
+        "s": "Grandma picks herbs for tea."
+      },
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "a2-08-030",
+      "kind": "word",
+      "t": "ztratit se",
+      "s": "to get lost",
+      "pos": "verb",
+      "forms": "ztratit se, ztratím se",
+      "n": "Perfective.",
+      "ex": {
+        "t": "V lese jsme se ztratili.",
+        "s": "We got lost in the forest."
+      },
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "id": "a2-08-031",
+      "kind": "word",
+      "t": "klidný",
+      "s": "quiet, calm",
+      "pos": "adj",
+      "forms": "klidný, klidná, klidné",
+      "ex": {
+        "t": "Na venkově je život klidnější.",
+        "s": "Life is calmer in the countryside."
+      },
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "a2-08-032",
+      "kind": "word",
+      "t": "čistý",
+      "s": "clean, clear",
+      "pos": "adj",
+      "forms": "čistý, čistá, čisté",
+      "ex": {
+        "t": "Voda v jezeře je čistá.",
+        "s": "The water in the lake is clean."
+      },
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "a2-08-035",
+      "kind": "phrase",
+      "t": "Půjdeme na procházku?",
+      "s": "Shall we go for a walk?",
+      "pos": "phrase",
+      "tags": [
+        "free time"
+      ]
+    },
+    {
+      "id": "a2-08-036",
+      "kind": "phrase",
+      "t": "Jdeme na houby.",
+      "s": "We're going mushroom picking.",
+      "pos": "phrase",
+      "tags": [
+        "nature",
+        "free time"
+      ]
+    },
+    {
+      "id": "a2-08-037",
+      "kind": "phrase",
+      "t": "Kudy se jde k jezeru?",
+      "s": "Which way is it to the lake?",
+      "pos": "phrase",
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "id": "a2-08-038",
+      "kind": "phrase",
+      "t": "Je to daleko pěšky?",
+      "s": "Is it far on foot?",
+      "pos": "phrase",
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "id": "a2-08-039",
+      "kind": "phrase",
+      "t": "Byl jsi někdy v Krkonoších?",
+      "s": "Have you ever been to the Krkonoše mountains?",
+      "pos": "phrase",
+      "n": "To a woman: Byla jsi někdy …? Czech uses the past tense where English uses 'have you ever'.",
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "id": "a2-08-040",
+      "kind": "phrase",
+      "t": "Jsme celý den na čerstvém vzduchu.",
+      "s": "We're out in the fresh air all day.",
+      "pos": "phrase",
+      "tags": [
+        "nature"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a2-08-g1",
+      "title": "Plural nouns in the main cases",
+      "body": [
+        {
+          "p": "You already know many singular forms. Here are the plural endings for the cases you need most. **Masculine animate** nouns (people, animals) have their own nominative plural, often with a consonant change: pták → **ptáci**, kluk → **kluci**, Čech → **Češi**."
+        },
+        {
+          "table": [
+            [
+              "",
+              "strom (m. inan.)",
+              "pták (m. anim.)",
+              "hora (f)",
+              "jezero (n)"
+            ],
+            [
+              "nominative",
+              "stromy",
+              "ptáci",
+              "hory",
+              "jezera"
+            ],
+            [
+              "accusative",
+              "stromy",
+              "ptáky",
+              "hory",
+              "jezera"
+            ],
+            [
+              "genitive",
+              "stromů",
+              "ptáků",
+              "hor",
+              "jezer"
+            ],
+            [
+              "locative",
+              "o stromech",
+              "o ptácích",
+              "na horách",
+              "o jezerech"
+            ],
+            [
+              "instrumental",
+              "se stromy",
+              "s ptáky",
+              "s horami",
+              "s jezery"
+            ]
+          ]
+        },
+        {
+          "p": "Soft nouns: **ulice** (f) → ulice, ulic, v ulicích; **pole** (n) → pole, polí, na polích. Irregular and very common: **lidé** (people; colloquially lidi), **děti** (children)."
+        },
+        {
+          "ex": [
+            [
+              "V lese rostou vysoké stromy.",
+              "Tall trees grow in the forest."
+            ],
+            [
+              "Viděli jsme dvě krávy a tři koně.",
+              "We saw two cows and three horses."
+            ],
+            [
+              "V jižních Čechách je hodně rybníků.",
+              "There are a lot of ponds in South Bohemia."
+            ],
+            [
+              "Rádi chodíme po horách.",
+              "We like walking in the mountains."
+            ],
+            [
+              "Kniha je o zvířatech.",
+              "The book is about animals."
+            ]
+          ]
+        },
+        {
+          "tip": "The **genitive plural** is the form you need after 5 and more, kolik and hodně: pět stromů, hodně hor, kolik jezer."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-08-g1-d1",
+          "kind": "choice",
+          "prompt": "V lese rostou vysoké ___.",
+          "cs": "Tall trees grow in the forest.",
+          "options": [
+            "stromy",
+            "stromů",
+            "stromech"
+          ],
+          "answer": 0,
+          "explain": "Subject in the plural: nominative stromy."
+        },
+        {
+          "id": "a2-08-g1-d2",
+          "kind": "fill",
+          "prompt": "Na louce se pasou ___. (kráva)",
+          "cs": "Cows are grazing in the meadow.",
+          "answers": [
+            "krávy"
+          ],
+          "explain": "Nominative plural of kráva: krávy."
+        },
+        {
+          "id": "a2-08-g1-d3",
+          "kind": "choice",
+          "prompt": "Ráno zpívali ___.",
+          "cs": "The birds were singing in the morning.",
+          "options": [
+            "ptáci",
+            "ptáky",
+            "ptáků"
+          ],
+          "answer": 0,
+          "explain": "Masculine animate nominative plural: ptáci (k → c)."
+        },
+        {
+          "id": "a2-08-g1-d4",
+          "kind": "fill",
+          "prompt": "V jižních Čechách je hodně ___. (rybník)",
+          "cs": "There are a lot of ponds in South Bohemia.",
+          "answers": [
+            "rybníků"
+          ],
+          "explain": "Hodně + genitive plural. Masculine: -ů."
+        },
+        {
+          "id": "a2-08-g1-d5",
+          "kind": "order",
+          "words": [
+            "horách",
+            "Rádi",
+            "po",
+            "chodíme"
+          ],
+          "answer": "Rádi chodíme po horách.",
+          "cs": "We like hiking in the mountains."
+        },
+        {
+          "id": "a2-08-g1-d6",
+          "kind": "choice",
+          "prompt": "Na louce jsme viděli dva ___.",
+          "cs": "We saw two horses in the meadow.",
+          "options": [
+            "koně",
+            "koní",
+            "koních"
+          ],
+          "answer": 0,
+          "explain": "2–4 + accusative plural here: koně."
+        },
+        {
+          "id": "a2-08-g1-d7",
+          "kind": "fill",
+          "prompt": "Kolem vesnice je hodně ___. (pole)",
+          "cs": "There are a lot of fields around the village.",
+          "answers": [
+            "polí"
+          ],
+          "explain": "Genitive plural of pole: polí."
+        },
+        {
+          "id": "a2-08-g1-d8",
+          "kind": "order",
+          "words": [
+            "o",
+            "Kniha",
+            "je",
+            "zvířatech"
+          ],
+          "answer": "Kniha je o zvířatech.",
+          "cs": "The book is about animals."
+        }
+      ]
+    },
+    {
+      "id": "a2-08-g2",
+      "title": "jít / chodit, jet / jezdit",
+      "body": [
+        {
+          "p": "English 'go' is four verbs in Czech. **On foot** you use jít or chodit; **by vehicle** (car, train, bike, horse) you use jet or jezdit."
+        },
+        {
+          "p": "**jít / jet** = one trip in one direction, happening now or planned. **chodit / jezdit** = repeatedly, as a habit, or in general (also 'can ride': umí jezdit na kole)."
+        },
+        {
+          "table": [
+            [
+              "",
+              "one trip (now, planned)",
+              "repeatedly, as a habit"
+            ],
+            [
+              "on foot",
+              "jít: jdu, jdeš, jde, jdeme, jdete, jdou",
+              "chodit: chodím, chodíš, chodí, chodíme, chodíte, chodí"
+            ],
+            [
+              "by vehicle",
+              "jet: jedu, jedeš, jede, jedeme, jedete, jedou",
+              "jezdit: jezdím, jezdíš, jezdí, jezdíme, jezdíte, jezdí"
+            ],
+            [
+              "past",
+              "šel, jel",
+              "chodil, jezdil"
+            ],
+            [
+              "future",
+              "půjdu, pojedu",
+              "budu chodit, budu jezdit"
+            ]
+          ]
+        },
+        {
+          "ex": [
+            [
+              "Dnes jdu do lesa.",
+              "Today I'm going to the forest."
+            ],
+            [
+              "Každou neděli chodím do lesa.",
+              "I go to the forest every Sunday."
+            ],
+            [
+              "Zítra jedeme na chatu.",
+              "Tomorrow we're going to the cottage."
+            ],
+            [
+              "Na chatu jezdíme každý víkend.",
+              "We go to the cottage every weekend."
+            ],
+            [
+              "Umíš jezdit na kole?",
+              "Can you ride a bike?"
+            ]
+          ]
+        },
+        {
+          "tip": "The future of jít and jet has a prefix: **půjdu, pojedu** (never 'budu jít'). Chodit and jezdit use budu: budu chodit."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-08-g2-d1",
+          "kind": "choice",
+          "prompt": "Každou sobotu ___ autem na chatu.",
+          "cs": "Every Saturday we drive to the cottage.",
+          "options": [
+            "jezdíme",
+            "jedeme",
+            "chodíme"
+          ],
+          "answer": 0,
+          "explain": "By car + every Saturday (habit): jezdíme."
+        },
+        {
+          "id": "a2-08-g2-d2",
+          "kind": "fill",
+          "prompt": "Teď ___ do lesa na houby, vrátím se v poledne. (jít)",
+          "cs": "I'm going to the forest for mushrooms now, I'll be back at noon.",
+          "answers": [
+            "jdu"
+          ],
+          "explain": "One trip on foot, now: jdu."
+        },
+        {
+          "id": "a2-08-g2-d3",
+          "kind": "choice",
+          "prompt": "Babička ___ každé ráno na procházku.",
+          "cs": "Grandma goes for a walk every morning.",
+          "options": [
+            "chodí",
+            "jde",
+            "jezdí"
+          ],
+          "answer": 0,
+          "explain": "On foot, every morning (habit): chodí."
+        },
+        {
+          "id": "a2-08-g2-d4",
+          "kind": "fill",
+          "prompt": "Zítra ___ vlakem do Krkonoš. (jet, we)",
+          "cs": "Tomorrow we're going to the Krkonoše by train.",
+          "answers": [
+            "jedeme",
+            "pojedeme"
+          ],
+          "explain": "One planned trip by train: jedeme (or the future pojedeme)."
+        },
+        {
+          "id": "a2-08-g2-d5",
+          "kind": "order",
+          "words": [
+            "kole",
+            "na",
+            "Rád",
+            "jezdím"
+          ],
+          "answer": "Rád jezdím na kole.",
+          "cs": "I like cycling."
+        },
+        {
+          "id": "a2-08-g2-d6",
+          "kind": "choice",
+          "prompt": "Včera jsme ___ pěšky na kopec.",
+          "cs": "Yesterday we walked up the hill.",
+          "options": [
+            "šli",
+            "jeli",
+            "jezdili"
+          ],
+          "answer": 0,
+          "explain": "One trip on foot in the past: šli."
+        },
+        {
+          "id": "a2-08-g2-d7",
+          "kind": "fill",
+          "prompt": "Kam ___ letos na dovolenou? (jet, you plural)",
+          "cs": "Where are you going on holiday this year?",
+          "answers": [
+            "jedete",
+            "pojedete"
+          ],
+          "explain": "One planned trip: jedete (or pojedete)."
+        },
+        {
+          "id": "a2-08-g2-d8",
+          "kind": "order",
+          "words": [
+            "chodíme",
+            "Často",
+            "k",
+            "rybníku"
+          ],
+          "answer": "Často chodíme k rybníku.",
+          "cs": "We often go to the pond."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a2-08-r1",
+      "title": "Víkend na chalupě",
+      "text": "Rodina Horákových má starou chalupu na Vysočině, ve vesnici u lesa. Jezdí tam skoro každý víkend. Minulou sobotu tam jeli letos poprvé. Ráno šel táta s dětmi do lesa na houby. Našli jen pár hub, ale viděli dvě srny a spoustu ptáků. Odpoledne se šli koupat k rybníku. Voda byla ještě studená, takže se koupal jenom Ondra. Říkal, že voda je skvělá, ale nikdo mu nevěřil. Maminka zatím pracovala na zahradě. Večer seděli všichni venku, opékali buřty a dívali se na hvězdy. „Tady je tak krásně klidno,“ řekla maminka. „Ve městě nikdy tolik hvězd nevidíme.“ V neděli odpoledne jeli unavení, ale šťastní zpátky do Prahy.",
+      "glossary": [
+        {
+          "t": "Vysočina",
+          "s": "the Bohemian-Moravian Highlands"
+        },
+        {
+          "t": "srna",
+          "s": "roe deer"
+        },
+        {
+          "t": "spousta",
+          "s": "lots of"
+        },
+        {
+          "t": "zatím",
+          "s": "meanwhile"
+        },
+        {
+          "t": "opékat buřty",
+          "s": "to roast sausages over a fire"
+        },
+        {
+          "t": "hvězda",
+          "s": "star"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kde je chalupa Horákových?",
+          "options": [
+            "Na Vysočině",
+            "V Krkonoších",
+            "U moře"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Co viděli v lese?",
+          "options": [
+            "Krávy a koně",
+            "Srny a ptáky",
+            "Jen houby"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kdo se koupal v rybníce?",
+          "options": [
+            "Táta",
+            "Ondra",
+            "Maminka"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Co dělali večer?",
+          "options": [
+            "Opékali buřty a dívali se na hvězdy",
+            "Hráli doma karty",
+            "Jeli do Prahy"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "The Horák family has an old cottage in the Vysočina highlands, in a village by a forest. They go there almost every weekend. Last Saturday they went there for the first time this year. In the morning Dad went mushroom picking in the forest with the children. They only found a few mushrooms, but they saw two deer and lots of birds. In the afternoon they went swimming at the pond. The water was still cold, so only Ondra went in. He said the water was great, but nobody believed him. Meanwhile Mum worked in the garden. In the evening they all sat outside, roasted sausages over the fire and looked at the stars. \"It's so wonderfully quiet here,\" said Mum. \"In town we never see so many stars.\" On Sunday afternoon they went back to Prague, tired but happy."
+    },
+    {
+      "id": "a2-08-r2",
+      "title": "Výlet do Českého ráje",
+      "text": "A: Pojedeme v neděli na výlet? Předpověď je dobrá.\nB: Proč ne. Kam bys chtěla jet?\nA: Co Český ráj? Byla jsi tam někdy?\nB: Ne, ještě nikdy. Jak se tam dostaneme?\nA: Pojedeme vlakem do Turnova a odtamtud půjdeme pěšky po červené značce.\nB: Je to daleko?\nA: Asi dvanáct kilometrů. Je tam krásná příroda, skály, lesy a starý hrad.\nB: Dvanáct kilometrů? To je dost. Já tak daleko pěšky nechodím.\nA: Neboj, cestou jsou dvě hospody. Můžeme si dát pauzu.\nB: Tak dobře. Vezmu si pohodlné boty a foťák.\nA: Výborně. Sejdeme se v neděli v osm na nádraží.",
+      "glossary": [
+        {
+          "t": "předpověď",
+          "s": "(weather) forecast"
+        },
+        {
+          "t": "dostat se",
+          "s": "to get (somewhere)"
+        },
+        {
+          "t": "odtamtud",
+          "s": "from there"
+        },
+        {
+          "t": "skála",
+          "s": "rock, cliff"
+        },
+        {
+          "t": "cestou",
+          "s": "on the way"
+        },
+        {
+          "t": "pohodlný",
+          "s": "comfortable"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kam chtějí jet?",
+          "options": [
+            "Do Českého ráje",
+            "Do Krkonoš",
+            "Na Šumavu"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Jak se tam dostanou?",
+          "options": [
+            "Autem",
+            "Vlakem a pak pěšky",
+            "Na kole"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kolik kilometrů půjdou?",
+          "options": [
+            "Asi dva",
+            "Asi dvanáct",
+            "Asi dvacet"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Co je cestou?",
+          "options": [
+            "Dvě hospody",
+            "Jezero",
+            "Nádraží"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "A: Shall we go on a trip on Sunday? The forecast is good.\nB: Why not. Where would you like to go?\nA: What about Český ráj (Bohemian Paradise)? Have you ever been there?\nB: No, never. How do we get there?\nA: We'll take the train to Turnov and from there we'll walk along the red trail.\nB: Is it far?\nA: About twelve kilometres. There's beautiful countryside, rocks, forests and an old castle.\nB: Twelve kilometres? That's quite a lot. I don't usually walk that far.\nA: Don't worry, there are two pubs on the way. We can take a break.\nB: All right then. I'll take comfortable shoes and my camera.\nA: Great. Let's meet on Sunday at eight at the station."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a2-08-s1",
+      "task": "Describe a place in nature that you like: where it is, what is there and how often you go there. (4–5 sentences)",
+      "useful": [
+        "Moje oblíbené místo je …",
+        "Je tam …",
+        "Chodím / jezdím tam …",
+        "Je tam krásný výhled."
+      ],
+      "model": "Moje oblíbené místo je malý rybník za naší vesnicí. Kolem jsou louky a les. V létě tam chodím skoro každý den. Ráno tam zpívají ptáci a je tam úplně klid. Někdy tam jezdím i na kole."
+    },
+    {
+      "id": "a2-08-s2",
+      "task": "Talk about your last trip to the countryside or the mountains: where you went, how, and what you did. (5–6 sentences, past tense)",
+      "useful": [
+        "Minulý víkend jsme jeli …",
+        "Jeli jsme vlakem / autem.",
+        "Šli jsme pěšky …",
+        "Viděli jsme …",
+        "Byli jsme unavení, ale …"
+      ],
+      "model": "Minulý víkend jsme jeli na hory. Jeli jsme vlakem a potom jsme šli pěšky po modré značce. Cestou jsme viděli srny a spoustu ptáků. Nahoře byl krásný výhled. Odpoledne jsme se koupali v jezeře. Večer jsme byli unavení, ale šťastní."
+    },
+    {
+      "id": "a2-08-s3",
+      "task": "Do you prefer the town or the countryside? Say why, and compare them. (4–5 sentences)",
+      "useful": [
+        "Mám radši …",
+        "Na venkově je …",
+        "Ve městě je …",
+        "klidnější, čistší, dražší"
+      ],
+      "model": "Mám radši venkov. Na venkově je klidnější život a čistší vzduch. Ve městě je víc obchodů a kultury, ale je tam hluk. O víkendu jezdíme na chatu, protože tam děti můžou být celý den venku."
+    }
+  ]
+}

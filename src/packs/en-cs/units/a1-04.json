@@ -1,0 +1,1196 @@
+{
+  "id": "a1-04",
+  "level": "A1",
+  "order": 4,
+  "title": {
+    "t": "Jídlo a pití",
+    "s": "Food and drink"
+  },
+  "intro": "Food, drink and ordering in a restaurant or pub. You learn how most Czech verbs work in the present tense, and the accusative case: the form a noun takes when it is the object (Dám si kávu – I'll have a coffee).",
+  "items": [
+    {
+      "id": "a1-04-001",
+      "kind": "word",
+      "t": "jídlo",
+      "s": "food; meal, dish",
+      "pos": "noun",
+      "g": "n",
+      "forms": "jídlo, jídla",
+      "ex": {
+        "t": "Česká jídla jsou dost těžká.",
+        "s": "Czech dishes are quite heavy."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-002",
+      "kind": "word",
+      "t": "pití",
+      "s": "drink(s), something to drink",
+      "pos": "noun",
+      "g": "n",
+      "forms": "pití, pití",
+      "n": "A co k pití? = And what to drink?",
+      "ex": {
+        "t": "Máme jídlo i pití.",
+        "s": "We have food and drink."
+      },
+      "tags": [
+        "drink"
+      ]
+    },
+    {
+      "id": "a1-04-003",
+      "kind": "word",
+      "t": "chléb",
+      "s": "bread",
+      "pos": "noun",
+      "g": "m",
+      "forms": "chléb, chleba",
+      "alt": [
+        "chleba"
+      ],
+      "n": "In everyday speech the nominative is also chleba.",
+      "ex": {
+        "t": "Kupuju chléb a máslo.",
+        "s": "I'm buying bread and butter."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-004",
+      "kind": "word",
+      "t": "rohlík",
+      "s": "bread roll (long, crescent-shaped)",
+      "pos": "noun",
+      "g": "m",
+      "forms": "rohlík, rohlíku",
+      "n": "The most typical Czech breakfast bread.",
+      "ex": {
+        "t": "Ke snídani jím rohlík.",
+        "s": "I eat a roll for breakfast."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-005",
+      "kind": "word",
+      "t": "voda",
+      "s": "water",
+      "pos": "noun",
+      "g": "f",
+      "forms": "voda, vody",
+      "n": "Minerálka = mineral water; perlivá / neperlivá = sparkling / still.",
+      "ex": {
+        "t": "Vodu, prosím.",
+        "s": "Water, please."
+      },
+      "tags": [
+        "drink"
+      ]
+    },
+    {
+      "id": "a1-04-006",
+      "kind": "word",
+      "t": "káva",
+      "s": "coffee",
+      "pos": "noun",
+      "g": "f",
+      "forms": "káva, kávy",
+      "n": "Spoken: kafe (neuter, does not change).",
+      "ex": {
+        "t": "Dám si kávu s mlékem.",
+        "s": "I'll have a coffee with milk."
+      },
+      "tags": [
+        "drink"
+      ]
+    },
+    {
+      "id": "a1-04-007",
+      "kind": "word",
+      "t": "čaj",
+      "s": "tea",
+      "pos": "noun",
+      "g": "m",
+      "forms": "čaj, čaje",
+      "ex": {
+        "t": "Piju čaj bez cukru.",
+        "s": "I drink tea without sugar."
+      },
+      "tags": [
+        "drink"
+      ]
+    },
+    {
+      "id": "a1-04-008",
+      "kind": "word",
+      "t": "mléko",
+      "s": "milk",
+      "pos": "noun",
+      "g": "n",
+      "forms": "mléko, mléka",
+      "ex": {
+        "t": "Děti pijí mléko.",
+        "s": "The children drink milk."
+      },
+      "tags": [
+        "drink"
+      ]
+    },
+    {
+      "id": "a1-04-009",
+      "kind": "word",
+      "t": "pivo",
+      "s": "beer",
+      "pos": "noun",
+      "g": "n",
+      "forms": "pivo, piva",
+      "n": "Malé pivo = 0.3 l, velké pivo = 0.5 l.",
+      "ex": {
+        "t": "Jedno velké pivo, prosím.",
+        "s": "One large beer, please."
+      },
+      "tags": [
+        "drink"
+      ]
+    },
+    {
+      "id": "a1-04-010",
+      "kind": "word",
+      "t": "víno",
+      "s": "wine",
+      "pos": "noun",
+      "g": "n",
+      "forms": "víno, vína",
+      "n": "Bílé / červené víno = white / red wine.",
+      "ex": {
+        "t": "Dáme si červené víno.",
+        "s": "We'll have red wine."
+      },
+      "tags": [
+        "drink"
+      ]
+    },
+    {
+      "id": "a1-04-011",
+      "kind": "word",
+      "t": "džus",
+      "s": "juice",
+      "pos": "noun",
+      "g": "m",
+      "forms": "džus, džusu",
+      "ex": {
+        "t": "Pomerančový džus, prosím.",
+        "s": "Orange juice, please."
+      },
+      "tags": [
+        "drink"
+      ]
+    },
+    {
+      "id": "a1-04-012",
+      "kind": "word",
+      "t": "maso",
+      "s": "meat",
+      "pos": "noun",
+      "g": "n",
+      "forms": "maso, masa",
+      "ex": {
+        "t": "Moje žena nejí maso.",
+        "s": "My wife doesn't eat meat."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-013",
+      "kind": "word",
+      "t": "kuře",
+      "s": "chicken",
+      "pos": "noun",
+      "g": "n",
+      "forms": "kuře, kuřete",
+      "n": "Neuter, like dítě. Kuřecí = (made of) chicken.",
+      "ex": {
+        "t": "Dnes vařím kuře.",
+        "s": "Today I'm cooking chicken."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-014",
+      "kind": "word",
+      "t": "ryba",
+      "s": "fish",
+      "pos": "noun",
+      "g": "f",
+      "forms": "ryba, ryby",
+      "ex": {
+        "t": "V pátek jíme rybu.",
+        "s": "On Friday we eat fish."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-015",
+      "kind": "word",
+      "t": "sýr",
+      "s": "cheese",
+      "pos": "noun",
+      "g": "m",
+      "forms": "sýr, sýra",
+      "n": "Smažený sýr (fried cheese) is a classic Czech dish.",
+      "ex": {
+        "t": "Dám si smažený sýr.",
+        "s": "I'll have fried cheese."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-016",
+      "kind": "word",
+      "t": "vejce",
+      "s": "egg",
+      "pos": "noun",
+      "g": "n",
+      "forms": "vejce, vejce",
+      "ex": {
+        "t": "Ke snídani mám vejce.",
+        "s": "I have an egg for breakfast."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-017",
+      "kind": "word",
+      "t": "ovoce",
+      "s": "fruit",
+      "pos": "noun",
+      "g": "n",
+      "forms": "ovoce, ovoce",
+      "n": "Singular in Czech, like English 'fruit' in general.",
+      "ex": {
+        "t": "Ovoce kupuju na trhu.",
+        "s": "I buy fruit at the market."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-018",
+      "kind": "word",
+      "t": "zelenina",
+      "s": "vegetables",
+      "pos": "noun",
+      "g": "f",
+      "forms": "zelenina, zeleniny",
+      "n": "Singular in Czech, but means 'vegetables'.",
+      "ex": {
+        "t": "Zelenina je zdravá.",
+        "s": "Vegetables are healthy."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-019",
+      "kind": "word",
+      "t": "jablko",
+      "s": "apple",
+      "pos": "noun",
+      "g": "n",
+      "forms": "jablko, jablka",
+      "ex": {
+        "t": "Jím jablko.",
+        "s": "I'm eating an apple."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-020",
+      "kind": "word",
+      "t": "brambory",
+      "s": "potatoes",
+      "pos": "noun",
+      "g": "pl",
+      "forms": "brambory, brambor",
+      "n": "Usually used in the plural. One potato: brambora (f) or brambor (m).",
+      "ex": {
+        "t": "Kuře s bramborami, prosím.",
+        "s": "Chicken with potatoes, please."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-021",
+      "kind": "word",
+      "t": "polévka",
+      "s": "soup",
+      "pos": "noun",
+      "g": "f",
+      "forms": "polévka, polévky",
+      "n": "In Czech restaurants lunch usually starts with soup.",
+      "ex": {
+        "t": "Polévka je horká.",
+        "s": "The soup is hot."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-022",
+      "kind": "word",
+      "t": "knedlík",
+      "s": "dumpling",
+      "pos": "noun",
+      "g": "m",
+      "forms": "knedlík, knedlíku",
+      "n": "Czech bread dumplings are served in slices, with a sauce.",
+      "ex": {
+        "t": "Guláš je s knedlíkem.",
+        "s": "The goulash comes with dumplings."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-023",
+      "kind": "word",
+      "t": "svíčková",
+      "s": "svíčková (beef sirloin in a creamy vegetable sauce, with dumplings)",
+      "pos": "noun",
+      "g": "f",
+      "forms": "svíčková, svíčkové",
+      "n": "An adjective used as a noun, so it declines like one: dám si svíčkovou.",
+      "ex": {
+        "t": "Dnes máme svíčkovou.",
+        "s": "Today we have svíčková."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-024",
+      "kind": "word",
+      "t": "snídaně",
+      "s": "breakfast",
+      "pos": "noun",
+      "g": "f",
+      "forms": "snídaně, snídaně",
+      "n": "For breakfast = ke snídani.",
+      "ex": {
+        "t": "Snídaně je v sedm.",
+        "s": "Breakfast is at seven."
+      },
+      "tags": [
+        "meals"
+      ]
+    },
+    {
+      "id": "a1-04-025",
+      "kind": "word",
+      "t": "oběd",
+      "s": "lunch",
+      "pos": "noun",
+      "g": "m",
+      "forms": "oběd, obědu",
+      "n": "Lunch is the main warm meal for many Czechs. For lunch = k obědu, na oběd.",
+      "ex": {
+        "t": "Oběd je ve dvanáct.",
+        "s": "Lunch is at twelve."
+      },
+      "tags": [
+        "meals"
+      ]
+    },
+    {
+      "id": "a1-04-026",
+      "kind": "word",
+      "t": "večeře",
+      "s": "dinner, supper",
+      "pos": "noun",
+      "g": "f",
+      "forms": "večeře, večeře",
+      "n": "For dinner = k večeři.",
+      "ex": {
+        "t": "Co je k večeři?",
+        "s": "What's for dinner?"
+      },
+      "tags": [
+        "meals"
+      ]
+    },
+    {
+      "id": "a1-04-027",
+      "kind": "word",
+      "t": "jíst",
+      "s": "to eat",
+      "pos": "verb",
+      "forms": "jíst, jím",
+      "n": "Irregular: jím, jíš, jí, jíme, jíte, jedí.",
+      "ex": {
+        "t": "Co jíš?",
+        "s": "What are you eating?"
+      },
+      "tags": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "a1-04-028",
+      "kind": "word",
+      "t": "pít",
+      "s": "to drink",
+      "pos": "verb",
+      "forms": "pít, piju",
+      "n": "Piju and piji are both correct; piju is the usual spoken form.",
+      "ex": {
+        "t": "Piju kávu bez cukru.",
+        "s": "I drink coffee without sugar."
+      },
+      "tags": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "a1-04-029",
+      "kind": "word",
+      "t": "vařit",
+      "s": "to cook; to boil",
+      "pos": "verb",
+      "forms": "vařit, vařím",
+      "ex": {
+        "t": "Večer vařím doma.",
+        "s": "In the evening I cook at home."
+      },
+      "tags": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "a1-04-030",
+      "kind": "word",
+      "t": "kupovat",
+      "s": "to buy (regularly)",
+      "pos": "verb",
+      "forms": "kupovat, kupuju",
+      "n": "Verbs in -ovat change to -uju / -uji: kupovat → kupuju. Kupuji is also correct.",
+      "ex": {
+        "t": "Kde kupuješ ovoce?",
+        "s": "Where do you buy fruit?"
+      },
+      "tags": [
+        "verbs",
+        "shopping"
+      ]
+    },
+    {
+      "id": "a1-04-031",
+      "kind": "word",
+      "t": "dát si",
+      "s": "to have (food or drink), to order",
+      "pos": "verb",
+      "forms": "dát si, dám si",
+      "n": "The everyday way to order: Dám si … = I'll have …. Si comes second in the sentence.",
+      "ex": {
+        "t": "Dám si pivo.",
+        "s": "I'll have a beer."
+      },
+      "tags": [
+        "restaurant"
+      ]
+    },
+    {
+      "id": "a1-04-032",
+      "kind": "word",
+      "t": "chtít",
+      "s": "to want",
+      "pos": "verb",
+      "forms": "chtít, chci",
+      "n": "Irregular: chci, chceš, chce, chceme, chcete, chtějí. In a restaurant Dám si … sounds more polite than Chci ….",
+      "ex": {
+        "t": "Chceš čaj, nebo kávu?",
+        "s": "Do you want tea or coffee?"
+      },
+      "tags": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "a1-04-033",
+      "kind": "phrase",
+      "t": "Mám hlad.",
+      "s": "I'm hungry.",
+      "pos": "phrase",
+      "n": "Literally 'I have hunger'.",
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a1-04-034",
+      "kind": "phrase",
+      "t": "Mám žízeň.",
+      "s": "I'm thirsty.",
+      "pos": "phrase",
+      "n": "Literally 'I have thirst'.",
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a1-04-035",
+      "kind": "phrase",
+      "t": "Co si dáte?",
+      "s": "What will you have?",
+      "pos": "phrase",
+      "n": "What the waiter asks. Answer: Dám si …",
+      "tags": [
+        "restaurant"
+      ]
+    },
+    {
+      "id": "a1-04-036",
+      "kind": "phrase",
+      "t": "Dobrou chuť!",
+      "s": "Enjoy your meal!",
+      "pos": "phrase",
+      "n": "Said before eating. Reply: Děkuji, i vám. / I tobě.",
+      "tags": [
+        "restaurant"
+      ]
+    },
+    {
+      "id": "a1-04-037",
+      "kind": "phrase",
+      "t": "Na zdraví!",
+      "s": "Cheers!",
+      "pos": "phrase",
+      "n": "Literally 'To health!'. Look the other person in the eye when you clink glasses.",
+      "tags": [
+        "restaurant"
+      ]
+    },
+    {
+      "id": "a1-04-038",
+      "kind": "phrase",
+      "t": "Zaplatím, prosím.",
+      "s": "The bill, please. (I'd like to pay.)",
+      "pos": "phrase",
+      "alt": [
+        "Účet, prosím."
+      ],
+      "n": "With several people: Zaplatíme, prosím. The waiter may ask: Dohromady, nebo zvlášť? (Together or separately?)",
+      "tags": [
+        "restaurant"
+      ]
+    },
+    {
+      "id": "a1-04-039",
+      "kind": "word",
+      "t": "jídelní lístek",
+      "s": "menu",
+      "pos": "noun",
+      "g": "m",
+      "forms": "jídelní lístek, jídelního lístku",
+      "alt": [
+        "menu"
+      ],
+      "n": "Denní menu = the daily lunch menu.",
+      "ex": {
+        "t": "Můžu dostat jídelní lístek?",
+        "s": "Can I have the menu?"
+      },
+      "tags": [
+        "restaurant"
+      ]
+    },
+    {
+      "id": "a1-04-040",
+      "kind": "word",
+      "t": "dobrý",
+      "s": "good; tasty",
+      "pos": "adj",
+      "forms": "dobrý, dobrá, dobré",
+      "ex": {
+        "t": "Ta polévka je moc dobrá.",
+        "s": "The soup is really good."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-041",
+      "kind": "word",
+      "t": "obchod",
+      "s": "shop",
+      "pos": "noun",
+      "g": "m",
+      "forms": "obchod, obchodu",
+      "n": "In the shop = v obchodě.",
+      "ex": {
+        "t": "Obchod je zavřený.",
+        "s": "The shop is closed."
+      },
+      "tags": [
+        "shopping"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a1-04-g1",
+      "title": "The present tense: -á-, -í- and -e- verbs",
+      "body": [
+        {
+          "p": "Czech verbs change their ending for each person, so the pronoun is usually left out. Most verbs follow one of **three patterns**. Look at the ty form (you): it shows the vowel of the pattern: děl**á**š, mluv**í**š, pij**e**š."
+        },
+        {
+          "table": [
+            [
+              "",
+              "-á- (dělat, to do)",
+              "-í- (mluvit, to speak)",
+              "-e- (pít, to drink)"
+            ],
+            [
+              "já",
+              "dělám",
+              "mluvím",
+              "piju / piji"
+            ],
+            [
+              "ty",
+              "děláš",
+              "mluvíš",
+              "piješ"
+            ],
+            [
+              "on, ona",
+              "dělá",
+              "mluví",
+              "pije"
+            ],
+            [
+              "my",
+              "děláme",
+              "mluvíme",
+              "pijeme"
+            ],
+            [
+              "vy",
+              "děláte",
+              "mluvíte",
+              "pijete"
+            ],
+            [
+              "oni",
+              "dělají",
+              "mluví",
+              "pijí / pijou"
+            ]
+          ]
+        },
+        {
+          "p": "**-á-** verbs: mít (mám), dělat, znát, čekat. **-í-** verbs: mluvit, vařit, bydlet, rozumět. Note that in the -í- group **'they' = 'he'**: on mluví, oni mluví. **-e-** verbs: pít, kupovat (kupuju), pracovat (pracuju)."
+        },
+        {
+          "p": "In the -e- group the 'I' and 'they' forms have two correct variants: **piju / piji**, **pijou / pijí**. The -u forms are more common in speech."
+        },
+        {
+          "p": "Two irregular verbs you need today: **jíst** (to eat): jím, jíš, jí, jíme, jíte, **jedí**; **chtít** (to want): **chci**, chceš, chce, chceme, chcete, chtějí."
+        },
+        {
+          "ex": [
+            [
+              "Co děláš?",
+              "What are you doing?"
+            ],
+            [
+              "Vaříme doma.",
+              "We cook at home."
+            ],
+            [
+              "Pijete pivo?",
+              "Do you drink beer?"
+            ]
+          ]
+        },
+        {
+          "tip": "Czech has one present tense: piju = I drink and I'm drinking."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-04-g1-d1",
+          "kind": "choice",
+          "prompt": "Já ___ kávu.",
+          "cs": "I drink coffee.",
+          "options": [
+            "piju",
+            "piješ",
+            "pije"
+          ],
+          "answer": 0,
+          "explain": "Já → piju (or piji)."
+        },
+        {
+          "id": "a1-04-g1-d2",
+          "kind": "fill",
+          "prompt": "My ___ česky.",
+          "cs": "We speak Czech.",
+          "answers": [
+            "mluvíme"
+          ],
+          "explain": "-í- verb, my → mluvíme."
+        },
+        {
+          "id": "a1-04-g1-d3",
+          "kind": "choice",
+          "prompt": "Oni ___ doma.",
+          "cs": "They cook at home.",
+          "options": [
+            "vaří",
+            "vařejí",
+            "vaříme"
+          ],
+          "answer": 0,
+          "explain": "In -í- verbs 'they' has the same form as 'he': vaří."
+        },
+        {
+          "id": "a1-04-g1-d4",
+          "kind": "fill",
+          "prompt": "Co ___, paní Malá?",
+          "cs": "What are you doing, Mrs Malá?",
+          "answers": [
+            "děláte"
+          ],
+          "explain": "Formal you (vy) → děláte."
+        },
+        {
+          "id": "a1-04-g1-d5",
+          "kind": "choice",
+          "prompt": "Děti ___ jablka.",
+          "cs": "The children are eating apples.",
+          "options": [
+            "jí",
+            "jedí",
+            "jíme"
+          ],
+          "answer": 1,
+          "explain": "Jíst is irregular: oni jedí."
+        },
+        {
+          "id": "a1-04-g1-d6",
+          "kind": "fill",
+          "prompt": "Ty ___ čaj?",
+          "cs": "Do you drink tea?",
+          "answers": [
+            "piješ"
+          ],
+          "explain": "-e- verb, ty → piješ."
+        },
+        {
+          "id": "a1-04-g1-d7",
+          "kind": "choice",
+          "prompt": "Co ___ k večeři?",
+          "cs": "What do you want for dinner?",
+          "options": [
+            "chci",
+            "chceš",
+            "chce"
+          ],
+          "answer": 1,
+          "explain": "Chtít is irregular: ty chceš."
+        },
+        {
+          "id": "a1-04-g1-d8",
+          "kind": "order",
+          "words": [
+            "ovoce",
+            "Kde",
+            "kupuješ"
+          ],
+          "answer": "Kde kupuješ ovoce",
+          "cs": "Where do you buy fruit?",
+          "explain": "kupovat → kupuješ: -ovat verbs use -uj-."
+        }
+      ]
+    },
+    {
+      "id": "a1-04-g2",
+      "title": "The accusative singular (the object)",
+      "body": [
+        {
+          "p": "English shows the object by word order. Czech shows it by the **ending**: the object of most verbs (mít, chtít, jíst, pít, dát si, kupovat) is in the **accusative**. Good news: only some nouns change."
+        },
+        {
+          "table": [
+            [
+              "",
+              "nominative (subject)",
+              "accusative (object)"
+            ],
+            [
+              "feminine -a",
+              "káva, polévka",
+              "kávu, polévku"
+            ],
+            [
+              "feminine -e / consonant",
+              "večeře, kuchyň",
+              "večeři, kuchyň"
+            ],
+            [
+              "masculine inanimate",
+              "sýr, čaj",
+              "sýr, čaj (no change)"
+            ],
+            [
+              "masculine animate",
+              "bratr, kamarád",
+              "bratra, kamaráda"
+            ],
+            [
+              "neuter",
+              "pivo, kuře",
+              "pivo, kuře (no change)"
+            ]
+          ]
+        },
+        {
+          "p": "So the main change is **-a → -u** in feminine nouns, and **+a** for male people and animals. Everything else usually stays the same."
+        },
+        {
+          "p": "Adjectives follow: feminine **-ou** (dobrou kávu), masculine animate **-ého** (dobrého kamaráda); masculine inanimate and neuter don't change (dobrý sýr, dobré pivo)."
+        },
+        {
+          "ex": [
+            [
+              "Dám si polévku.",
+              "I'll have the soup."
+            ],
+            [
+              "Mám bratra a sestru.",
+              "I have a brother and a sister."
+            ],
+            [
+              "Piju černou kávu.",
+              "I drink black coffee."
+            ]
+          ]
+        },
+        {
+          "tip": "Word order is free-ish because of endings: Kávu piju ráno = I drink coffee in the morning, with the coffee stressed."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-04-g2-d1",
+          "kind": "choice",
+          "prompt": "Dám si ___, prosím.",
+          "cs": "I'll have a coffee, please.",
+          "options": [
+            "káva",
+            "kávu",
+            "kávy"
+          ],
+          "answer": 1,
+          "explain": "Feminine -a → -u in the accusative."
+        },
+        {
+          "id": "a1-04-g2-d2",
+          "kind": "choice",
+          "prompt": "Chci ___.",
+          "cs": "I want cheese.",
+          "options": [
+            "sýr",
+            "sýra",
+            "sýru"
+          ],
+          "answer": 0,
+          "explain": "Masculine inanimate nouns don't change: sýr."
+        },
+        {
+          "id": "a1-04-g2-d3",
+          "kind": "fill",
+          "prompt": "Mám ___.",
+          "cs": "I have a brother.",
+          "answers": [
+            "bratra"
+          ],
+          "explain": "Masculine animate (a person) → bratra."
+        },
+        {
+          "id": "a1-04-g2-d4",
+          "kind": "fill",
+          "prompt": "Jím ___.",
+          "cs": "I'm eating soup.",
+          "answers": [
+            "polévku"
+          ],
+          "explain": "polévka → polévku."
+        },
+        {
+          "id": "a1-04-g2-d5",
+          "kind": "choice",
+          "prompt": "Pijete ___?",
+          "cs": "Do you drink beer?",
+          "options": [
+            "pivo",
+            "piva",
+            "pivu"
+          ],
+          "answer": 0,
+          "explain": "Neuter nouns don't change in the accusative."
+        },
+        {
+          "id": "a1-04-g2-d6",
+          "kind": "choice",
+          "prompt": "Dáme si ___ víno.",
+          "cs": "We'll have white wine.",
+          "options": [
+            "bílý",
+            "bílé",
+            "bílou"
+          ],
+          "answer": 1,
+          "explain": "Víno is neuter → bílé, no change."
+        },
+        {
+          "id": "a1-04-g2-d7",
+          "kind": "fill",
+          "prompt": "Chceš ___ vodu?",
+          "cs": "Do you want cold water?",
+          "answers": [
+            "studenou"
+          ],
+          "explain": "Feminine adjective in the accusative: -ou."
+        },
+        {
+          "id": "a1-04-g2-d8",
+          "kind": "order",
+          "words": [
+            "kamaráda",
+            "Čekám",
+            "na"
+          ],
+          "answer": "Čekám na kamaráda",
+          "cs": "I'm waiting for a friend.",
+          "explain": "Na + accusative; kamarád is animate → kamaráda."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a1-04-r1",
+      "title": "Co jí Jan",
+      "text": "Jmenuji se Jan a bydlím v Praze. Ráno nemám moc času. Ke snídani jím rohlík se sýrem a piju kávu s mlékem. Na oběd chodím do jídelny blízko práce. Většinou si dám polévku a hlavní jídlo, třeba kuře s bramborami. Večer vařím doma. Moje žena Lenka nejí maso, a tak často vaříme zeleninu nebo rybu. V pátek jdeme s kamarády do hospody na pivo.",
+      "glossary": [
+        {
+          "t": "nemám moc času",
+          "s": "I don't have much time"
+        },
+        {
+          "t": "se sýrem",
+          "s": "with cheese"
+        },
+        {
+          "t": "chodit, chodím",
+          "s": "to go (regularly), I go"
+        },
+        {
+          "t": "jídelna",
+          "s": "canteen"
+        },
+        {
+          "t": "blízko práce",
+          "s": "near work"
+        },
+        {
+          "t": "většinou",
+          "s": "usually, mostly"
+        },
+        {
+          "t": "hlavní jídlo",
+          "s": "main course"
+        },
+        {
+          "t": "třeba",
+          "s": "for example"
+        },
+        {
+          "t": "a tak",
+          "s": "and so"
+        },
+        {
+          "t": "hospoda",
+          "s": "pub"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Co pije Jan ráno?",
+          "options": [
+            "Čaj",
+            "Kávu s mlékem",
+            "Pivo"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kde jí Jan oběd?",
+          "options": [
+            "Doma",
+            "V jídelně",
+            "V hospodě"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Co nejí Lenka?",
+          "options": [
+            "Rybu",
+            "Zeleninu",
+            "Maso"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Kdy jde Jan do hospody?",
+          "options": [
+            "V pondělí",
+            "V pátek",
+            "V neděli"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "My name is Jan and I live in Prague. In the morning I don't have much time. For breakfast I eat a roll with cheese and drink coffee with milk. For lunch I go to a canteen near work. I usually have soup and a main course, for example chicken with potatoes. In the evening I cook at home. My wife Lenka doesn't eat meat, so we often cook vegetables or fish. On Friday we go to the pub with friends for a beer."
+    },
+    {
+      "id": "a1-04-r2",
+      "title": "V restauraci v Plzni",
+      "text": "A: Dobrý den, co si dáte?\nB: Dobrý den. Co doporučujete?\nA: Dnes máme svíčkovou s knedlíkem. Je moc dobrá.\nB: Dobře, dám si svíčkovou. A polévku, prosím.\nA: Gulášovou, nebo zeleninovou?\nB: Zeleninovou.\nA: A k pití?\nB: Jedno pivo, prosím.\nA: Malé, nebo velké?\nB: Velké.\nA: Dobrou chuť!\n…\nB: Zaplatím, prosím.\nA: Dělá to dvě stě deset korun.",
+      "glossary": [
+        {
+          "t": "doporučovat, doporučujete",
+          "s": "to recommend, you recommend"
+        },
+        {
+          "t": "gulášová polévka",
+          "s": "goulash soup"
+        },
+        {
+          "t": "zeleninová polévka",
+          "s": "vegetable soup"
+        },
+        {
+          "t": "k pití",
+          "s": "to drink"
+        },
+        {
+          "t": "Dělá to …",
+          "s": "That comes to …"
+        },
+        {
+          "t": "dvě stě deset",
+          "s": "two hundred and ten"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Co si dá host jako hlavní jídlo?",
+          "options": [
+            "Guláš",
+            "Svíčkovou",
+            "Rybu"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Jakou polévku si dá?",
+          "options": [
+            "Gulášovou",
+            "Zeleninovou",
+            "Žádnou"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Co pije?",
+          "options": [
+            "Víno",
+            "Velké pivo",
+            "Malé pivo"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "A: Hello, what will you have?\nB: Hello. What do you recommend?\nA: Today we have svíčková with dumplings. It's very good.\nB: OK, I'll have the svíčková. And a soup, please.\nA: Goulash or vegetable?\nB: Vegetable.\nA: And to drink?\nB: One beer, please.\nA: Small or large?\nB: Large.\nA: Enjoy your meal!\n…\nB: I'd like to pay, please.\nA: That comes to two hundred and ten crowns."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a1-04-s1",
+      "task": "Say what you usually eat and drink for breakfast, lunch and dinner. (4–6 sentences)",
+      "useful": [
+        "Ke snídani jím …",
+        "Piju …",
+        "K obědu mám …",
+        "Večer vařím …",
+        "Nejím maso."
+      ],
+      "model": "Ke snídani jím chléb s máslem a piju čaj. K obědu mám většinou polévku. Večer vařím doma, často kuře nebo rybu. Nejím moc ovoce."
+    },
+    {
+      "id": "a1-04-s2",
+      "task": "You are in a Czech pub. Order a soup, a main dish and a drink, then ask to pay.",
+      "useful": [
+        "Dám si …",
+        "A k pití …",
+        "Jedno pivo / jednu vodu, prosím.",
+        "Co doporučujete?",
+        "Zaplatím, prosím."
+      ],
+      "model": "Dobrý den. Co doporučujete? Dobře, dám si gulášovou polévku a smažený sýr s bramborami. A k pití jednu vodu, prosím. … Zaplatím, prosím."
+    },
+    {
+      "id": "a1-04-s3",
+      "task": "A Czech friend asks what you buy in the shop this week. Say five things you buy and one thing you don't buy.",
+      "useful": [
+        "Kupuju …",
+        "chléb, mléko, sýr, ovoce, zeleninu",
+        "Nekupuju …"
+      ],
+      "model": "Kupuju chléb, mléko, sýr, vejce a zeleninu. Ovoce kupuju na trhu. Maso nekupuju, protože ho nejím."
+    }
+  ]
+}

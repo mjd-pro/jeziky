@@ -1,0 +1,1126 @@
+{
+  "id": "b1-06",
+  "level": "B1",
+  "order": 6,
+  "title": {
+    "t": "Okolje",
+    "s": "Životní prostředí"
+  },
+  "intro": "Lekce o přírodě, počasí, odpadu a šetření energií – témata, o kterých se ve Slovinsku hodně mluví. Z gramatiky se naučíš vztažné věty s ki a kateri a spojky čeprav, zato, tako da a ko bi.",
+  "items": [
+    {
+      "id": "b1-06-001",
+      "kind": "word",
+      "t": "okolje",
+      "s": "životní prostředí; okolí",
+      "pos": "noun",
+      "g": "n",
+      "forms": "okolje, okolja",
+      "ex": {
+        "t": "Za okolje moramo skrbeti vsi.",
+        "s": "O životní prostředí se musíme starat všichni."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-003",
+      "kind": "word",
+      "t": "podnebje",
+      "s": "podnebí, klima",
+      "pos": "noun",
+      "g": "n",
+      "forms": "podnebje, podnebja",
+      "ex": {
+        "t": "Podnebje se spreminja hitreje, kot smo mislili.",
+        "s": "Klima se mění rychleji, než jsme si mysleli."
+      },
+      "tags": [
+        "environment",
+        "weather"
+      ]
+    },
+    {
+      "id": "b1-06-004",
+      "kind": "phrase",
+      "t": "podnebne spremembe",
+      "s": "klimatické změny",
+      "pos": "phrase",
+      "ex": {
+        "t": "O podnebnih spremembah smo se pogovarjali tudi v šoli.",
+        "s": "O klimatických změnách jsme mluvili i ve škole."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-005",
+      "kind": "word",
+      "t": "ozračje",
+      "s": "ovzduší, atmosféra",
+      "pos": "noun",
+      "g": "n",
+      "forms": "ozračje, ozračja",
+      "n": "segrevanje ozračja = oteplování",
+      "ex": {
+        "t": "Segrevanje ozračja vpliva tudi na ledenike v Alpah.",
+        "s": "Oteplování má vliv i na ledovce v Alpách."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-006",
+      "kind": "word",
+      "t": "zrak",
+      "s": "vzduch",
+      "pos": "noun",
+      "g": "m",
+      "forms": "zrak, zraka",
+      "n": "České „zrak“ se slovinsky řekne vid.",
+      "ex": {
+        "t": "V hribih je zrak bolj čist kot v mestu.",
+        "s": "Na horách je vzduch čistší než ve městě."
+      },
+      "ff": {
+        "cs": "zrak",
+        "cs_means": "vid"
+      },
+      "tags": [
+        "environment",
+        "false-friend"
+      ]
+    },
+    {
+      "id": "b1-06-007",
+      "kind": "word",
+      "t": "onesnažiti",
+      "s": "znečistit",
+      "pos": "verb",
+      "forms": "onesnažiti, onesnažim",
+      "n": "Nedokonavé: onesnaževati, onesnažujem.",
+      "ex": {
+        "t": "Tovarna je onesnažila reko.",
+        "s": "Továrna znečistila řeku."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-008",
+      "kind": "word",
+      "t": "onesnaženje",
+      "s": "znečištění",
+      "pos": "noun",
+      "g": "n",
+      "forms": "onesnaženje, onesnaženja",
+      "ex": {
+        "t": "Onesnaženje zraka škoduje zdravju.",
+        "s": "Znečištění vzduchu škodí zdraví."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-009",
+      "kind": "word",
+      "t": "odpadek",
+      "s": "odpad (kus); mn. č. odpadky",
+      "pos": "noun",
+      "g": "m",
+      "forms": "odpadek, odpadka",
+      "n": "Většinou v množném čísle: odpadki.",
+      "ex": {
+        "t": "Odpadke odnesemo ven vsak večer.",
+        "s": "Odpadky vynášíme každý večer."
+      },
+      "tags": [
+        "environment",
+        "waste"
+      ]
+    },
+    {
+      "id": "b1-06-010",
+      "kind": "word",
+      "t": "ločevati",
+      "s": "třídit (odpad); oddělovat",
+      "pos": "verb",
+      "forms": "ločevati, ločujem",
+      "ex": {
+        "t": "Ali doma ločujete odpadke?",
+        "s": "Třídíte doma odpad?"
+      },
+      "tags": [
+        "environment",
+        "waste"
+      ]
+    },
+    {
+      "id": "b1-06-011",
+      "kind": "word",
+      "t": "smetnjak",
+      "s": "popelnice, koš na odpadky",
+      "pos": "noun",
+      "g": "m",
+      "forms": "smetnjak, smetnjaka",
+      "ex": {
+        "t": "Smetnjak za embalažo stoji pred hišo.",
+        "s": "Popelnice na obaly stojí před domem."
+      },
+      "tags": [
+        "waste"
+      ]
+    },
+    {
+      "id": "b1-06-013",
+      "kind": "word",
+      "t": "embalaža",
+      "s": "obal(y)",
+      "pos": "noun",
+      "g": "f",
+      "forms": "embalaža, embalaže",
+      "ex": {
+        "t": "Kupujem izdelke z manj embalaže.",
+        "s": "Kupuji výrobky s menším množstvím obalů."
+      },
+      "tags": [
+        "waste"
+      ]
+    },
+    {
+      "id": "b1-06-014",
+      "kind": "word",
+      "t": "steklo",
+      "s": "sklo",
+      "pos": "noun",
+      "g": "n",
+      "forms": "steklo, stekla",
+      "ex": {
+        "t": "Steklenice in kozarci spadajo med steklo.",
+        "s": "Láhve a sklenice patří do skla."
+      },
+      "tags": [
+        "waste"
+      ]
+    },
+    {
+      "id": "b1-06-015",
+      "kind": "word",
+      "t": "reciklirati",
+      "s": "recyklovat",
+      "pos": "verb",
+      "forms": "reciklirati, recikliram",
+      "ex": {
+        "t": "Iz recikliranega papirja naredijo nov papir.",
+        "s": "Z recyklovaného papíru se vyrábí nový papír."
+      },
+      "tags": [
+        "waste"
+      ]
+    },
+    {
+      "id": "b1-06-016",
+      "kind": "word",
+      "t": "varčevati",
+      "s": "šetřit; spořit",
+      "pos": "verb",
+      "forms": "varčevati, varčujem",
+      "n": "varčevati z vodo, z energijo (+ 7. pád) = šetřit vodou, energií; varčevati za avto = spořit na auto.",
+      "ex": {
+        "t": "Varčujemo z vodo, zato se prhamo samo pet minut.",
+        "s": "Šetříme vodou, proto se sprchujeme jen pět minut."
+      },
+      "tags": [
+        "environment",
+        "energy"
+      ]
+    },
+    {
+      "id": "b1-06-017",
+      "kind": "word",
+      "t": "poraba",
+      "s": "spotřeba",
+      "pos": "noun",
+      "g": "f",
+      "forms": "poraba, porabe",
+      "ex": {
+        "t": "Poraba elektrike je pozimi večja.",
+        "s": "Spotřeba elektřiny je v zimě vyšší."
+      },
+      "tags": [
+        "energy"
+      ]
+    },
+    {
+      "id": "b1-06-018",
+      "kind": "phrase",
+      "t": "obnovljivi viri energije",
+      "s": "obnovitelné zdroje energie",
+      "pos": "phrase",
+      "ex": {
+        "t": "Sonce in veter sta obnovljiva vira energije.",
+        "s": "Slunce a vítr jsou obnovitelné zdroje energie."
+      },
+      "tags": [
+        "energy"
+      ]
+    },
+    {
+      "id": "b1-06-019",
+      "kind": "word",
+      "t": "elektrarna",
+      "s": "elektrárna",
+      "pos": "noun",
+      "g": "f",
+      "forms": "elektrarna, elektrarne",
+      "n": "sončna elektrarna = fotovoltaika, solární elektrárna",
+      "ex": {
+        "t": "Sosed ima na strehi sončno elektrarno.",
+        "s": "Soused má na střeše fotovoltaiku."
+      },
+      "tags": [
+        "energy"
+      ]
+    },
+    {
+      "id": "b1-06-020",
+      "kind": "word",
+      "t": "izpust",
+      "s": "emise, vypouštění",
+      "pos": "noun",
+      "g": "m",
+      "forms": "izpust, izpusta",
+      "n": "izpusti toplogrednih plinov = emise skleníkových plynů",
+      "ex": {
+        "t": "Mesto želi zmanjšati izpuste iz prometa.",
+        "s": "Město chce snížit emise z dopravy."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-021",
+      "kind": "word",
+      "t": "zmanjšati",
+      "s": "snížit, zmenšit",
+      "pos": "verb",
+      "forms": "zmanjšati, zmanjšam",
+      "ex": {
+        "t": "Letos smo zmanjšali porabo plastike.",
+        "s": "Letos jsme snížili spotřebu plastů."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-022",
+      "kind": "word",
+      "t": "suša",
+      "s": "sucho",
+      "pos": "noun",
+      "g": "f",
+      "forms": "suša, suše",
+      "ex": {
+        "t": "Poleti je bila huda suša.",
+        "s": "V létě bylo velké sucho."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "b1-06-023",
+      "kind": "word",
+      "t": "poplava",
+      "s": "povodeň, záplava",
+      "pos": "noun",
+      "g": "f",
+      "forms": "poplava, poplave",
+      "ex": {
+        "t": "Po poplavi so vaščani skupaj čistili kleti.",
+        "s": "Po povodni vesničané společně uklízeli sklepy."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "b1-06-024",
+      "kind": "word",
+      "t": "neurje",
+      "s": "bouře (s větrem a deštěm)",
+      "pos": "noun",
+      "g": "n",
+      "forms": "neurje, neurja",
+      "ex": {
+        "t": "Neurje je podrlo več dreves.",
+        "s": "Bouře vyvrátila několik stromů."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "b1-06-025",
+      "kind": "word",
+      "t": "toča",
+      "s": "kroupy, krupobití",
+      "pos": "noun",
+      "g": "f",
+      "forms": "toča, toče",
+      "ex": {
+        "t": "Toča je uničila ves vrt.",
+        "s": "Kroupy zničily celou zahradu."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "b1-06-026",
+      "kind": "word",
+      "t": "ogrožen",
+      "s": "ohrožený",
+      "pos": "adj",
+      "forms": "ogrožen, ogrožena, ogroženo",
+      "ex": {
+        "t": "Ta vrsta metulja je ogrožena.",
+        "s": "Tento druh motýla je ohrožený."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-027",
+      "kind": "word",
+      "t": "varovati",
+      "s": "chránit, hlídat",
+      "pos": "verb",
+      "forms": "varovati, varujem",
+      "n": "České „varovat“ (před něčím) se slovinsky řekne opozoriti.",
+      "ex": {
+        "t": "Narodni park varuje redke rastline in živali.",
+        "s": "Národní park chrání vzácné rostliny a živočichy."
+      },
+      "ff": {
+        "cs": "varovat",
+        "cs_means": "opozoriti"
+      },
+      "tags": [
+        "environment",
+        "false-friend"
+      ]
+    },
+    {
+      "id": "b1-06-028",
+      "kind": "phrase",
+      "t": "zavarovano območje",
+      "s": "chráněné území",
+      "pos": "phrase",
+      "ex": {
+        "t": "V zavarovanem območju ne smeš trgati rož.",
+        "s": "V chráněném území nesmíš trhat květiny."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-029",
+      "kind": "word",
+      "t": "trajnosten",
+      "s": "udržitelný",
+      "pos": "adj",
+      "forms": "trajnosten, trajnostna, trajnostno",
+      "ex": {
+        "t": "Občina spodbuja trajnostni turizem.",
+        "s": "Obec podporuje udržitelný cestovní ruch."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-031",
+      "kind": "word",
+      "t": "prostovoljec",
+      "s": "dobrovolník",
+      "pos": "noun",
+      "g": "m",
+      "forms": "prostovoljec, prostovoljca",
+      "n": "Ženský tvar: prostovoljka.",
+      "alt": [
+        "prostovoljka"
+      ],
+      "ex": {
+        "t": "Na akciji je bilo več kot sto prostovoljcev.",
+        "s": "Na akci bylo přes sto dobrovolníků."
+      },
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "b1-06-032",
+      "kind": "phrase",
+      "t": "čistilna akcija",
+      "s": "úklidová akce (sbírání odpadků v přírodě)",
+      "pos": "phrase",
+      "ex": {
+        "t": "V soboto bo v vasi čistilna akcija.",
+        "s": "V sobotu bude ve vsi úklidová akce."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-033",
+      "kind": "word",
+      "t": "pipa",
+      "s": "kohoutek (vodovodní)",
+      "pos": "noun",
+      "g": "f",
+      "forms": "pipa, pipe",
+      "ex": {
+        "t": "Voda iz pipe je pri nas pitna.",
+        "s": "Voda z kohoutku je u nás pitná."
+      },
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "b1-06-034",
+      "kind": "phrase",
+      "t": "skrbeti za okolje",
+      "s": "starat se o životní prostředí",
+      "pos": "phrase",
+      "ex": {
+        "t": "Kdor skrbi za okolje, skrbi tudi za svoje otroke.",
+        "s": "Kdo se stará o životní prostředí, stará se i o své děti."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-035",
+      "kind": "word",
+      "t": "čeprav",
+      "s": "ačkoli, i když",
+      "pos": "conj",
+      "ex": {
+        "t": "Čeprav je deževalo, smo šli v gozd.",
+        "s": "I když pršelo, šli jsme do lesa."
+      },
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "id": "b1-06-036",
+      "kind": "word",
+      "t": "zato",
+      "s": "proto",
+      "pos": "conj",
+      "n": "Pozor: české „zato“ (= ale na druhou stranu) se slovinsky vyjádří pomocí pa: Je drag, je pa kakovosten. = Je drahý, zato kvalitní.",
+      "ex": {
+        "t": "Bil je utrujen, zato je ostal doma.",
+        "s": "Byl unavený, proto zůstal doma."
+      },
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "id": "b1-06-037",
+      "kind": "phrase",
+      "t": "tako da",
+      "s": "takže",
+      "pos": "phrase",
+      "ex": {
+        "t": "Zamudila sem avtobus, tako da sem šla peš.",
+        "s": "Ujel mi autobus, takže jsem šla pěšky."
+      },
+      "tags": [
+        "grammar"
+      ]
+    },
+    {
+      "id": "b1-06-038",
+      "kind": "word",
+      "t": "splačati se",
+      "s": "vyplatit se",
+      "pos": "verb",
+      "forms": "splačati se, splača se",
+      "ex": {
+        "t": "Ali se splača popraviti stari pralni stroj?",
+        "s": "Vyplatí se opravit starou pračku?"
+      },
+      "tags": [
+        "energy"
+      ]
+    },
+    {
+      "id": "b1-06-039",
+      "kind": "phrase",
+      "t": "na dolgi rok",
+      "s": "dlouhodobě, z dlouhodobého hlediska",
+      "pos": "phrase",
+      "ex": {
+        "t": "Na dolgi rok se nam sončna elektrarna splača.",
+        "s": "Z dlouhodobého hlediska se nám fotovoltaika vyplatí."
+      },
+      "tags": [
+        "energy"
+      ]
+    },
+    {
+      "id": "b1-06-040",
+      "kind": "phrase",
+      "t": "Ni mi vseeno.",
+      "s": "Není mi to jedno.",
+      "pos": "phrase",
+      "ex": {
+        "t": "Ni mi vseeno, kakšen svet bomo pustili otrokom.",
+        "s": "Není mi jedno, jaký svět necháme dětem."
+      },
+      "tags": [
+        "opinion"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b1-06-g1",
+      "title": "Vztažné věty: ki × kateri",
+      "body": [
+        {
+          "p": "Slovinština má dvě vztažná zájmena. **ki** se neskloňuje (jako hovorové české „co“) a pád se vyjádří osobním zájmenem: ženska, ki sem **jo** videl (žena, co jsem ji viděl). **kateri, katera, katero** se skloňuje jako české „který“."
+        },
+        {
+          "p": "V 1. a 4. pádě se ve spisovném jazyce dává přednost **ki**. Po **předložce** se používá **kateri**: hiša, **v kateri** živim. Ve 3. a 2. pádě bez předložky jsou možné obě varianty: sosed, ki mu zaupam / sosed, kateremu zaupam."
+        },
+        {
+          "table": [
+            [
+              "pád",
+              "ki + zájmeno",
+              "kateri",
+              "česky"
+            ],
+            [
+              "1.",
+              "reka, ki teče skozi mesto",
+              "–",
+              "řeka, která teče městem"
+            ],
+            [
+              "4.",
+              "vrečka, ki sem jo kupila",
+              "–",
+              "taška, kterou jsem koupila"
+            ],
+            [
+              "3.",
+              "sosed, ki mu zaupam",
+              "sosed, kateremu zaupam",
+              "soused, kterému věřím"
+            ],
+            [
+              "6.",
+              "–",
+              "vas, v kateri živim",
+              "vesnice, ve které bydlím"
+            ],
+            [
+              "7.",
+              "–",
+              "ljudje, s katerimi delam",
+              "lidé, se kterými pracuji"
+            ]
+          ]
+        },
+        {
+          "ex": [
+            [
+              "To je gozd, v katerem sem odraščala.",
+              "To je les, ve kterém jsem vyrůstala."
+            ],
+            [
+              "Ljudje, ki jih poznam, ločujejo odpadke.",
+              "Lidé, které znám, třídí odpad."
+            ],
+            [
+              "Problem, o katerem govorimo, je resen.",
+              "Problém, o kterém mluvíme, je vážný."
+            ]
+          ]
+        },
+        {
+          "tip": "Na rozdíl od češtiny je „ki + zájmeno“ plně spisovné. Vztažnou větu odděluj čárkami z obou stran: Reka, ki teče skozi Kranj, je Kokra."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-06-g1-d1",
+          "kind": "choice",
+          "prompt": "To je reka, ___ teče skozi Kranj.",
+          "cs": "To je řeka, která teče Kranjem.",
+          "options": [
+            "ki",
+            "katerem",
+            "katero"
+          ],
+          "answer": 0,
+          "explain": "1. pád bez předložky: ve spisovném jazyce ki."
+        },
+        {
+          "id": "b1-06-g1-d2",
+          "kind": "choice",
+          "prompt": "Vrečka, ki sem ___ kupila, je iz papirja.",
+          "cs": "Taška, kterou jsem koupila, je z papíru.",
+          "options": [
+            "jo",
+            "ga",
+            "jih"
+          ],
+          "answer": 0,
+          "explain": "ki se neskloňuje, 4. pád ženského rodu vyjádří zájmeno jo."
+        },
+        {
+          "id": "b1-06-g1-d3",
+          "kind": "choice",
+          "prompt": "Vas, v ___ živim, je majhna.",
+          "cs": "Vesnice, ve které bydlím, je malá.",
+          "options": [
+            "kateri",
+            "katero",
+            "ki"
+          ],
+          "answer": 0,
+          "explain": "Po předložce kateri; v + 6. pád ženského rodu: v kateri."
+        },
+        {
+          "id": "b1-06-g1-d4",
+          "kind": "fill",
+          "prompt": "Sosed, ___ sem posodil kolo, ga še ni vrnil.",
+          "cs": "Soused, kterému jsem půjčil kolo, ho ještě nevrátil.",
+          "answers": [
+            "kateremu"
+          ],
+          "explain": "3. pád mužského rodu: kateremu (nebo: ki sem mu posodil)."
+        },
+        {
+          "id": "b1-06-g1-d5",
+          "kind": "fill",
+          "prompt": "Prijatelji, s ___ sem bila na čistilni akciji, so z Bleda.",
+          "cs": "Přátelé, se kterými jsem byla na úklidové akci, jsou z Bledu.",
+          "answers": [
+            "katerimi"
+          ],
+          "explain": "s + 7. pád množného čísla: s katerimi."
+        },
+        {
+          "id": "b1-06-g1-d6",
+          "kind": "fill",
+          "prompt": "To je problem, o ___ veliko govorimo.",
+          "cs": "To je problém, o kterém hodně mluvíme.",
+          "answers": [
+            "katerem"
+          ],
+          "explain": "o + 6. pád mužského rodu: o katerem."
+        },
+        {
+          "id": "b1-06-g1-d7",
+          "kind": "order",
+          "words": [
+            "Ljudje,",
+            "ki",
+            "jih",
+            "poznam,",
+            "ločujejo",
+            "odpadke."
+          ],
+          "answer": "Ljudje, ki jih poznam, ločujejo odpadke.",
+          "cs": "Lidé, které znám, třídí odpad."
+        },
+        {
+          "id": "b1-06-g1-d8",
+          "kind": "order",
+          "words": [
+            "To",
+            "je",
+            "gozd,",
+            "v",
+            "katerem",
+            "sem",
+            "odraščala."
+          ],
+          "answer": "To je gozd, v katerem sem odraščala.",
+          "cs": "To je les, ve kterém jsem vyrůstala."
+        }
+      ]
+    },
+    {
+      "id": "b1-06-g2",
+      "title": "Spojky čeprav, zato, tako da, ko bi",
+      "body": [
+        {
+          "p": "Tyto spojky ti pomohou spojovat myšlenky do delších vět – v B1 je to důležitější než nová slovíčka."
+        },
+        {
+          "table": [
+            [
+              "spojka",
+              "význam",
+              "příklad",
+              "česky"
+            ],
+            [
+              "čeprav",
+              "přípustka",
+              "Čeprav je deževalo, smo šli ven.",
+              "I když pršelo, šli jsme ven."
+            ],
+            [
+              "zato",
+              "důsledek",
+              "Bila sem bolna, zato nisem prišla.",
+              "Byla jsem nemocná, proto jsem nepřišla."
+            ],
+            [
+              "tako da",
+              "následek",
+              "Avtobus ni vozil, tako da sem šla peš.",
+              "Autobus nejel, takže jsem šla pěšky."
+            ],
+            [
+              "ko bi",
+              "neskutečná podmínka",
+              "Ko bi imela čas, bi prišla.",
+              "Kdybych měla čas, přišla bych."
+            ]
+          ]
+        },
+        {
+          "p": "**ko bi** znamená totéž co **če bi** (kdyby), zní však trochu knižněji nebo citověji. Často s „le“: Ko bi le vedela! = Kdybych to tak věděla!"
+        },
+        {
+          "p": "Důvod vyjadřuje **ker** (protože) nebo **zato, ker** (proto, že): Ostala sem doma, zato ker sem bila bolna."
+        },
+        {
+          "ex": [
+            [
+              "Čeprav je kolo staro, z njim še vedno vozim v službo.",
+              "I když je kolo staré, pořád s ním jezdím do práce."
+            ],
+            [
+              "Poletje je bilo suho, zato smo varčevali z vodo.",
+              "Léto bylo suché, proto jsme šetřili vodou."
+            ],
+            [
+              "Ko bi vsi ločevali odpadke, bi bilo smeti manj.",
+              "Kdyby všichni třídili odpad, bylo by odpadků méně."
+            ]
+          ]
+        },
+        {
+          "tip": "Pozor na české „zato“ ve smyslu „ale na druhou stranu“ (je drahý, zato kvalitní). Slovinské zato znamená vždy „proto“. Kontrast vyjádři pomocí pa: Je drag, je pa kakovosten."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-06-g2-d1",
+          "kind": "choice",
+          "prompt": "___ je deževalo, smo šli na čistilno akcijo.",
+          "cs": "I když pršelo, šli jsme na úklidovou akci.",
+          "options": [
+            "Čeprav",
+            "Zato",
+            "Tako da"
+          ],
+          "answer": 0,
+          "explain": "Přípustka (i když): čeprav."
+        },
+        {
+          "id": "b1-06-g2-d2",
+          "kind": "choice",
+          "prompt": "Zabojnik je bil poln, ___ sem steklo odpeljala v zbirni center.",
+          "cs": "Kontejner byl plný, proto jsem sklo odvezla do sběrného dvora.",
+          "options": [
+            "zato",
+            "čeprav",
+            "ko bi"
+          ],
+          "answer": 0,
+          "explain": "Důsledek (proto): zato."
+        },
+        {
+          "id": "b1-06-g2-d3",
+          "kind": "choice",
+          "prompt": "Avtobus ni vozil, ___ sem šla peš.",
+          "cs": "Autobus nejel, takže jsem šla pěšky.",
+          "options": [
+            "tako da",
+            "čeprav",
+            "ki"
+          ],
+          "answer": 0,
+          "explain": "Následek (takže): tako da."
+        },
+        {
+          "id": "b1-06-g2-d4",
+          "kind": "fill",
+          "prompt": "___ bi imeli kolesarsko stezo, bi se vozili v službo s kolesom.",
+          "cs": "Kdybychom měli cyklostezku, jezdili bychom do práce na kole.",
+          "answers": [
+            "ko",
+            "če"
+          ],
+          "explain": "Neskutečná podmínka: ko bi (= če bi)."
+        },
+        {
+          "id": "b1-06-g2-d5",
+          "kind": "fill",
+          "prompt": "Poletje je bilo suho, ___ smo varčevali z vodo.",
+          "cs": "Léto bylo suché, proto jsme šetřili vodou.",
+          "answers": [
+            "zato"
+          ],
+          "explain": "Slovinské zato = proto."
+        },
+        {
+          "id": "b1-06-g2-d6",
+          "kind": "fill",
+          "prompt": "___ je bilo mrzlo, smo kolesarili v službo.",
+          "cs": "I když byla zima, jeli jsme do práce na kole.",
+          "answers": [
+            "čeprav"
+          ],
+          "explain": "Přípustka: čeprav."
+        },
+        {
+          "id": "b1-06-g2-d7",
+          "kind": "order",
+          "words": [
+            "Ko",
+            "bi",
+            "le",
+            "vedela",
+            "prej!"
+          ],
+          "answer": "Ko bi le vedela prej!",
+          "cs": "Kdybych to tak věděla dřív!"
+        },
+        {
+          "id": "b1-06-g2-d8",
+          "kind": "order",
+          "words": [
+            "Pozno",
+            "sem",
+            "vstala,",
+            "tako",
+            "da",
+            "sem",
+            "zamudila",
+            "vlak."
+          ],
+          "answer": "Pozno sem vstala, tako da sem zamudila vlak.",
+          "cs": "Vstala jsem pozdě, takže mi ujel vlak."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "b1-06-r1",
+      "title": "Vabilo na čistilno akcijo",
+      "text": "Spoštovani krajani!\n\nDruštvo Zelena dolina vas vabi na čistilno akcijo, ki bo v soboto od 9. do 13. ure. Zbirno mesto je pred osnovno šolo, kjer bodo prostovoljci dobili rokavice, vreče in kratka navodila. Čeprav je naš kraj lep in urejen, v gozdovih ob Savi in ob poljskih poteh še vedno najdemo veliko odpadkov: plastične steklenice, pločevinke, stare pnevmatike in celo gospodinjske aparate.\n\nLetos želimo očistiti tudi bregove potoka, v katerem so ribiči jeseni opazili veliko plastike. Zato prosimo vse, ki imajo škornje, da jih prinesejo s seboj.\n\nOdpadke bomo ločevali že na terenu, tako da jih bo komunalno podjetje lahko takoj odpeljalo v zbirni center. Nevarnih odpadkov, kot so akumulatorji in stare barve, ne prijemajte z golimi rokami, ampak o njih obvestite vodjo skupine. Otroci lahko sodelujejo samo v spremstvu staršev.\n\nPo akciji bo za vse udeležence na šolskem igrišču pripravljena malica. Ko bi vsak od nas vsak dan pobral le en odpadek, takih akcij sploh ne bi potrebovali.\n\nPrijave sprejemamo do četrtka po e-pošti ali po telefonu. Če bo deževalo, bomo akcijo prestavili na naslednjo soboto.\n\nVljudno vabljeni!\n\nDruštvo Zelena dolina",
+      "glossary": [
+        {
+          "t": "krajan",
+          "s": "místní obyvatel"
+        },
+        {
+          "t": "pločevinka",
+          "s": "plechovka"
+        },
+        {
+          "t": "škornji",
+          "s": "holínky"
+        },
+        {
+          "t": "na terenu",
+          "s": "přímo na místě, v terénu"
+        },
+        {
+          "t": "v spremstvu",
+          "s": "v doprovodu"
+        },
+        {
+          "t": "prestaviti",
+          "s": "přesunout, odložit"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kje se bodo zbrali prostovoljci?",
+          "options": [
+            "Pred osnovno šolo",
+            "Pred občino",
+            "Ob potoku"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kaj naj prostovoljci prinesejo s seboj, če jih imajo?",
+          "options": [
+            "Rokavice",
+            "Škornje",
+            "Vreče"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kaj naj naredijo, če najdejo staro barvo ali akumulator?",
+          "options": [
+            "Odnesejo jo domov",
+            "Obvestijo vodjo skupine",
+            "Vržejo jo v zabojnik"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kaj se zgodi, če bo deževalo?",
+          "options": [
+            "Akcija bo v šoli",
+            "Akcijo bodo prestavili na naslednjo soboto",
+            "Akcije ne bo"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Vážení místní obyvatelé!\n\nSpolek Zelené údolí vás zve na úklidovou akci, která se bude konat v sobotu od 9 do 13 hodin. Sraz je před základní školou, kde dobrovolníci dostanou rukavice, pytle a krátké pokyny. I když je naše obec hezká a upravená, v lesích u Sávy a podél polních cest stále nacházíme spoustu odpadků: plastové láhve, plechovky, staré pneumatiky, a dokonce i domácí spotřebiče.\n\nLetos chceme vyčistit i břehy potoka, ve kterém rybáři na podzim zaznamenali mnoho plastu. Proto prosíme všechny, kdo mají holínky, aby si je vzali s sebou.\n\nOdpad budeme třídit přímo na místě, takže ho komunální podnik bude moct hned odvézt do sběrného dvora. Nebezpečného odpadu, jako jsou autobaterie a staré barvy, se nedotýkejte holýma rukama, ale nahlaste ho vedoucímu skupiny. Děti se mohou zúčastnit jen v doprovodu rodičů.\n\nPo akci bude pro všechny účastníky na školním hřišti připravená svačina. Kdyby každý z nás denně sebral jen jeden odpadek, takové akce bychom vůbec nepotřebovali.\n\nPřihlášky přijímáme do čtvrtka e-mailem nebo telefonicky. Pokud bude pršet, přesuneme akci na příští sobotu.\n\nSrdečně zveme!\n\nSpolek Zelené údolí"
+    },
+    {
+      "id": "b1-06-r2",
+      "title": "Mesec brez plastike",
+      "text": "Lani jeseni sva se s partnerjem Tomažem odločila, da bova en mesec živela brez plastike. Najprej se nama je zdelo preprosto, saj sva že prej ločevala odpadke in v trgovino nosila platnene vrečke. Že prvi dan pa sva ugotovila, da je skoraj vse, kar kupujeva, zavito v plastiko: sir, testenine, zelenjava v supermarketu in celo kruh.\n\nZato sva začela hoditi na tržnico v Kamniku, kjer kmetje prodajajo sadje in zelenjavo brez embalaže. Mleko sva kupovala na mlekomatu, za meso in sir pa sva v mesnico nosila svoje posode. Prodajalka, ki naju je sprva gledala malo čudno, je po dveh tednih rekla, da bo tudi sama poskusila kaj podobnega.\n\nNajtežje je bilo s čistili in kozmetiko. Čeprav sva v Ljubljani našla trgovino, v kateri točijo detergent v lastne steklenice, je bila pot tja dolga, tako da sva nekaj stvari raje naredila sama. Iz sode bikarbone in kisa sva pripravila čistilo, ki deluje presenetljivo dobro.\n\nPo enem mesecu je bil najin smetnjak za embalažo skoraj prazen. Vseh novih navad nisva obdržala, nekatere pa so ostale: na tržnico hodiva še danes, plastenk z vodo pa ne kupujeva več. Ko bi nama kdo pred letom rekel, da bova sama delala čistilo, bi se mu smejala.\n\nMaja",
+      "glossary": [
+        {
+          "t": "platnena vrečka",
+          "s": "plátěná taška"
+        },
+        {
+          "t": "zavit",
+          "s": "zabalený"
+        },
+        {
+          "t": "mlekomat",
+          "s": "automat na mléko"
+        },
+        {
+          "t": "točiti",
+          "s": "čepovat, nalévat"
+        },
+        {
+          "t": "kis",
+          "s": "ocet"
+        },
+        {
+          "t": "plastenka",
+          "s": "plastová láhev, PET láhev"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Zakaj se jima je izziv najprej zdel preprost?",
+          "options": [
+            "Ker sta že ločevala odpadke in nosila platnene vrečke",
+            "Ker živita na kmetiji",
+            "Ker v Kamniku ni plastike"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kje sta kupovala mleko?",
+          "options": [
+            "V supermarketu",
+            "Na mlekomatu",
+            "V mesnici"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Zakaj sta čistilo naredila sama?",
+          "options": [
+            "Ker je bila trgovina v Ljubljani daleč",
+            "Ker jima je tako svetovala prodajalka",
+            "Ker sta imala preveč kisa"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Katera navada je ostala?",
+          "options": [
+            "Kupujeta samo v Ljubljani",
+            "Hodita na tržnico",
+            "Ne ločujeta več odpadkov"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Loni na podzim jsme se s partnerem Tomažem rozhodli, že budeme měsíc žít bez plastů. Nejdřív se nám to zdálo jednoduché, protože jsme už předtím třídili odpad a do obchodu nosili plátěné tašky. Hned první den jsme ale zjistili, že skoro všechno, co kupujeme, je zabalené v plastu: sýr, těstoviny, zelenina v supermarketu, a dokonce i chleba.\n\nProto jsme začali chodit na trh v Kamniku, kde zemědělci prodávají ovoce a zeleninu bez obalů. Mléko jsme kupovali v mlékomatu a na maso a sýr jsme do řeznictví nosili vlastní nádoby. Prodavačka, která se na nás zpočátku dívala trochu divně, po dvou týdnech řekla, že i ona sama zkusí něco podobného.\n\nNejtěžší to bylo s čisticími prostředky a kosmetikou. I když jsme v Lublani našli obchod, kde čepují prací prostředek do vlastních lahví, cesta tam byla dlouhá, takže jsme si některé věci raději vyrobili sami. Z jedlé sody a octa jsme připravili čisticí prostředek, který funguje překvapivě dobře.\n\nPo měsíci byla naše popelnice na obaly skoro prázdná. Všechny nové zvyky jsme si neudrželi, některé ale zůstaly: na trh chodíme dodnes a balenou vodu v plastových lahvích už nekupujeme. Kdyby nám před rokem někdo řekl, že si budeme sami vyrábět čisticí prostředek, smáli bychom se mu.\n\nMaja"
+    }
+  ],
+  "speaking": [
+    {
+      "id": "b1-06-s1",
+      "task": "Popiš, jak doma třídíte odpad a co děláš pro životní prostředí. Použij aspoň dvě vztažné věty s ki nebo kateri. (6–8 vět)",
+      "useful": [
+        "Doma ločujemo …",
+        "Zabojnik, v katerega mečemo steklo, je …",
+        "Varčujem z vodo/z energijo …",
+        "V službo kolesarim …",
+        "Kupujem izdelke, ki …"
+      ],
+      "model": "Doma ločujemo papir, steklo, embalažo in biološke odpadke. Smetnjaki, ki jih imamo pred hišo, se praznijo vsak teden. Steklo nosim v zabojnik, ki stoji na koncu ulice. Varčujem z vodo in elektriko, zato vedno ugasnem luč. Kadar je lepo vreme, kolesarim v službo. Kupujem izdelke, ki imajo čim manj embalaže, in hodim na tržnico. Ni mi vseeno, kakšen svet bomo pustili otrokom."
+    },
+    {
+      "id": "b1-06-s2",
+      "task": "Napiš krátké oznámení pro sousedy v domě: chceš zorganizovat úklid okolí domu nebo výměnu oblečení. Uveď kdy, kde, co si vzít s sebou a proč je to dobrý nápad. (6–8 vět)",
+      "useful": [
+        "Dragi sosedje!",
+        "Vabim vas na …",
+        "Zbirno mesto je …",
+        "Prinesite s seboj …",
+        "Ko bi vsak …",
+        "Prijave sprejemam do …"
+      ],
+      "model": "Dragi sosedje!\n\nV soboto ob desetih vas vabim na čiščenje okolice našega bloka. Zbirno mesto je pri vhodu. Prinesite s seboj rokavice, vreče bom priskrbela jaz. Okoli parkirišča je veliko smeti, ki jih veter prinaša s ceste. Čeprav bo dela nekaj ur, bo skupaj hitreje in bolj zabavno. Po akciji vas vabim na kavo in pecivo na vrt.\n\nLep pozdrav,\nKlára iz 3. nadstropja"
+    },
+    {
+      "id": "b1-06-s3",
+      "task": "Vyjádři svůj názor: Měla by města zakázat auta v centru? Uveď argumenty pro i proti a použij čeprav, zato, tako da a ko bi. (7–9 vět)",
+      "useful": [
+        "Po mojem mnenju …",
+        "Čeprav …",
+        "zato",
+        "tako da",
+        "Ko bi …, bi …",
+        "Na dolgi rok …"
+      ],
+      "model": "Po mojem mnenju bi morala mesta omejiti promet v centru. Avtomobili onesnažujejo zrak in povzročajo hrup, zato je življenje v središču mesta manj prijetno. Ko bi ljudje več hodili peš in kolesarili, bi bili bolj zdravi. Čeprav je javni prevoz ponekod slab, ga je mogoče izboljšati. Po drugi strani starejši in bolni ljudje potrebujejo avto, tako da bi zanje morale veljati izjeme. Tudi trgovci se bojijo, da bodo imeli manj strank. Na dolgi rok pa mislim, da bi center brez avtomobilov koristil vsem."
+    }
+  ]
+}

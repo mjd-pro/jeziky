@@ -1,0 +1,1046 @@
+{
+  "id": "b1-10",
+  "level": "B1",
+  "order": 10,
+  "title": {
+    "t": "Vzdělávání a budoucnost",
+    "s": "Learning and the future"
+  },
+  "intro": "Schools, exams, university, courses and plans for the future, plus a few false friends that catch English speakers (gymnázium, promovat, eventuálně). You learn reported questions with jestli / zda and how to make adverbs from adjectives.",
+  "items": [
+    {
+      "id": "b1-10-001",
+      "kind": "word",
+      "t": "vzdělání",
+      "s": "education (what you have)",
+      "pos": "noun",
+      "g": "n",
+      "forms": "vzdělání, vzdělání",
+      "n": "vzdělání = the level you have reached (vysokoškolské vzdělání); vzdělávání = the process of learning.",
+      "ex": {
+        "t": "Má vysokoškolské vzdělání.",
+        "s": "She has a university education."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "b1-10-003",
+      "kind": "word",
+      "t": "maturita",
+      "s": "school-leaving exam (roughly A levels)",
+      "pos": "noun",
+      "g": "f",
+      "forms": "maturita, maturity",
+      "n": "Maturovat = to take the maturita.",
+      "ex": {
+        "t": "Maturitu dělal z matematiky a angličtiny.",
+        "s": "He took his maturita in maths and English."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "b1-10-004",
+      "kind": "word",
+      "t": "vysoká škola",
+      "s": "university, college",
+      "pos": "noun",
+      "g": "f",
+      "forms": "vysoká škola, vysoké školy",
+      "alt": [
+        "vysoká"
+      ],
+      "n": "Literally \"high school\", but it means university. Spoken: vysoká. An American high school is a střední škola.",
+      "ex": {
+        "t": "Po maturitě chce jít na vysokou školu.",
+        "s": "After the maturita she wants to go to university."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "b1-10-006",
+      "kind": "word",
+      "t": "přijímací zkoušky",
+      "s": "entrance exams",
+      "pos": "noun",
+      "g": "pl",
+      "forms": "přijímací zkoušky, přijímacích zkoušek",
+      "alt": [
+        "přijímačky"
+      ],
+      "n": "Spoken: přijímačky.",
+      "ex": {
+        "t": "Na přijímací zkoušky se učí půl roku.",
+        "s": "She's been studying for the entrance exams for half a year."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "b1-10-007",
+      "kind": "word",
+      "t": "přihláška",
+      "s": "application (form)",
+      "pos": "noun",
+      "g": "f",
+      "forms": "přihláška, přihlášky",
+      "n": "Podat přihlášku = to apply.",
+      "ex": {
+        "t": "Přihlášku jsem poslal elektronicky.",
+        "s": "I sent the application online."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "b1-10-008",
+      "kind": "word",
+      "t": "přihlásit se",
+      "s": "to apply, to sign up",
+      "pos": "verb",
+      "forms": "přihlásit se, přihlásím se",
+      "n": "Perfective; imperfective přihlašovat se. Přihlásit se na vysokou / do kurzu.",
+      "ex": {
+        "t": "Přihlásila jsem se do kurzu angličtiny.",
+        "s": "I signed up for an English course."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "b1-10-011",
+      "kind": "phrase",
+      "t": "složit zkoušku",
+      "s": "to pass an exam",
+      "pos": "phrase",
+      "n": "Also udělat zkoušku. Neudělat / nesložit zkoušku = to fail.",
+      "ex": {
+        "t": "Zkoušku složil na první pokus.",
+        "s": "He passed the exam at the first attempt."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "b1-10-012",
+      "kind": "word",
+      "t": "kolej",
+      "s": "hall of residence; rail, track",
+      "pos": "noun",
+      "g": "f",
+      "forms": "kolej, koleje",
+      "n": "Not \"college\": a college or university is vysoká škola. Bydlet na koleji = to live in halls.",
+      "ex": {
+        "t": "První rok bydlela na koleji.",
+        "s": "In her first year she lived in halls."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "b1-10-013",
+      "kind": "word",
+      "t": "promovat",
+      "s": "to graduate (have a graduation ceremony)",
+      "pos": "verb",
+      "forms": "promovat, promuji",
+      "n": "Used for both aspects; no separate partner. Not \"to promote\" (= povýšit). Promoce = graduation ceremony.",
+      "ex": {
+        "t": "Promoval loni v Brně.",
+        "s": "He graduated in Brno last year."
+      },
+      "ff": {
+        "cs": "promote",
+        "cs_means": "povýšit"
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "b1-10-014",
+      "kind": "word",
+      "t": "eventuálně",
+      "s": "possibly, if need be, or else",
+      "pos": "adv",
+      "n": "Not \"eventually\"! Eventually = nakonec.",
+      "ex": {
+        "t": "Můžeme se sejít v pondělí, eventuálně v úterý.",
+        "s": "We can meet on Monday, or possibly on Tuesday."
+      },
+      "ff": {
+        "cs": "eventually",
+        "cs_means": "nakonec"
+      },
+      "tags": [
+        "future"
+      ]
+    },
+    {
+      "id": "b1-10-016",
+      "kind": "word",
+      "t": "absolvent",
+      "s": "graduate, school-leaver",
+      "pos": "noun",
+      "g": "m",
+      "forms": "absolvent, absolventa",
+      "n": "Woman: absolventka. Absolvovat = to complete (a course, a school).",
+      "ex": {
+        "t": "Firma hledá absolventy technických oborů.",
+        "s": "The firm is looking for engineering graduates."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "b1-10-018",
+      "kind": "word",
+      "t": "rekvalifikace",
+      "s": "retraining",
+      "pos": "noun",
+      "g": "f",
+      "forms": "rekvalifikace, rekvalifikace",
+      "n": "A course to learn a new profession, often arranged through the job centre (úřad práce).",
+      "ex": {
+        "t": "Po rekvalifikaci našel práci v IT.",
+        "s": "After retraining he found a job in IT."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-019",
+      "kind": "phrase",
+      "t": "celoživotní vzdělávání",
+      "s": "lifelong learning",
+      "pos": "phrase",
+      "n": "celoživotní = lifelong.",
+      "ex": {
+        "t": "Univerzita nabízí kurzy celoživotního vzdělávání.",
+        "s": "The university offers lifelong-learning courses."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-020",
+      "kind": "word",
+      "t": "samostudium",
+      "s": "self-study",
+      "pos": "noun",
+      "g": "n",
+      "forms": "samostudium, samostudia",
+      "ex": {
+        "t": "Češtinu se učím hlavně samostudiem.",
+        "s": "I'm learning Czech mainly by self-study."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-022",
+      "kind": "word",
+      "t": "znalost",
+      "s": "knowledge",
+      "pos": "noun",
+      "g": "f",
+      "forms": "znalost, znalostí",
+      "n": "Often plural: znalosti. Znalost angličtiny = knowledge of English.",
+      "ex": {
+        "t": "Požadujeme znalost němčiny.",
+        "s": "Knowledge of German is required."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-023",
+      "kind": "word",
+      "t": "opakovat",
+      "s": "to revise; to repeat",
+      "pos": "verb",
+      "forms": "opakovat, opakuji",
+      "n": "Imperfective; perfective zopakovat.",
+      "ex": {
+        "t": "Před zkouškou opakuji slovíčka.",
+        "s": "Before the exam I revise vocabulary."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-024",
+      "kind": "word",
+      "t": "zlepšit se",
+      "s": "to improve, to get better",
+      "pos": "verb",
+      "forms": "zlepšit se, zlepším se",
+      "n": "Perfective; imperfective zlepšovat se. Zlepšit se v něčem = to get better at something.",
+      "ex": {
+        "t": "V češtině jsem se hodně zlepšil.",
+        "s": "I've improved a lot in Czech."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-025",
+      "kind": "word",
+      "t": "známka",
+      "s": "mark, grade; stamp",
+      "pos": "noun",
+      "g": "f",
+      "forms": "známka, známky",
+      "n": "Czech schools grade from 1 (výborně, best) to 5 (nedostatečně, fail).",
+      "ex": {
+        "t": "Z diktátu dostal jedničku.",
+        "s": "He got top marks (a 1) in the dictation."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "b1-10-026",
+      "kind": "word",
+      "t": "průměr",
+      "s": "average; diameter",
+      "pos": "noun",
+      "g": "m",
+      "forms": "průměr, průměru",
+      "n": "Studijní průměr = grade average.",
+      "ex": {
+        "t": "Má na vysvědčení průměr 1,2.",
+        "s": "His average on the school report is 1.2."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "b1-10-027",
+      "kind": "word",
+      "t": "stipendium",
+      "s": "scholarship, grant",
+      "pos": "noun",
+      "g": "n",
+      "forms": "stipendium, stipendia",
+      "n": "Prospěchové stipendium = scholarship for good results.",
+      "ex": {
+        "t": "Dostala stipendium na rok v zahraničí.",
+        "s": "She got a scholarship for a year abroad."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "b1-10-030",
+      "kind": "word",
+      "t": "budoucnost",
+      "s": "future",
+      "pos": "noun",
+      "g": "f",
+      "forms": "budoucnost, budoucnosti",
+      "n": "V budoucnosti = in the future.",
+      "ex": {
+        "t": "O budoucnost se nebojím.",
+        "s": "I'm not worried about the future."
+      },
+      "tags": [
+        "future"
+      ]
+    },
+    {
+      "id": "b1-10-031",
+      "kind": "word",
+      "t": "cíl",
+      "s": "goal, aim; destination",
+      "pos": "noun",
+      "g": "m",
+      "forms": "cíl, cíle",
+      "ex": {
+        "t": "Mým cílem je mluvit plynule česky.",
+        "s": "My goal is to speak Czech fluently."
+      },
+      "tags": [
+        "future"
+      ]
+    },
+    {
+      "id": "b1-10-032",
+      "kind": "word",
+      "t": "sen",
+      "s": "dream",
+      "pos": "noun",
+      "g": "m",
+      "forms": "sen, snu",
+      "n": "The e disappears: sen → snu, ve snu.",
+      "ex": {
+        "t": "Studovat v Praze byl můj sen.",
+        "s": "Studying in Prague was my dream."
+      },
+      "tags": [
+        "future"
+      ]
+    },
+    {
+      "id": "b1-10-033",
+      "kind": "word",
+      "t": "uplatnění",
+      "s": "job prospects; use",
+      "pos": "noun",
+      "g": "n",
+      "forms": "uplatnění, uplatnění",
+      "n": "Uplatnění na trhu práce = employability.",
+      "ex": {
+        "t": "Tenhle obor má dobré uplatnění.",
+        "s": "This field has good job prospects."
+      },
+      "tags": [
+        "future"
+      ]
+    },
+    {
+      "id": "b1-10-034",
+      "kind": "phrase",
+      "t": "učit se nazpaměť",
+      "s": "to learn by heart",
+      "pos": "phrase",
+      "ex": {
+        "t": "Básničku jsme se museli naučit nazpaměť.",
+        "s": "We had to learn the poem by heart."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-035",
+      "kind": "phrase",
+      "t": "Mám v plánu …",
+      "s": "I'm planning to … / I intend to …",
+      "pos": "phrase",
+      "n": "Followed by an infinitive: Mám v plánu udělat řidičák.",
+      "tags": [
+        "future"
+      ]
+    },
+    {
+      "id": "b1-10-037",
+      "kind": "phrase",
+      "t": "Nikdy není pozdě.",
+      "s": "It's never too late.",
+      "pos": "phrase",
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-038",
+      "kind": "phrase",
+      "t": "Jde mi to.",
+      "s": "I'm good at it. It's going well.",
+      "pos": "phrase",
+      "n": "Nejde mi to = I'm not good at it. Matematika mi jde = I'm good at maths.",
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-039",
+      "kind": "phrase",
+      "t": "Co chceš dělat, až dostuduješ?",
+      "s": "What do you want to do when you finish your studies?",
+      "pos": "phrase",
+      "n": "dostudovat = to finish studying; až + future (perfective).",
+      "tags": [
+        "future"
+      ]
+    },
+    {
+      "id": "b1-10-040",
+      "kind": "phrase",
+      "t": "Zatím nevím.",
+      "s": "I don't know yet.",
+      "pos": "phrase",
+      "tags": [
+        "future"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b1-10-g1",
+      "title": "Reported questions with jestli / zda",
+      "body": [
+        {
+          "p": "A yes/no question reported inside another sentence starts with **jestli** (if, whether). In writing and formal speech you also find **zda**. A question-word question keeps its question word: Kde bydlíš? → Zeptal se, **kde** bydlím."
+        },
+        {
+          "ex": [
+            [
+              "„Máš čas?“ → Zeptal se, jestli mám čas.",
+              "'Have you got time?' → He asked if I had time."
+            ],
+            [
+              "„Přijdete zítra?“ → Ptala se, jestli přijdeme zítra.",
+              "'Will you come tomorrow?' → She asked whether we would come tomorrow."
+            ],
+            [
+              "Nevím, zda se přihlásím.",
+              "I don't know whether I'll apply."
+            ]
+          ]
+        },
+        {
+          "p": "**No tense shift.** English moves the tense back (He asked if I **had** time). Czech keeps the tense of the original question and only changes the person: Máš čas? → Zeptal se, jestli **mám** čas."
+        },
+        {
+          "table": [
+            [
+              "direct question",
+              "reported"
+            ],
+            [
+              "Studuješ?",
+              "Ptá se, jestli studuji."
+            ],
+            [
+              "Udělal jsi zkoušku?",
+              "Zeptala se, jestli jsem udělal zkoušku."
+            ],
+            [
+              "Budeš bydlet na koleji?",
+              "Chtěl vědět, jestli budu bydlet na koleji."
+            ],
+            [
+              "Kolik stojí kurz?",
+              "Zjistím, kolik stojí kurz."
+            ]
+          ]
+        },
+        {
+          "tip": "Don't use když for \"if/whether\" – když means \"when\" or \"if\" in conditions. Jestli is neutral, zda more formal; very formal texts use -li on the verb: Zeptal se, má-li čas."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-10-g1-d1",
+          "kind": "choice",
+          "prompt": "Zeptala se mě, ___ mám maturitu.",
+          "cs": "She asked me if I had the maturita.",
+          "options": [
+            "jestli",
+            "když",
+            "aby"
+          ],
+          "answer": 0,
+          "explain": "whether = jestli; když means \"when\"."
+        },
+        {
+          "id": "b1-10-g1-d2",
+          "kind": "choice",
+          "prompt": "Učitel chtěl vědět, ___ jsme se to naučili.",
+          "cs": "The teacher wanted to know whether we had learnt it.",
+          "options": [
+            "jestli",
+            "kdy",
+            "co"
+          ],
+          "answer": 0,
+          "explain": "A yes/no question → jestli."
+        },
+        {
+          "id": "b1-10-g1-d3",
+          "kind": "fill",
+          "prompt": "„Máš čas?“ → Zeptal se, jestli ___ čas.",
+          "cs": "He asked if I had time.",
+          "answers": [
+            "mám"
+          ],
+          "explain": "Czech keeps the tense; only the person changes: máš → mám."
+        },
+        {
+          "id": "b1-10-g1-d4",
+          "kind": "choice",
+          "prompt": "„Kde bydlíš?“ → Zeptala se, ___ bydlím.",
+          "cs": "She asked where I lived.",
+          "options": [
+            "jestli",
+            "kde",
+            "zda"
+          ],
+          "answer": 1,
+          "explain": "A question word stays: kde."
+        },
+        {
+          "id": "b1-10-g1-d5",
+          "kind": "choice",
+          "prompt": "Nevím, ___ mě přijmou.",
+          "cs": "I don't know whether they'll accept me.",
+          "options": [
+            "zda",
+            "aby",
+            "protože"
+          ],
+          "answer": 0,
+          "explain": "zda = formal jestli."
+        },
+        {
+          "id": "b1-10-g1-d6",
+          "kind": "fill",
+          "prompt": "„Půjdeš na vysokou?“ → Babička se ptala, jestli ___ na vysokou.",
+          "cs": "Grandma asked if I would go to university.",
+          "answers": [
+            "půjdu"
+          ],
+          "explain": "Future stays future: půjdeš → půjdu."
+        },
+        {
+          "id": "b1-10-g1-d7",
+          "kind": "order",
+          "words": [
+            "Chtěla",
+            "vědět",
+            "jestli",
+            "jsem",
+            "udělal",
+            "zkoušku"
+          ],
+          "answer": "Chtěla vědět, jestli jsem udělal zkoušku",
+          "cs": "She wanted to know if I had passed the exam.",
+          "explain": "jestli + the tense of the original question (past)."
+        }
+      ]
+    },
+    {
+      "id": "b1-10-g2",
+      "title": "Adverbs from adjectives",
+      "body": [
+        {
+          "p": "Most adverbs are made from adjectives by replacing **-ý / -í** with **-e / -ě**. Use them to say **how** something is done: rychlý → rychle (quick → quickly). Adjective with a noun, adverb with a verb: **rychlý** kurz × učí se **rychle**."
+        },
+        {
+          "table": [
+            [
+              "adjective",
+              "adverb",
+              "note"
+            ],
+            [
+              "rychlý",
+              "rychle",
+              "-ý → -e"
+            ],
+            [
+              "pečlivý",
+              "pečlivě",
+              "-ý → -ě"
+            ],
+            [
+              "špatný",
+              "špatně",
+              "-ný → -ně"
+            ],
+            [
+              "dobrý",
+              "dobře",
+              "r → ř"
+            ],
+            [
+              "chytrý",
+              "chytře",
+              "r → ř"
+            ],
+            [
+              "tichý",
+              "tiše",
+              "ch → š"
+            ],
+            [
+              "moderní",
+              "moderně",
+              "-í → -ě"
+            ],
+            [
+              "hezký",
+              "hezky",
+              "-ký, -cký, -ský → -ky"
+            ],
+            [
+              "anglický",
+              "anglicky",
+              "languages: mluvit anglicky, česky"
+            ],
+            [
+              "pomalý",
+              "pomalu",
+              "a few end in -u"
+            ],
+            [
+              "snadný",
+              "snadno",
+              "a few end in -o"
+            ]
+          ]
+        },
+        {
+          "p": "Before -e / -ě the same consonant changes happen as in the locative: **r → ř** (dobře), **ch → š** (tiše), **h → z** (draze). Words in **-ký, -cký, -ský** just shorten the ending: hezky, prakticky, česky."
+        },
+        {
+          "p": "Comparatives of adverbs usually add **-ji / -eji**: rychle → rychleji, pečlivě → pečlivěji, pomalu → pomaleji. Irregular: dobře → lépe / líp, špatně → hůř, hodně → víc."
+        },
+        {
+          "ex": [
+            [
+              "Mluví plynule česky.",
+              "She speaks Czech fluently."
+            ],
+            [
+              "Učil se pečlivě a zkoušku udělal snadno.",
+              "He studied carefully and passed the exam easily."
+            ],
+            [
+              "Mluvte prosím pomaleji.",
+              "Please speak more slowly."
+            ]
+          ]
+        },
+        {
+          "tip": "Languages: Umíte česky? Mluvím anglicky (no preposition, adverb form). But: kurz češtiny, učím se češtinu (noun)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-10-g2-d1",
+          "kind": "choice",
+          "prompt": "Učí se velmi ___.",
+          "cs": "She studies very carefully.",
+          "options": [
+            "pečlivý",
+            "pečlivě",
+            "pečlivá"
+          ],
+          "answer": 1,
+          "explain": "With a verb → adverb: pečlivě."
+        },
+        {
+          "id": "b1-10-g2-d2",
+          "kind": "fill",
+          "prompt": "Mluvte prosím ___, nerozumím.",
+          "cs": "Please speak slowly, I don't understand.",
+          "answers": [
+            "pomalu",
+            "pomaleji"
+          ],
+          "explain": "pomalý → pomalu (one of the -u adverbs); pomaleji = more slowly."
+        },
+        {
+          "id": "b1-10-g2-d3",
+          "kind": "choice",
+          "prompt": "Zkoušku udělal ___.",
+          "cs": "He passed the exam easily.",
+          "options": [
+            "snadný",
+            "snadno",
+            "snadné"
+          ],
+          "answer": 1,
+          "explain": "snadný → snadno."
+        },
+        {
+          "id": "b1-10-g2-d4",
+          "kind": "fill",
+          "prompt": "Mluvíte ___?",
+          "cs": "Do you speak English?",
+          "answers": [
+            "anglicky"
+          ],
+          "explain": "anglický → anglicky; no preposition."
+        },
+        {
+          "id": "b1-10-g2-d5",
+          "kind": "choice",
+          "prompt": "Ten kurz byl opravdu ___.",
+          "cs": "That course was really good.",
+          "options": [
+            "dobrý",
+            "dobře"
+          ],
+          "answer": 0,
+          "explain": "It describes the noun kurz → adjective dobrý."
+        },
+        {
+          "id": "b1-10-g2-d6",
+          "kind": "fill",
+          "prompt": "V knihovně musíte mluvit ___.",
+          "cs": "In the library you have to speak quietly.",
+          "answers": [
+            "tiše"
+          ],
+          "explain": "tichý → tiše (ch → š)."
+        },
+        {
+          "id": "b1-10-g2-d7",
+          "kind": "order",
+          "words": [
+            "Čím",
+            "víc",
+            "čtu",
+            "tím",
+            "rychleji",
+            "se",
+            "učím"
+          ],
+          "answer": "Čím víc čtu, tím rychleji se učím",
+          "cs": "The more I read, the faster I learn.",
+          "explain": "rychle → rychleji."
+        },
+        {
+          "id": "b1-10-g2-d8",
+          "kind": "choice",
+          "prompt": "Píše ___ a bez chyb.",
+          "cs": "She writes well and without mistakes.",
+          "options": [
+            "dobře",
+            "dobrý",
+            "dobrou"
+          ],
+          "answer": 0,
+          "explain": "With a verb → adverb: dobře."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "b1-10-r1",
+      "title": "Nikdy není pozdě",
+      "text": "Když paní Alena Svobodová ve dvaapadesáti letech přišla o práci v účtárně, myslela si, že už nic nového nezačne. „Nevěděla jsem, jestli mě vůbec někdo zaměstná,“ vzpomíná. Na úřadu práce se jí poradkyně zeptala, zda by nechtěla zkusit rekvalifikaci. Alena dlouho váhala, ale nakonec se přihlásila do kurzu pro pracovníky v sociálních službách.\nKurz trval tři měsíce a byl náročnější, než čekala. Dopoledne chodila na přednášky, odpoledne na praxi do domova pro seniory v Kolíně. „Nejdřív jsem se bála, že si nebudu nic pamatovat. Učila jsem se pečlivě každý večer a dcera mě vždycky vyzkoušela,“ říká s úsměvem. Zkoušku nakonec složila na první pokus.\nDnes pracuje v domově, kde dělala praxi. Práce je fyzicky těžká a plat je nižší než v účtárně, ale Alena svého rozhodnutí nelituje. „Konečně dělám něco, co má smysl. A klienti se mě každý den ptají, kdy zase přijdu.“\nPodle Aleny je nejdůležitější nebát se. „Lidé v mém věku si často myslí, že je pozdě. Já bych jim řekla: zkuste to. Čím déle budete čekat, tím těžší to bude.“\nTeď se večer učí anglicky. Chce totiž jednou navštívit syna, který pracuje v Irsku, a domluvit se s jeho kolegy.",
+      "glossary": [
+        {
+          "t": "přijít o práci",
+          "s": "to lose one's job"
+        },
+        {
+          "t": "účtárna",
+          "s": "accounts department"
+        },
+        {
+          "t": "úřad práce",
+          "s": "job centre"
+        },
+        {
+          "t": "váhat",
+          "s": "to hesitate"
+        },
+        {
+          "t": "náročný",
+          "s": "demanding"
+        },
+        {
+          "t": "praxe",
+          "s": "work placement; practice"
+        },
+        {
+          "t": "domov pro seniory",
+          "s": "care home"
+        },
+        {
+          "t": "vyzkoušet",
+          "s": "to test (someone)"
+        },
+        {
+          "t": "na první pokus",
+          "s": "at the first attempt"
+        },
+        {
+          "t": "litovat (+ gen.)",
+          "s": "to regret"
+        },
+        {
+          "t": "domluvit se",
+          "s": "to make oneself understood"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kde Alena pracovala dřív?",
+          "options": [
+            "V účtárně",
+            "V domově pro seniory",
+            "Na úřadu práce"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kdo jí poradil rekvalifikaci?",
+          "options": [
+            "Poradkyně na úřadu práce",
+            "Dcera",
+            "Syn"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Jaká je její nová práce?",
+          "options": [
+            "Fyzicky těžká a hůř placená",
+            "Lehká a dobře placená",
+            "Jen na pár hodin týdně"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Proč se Alena učí anglicky?",
+          "options": [
+            "Chce navštívit syna v Irsku",
+            "Potřebuje ji v práci",
+            "Chce studovat v Anglii"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "When Mrs Alena Svobodová lost her job in an accounts department at fifty-two, she thought she would never start anything new. \"I didn't know whether anyone would employ me at all,\" she remembers. At the job centre an adviser asked her whether she would like to try retraining. Alena hesitated for a long time, but in the end she signed up for a course for social care workers.\nThe course lasted three months and was more demanding than she had expected. In the mornings she went to lectures, in the afternoons to a work placement in a care home in Kolín. \"At first I was afraid I wouldn't remember anything. I studied carefully every evening and my daughter always tested me,\" she says with a smile. In the end she passed the exam at the first attempt.\nToday she works in the care home where she did her placement. The work is physically hard and the pay is lower than in accounts, but Alena does not regret her decision. \"At last I'm doing something that makes sense. And every day the residents ask me when I'll be back.\"\nAccording to Alena, the most important thing is not to be afraid. \"People of my age often think it's too late. I'd tell them: give it a try. The longer you wait, the harder it will be.\"\nNow she is learning English in the evenings. She wants to visit her son one day, who works in Ireland, and be able to talk to his colleagues."
+    },
+    {
+      "id": "b1-10-r2",
+      "title": "Rok pauzy?",
+      "text": "Máma: Matyáši, už jsi poslal přihlášky? Termín se blíží, ne?\nMatyáš: Poslal jsem dvě. Na informatiku v Brně a na ekonomii v Praze.\nMáma: A na co se těšíš víc?\nMatyáš: Upřímně? Na nic z toho. Přemýšlím, jestli bych si nemohl dát rok pauzu a jet pracovat do zahraničí.\nMáma: Rok pauzu? A co když se pak ke studiu nevrátíš?\nMatyáš: Vrátím. Jenom chci nejdřív zjistit, co mě opravdu baví. Spousta lidí z naší třídy si vybrala obor jen proto, že má dobré uplatnění.\nMáma: To není špatný důvod. Ale chápu tě. Já jsem taky studovala něco, co mě nebavilo, a pak jsem dlouho hledala, co vlastně chci dělat.\nMatyáš: Tak vidíš. A eventuálně se můžu přihlásit znovu za rok, přijímačky se dají udělat i potom.\nMáma: Dobře. Ale nejdřív udělej maturitu a přijímací zkoušky, ať máš na výběr. Pak se rozhodneš. A zeptej se na fakultě, jestli se dá studium odložit o rok.\nMatyáš: Domluveno. A pomůžeš mi pak najít práci v Anglii?\nMáma: Pomůžu ti napsat životopis. Hledat ale budeš sám.\nMatyáš: To je fér. Aspoň se naučím pořádně anglicky.",
+      "glossary": [
+        {
+          "t": "termín",
+          "s": "deadline; date"
+        },
+        {
+          "t": "těšit se na",
+          "s": "to look forward to"
+        },
+        {
+          "t": "upřímně",
+          "s": "honestly"
+        },
+        {
+          "t": "pauza",
+          "s": "break, gap"
+        },
+        {
+          "t": "uplatnění",
+          "s": "job prospects"
+        },
+        {
+          "t": "mít na výběr",
+          "s": "to have a choice"
+        },
+        {
+          "t": "fakulta",
+          "s": "faculty (of a university)"
+        },
+        {
+          "t": "odložit",
+          "s": "to postpone"
+        },
+        {
+          "t": "domluveno",
+          "s": "agreed"
+        },
+        {
+          "t": "životopis",
+          "s": "CV"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kam poslal Matyáš přihlášky?",
+          "options": [
+            "Na informatiku a ekonomii",
+            "Na medicínu a práva",
+            "Do Anglie"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Co by chtěl Matyáš udělat?",
+          "options": [
+            "Dát si rok pauzu a pracovat v zahraničí",
+            "Hned začít pracovat v Brně",
+            "Studovat dva obory najednou"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Proč máma Matyáše chápe?",
+          "options": [
+            "Taky studovala něco, co ji nebavilo",
+            "Byla rok v zahraničí",
+            "Nemá vysokou školu"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "S čím mu máma pomůže?",
+          "options": [
+            "S životopisem",
+            "S hledáním práce",
+            "S přijímačkami"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "Mum: Matyáš, have you sent your applications yet? The deadline's coming up, isn't it?\nMatyáš: I've sent two. For computer science in Brno and economics in Prague.\nMum: And which are you looking forward to more?\nMatyáš: Honestly? Neither. I'm wondering whether I could take a year out and go and work abroad.\nMum: A year out? And what if you don't go back to studying afterwards?\nMatyáš: I will. I just want to find out first what I really enjoy. Lots of people in our class chose a subject only because it has good job prospects.\nMum: That's not a bad reason. But I understand you. I also studied something I didn't enjoy, and then I spent a long time looking for what I actually wanted to do.\nMatyáš: There you go. And I could possibly apply again in a year; you can do the entrance exams later too.\nMum: All right. But first do your maturita and the entrance exams, so that you have a choice. Then you'll decide. And ask at the faculty whether you can postpone your studies for a year.\nMatyáš: Agreed. And will you help me find a job in England then?\nMum: I'll help you write your CV. But you'll do the looking yourself.\nMatyáš: That's fair. At least I'll learn to speak English properly."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "b1-10-s1",
+      "task": "Talk about your education: what schools you went to, what you studied, what you liked and what you would do differently. (6 sentences)",
+      "useful": [
+        "Chodil/a jsem na …",
+        "Studoval/a jsem …",
+        "Nejvíc mě bavilo …",
+        "Dnes bych …"
+      ],
+      "model": "Chodil jsem na gymnázium v Manchesteru. Pak jsem studoval historii na vysoké škole. Nejvíc mě bavily semináře, kde jsme hodně diskutovali. Matematika mi nikdy nešla. Dnes bych asi studoval cizí jazyky. Češtinu se učím až teď, ale nikdy není pozdě."
+    },
+    {
+      "id": "b1-10-s2",
+      "task": "Report questions people asked you recently (at work, at the doctor's, a neighbour). Use jestli and a question word. (5 sentences)",
+      "useful": [
+        "Kolega se mě ptal, jestli …",
+        "Lékařka se zeptala, kde / kdy …",
+        "Soused chtěl vědět, …",
+        "Nevěděl/a jsem, jestli …"
+      ],
+      "model": "Kolega se mě včera ptal, jestli půjdu na firemní večírek. Lékařka se zeptala, kdy mě začala bolet záda. Soused chtěl vědět, jestli mu půjčím vrtačku. Dcera se ptala, kde jsou její klíče. Nevěděl jsem, jestli se mám smát, nebo zlobit."
+    },
+    {
+      "id": "b1-10-s3",
+      "task": "Describe your plans for the next five years: what you want to learn and how. Use at least four adverbs (pravidelně, pečlivě, rychle …). (6 sentences)",
+      "useful": [
+        "Mám v plánu …",
+        "Chci se pravidelně učit …",
+        "Doufám, že budu mluvit plynule …",
+        "Uvidíme."
+      ],
+      "model": "Mám v plánu zlepšit se v češtině. Chci se učit pravidelně, každý den aspoň půl hodiny. Slovíčka si pečlivě opakuji v aplikaci. Doufám, že za pět let budu mluvit česky plynule. Taky bych chtěl rychle udělat řidičák. Co bude dál, uvidíme."
+    }
+  ]
+}

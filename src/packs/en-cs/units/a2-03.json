@@ -1,0 +1,1085 @@
+{
+  "id": "a2-03",
+  "level": "A2",
+  "order": 3,
+  "title": {
+    "t": "Cestování",
+    "s": "Travel"
+  },
+  "intro": "Trains, buses, trams and hotels: the words you need to get around the Czech Republic. You'll learn the instrumental case (by train, with a friend) and the prepositions that take the genitive (to Brno, from Prague, without sugar).",
+  "items": [
+    {
+      "id": "a2-03-002",
+      "kind": "phrase",
+      "t": "zpáteční jízdenka",
+      "s": "return ticket",
+      "pos": "phrase",
+      "n": "A single ticket is jednosměrná jízdenka.",
+      "ex": {
+        "t": "Jednu zpáteční jízdenku do Olomouce, prosím.",
+        "s": "One return ticket to Olomouc, please."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-003",
+      "kind": "word",
+      "t": "nástupiště",
+      "s": "platform",
+      "pos": "noun",
+      "g": "n",
+      "forms": "nástupiště, nástupiště",
+      "ex": {
+        "t": "Vlak do Plzně jede z druhého nástupiště.",
+        "s": "The train to Plzeň leaves from platform two."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-004",
+      "kind": "word",
+      "t": "zpoždění",
+      "s": "delay",
+      "pos": "noun",
+      "g": "n",
+      "forms": "zpoždění, zpoždění",
+      "ex": {
+        "t": "Vlak má dvacet minut zpoždění.",
+        "s": "The train is twenty minutes late."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-005",
+      "kind": "word",
+      "t": "zmeškat",
+      "s": "miss (a train, bus)",
+      "pos": "verb",
+      "forms": "zmeškat, zmeškám",
+      "n": "Perfective. In everyday speech also: ujel mi autobus.",
+      "ex": {
+        "t": "Zmeškal jsem autobus.",
+        "s": "I missed the bus."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-006",
+      "kind": "word",
+      "t": "přestoupit",
+      "s": "change (trains, buses)",
+      "pos": "verb",
+      "forms": "přestoupit, přestoupím",
+      "n": "Perfective; imperfective partner: přestupovat.",
+      "ex": {
+        "t": "V Pardubicích musíte přestoupit.",
+        "s": "You have to change in Pardubice."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-007",
+      "kind": "word",
+      "t": "odjezd",
+      "s": "departure",
+      "pos": "noun",
+      "g": "m",
+      "forms": "odjezd, odjezdu",
+      "n": "For planes: odlet.",
+      "ex": {
+        "t": "Odjezd vlaku je v osm patnáct.",
+        "s": "The train leaves at eight fifteen."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-008",
+      "kind": "word",
+      "t": "příjezd",
+      "s": "arrival",
+      "pos": "noun",
+      "g": "m",
+      "forms": "příjezd, příjezdu",
+      "n": "For planes: přílet.",
+      "ex": {
+        "t": "Příjezd do Prahy je v deset.",
+        "s": "We arrive in Prague at ten."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-009",
+      "kind": "word",
+      "t": "jízdní řád",
+      "s": "timetable",
+      "pos": "noun",
+      "g": "m",
+      "forms": "jízdní řád, jízdního řádu",
+      "ex": {
+        "t": "Podívej se do jízdního řádu.",
+        "s": "Have a look at the timetable."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-010",
+      "kind": "word",
+      "t": "řidič",
+      "s": "driver",
+      "pos": "noun",
+      "g": "m",
+      "forms": "řidič, řidiče",
+      "n": "Animate. A woman driver: řidička.",
+      "ex": {
+        "t": "Řidič autobusu byl moc milý.",
+        "s": "The bus driver was very nice."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-011",
+      "kind": "word",
+      "t": "letiště",
+      "s": "airport",
+      "pos": "noun",
+      "g": "n",
+      "forms": "letiště, letiště",
+      "ex": {
+        "t": "Na letiště pojedeme taxíkem.",
+        "s": "We'll take a taxi to the airport."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-012",
+      "kind": "word",
+      "t": "letadlo",
+      "s": "plane",
+      "pos": "noun",
+      "g": "n",
+      "forms": "letadlo, letadla",
+      "ex": {
+        "t": "Letadlo přistálo včas.",
+        "s": "The plane landed on time."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-013",
+      "kind": "word",
+      "t": "zavazadlo",
+      "s": "piece of luggage",
+      "pos": "noun",
+      "g": "n",
+      "forms": "zavazadlo, zavazadla",
+      "n": "Usually plural: zavazadla = luggage.",
+      "ex": {
+        "t": "Kde si můžu vyzvednout zavazadla?",
+        "s": "Where can I collect my luggage?"
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-014",
+      "kind": "word",
+      "t": "kufr",
+      "s": "suitcase; (car) boot",
+      "pos": "noun",
+      "g": "m",
+      "forms": "kufr, kufru",
+      "ex": {
+        "t": "Mám moc těžký kufr.",
+        "s": "My suitcase is really heavy."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-015",
+      "kind": "word",
+      "t": "batoh",
+      "s": "backpack, rucksack",
+      "pos": "noun",
+      "g": "m",
+      "forms": "batoh, batohu",
+      "ex": {
+        "t": "V batohu mám vodu a mapu.",
+        "s": "I've got water and a map in my rucksack."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-016",
+      "kind": "word",
+      "t": "cestovní pas",
+      "s": "passport",
+      "pos": "noun",
+      "g": "m",
+      "forms": "cestovní pas, cestovního pasu",
+      "ex": {
+        "t": "Nezapomeň si cestovní pas!",
+        "s": "Don't forget your passport!"
+      },
+      "tags": [
+        "documents"
+      ]
+    },
+    {
+      "id": "a2-03-017",
+      "kind": "word",
+      "t": "občanský průkaz",
+      "s": "identity card",
+      "pos": "noun",
+      "g": "m",
+      "forms": "občanský průkaz, občanského průkazu",
+      "n": "In everyday speech: občanka.",
+      "ex": {
+        "t": "Můžete mi ukázat občanský průkaz?",
+        "s": "Can you show me your ID card?"
+      },
+      "tags": [
+        "documents"
+      ]
+    },
+    {
+      "id": "a2-03-018",
+      "kind": "word",
+      "t": "hranice",
+      "s": "border",
+      "pos": "noun",
+      "g": "f",
+      "forms": "hranice, hranice",
+      "n": "Often used in the plural: na hranicích (at the border).",
+      "ex": {
+        "t": "Na hranicích nás nikdo nekontroloval.",
+        "s": "Nobody checked us at the border."
+      },
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "id": "a2-03-019",
+      "kind": "word",
+      "t": "rezervace",
+      "s": "reservation, booking",
+      "pos": "noun",
+      "g": "f",
+      "forms": "rezervace, rezervace",
+      "ex": {
+        "t": "Mám rezervaci na dvě noci.",
+        "s": "I have a booking for two nights."
+      },
+      "tags": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "a2-03-020",
+      "kind": "word",
+      "t": "dvoulůžkový pokoj",
+      "s": "double room, twin room",
+      "pos": "noun",
+      "g": "m",
+      "forms": "dvoulůžkový pokoj, dvoulůžkového pokoje",
+      "n": "A single room: jednolůžkový pokoj.",
+      "ex": {
+        "t": "Máte volný dvoulůžkový pokoj?",
+        "s": "Do you have a double room available?"
+      },
+      "tags": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "a2-03-021",
+      "kind": "word",
+      "t": "cestovat",
+      "s": "travel",
+      "pos": "verb",
+      "forms": "cestovat, cestuji",
+      "n": "In everyday speech: cestuju.",
+      "ex": {
+        "t": "Rádi cestujeme vlakem.",
+        "s": "We like travelling by train."
+      },
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "id": "a2-03-022",
+      "kind": "word",
+      "t": "mapa",
+      "s": "map",
+      "pos": "noun",
+      "g": "f",
+      "forms": "mapa, mapy",
+      "ex": {
+        "t": "Máš mapu Prahy?",
+        "s": "Have you got a map of Prague?"
+      },
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "id": "a2-03-024",
+      "kind": "word",
+      "t": "dorazit",
+      "s": "arrive, get (somewhere)",
+      "pos": "verb",
+      "forms": "dorazit, dorazím",
+      "n": "Perfective; imperfective partner: dorážet.",
+      "ex": {
+        "t": "Do hotelu jsme dorazili pozdě večer.",
+        "s": "We got to the hotel late in the evening."
+      },
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "id": "a2-03-025",
+      "kind": "word",
+      "t": "dálnice",
+      "s": "motorway",
+      "pos": "noun",
+      "g": "f",
+      "forms": "dálnice, dálnice",
+      "ex": {
+        "t": "Na dálnici byla dlouhá kolona.",
+        "s": "There was a long queue of traffic on the motorway."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-026",
+      "kind": "word",
+      "t": "dálniční známka",
+      "s": "motorway toll sticker, vignette",
+      "pos": "noun",
+      "g": "f",
+      "forms": "dálniční známka, dálniční známky",
+      "n": "Today in the Czech Republic it is electronic: you buy it online.",
+      "ex": {
+        "t": "Na dálnici potřebujete dálniční známku.",
+        "s": "You need a vignette for the motorway."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-027",
+      "kind": "word",
+      "t": "výtah",
+      "s": "lift",
+      "pos": "noun",
+      "g": "m",
+      "forms": "výtah, výtahu",
+      "ex": {
+        "t": "Výtah nejede, musíme jít po schodech.",
+        "s": "The lift isn't working, we'll have to take the stairs."
+      },
+      "tags": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "a2-03-029",
+      "kind": "word",
+      "t": "metro",
+      "s": "underground, metro",
+      "pos": "noun",
+      "g": "n",
+      "forms": "metro, metra",
+      "ex": {
+        "t": "V Praze jezdím metrem.",
+        "s": "In Prague I use the metro."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-033",
+      "kind": "word",
+      "t": "vystoupit",
+      "s": "get off (a bus, train)",
+      "pos": "verb",
+      "forms": "vystoupit, vystoupím",
+      "n": "Perfective; imperfective partner: vystupovat. Opposite: nastoupit (get on).",
+      "ex": {
+        "t": "Kde mám vystoupit?",
+        "s": "Where should I get off?"
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-034",
+      "kind": "phrase",
+      "t": "Kolik stojí jízdenka do Brna?",
+      "s": "How much is a ticket to Brno?",
+      "pos": "phrase",
+      "tags": [
+        "question"
+      ]
+    },
+    {
+      "id": "a2-03-035",
+      "kind": "phrase",
+      "t": "Kdy jede další vlak?",
+      "s": "When is the next train?",
+      "pos": "phrase",
+      "tags": [
+        "question"
+      ]
+    },
+    {
+      "id": "a2-03-036",
+      "kind": "phrase",
+      "t": "Kde musím přestoupit?",
+      "s": "Where do I have to change?",
+      "pos": "phrase",
+      "tags": [
+        "question"
+      ]
+    },
+    {
+      "id": "a2-03-037",
+      "kind": "phrase",
+      "t": "Je tohle místo volné?",
+      "s": "Is this seat free?",
+      "pos": "phrase",
+      "n": "Shorter and very common: Je tu volno?",
+      "tags": [
+        "question"
+      ]
+    },
+    {
+      "id": "a2-03-038",
+      "kind": "phrase",
+      "t": "Mám rezervaci na jméno …",
+      "s": "I have a booking in the name of …",
+      "pos": "phrase",
+      "tags": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "a2-03-039",
+      "kind": "phrase",
+      "t": "Je snídaně v ceně?",
+      "s": "Is breakfast included?",
+      "pos": "phrase",
+      "tags": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "a2-03-040",
+      "kind": "phrase",
+      "t": "Šťastnou cestu!",
+      "s": "Have a good trip!",
+      "pos": "phrase",
+      "tags": [
+        "wish"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a2-03-g1",
+      "title": "Instrumental (s, autem, vlakem)",
+      "body": [
+        {
+          "p": "The **instrumental** case answers **s kým? s čím?** (with whom? with what?) and **čím?** (by what means?). After the preposition **s** (with) it means 'together with': **s kamarádem** (with a friend), **káva s mlékem** (coffee with milk)."
+        },
+        {
+          "p": "For means of transport Czech uses the instrumental **without a preposition**: jet **autem, vlakem, autobusem, tramvají, metrem**, letět **letadlem**. Exceptions: **na kole** (by bike) and **pěšky** (on foot)."
+        },
+        {
+          "table": [
+            [
+              "",
+              "nominative",
+              "instrumental",
+              "ending"
+            ],
+            [
+              "masculine",
+              "vlak, řidič",
+              "vlakem, řidičem",
+              "-em"
+            ],
+            [
+              "feminine -a",
+              "máma, sestra",
+              "mámou, sestrou",
+              "-ou"
+            ],
+            [
+              "feminine soft / consonant",
+              "tramvaj, kolegyně",
+              "tramvají, kolegyní",
+              "-í"
+            ],
+            [
+              "neuter",
+              "auto, metro",
+              "autem, metrem",
+              "-em"
+            ],
+            [
+              "neuter -í",
+              "nádraží",
+              "nádražím",
+              "-ím"
+            ]
+          ]
+        },
+        {
+          "table": [
+            [
+              "já",
+              "ty",
+              "on / ono",
+              "ona",
+              "my",
+              "vy",
+              "oni"
+            ],
+            [
+              "se mnou",
+              "s tebou",
+              "s ním",
+              "s ní",
+              "s námi",
+              "s vámi",
+              "s nimi"
+            ]
+          ]
+        },
+        {
+          "p": "Before words starting with **s, z, š, ž** (and before mnou), **s** becomes **se**: **se sestrou, se mnou, se Zuzanou**."
+        },
+        {
+          "ex": [
+            [
+              "Jedu do práce autobusem.",
+              "I go to work by bus."
+            ],
+            [
+              "Byla jsem tam s manželem.",
+              "I was there with my husband."
+            ],
+            [
+              "Pojedeš se mnou?",
+              "Will you come with me?"
+            ],
+            [
+              "Piju kávu s mlékem.",
+              "I drink coffee with milk."
+            ],
+            [
+              "Do Londýna jsme letěli letadlem.",
+              "We flew to London."
+            ]
+          ]
+        },
+        {
+          "tip": "'By car' is just **autem** – never *s autem*. 'S autem' would mean 'together with a car', as if the car were a travel companion."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-03-g1-d1",
+          "kind": "choice",
+          "prompt": "Do Brna pojedeme ___.",
+          "cs": "We'll go to Brno by train.",
+          "options": [
+            "vlakem",
+            "s vlakem",
+            "vlak"
+          ],
+          "answer": 0,
+          "explain": "Means of transport: instrumental with no preposition."
+        },
+        {
+          "id": "a2-03-g1-d2",
+          "kind": "fill",
+          "prompt": "Jedu do práce ___. (tramvaj)",
+          "cs": "I go to work by tram.",
+          "answers": [
+            "tramvají"
+          ],
+          "explain": "Feminine ending in a consonant: -í."
+        },
+        {
+          "id": "a2-03-g1-d3",
+          "kind": "choice",
+          "prompt": "Byla jsem v kině ___ sestrou.",
+          "cs": "I was at the cinema with my sister.",
+          "options": [
+            "se",
+            "s",
+            "z"
+          ],
+          "answer": 0,
+          "explain": "s → se before a word starting with s."
+        },
+        {
+          "id": "a2-03-g1-d4",
+          "kind": "fill",
+          "prompt": "Piju kávu s ___. (mléko)",
+          "cs": "I drink coffee with milk.",
+          "answers": [
+            "mlékem"
+          ],
+          "explain": "Neuter -o → -em."
+        },
+        {
+          "id": "a2-03-g1-d5",
+          "kind": "choice",
+          "prompt": "Půjdeš ___ do kina?",
+          "cs": "Will you come to the cinema with me?",
+          "options": [
+            "se mnou",
+            "s já",
+            "s mě"
+          ],
+          "answer": 0,
+          "explain": "já → se mnou."
+        },
+        {
+          "id": "a2-03-g1-d6",
+          "kind": "fill",
+          "prompt": "Do Londýna jsme letěli ___. (letadlo)",
+          "cs": "We flew to London (by plane).",
+          "answers": [
+            "letadlem"
+          ],
+          "explain": "Neuter -o → -em."
+        },
+        {
+          "id": "a2-03-g1-d7",
+          "kind": "order",
+          "words": [
+            "jezdím",
+            "V",
+            "metrem",
+            "Praze"
+          ],
+          "answer": "V Praze jezdím metrem",
+          "cs": "In Prague I travel by metro."
+        },
+        {
+          "id": "a2-03-g1-d8",
+          "kind": "order",
+          "words": [
+            "s",
+            "Byl",
+            "jsem",
+            "tam",
+            "kamarádem"
+          ],
+          "answer": "Byl jsem tam s kamarádem",
+          "cs": "I was there with a friend."
+        }
+      ]
+    },
+    {
+      "id": "a2-03-g2",
+      "title": "Genitive prepositions: z, do, od, bez, u, vedle",
+      "body": [
+        {
+          "p": "These prepositions are always followed by the **genitive**: **do** (to, into; until), **z** (from, out of), **od** (from a person; away from; since), **bez** (without), **u** (at, by, at someone's place), **vedle** (next to)."
+        },
+        {
+          "table": [
+            [
+              "",
+              "nominative",
+              "genitive",
+              "example"
+            ],
+            [
+              "masculine inanimate",
+              "obchod",
+              "obchodu",
+              "do obchodu"
+            ],
+            [
+              "masculine animate",
+              "bratr",
+              "bratra",
+              "od bratra"
+            ],
+            [
+              "feminine -a",
+              "Praha",
+              "Prahy",
+              "z Prahy"
+            ],
+            [
+              "feminine soft",
+              "stanice",
+              "stanice",
+              "vedle stanice"
+            ],
+            [
+              "neuter -o",
+              "Brno",
+              "Brna",
+              "do Brna"
+            ],
+            [
+              "neuter -í",
+              "nádraží",
+              "nádraží",
+              "vedle nádraží"
+            ]
+          ]
+        },
+        {
+          "p": "Masculine inanimate nouns end in **-u** or **-a** in the genitive (do obchodu, but do lesa). There is no reliable rule, which is why the word lists always give the genitive form."
+        },
+        {
+          "p": "**z** or **od**? **z** = out of a place: z Prahy, z obchodu. **od** = from a person: dopis od mámy; or away from a point: autobus jede od nádraží. **u** = at someone's place: u babičky (at grandma's), u doktora (at the doctor's)."
+        },
+        {
+          "ex": [
+            [
+              "Jedu z Prahy do Brna.",
+              "I'm going from Prague to Brno."
+            ],
+            [
+              "Dnes spím u babičky.",
+              "Tonight I'm sleeping at grandma's."
+            ],
+            [
+              "To je dárek od kamarádky.",
+              "It's a present from a friend."
+            ],
+            [
+              "Piju kávu bez cukru.",
+              "I drink coffee without sugar."
+            ],
+            [
+              "Hotel je vedle nádraží.",
+              "The hotel is next to the station."
+            ]
+          ]
+        },
+        {
+          "tip": "Some places use **na** instead of do: **na nádraží, na letiště, na poštu** (to the station, airport, post office). Learn them as set phrases."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-03-g2-d1",
+          "kind": "choice",
+          "prompt": "Jedu ___ Prahy.",
+          "cs": "I'm going to Prague.",
+          "options": [
+            "do",
+            "z",
+            "u"
+          ],
+          "answer": 0,
+          "explain": "do + genitive = to."
+        },
+        {
+          "id": "a2-03-g2-d2",
+          "kind": "fill",
+          "prompt": "Jsme z ___. (Brno)",
+          "cs": "We're from Brno.",
+          "answers": [
+            "Brna"
+          ],
+          "explain": "Neuter -o → genitive -a."
+        },
+        {
+          "id": "a2-03-g2-d3",
+          "kind": "choice",
+          "prompt": "Dnes spím ___ babičky.",
+          "cs": "Tonight I'm sleeping at grandma's.",
+          "options": [
+            "u",
+            "do",
+            "bez"
+          ],
+          "answer": 0,
+          "explain": "u + genitive = at someone's place."
+        },
+        {
+          "id": "a2-03-g2-d4",
+          "kind": "fill",
+          "prompt": "Piju kávu bez ___. (cukr)",
+          "cs": "I drink coffee without sugar.",
+          "answers": [
+            "cukru"
+          ],
+          "explain": "bez + genitive; cukr → cukru."
+        },
+        {
+          "id": "a2-03-g2-d5",
+          "kind": "choice",
+          "prompt": "Ten dopis je od ___.",
+          "cs": "That letter is from my mum.",
+          "options": [
+            "mámy",
+            "máma",
+            "mámou"
+          ],
+          "answer": 0,
+          "explain": "od + genitive; feminine -a → -y."
+        },
+        {
+          "id": "a2-03-g2-d6",
+          "kind": "fill",
+          "prompt": "Hotel je vedle ___. (nádraží)",
+          "cs": "The hotel is next to the station.",
+          "answers": [
+            "nádraží"
+          ],
+          "explain": "Neuter -í: the genitive looks the same."
+        },
+        {
+          "id": "a2-03-g2-d7",
+          "kind": "order",
+          "words": [
+            "Prahy",
+            "Jedeme",
+            "z",
+            "do",
+            "Plzně"
+          ],
+          "answer": "Jedeme z Prahy do Plzně",
+          "cs": "We're going from Prague to Plzeň."
+        },
+        {
+          "id": "a2-03-g2-d8",
+          "kind": "choice",
+          "prompt": "Ten vlak jede ___ Olomouce do Ostravy.",
+          "cs": "That train goes from Olomouc to Ostrava.",
+          "options": [
+            "z",
+            "od",
+            "u"
+          ],
+          "answer": 0,
+          "explain": "Out of a place → z."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a2-03-r1",
+      "title": "Cesta k rodičům",
+      "text": "Minulý pátek jsem jela z Prahy k rodičům. Bydlí v malé vesnici u Jihlavy. Nejdřív jsem jela metrem na Florenc, kde je autobusové nádraží. Autobus do Jihlavy měl dvacet minut zpoždění, protože na dálnici byla kolona. V Jihlavě jsem měla přestoupit na místní autobus, ale ten mi ujel. Zeptala jsem se řidiče jiného autobusu a on mi řekl, že další autobus jede až za hodinu. Tak jsem zavolala tátovi a on pro mě přijel autem. Domů jsme dorazili v devět večer. Máma uvařila večeři a celý večer jsme si povídali. Příště pojedu dřív!",
+      "glossary": [
+        {
+          "t": "vesnice",
+          "s": "village"
+        },
+        {
+          "t": "kolona",
+          "s": "queue of traffic, tailback"
+        },
+        {
+          "t": "ujel mi autobus",
+          "s": "I missed the bus (the bus left without me)"
+        },
+        {
+          "t": "přijet pro (+ acc.)",
+          "s": "come to pick up"
+        },
+        {
+          "t": "příště",
+          "s": "next time"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kam jela vypravěčka?",
+          "options": [
+            "K rodičům",
+            "Do práce",
+            "Na dovolenou"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Proč měl autobus zpoždění?",
+          "options": [
+            "Byl porouchaný",
+            "Na dálnici byla kolona",
+            "Řidič byl nemocný"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Jak se dostala z Jihlavy domů?",
+          "options": [
+            "Místním autobusem",
+            "Táta ji odvezl autem",
+            "Šla pěšky"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kdy dorazili domů?",
+          "options": [
+            "V sedm",
+            "V devět večer",
+            "O půlnoci"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Last Friday I travelled from Prague to see my parents. They live in a small village near Jihlava. First I took the metro to Florenc, where the bus station is. The bus to Jihlava was twenty minutes late because there was a tailback on the motorway. In Jihlava I was supposed to change to a local bus, but I missed it. I asked the driver of another bus and he told me that the next bus wasn't for another hour. So I called my dad and he came to pick me up by car. We got home at nine in the evening. Mum made dinner and we chatted all evening. Next time I'll leave earlier!"
+    },
+    {
+      "id": "a2-03-r2",
+      "title": "Na recepci",
+      "text": "A: Dobrý večer, mám rezervaci na jméno Hartman.\nB: Dobrý večer. Ano, dvoulůžkový pokoj na dvě noci. Můžu vidět váš občanský průkaz nebo pas?\nA: Tady je. Je snídaně v ceně?\nB: Ano, snídaně je v ceně. Podáváme ji od sedmi do deseti v restauraci vedle recepce.\nA: Výborně. A kde můžeme zaparkovat?\nB: Parkoviště je za hotelem. Tady je klíč. Pokoj číslo 205 je ve druhém patře, výtah je hned vlevo.\nA: Děkuji. Ještě jedna otázka: jak se dostaneme do centra?\nB: Pěšky je to asi deset minut. Nebo můžete jet autobusem, zastávka je naproti hotelu.\nA: Děkuji. Dobrou noc.",
+      "glossary": [
+        {
+          "t": "podávat",
+          "s": "serve"
+        },
+        {
+          "t": "zaparkovat",
+          "s": "park"
+        },
+        {
+          "t": "parkoviště",
+          "s": "car park"
+        },
+        {
+          "t": "patro",
+          "s": "floor, storey"
+        },
+        {
+          "t": "naproti (+ dat.)",
+          "s": "opposite"
+        },
+        {
+          "t": "dostat se",
+          "s": "get (somewhere)"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Na kolik nocí mají rezervaci?",
+          "options": [
+            "Na jednu",
+            "Na dvě",
+            "Na tři"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kde je restaurace?",
+          "options": [
+            "Vedle recepce",
+            "Ve druhém patře",
+            "Za hotelem"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kde je parkoviště?",
+          "options": [
+            "Naproti hotelu",
+            "Za hotelem",
+            "Vedle výtahu"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Jak dlouho to trvá pěšky do centra?",
+          "options": [
+            "Asi deset minut",
+            "Asi hodinu",
+            "Dvě minuty"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "A: Good evening, I have a booking in the name of Hartman.\nB: Good evening. Yes, a double room for two nights. Could I see your ID card or passport?\nA: Here you are. Is breakfast included?\nB: Yes, breakfast is included. We serve it from seven to ten in the restaurant next to reception.\nA: Excellent. And where can we park?\nB: The car park is behind the hotel. Here's your key. Room 205 is on the second floor; the lift is just on the left.\nA: Thank you. One more question: how do we get to the centre?\nB: It's about ten minutes on foot. Or you can take the bus; the stop is opposite the hotel.\nA: Thank you. Good night."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a2-03-s1",
+      "task": "Describe a trip you took: where you went, how you travelled, who with, and how it went. (5–6 sentences)",
+      "useful": [
+        "Jel / jela jsem do …",
+        "Jeli jsme vlakem / autem …",
+        "Byl / byla jsem tam s …",
+        "V … jsme přestoupili.",
+        "Dorazili jsme …"
+      ],
+      "model": "Loni v září jsem jel do Českého Krumlova. Jel jsem tam s kamarádem autobusem z Prahy. Cesta trvala asi tři hodiny. Bydleli jsme v malém penzionu u řeky. Domů jsme se vrátili vlakem a v Českých Budějovicích jsme přestoupili. Bylo to skvělé."
+    },
+    {
+      "id": "a2-03-s2",
+      "task": "At the station: buy a ticket to another town. Ask the price, when the train leaves, which platform and whether you have to change. (Write both sides.)",
+      "useful": [
+        "Jednu jízdenku do …, prosím.",
+        "Zpáteční.",
+        "Kolik to stojí?",
+        "Ze kterého nástupiště?",
+        "Musím přestoupit?"
+      ],
+      "model": "A: Dobrý den, jednu zpáteční jízdenku do Olomouce, prosím.\nB: Dobrý den. To je tři sta korun.\nA: Kdy jede další vlak?\nB: V deset dvacet, z třetího nástupiště.\nA: Musím přestoupit?\nB: Ne, je to přímý vlak.\nA: Děkuji."
+    },
+    {
+      "id": "a2-03-s3",
+      "task": "At a hotel reception: say you have a booking, ask about breakfast, parking and how to get to the centre. (4–5 sentences)",
+      "useful": [
+        "Mám rezervaci na jméno …",
+        "Je snídaně v ceně?",
+        "Kde můžu zaparkovat?",
+        "Jak se dostanu do centra?",
+        "V kolik je snídaně?"
+      ],
+      "model": "Dobrý den, mám rezervaci na jméno Kovář na tři noci. Je snídaně v ceně? V kolik se podává? Kde můžu zaparkovat auto? A jak se dostanu do centra, pěšky, nebo autobusem?"
+    }
+  ]
+}

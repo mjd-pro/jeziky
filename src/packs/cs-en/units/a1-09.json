@@ -1,0 +1,137 @@
+{
+  "id": "a1-09",
+  "level": "A1",
+  "order": 9,
+  "title": { "t": "Weather and seasons", "s": "Počasí a roční období" },
+  "intro": "Naučíš se mluvit o počasí a ročních obdobích – v Británii a Irsku je to nejčastější téma rozhovoru. V gramatice se naučíš neosobní it (It's raining, It's cold) a vazbu like / love / hate + -ing.",
+  "items": [
+    { "id": "a1-09-001", "kind": "word", "t": "weather", "s": "počasí", "pos": "noun", "n": "Nepočitatelné: bez a. What lovely weather! (ne a lovely weather). Pozor na pravopis: weather × whether (zda).", "ex": { "t": "The weather is nice today.", "s": "Dnes je hezké počasí." }, "tags": ["weather"] },
+    { "id": "a1-09-002", "kind": "word", "t": "sun", "s": "slunce", "pos": "noun", "n": "in the sun = na slunci.", "ex": { "t": "Let's sit in the sun.", "s": "Sedněme si na slunce." }, "tags": ["weather"] },
+    { "id": "a1-09-003", "kind": "word", "t": "rain", "s": "déšť; pršet", "pos": "noun", "n": "Také sloveso: It rains. It's raining.", "ex": { "t": "There's a lot of rain in Wales.", "s": "Ve Walesu hodně prší." }, "tags": ["weather"] },
+    { "id": "a1-09-004", "kind": "word", "t": "snow", "s": "sníh; sněžit", "pos": "noun", "n": "Také sloveso: It's snowing.", "ex": { "t": "The children love the snow.", "s": "Děti milují sníh." }, "tags": ["weather"] },
+    { "id": "a1-09-005", "kind": "word", "t": "wind", "s": "vítr", "pos": "noun", "ex": { "t": "The wind is very strong today.", "s": "Dnes je velmi silný vítr." }, "tags": ["weather"] },
+    { "id": "a1-09-006", "kind": "word", "t": "cloud", "s": "mrak, oblak", "pos": "noun", "ex": { "t": "There are no clouds in the sky.", "s": "Na obloze nejsou žádné mraky." }, "tags": ["weather"] },
+    { "id": "a1-09-007", "kind": "word", "t": "fog", "s": "mlha", "pos": "noun", "n": "Slabší mlha, opar = mist.", "ex": { "t": "There's fog on the motorway.", "s": "Na dálnici je mlha." }, "tags": ["weather"] },
+    { "id": "a1-09-008", "kind": "word", "t": "storm", "s": "bouře, bouřka", "pos": "noun", "alt": ["thunderstorm"], "n": "Bouřka s hromy = thunderstorm, hrom = thunder, blesk = lightning.", "ex": { "t": "There's a storm tonight.", "s": "Dnes v noci je bouřka." }, "tags": ["weather"] },
+    { "id": "a1-09-009", "kind": "word", "t": "ice", "s": "led", "pos": "noun", "ex": { "t": "Be careful, there's ice on the road.", "s": "Dávej pozor, na silnici je led." }, "tags": ["weather"] },
+    { "id": "a1-09-010", "kind": "word", "t": "sky", "s": "nebe, obloha", "pos": "noun", "ex": { "t": "The sky is blue today.", "s": "Dnes je obloha modrá." }, "tags": ["weather"] },
+    { "id": "a1-09-011", "kind": "word", "t": "umbrella", "s": "deštník", "pos": "noun", "ex": { "t": "Take an umbrella. It's raining.", "s": "Vezmi si deštník. Prší." }, "tags": ["weather"] },
+    { "id": "a1-09-012", "kind": "word", "t": "temperature", "s": "teplota", "pos": "noun", "n": "have a temperature = mít horečku.", "ex": { "t": "The temperature is ten degrees.", "s": "Teplota je deset stupňů." }, "tags": ["weather"] },
+    { "id": "a1-09-013", "kind": "word", "t": "degree", "s": "stupeň", "pos": "noun", "n": "It's five degrees. Pod nulou: minus five nebo five below zero.", "ex": { "t": "It's twenty degrees today.", "s": "Dnes je dvacet stupňů." }, "tags": ["weather"] },
+    { "id": "a1-09-014", "kind": "word", "t": "weather forecast", "s": "předpověď počasí", "pos": "noun", "alt": ["forecast"], "ex": { "t": "I always check the weather forecast.", "s": "Vždycky se podívám na předpověď počasí." }, "tags": ["weather"] },
+    { "id": "a1-09-015", "kind": "word", "t": "warm", "s": "teplý; je teplo", "pos": "adj", "ex": { "t": "It's warm today.", "s": "Dnes je teplo." }, "tags": ["weather"] },
+    { "id": "a1-09-016", "kind": "word", "t": "hot", "s": "horký; je horko, je vedro", "pos": "adj", "ex": { "t": "It's very hot in August.", "s": "V srpnu je velké horko." }, "tags": ["weather"] },
+    { "id": "a1-09-017", "kind": "word", "t": "cold", "s": "studený; je zima", "pos": "adj", "n": "Česky „je zima“ = It's cold. Zima jako roční období = winter.", "ex": { "t": "It's cold today.", "s": "Dnes je zima." }, "tags": ["weather"] },
+    { "id": "a1-09-018", "kind": "word", "t": "cool", "s": "chladný; je chladno", "pos": "adj", "n": "Hovorově také „super“: That's cool!", "ex": { "t": "The evenings are cool in September.", "s": "V září jsou večery chladné." }, "tags": ["weather"] },
+    { "id": "a1-09-019", "kind": "word", "t": "sunny", "s": "slunečný; je slunečno", "pos": "adj", "ex": { "t": "It's a sunny day.", "s": "Je slunečný den." }, "tags": ["weather"] },
+    { "id": "a1-09-020", "kind": "word", "t": "cloudy", "s": "oblačný, zatažený", "pos": "adj", "ex": { "t": "It's cloudy but it isn't raining.", "s": "Je zataženo, ale neprší." }, "tags": ["weather"] },
+    { "id": "a1-09-021", "kind": "word", "t": "windy", "s": "větrný; fouká", "pos": "adj", "ex": { "t": "It's very windy by the sea.", "s": "U moře hodně fouká." }, "tags": ["weather"] },
+    { "id": "a1-09-022", "kind": "word", "t": "wet", "s": "mokrý, deštivý", "pos": "adj", "n": "Opak: dry = suchý.", "ex": { "t": "My shoes are wet.", "s": "Mám mokré boty." }, "tags": ["weather"] },
+    { "id": "a1-09-023", "kind": "word", "t": "freezing", "s": "mrazivý; je strašná zima", "pos": "adj", "ex": { "t": "It's freezing outside!", "s": "Venku je hrozná zima!" }, "tags": ["weather"] },
+    { "id": "a1-09-024", "kind": "word", "t": "season", "s": "roční období; sezóna", "pos": "noun", "ex": { "t": "My favourite season is spring.", "s": "Moje oblíbené roční období je jaro." }, "tags": ["seasons"] },
+    { "id": "a1-09-025", "kind": "word", "t": "spring", "s": "jaro", "pos": "noun", "n": "in spring = na jaře. Spring znamená také pramen a pružina.", "ex": { "t": "In spring the days are longer.", "s": "Na jaře jsou dny delší." }, "tags": ["seasons"] },
+    { "id": "a1-09-026", "kind": "word", "t": "summer", "s": "léto", "pos": "noun", "ex": { "t": "We go to the seaside in summer.", "s": "V létě jezdíme k moři." }, "tags": ["seasons"] },
+    { "id": "a1-09-027", "kind": "word", "t": "autumn", "s": "podzim", "pos": "noun", "alt": ["fall"], "n": "Britsky autumn, americky fall.", "ex": { "t": "I love the colours in autumn.", "s": "Na podzim miluju ty barvy." }, "tags": ["seasons"] },
+    { "id": "a1-09-028", "kind": "word", "t": "winter", "s": "zima (roční období)", "pos": "noun", "ex": { "t": "It often snows in winter.", "s": "V zimě často sněží." }, "tags": ["seasons"] },
+    { "id": "a1-09-029", "kind": "word", "t": "tree", "s": "strom", "pos": "noun", "ex": { "t": "There's a big tree in our garden.", "s": "Na naší zahradě je velký strom." }, "tags": ["nature"] },
+    { "id": "a1-09-030", "kind": "word", "t": "lake", "s": "jezero", "pos": "noun", "n": "Ve Skotsku se jezeru říká loch, v Irsku lough.", "ex": { "t": "We walk round the lake on Sundays.", "s": "V neděli chodíme kolem jezera." }, "tags": ["nature"] },
+    { "id": "a1-09-031", "kind": "word", "t": "hill", "s": "kopec", "pos": "noun", "n": "Hora = mountain.", "ex": { "t": "Our house is on a hill.", "s": "Náš dům je na kopci." }, "tags": ["nature"] },
+    { "id": "a1-09-032", "kind": "word", "t": "enjoy", "s": "užívat si, mít rád", "pos": "verb", "forms": "enjoy, enjoyed, enjoyed", "n": "Po enjoy následuje -ing: I enjoy walking.", "ex": { "t": "I enjoy walking in the rain.", "s": "Rád se procházím v dešti." }, "tags": ["likes"] },
+    { "id": "a1-09-033", "kind": "word", "t": "hate", "s": "nesnášet, nenávidět", "pos": "verb", "forms": "hate, hated, hated", "ex": { "t": "I hate cold weather.", "s": "Nesnáším studené počasí." }, "tags": ["likes"] },
+    { "id": "a1-09-034", "kind": "phrase", "t": "What's the weather like?", "s": "Jaké je počasí?", "pos": "phrase", "n": "Like tu neznamená mít rád, ale „jaký“.", "tags": ["weather"] },
+    { "id": "a1-09-035", "kind": "phrase", "t": "I'm cold.", "s": "Je mi zima.", "pos": "phrase", "alt": ["I am cold."], "n": "Na rozdíl od češtiny osobní vazba: I'm cold, I'm hot (je mi horko).", "tags": ["weather"] },
+    { "id": "a1-09-036", "kind": "phrase", "t": "Lovely day, isn't it?", "s": "Krásný den, že?", "pos": "phrase", "alt": ["It's a lovely day, isn't it?"], "n": "Typický začátek rozhovoru v Británii. Odpověď: Yes, beautiful!", "tags": ["weather", "smalltalk"] },
+    { "id": "a1-09-037", "kind": "phrase", "t": "It's pouring.", "s": "Leje (jako z konve).", "pos": "phrase", "alt": ["It's pouring down.", "It's pouring with rain."], "tags": ["weather"] },
+    { "id": "a1-09-038", "kind": "phrase", "t": "in winter", "s": "v zimě", "pos": "phrase", "alt": ["in the winter"], "n": "Roční období s předložkou in: in spring, in summer, in autumn, in winter.", "ex": { "t": "In winter it gets dark at four.", "s": "V zimě se stmívá ve čtyři." }, "tags": ["seasons"] },
+    { "id": "a1-09-039", "kind": "phrase", "t": "What a horrible day!", "s": "To je ale ošklivý den!", "pos": "phrase", "alt": ["What an awful day!"], "tags": ["weather", "smalltalk"] }
+  ],
+  "grammar": [
+    {
+      "id": "a1-09-g1",
+      "title": "Neosobní it (It's raining. It's cold.)",
+      "body": [
+        { "p": "Česká věta může být bez podmětu: **Prší. Je zima. Je pět hodin.** Anglická věta ale **musí mít podmět**. Proto se doplňuje **it**, které nic neznamená." },
+        { "table": [["čeština", "angličtina"], ["Prší.", "It's raining. / It rains."], ["Sněží.", "It's snowing."], ["Je zima.", "It's cold."], ["Je slunečno.", "It's sunny."], ["Je pět hodin.", "It's five o'clock."], ["Je pondělí.", "It's Monday."], ["Je to daleko.", "It's far."]] },
+        { "p": "**It's raining** = prší právě teď. **It rains** = prší obvykle, často (It often rains in Ireland). Otázka: **Is it raining?** Zápor: **It isn't raining.**" },
+        { "ex": [["It's very windy today.", "Dnes hodně fouká."], ["Is it cold outside?", "Je venku zima?"], ["It doesn't snow much here.", "Tady moc nesněží."], ["It's late. Let's go home.", "Je pozdě. Pojďme domů."]] },
+        { "tip": "Typická chyba: *Is cold.* nebo *Raining.* Vždy **It's cold. It's raining.** A pozor: „Je mi zima“ není *It's cold to me*, ale **I'm cold**." }
+      ],
+      "drills": [
+        { "id": "a1-09-g1-d1", "kind": "choice", "prompt": "___ raining. Take an umbrella.", "cs": "Prší. Vezmi si deštník.", "options": ["Is", "It's", "There's"], "answer": 1, "explain": "Anglická věta potřebuje podmět: It's raining." },
+        { "id": "a1-09-g1-d2", "kind": "choice", "prompt": "___ cold outside?", "cs": "Je venku zima?", "options": ["Is it", "It is", "Is"], "answer": 0, "explain": "Otázka: Is it …?" },
+        { "id": "a1-09-g1-d3", "kind": "choice", "prompt": "It often ___ in Scotland.", "cs": "Ve Skotsku často prší.", "options": ["is raining", "rain", "rains"], "answer": 2, "explain": "often = obvykle, často → prostý čas, 3. osoba: rains." },
+        { "id": "a1-09-g1-d4", "kind": "fill", "prompt": "Look! ___ snowing! (je to)", "cs": "Podívej! Sněží!", "answers": ["it's", "It's", "it is", "It is"], "explain": "Právě teď: It's snowing." },
+        { "id": "a1-09-g1-d5", "kind": "fill", "prompt": "It ___ raining now. We can go out.", "cs": "Teď neprší. Můžeme jít ven.", "answers": ["isn't", "is not", "'s not"], "explain": "Zápor průběhového času: isn't + -ing." },
+        { "id": "a1-09-g1-d6", "kind": "fill", "prompt": "I'm ___. Close the window, please. (je mi zima)", "cs": "Je mi zima. Zavři prosím okno.", "answers": ["cold", "freezing"], "explain": "Je mi zima = I'm cold." },
+        { "id": "a1-09-g1-d7", "kind": "order", "words": ["very", "today", "It's", "windy"], "answer": "It's very windy today", "cs": "Dnes hodně fouká." },
+        { "id": "a1-09-g1-d8", "kind": "order", "words": ["like", "What's", "weather", "the", "today"], "answer": "What's the weather like today", "cs": "Jaké je dnes počasí?" }
+      ]
+    },
+    {
+      "id": "a1-09-g2",
+      "title": "like / love / hate + -ing",
+      "body": [
+        { "p": "Česky říkáme **rád** + sloveso (Rád plavu). Anglicky se používá sloveso **like** a po něm druhé sloveso s **-ing**: I like swimming." },
+        { "table": [["angličtina", "česky"], ["I love walking.", "Moc rád chodím na procházky."], ["I like swimming.", "Rád plavu."], ["I enjoy reading.", "Baví mě číst."], ["I don't mind driving.", "Nevadí mi řídit."], ["I don't like running.", "Nerad běhám."], ["I hate waiting.", "Nesnáším čekání."]] },
+        { "p": "Pravopis -ing: walk → walking, ski → skiing, make → mak**ing** (odpadá -e), swim → swi**mm**ing, run → ru**nn**ing. Ve 3. osobě: She like**s** skiing. Does he like cooking?" },
+        { "ex": [["My son loves playing in the snow.", "Můj syn si moc rád hraje ve sněhu."], ["I don't like driving in the fog.", "Nerad řídím v mlze."], ["Do you like walking in the rain?", "Chodíš rád v dešti?"], ["She hates getting up early.", "Nesnáší brzké vstávání."]] },
+        { "tip": "Pozor na rozdíl: **I like swimming** = rád plavu (obecně). **I'd like to swim** = rád bych si zaplaval (teď). Druhé se naučíš v A2." }
+      ],
+      "drills": [
+        { "id": "a1-09-g2-d1", "kind": "choice", "prompt": "I love ___ in the park.", "cs": "Moc rád chodím do parku na procházky.", "options": ["walk", "walking", "walks"], "answer": 1, "explain": "love + -ing: walking." },
+        { "id": "a1-09-g2-d2", "kind": "choice", "prompt": "She ___ skiing.", "cs": "Ráda lyžuje.", "options": ["like", "likes", "liking"], "answer": 1, "explain": "3. osoba jednotného čísla: likes." },
+        { "id": "a1-09-g2-d3", "kind": "choice", "prompt": "My husband hates ___ in the rain.", "cs": "Můj manžel nesnáší řídit v dešti.", "options": ["driving", "driveing", "drive"], "answer": 0, "explain": "drive → driving (odpadá -e)." },
+        { "id": "a1-09-g2-d4", "kind": "fill", "prompt": "Do you like ___? (swim)", "cs": "Plaveš rád?", "answers": ["swimming"], "explain": "swim → swimming (zdvojení m)." },
+        { "id": "a1-09-g2-d5", "kind": "fill", "prompt": "I don't ___ waiting for the bus. (vadit)", "cs": "Nevadí mi čekat na autobus.", "answers": ["mind"], "explain": "Nevadí mi = I don't mind + -ing." },
+        { "id": "a1-09-g2-d6", "kind": "fill", "prompt": "The children enjoy ___ in the snow. (play)", "cs": "Děti baví hrát si ve sněhu.", "answers": ["playing"], "explain": "enjoy + -ing: playing." },
+        { "id": "a1-09-g2-d7", "kind": "order", "words": ["like", "I", "don't", "cold", "weather"], "answer": "I don't like cold weather", "cs": "Nemám rád studené počasí." },
+        { "id": "a1-09-g2-d8", "kind": "order", "words": ["he", "Does", "running", "like"], "answer": "Does he like running", "cs": "Běhá rád?" }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a1-09-r1",
+      "title": "Weather in Aberdeen",
+      "text": "Petra is Czech, but she lives in Aberdeen, in the north-east of Scotland. The weather here is very different from Prague. Summer is cool. It's often cloudy and windy, and it sometimes rains every day. Winter is long and dark. Petra doesn't mind the rain. She loves walking by the sea in all weathers. She has got a good coat and a big umbrella. But she hates the wind, because her umbrella never survives!",
+      "glossary": [
+        { "t": "north-east", "s": "severovýchod" },
+        { "t": "different from", "s": "jiný než, odlišný od" },
+        { "t": "dark", "s": "tmavý, temný" },
+        { "t": "in all weathers", "s": "za každého počasí" },
+        { "t": "survive", "s": "přežít" }
+      ],
+      "questions": [
+        { "q": "Where does Petra live?", "options": ["In Prague", "In Aberdeen", "In Dublin"], "answer": 1 },
+        { "q": "What is summer like in Aberdeen?", "options": ["Hot and sunny", "Cool", "Very dry"], "answer": 1 },
+        { "q": "What does Petra love?", "options": ["Walking by the sea", "Snow", "The wind"], "answer": 0 },
+        { "q": "Why does she hate the wind?", "options": ["It's cold.", "Her umbrella never survives.", "She can't walk."], "answer": 1 }
+      ],
+      "translation": "Petra je Češka, ale bydlí v Aberdeenu na severovýchodě Skotska. Počasí je tady úplně jiné než v Praze. Léto je chladné. Často je zataženo a fouká vítr a někdy prší každý den. Zima je dlouhá a tmavá. Petře déšť nevadí. Moc ráda chodí za každého počasí na procházky k moři. Má dobrý kabát a velký deštník. Ale nesnáší vítr, protože její deštník to nikdy nepřežije!"
+    },
+    {
+      "id": "a1-09-r2",
+      "title": "A phone call to Brno",
+      "text": "A: Hi, Mum! How are you?\nB: Hello, Martin! I'm fine. What's the weather like in Dublin?\nA: It's grey and wet, as usual. It's raining again. And in Brno?\nB: Oh, it's beautiful here. It's sunny and it's twenty-five degrees.\nA: Twenty-five! Lucky you. It's only twelve degrees here.\nB: Twelve? In June? Are you cold?\nA: A bit. But I don't mind. I like rainy days. I stay at home and read.\nB: You and your books!",
+      "glossary": [
+        { "t": "as usual", "s": "jako obvykle" },
+        { "t": "again", "s": "zase, znovu" },
+        { "t": "Lucky you!", "s": "Ty se máš!" },
+        { "t": "rainy", "s": "deštivý" },
+        { "t": "stay at home", "s": "zůstat doma" }
+      ],
+      "questions": [
+        { "q": "What's the weather like in Dublin?", "options": ["Sunny", "It's raining.", "It's snowing."], "answer": 1 },
+        { "q": "What's the temperature in Brno?", "options": ["12 degrees", "20 degrees", "25 degrees"], "answer": 2 },
+        { "q": "What month is it?", "options": ["June", "January", "October"], "answer": 0 },
+        { "q": "What does Martin do on rainy days?", "options": ["He goes swimming.", "He stays at home and reads.", "He visits his mum."], "answer": 1 }
+      ],
+      "translation": "A: Ahoj, mami! Jak se máš?\nB: Ahoj, Martine! Mám se dobře. Jaké je počasí v Dublinu?\nA: Šedivo a mokro, jako obvykle. Zase prší. A v Brně?\nB: Tady je krásně. Je slunečno a dvacet pět stupňů.\nA: Dvacet pět! Ty se máš. Tady je jen dvanáct stupňů.\nB: Dvanáct? V červnu? Není ti zima?\nA: Trochu. Ale nevadí mi to. Mám rád deštivé dny. Zůstávám doma a čtu si.\nB: Ty a ty tvoje knížky!"
+    }
+  ],
+  "speaking": [
+    { "id": "a1-09-s1", "task": "Popiš, jaké je dnes počasí tam, kde jsi: teplota, slunce, déšť, vítr. (3–4 věty)", "useful": ["Today it's …", "It's raining / It isn't raining.", "It's … degrees.", "I'm cold / hot."], "model": "Today it's cloudy and a bit windy. It isn't raining now. It's about eight degrees. I'm cold, so I'm wearing a jumper." },
+    { "id": "a1-09-s2", "task": "Řekni, jaké je tvoje oblíbené roční období a proč. Co v něm rád/a děláš a co nerad/a? (4–5 vět)", "useful": ["My favourite season is …", "In … it's …", "I love …ing", "I don't like …ing", "I hate …"], "model": "My favourite season is autumn. In autumn it's cool and the trees are red and yellow. I love walking in the forest. I don't like summer, because it's too hot. I hate waiting for the bus in the rain." },
+    { "id": "a1-09-s3", "task": "Zahaj krátký rozhovor o počasí se sousedem v Británii a odpověz na jeho poznámku. (3–4 repliky)", "useful": ["Lovely day, isn't it?", "Horrible weather!", "It's freezing!", "Yes, it's …"], "model": "Morning! Lovely day, isn't it? – Yes, it's beautiful. Finally some sun! – But it's still a bit cold. – Yes, it's only ten degrees. I'm wearing my winter coat!" }
+  ]
+}

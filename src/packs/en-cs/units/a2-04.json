@@ -1,0 +1,1169 @@
+{
+  "id": "a2-04",
+  "level": "A2",
+  "order": 4,
+  "title": {
+    "t": "Práce a škola",
+    "s": "Work and school"
+  },
+  "intro": "Talk about your job, your colleagues and your studies. You'll learn the genitive singular and plural (a lot of work, twenty pupils) and how Czech makes feminine forms of job titles.",
+  "items": [
+    {
+      "id": "a2-04-001",
+      "kind": "word",
+      "t": "práce",
+      "s": "work, job",
+      "pos": "noun",
+      "g": "f",
+      "forms": "práce, práce",
+      "ex": {
+        "t": "Mám novou práci.",
+        "s": "I've got a new job."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-002",
+      "kind": "word",
+      "t": "zaměstnání",
+      "s": "employment, job",
+      "pos": "noun",
+      "g": "n",
+      "forms": "zaměstnání, zaměstnání",
+      "n": "More formal than práce; used on forms.",
+      "ex": {
+        "t": "Hledám nové zaměstnání.",
+        "s": "I'm looking for a new job."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-003",
+      "kind": "word",
+      "t": "zaměstnaný",
+      "s": "employed",
+      "pos": "adj",
+      "forms": "zaměstnaný, zaměstnaná, zaměstnané",
+      "ex": {
+        "t": "Sestra je zaměstnaná ve velké firmě.",
+        "s": "My sister works for a big company."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-004",
+      "kind": "word",
+      "t": "nezaměstnaný",
+      "s": "unemployed",
+      "pos": "adj",
+      "forms": "nezaměstnaný, nezaměstnaná, nezaměstnané",
+      "ex": {
+        "t": "Půl roku byl nezaměstnaný.",
+        "s": "He was unemployed for six months."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-005",
+      "kind": "word",
+      "t": "povolání",
+      "s": "profession, occupation",
+      "pos": "noun",
+      "g": "n",
+      "forms": "povolání, povolání",
+      "ex": {
+        "t": "Jaké je vaše povolání?",
+        "s": "What is your occupation?"
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-006",
+      "kind": "word",
+      "t": "kolega",
+      "s": "colleague (man)",
+      "pos": "noun",
+      "g": "m",
+      "forms": "kolega, kolegy",
+      "n": "Masculine animate, but declines like a feminine -a noun.",
+      "ex": {
+        "t": "Můj kolega je z Ostravy.",
+        "s": "My colleague is from Ostrava."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-007",
+      "kind": "word",
+      "t": "kolegyně",
+      "s": "colleague (woman)",
+      "pos": "noun",
+      "g": "f",
+      "forms": "kolegyně, kolegyně",
+      "ex": {
+        "t": "Kolegyně mi pomohla s počítačem.",
+        "s": "A colleague helped me with the computer."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-008",
+      "kind": "word",
+      "t": "vedoucí",
+      "s": "manager, head",
+      "pos": "noun",
+      "g": "m",
+      "forms": "vedoucí, vedoucího",
+      "n": "Declines like an adjective. The same word is used for a woman: naše vedoucí (genitive: vedoucí).",
+      "ex": {
+        "t": "Naše vedoucí je teď na dovolené.",
+        "s": "Our manager is on holiday at the moment."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-009",
+      "kind": "word",
+      "t": "šéf",
+      "s": "boss",
+      "pos": "noun",
+      "g": "m",
+      "forms": "šéf, šéfa",
+      "n": "Informal; a woman boss is šéfová. A chef is kuchař or šéfkuchař.",
+      "ex": {
+        "t": "Můj šéf je přísný, ale spravedlivý.",
+        "s": "My boss is strict but fair."
+      },
+      "ff": {
+        "cs": "chef",
+        "cs_means": "šéfkuchař"
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-010",
+      "kind": "word",
+      "t": "firma",
+      "s": "company, firm",
+      "pos": "noun",
+      "g": "f",
+      "forms": "firma, firmy",
+      "ex": {
+        "t": "Pracuji v malé firmě.",
+        "s": "I work for a small company."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-011",
+      "kind": "word",
+      "t": "kancelář",
+      "s": "office",
+      "pos": "noun",
+      "g": "f",
+      "forms": "kancelář, kanceláře",
+      "ex": {
+        "t": "Kancelář mám ve třetím patře.",
+        "s": "My office is on the third floor."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-012",
+      "kind": "word",
+      "t": "počítač",
+      "s": "computer",
+      "pos": "noun",
+      "g": "m",
+      "forms": "počítač, počítače",
+      "ex": {
+        "t": "Celý den sedím u počítače.",
+        "s": "I sit at the computer all day."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-013",
+      "kind": "word",
+      "t": "tiskárna",
+      "s": "printer",
+      "pos": "noun",
+      "g": "f",
+      "forms": "tiskárna, tiskárny",
+      "ex": {
+        "t": "Tiskárna zase nefunguje.",
+        "s": "The printer isn't working again."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-014",
+      "kind": "word",
+      "t": "porada",
+      "s": "(work) meeting",
+      "pos": "noun",
+      "g": "f",
+      "forms": "porada, porady",
+      "ex": {
+        "t": "V devět máme poradu.",
+        "s": "We've got a meeting at nine."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-015",
+      "kind": "word",
+      "t": "zákazník",
+      "s": "customer",
+      "pos": "noun",
+      "g": "m",
+      "forms": "zákazník, zákazníka",
+      "n": "Animate. A woman customer: zákaznice.",
+      "ex": {
+        "t": "Dnes jsme měli hodně zákazníků.",
+        "s": "We had a lot of customers today."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-016",
+      "kind": "word",
+      "t": "plat",
+      "s": "salary, pay",
+      "pos": "noun",
+      "g": "m",
+      "forms": "plat, platu",
+      "ex": {
+        "t": "Plat dostáváme vždy patnáctého.",
+        "s": "We always get paid on the fifteenth."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-017",
+      "kind": "word",
+      "t": "vydělávat",
+      "s": "earn",
+      "pos": "verb",
+      "forms": "vydělávat, vydělávám",
+      "n": "Imperfective; perfective partner: vydělat.",
+      "ex": {
+        "t": "Vydělává docela dobře.",
+        "s": "She earns quite well."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-018",
+      "kind": "word",
+      "t": "pracovní doba",
+      "s": "working hours",
+      "pos": "noun",
+      "g": "f",
+      "forms": "pracovní doba, pracovní doby",
+      "ex": {
+        "t": "Moje pracovní doba je od osmi do čtyř.",
+        "s": "I work from eight to four."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-019",
+      "kind": "phrase",
+      "t": "v důchodu",
+      "s": "retired",
+      "pos": "phrase",
+      "ex": {
+        "t": "Moji rodiče jsou už v důchodu.",
+        "s": "My parents are already retired."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-020",
+      "kind": "word",
+      "t": "životopis",
+      "s": "CV",
+      "pos": "noun",
+      "g": "m",
+      "forms": "životopis, životopisu",
+      "ex": {
+        "t": "Poslal jsem životopis do tří firem.",
+        "s": "I've sent my CV to three companies."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-021",
+      "kind": "word",
+      "t": "pracovní pohovor",
+      "s": "job interview",
+      "pos": "noun",
+      "g": "m",
+      "forms": "pracovní pohovor, pracovního pohovoru",
+      "ex": {
+        "t": "Zítra mám pracovní pohovor.",
+        "s": "I've got a job interview tomorrow."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-022",
+      "kind": "word",
+      "t": "škola",
+      "s": "school",
+      "pos": "noun",
+      "g": "f",
+      "forms": "škola, školy",
+      "ex": {
+        "t": "Děti jdou do školy v osm.",
+        "s": "The children go to school at eight."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "a2-04-023",
+      "kind": "word",
+      "t": "gymnázium",
+      "s": "grammar school (academic secondary school)",
+      "pos": "noun",
+      "g": "n",
+      "forms": "gymnázium, gymnázia",
+      "n": "A gym for sport is tělocvična (at school) or posilovna (fitness).",
+      "ex": {
+        "t": "Dcera chodí na gymnázium.",
+        "s": "My daughter goes to grammar school."
+      },
+      "ff": {
+        "cs": "gymnasium",
+        "cs_means": "tělocvična"
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "a2-04-024",
+      "kind": "word",
+      "t": "žák",
+      "s": "pupil",
+      "pos": "noun",
+      "g": "m",
+      "forms": "žák, žáka",
+      "n": "Animate. A girl: žákyně.",
+      "ex": {
+        "t": "Ve třídě je dvacet žáků.",
+        "s": "There are twenty pupils in the class."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "a2-04-026",
+      "kind": "word",
+      "t": "studovat",
+      "s": "study (at university, a subject)",
+      "pos": "verb",
+      "forms": "studovat, studuji",
+      "n": "In everyday speech: studuju. For revising or learning something use učit se.",
+      "ex": {
+        "t": "Studuje práva v Brně.",
+        "s": "She's studying law in Brno."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "a2-04-027",
+      "kind": "word",
+      "t": "učit se",
+      "s": "learn, study (revise)",
+      "pos": "verb",
+      "forms": "učit se, učím se",
+      "ex": {
+        "t": "Učím se česky.",
+        "s": "I'm learning Czech."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "a2-04-028",
+      "kind": "word",
+      "t": "učit",
+      "s": "teach",
+      "pos": "verb",
+      "forms": "učit, učím",
+      "ex": {
+        "t": "Moje máma učí na základní škole.",
+        "s": "My mum teaches at a primary school."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "a2-04-029",
+      "kind": "word",
+      "t": "kurz",
+      "s": "course",
+      "pos": "noun",
+      "g": "m",
+      "forms": "kurz, kurzu",
+      "ex": {
+        "t": "Chodím na kurz češtiny.",
+        "s": "I go to a Czech course."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "a2-04-030",
+      "kind": "word",
+      "t": "zkouška",
+      "s": "exam, test",
+      "pos": "noun",
+      "g": "f",
+      "forms": "zkouška, zkoušky",
+      "ex": {
+        "t": "Zítra mám zkoušku z matematiky.",
+        "s": "I've got a maths exam tomorrow."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "a2-04-031",
+      "kind": "word",
+      "t": "vysvědčení",
+      "s": "school report",
+      "pos": "noun",
+      "g": "n",
+      "forms": "vysvědčení, vysvědčení",
+      "ex": {
+        "t": "Na konci června dostanou děti vysvědčení.",
+        "s": "At the end of June the children get their school reports."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "a2-04-032",
+      "kind": "word",
+      "t": "přestávka",
+      "s": "break",
+      "pos": "noun",
+      "g": "f",
+      "forms": "přestávka, přestávky",
+      "ex": {
+        "t": "O přestávce jsme hráli fotbal.",
+        "s": "We played football at break."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "a2-04-033",
+      "kind": "word",
+      "t": "svačina",
+      "s": "snack (mid-morning or afternoon)",
+      "pos": "noun",
+      "g": "f",
+      "forms": "svačina, svačiny",
+      "ex": {
+        "t": "Do školy si beru svačinu.",
+        "s": "I take a snack to school."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "a2-04-034",
+      "kind": "word",
+      "t": "rozvrh",
+      "s": "(school) timetable",
+      "pos": "noun",
+      "g": "m",
+      "forms": "rozvrh, rozvrhu",
+      "ex": {
+        "t": "V pondělí mám v rozvrhu šest hodin.",
+        "s": "On Monday I have six lessons on my timetable."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "a2-04-035",
+      "kind": "word",
+      "t": "úkol",
+      "s": "task; homework",
+      "pos": "noun",
+      "g": "m",
+      "forms": "úkol, úkolu",
+      "n": "Homework: domácí úkol.",
+      "ex": {
+        "t": "Už máš hotový úkol?",
+        "s": "Have you finished your homework yet?"
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "a2-04-036",
+      "kind": "phrase",
+      "t": "Kde pracuješ?",
+      "s": "Where do you work?",
+      "pos": "phrase",
+      "n": "Formal: Kde pracujete?",
+      "tags": [
+        "question"
+      ]
+    },
+    {
+      "id": "a2-04-037",
+      "kind": "phrase",
+      "t": "Pracuji z domova.",
+      "s": "I work from home.",
+      "pos": "phrase",
+      "n": "In everyday speech: Pracuju z domova.",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-038",
+      "kind": "phrase",
+      "t": "Mám hodně práce.",
+      "s": "I'm very busy. (I've got a lot of work.)",
+      "pos": "phrase",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-039",
+      "kind": "phrase",
+      "t": "Jsem na dovolené.",
+      "s": "I'm on holiday.",
+      "pos": "phrase",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-040",
+      "kind": "phrase",
+      "t": "udělat zkoušku",
+      "s": "pass an exam",
+      "pos": "phrase",
+      "n": "More formal: složit zkoušku. Careful: dělat zkoušku = take / be taking an exam.",
+      "ex": {
+        "t": "Udělal jsem zkoušku na první pokus.",
+        "s": "I passed the exam on the first attempt."
+      },
+      "tags": [
+        "school"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a2-04-g1",
+      "title": "Genitive singular and plural",
+      "body": [
+        {
+          "p": "The **genitive** is the 'of' case. You already know it after do, z, od, bez, u, vedle. It is also used for **possession** (kancelář **šéfa** = the boss's office), after **quantity words** (hodně, málo, kolik, trochu) and after numbers from **five** upwards."
+        },
+        {
+          "table": [
+            [
+              "",
+              "nominative sg.",
+              "genitive sg.",
+              "genitive pl."
+            ],
+            [
+              "masculine animate",
+              "student",
+              "studenta",
+              "studentů"
+            ],
+            [
+              "masculine inanimate",
+              "úkol",
+              "úkolu",
+              "úkolů"
+            ],
+            [
+              "masculine soft",
+              "počítač",
+              "počítače",
+              "počítačů"
+            ],
+            [
+              "feminine -a",
+              "firma",
+              "firmy",
+              "firem"
+            ],
+            [
+              "feminine -e",
+              "kolegyně",
+              "kolegyně",
+              "kolegyň"
+            ],
+            [
+              "feminine consonant",
+              "kancelář",
+              "kanceláře",
+              "kanceláří"
+            ],
+            [
+              "neuter -o",
+              "město",
+              "města",
+              "měst"
+            ],
+            [
+              "neuter -í",
+              "povolání",
+              "povolání",
+              "povolání"
+            ]
+          ]
+        },
+        {
+          "p": "Numbers: **1** student, **2–4** studenti (nominative plural), **5 and more** studentů (genitive plural). The same with quantity words: **hodně** práce, **málo** času, **kolik** lidí?"
+        },
+        {
+          "p": "Feminine -a and neuter -o nouns usually have **no ending** in the genitive plural, sometimes with an extra **-e-**: firma → firem, sestra → sester, okno → oken. Masculine nouns take **-ů**."
+        },
+        {
+          "ex": [
+            [
+              "Ve třídě je dvacet žáků.",
+              "There are twenty pupils in the class."
+            ],
+            [
+              "Mám hodně práce.",
+              "I've got a lot of work."
+            ],
+            [
+              "To je kancelář pana Dvořáka.",
+              "That's Mr Dvořák's office."
+            ],
+            [
+              "Kolik máte zákazníků?",
+              "How many customers do you have?"
+            ],
+            [
+              "Dám si šálek kávy.",
+              "I'll have a cup of coffee."
+            ]
+          ]
+        },
+        {
+          "tip": "English 's often becomes a genitive placed **after** the noun: Petr's car = auto **Petra**, my sister's flat = byt **mé sestry**."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-04-g1-d1",
+          "kind": "choice",
+          "prompt": "Mám hodně ___.",
+          "cs": "I've got a lot of work.",
+          "options": [
+            "práce",
+            "práci",
+            "prací"
+          ],
+          "answer": 0,
+          "explain": "hodně + genitive; práce stays práce."
+        },
+        {
+          "id": "a2-04-g1-d2",
+          "kind": "fill",
+          "prompt": "Ve třídě je dvacet ___. (žák)",
+          "cs": "There are twenty pupils in the class.",
+          "answers": [
+            "žáků"
+          ],
+          "explain": "5+ → genitive plural; masculine -ů."
+        },
+        {
+          "id": "a2-04-g1-d3",
+          "kind": "choice",
+          "prompt": "To je auto mého ___.",
+          "cs": "That's my brother's car.",
+          "options": [
+            "bratra",
+            "bratr",
+            "bratrem"
+          ],
+          "answer": 0,
+          "explain": "Possession → genitive, after the noun."
+        },
+        {
+          "id": "a2-04-g1-d4",
+          "kind": "fill",
+          "prompt": "Kolik máte ___? (zákazník)",
+          "cs": "How many customers do you have?",
+          "answers": [
+            "zákazníků"
+          ],
+          "explain": "kolik + genitive plural."
+        },
+        {
+          "id": "a2-04-g1-d5",
+          "kind": "choice",
+          "prompt": "V Brně je hodně ___.",
+          "cs": "There are a lot of companies in Brno.",
+          "options": [
+            "firem",
+            "firmy",
+            "firmů"
+          ],
+          "answer": 0,
+          "explain": "Feminine -a: genitive plural with no ending, firma → firem."
+        },
+        {
+          "id": "a2-04-g1-d6",
+          "kind": "fill",
+          "prompt": "Dám si šálek ___. (káva)",
+          "cs": "I'll have a cup of coffee.",
+          "answers": [
+            "kávy"
+          ],
+          "explain": "a cup of … → genitive singular, -a → -y."
+        },
+        {
+          "id": "a2-04-g1-d7",
+          "kind": "order",
+          "words": [
+            "let",
+            "Pracuji",
+            "tady",
+            "pět"
+          ],
+          "answer": "Pracuji tady pět let",
+          "cs": "I've been working here for five years."
+        },
+        {
+          "id": "a2-04-g1-d8",
+          "kind": "order",
+          "words": [
+            "kolegů",
+            "Mám",
+            "deset"
+          ],
+          "answer": "Mám deset kolegů",
+          "cs": "I have ten colleagues."
+        }
+      ]
+    },
+    {
+      "id": "a2-04-g2",
+      "title": "Professions and feminine forms",
+      "body": [
+        {
+          "p": "Czech job titles have a **masculine** and a **feminine** form, and women normally use the feminine one about themselves. The most common feminine endings are **-ka**, **-ice** and **-yně**."
+        },
+        {
+          "table": [
+            [
+              "man",
+              "woman",
+              "English"
+            ],
+            [
+              "učitel",
+              "učitelka",
+              "teacher"
+            ],
+            [
+              "lékař",
+              "lékařka",
+              "doctor"
+            ],
+            [
+              "prodavač",
+              "prodavačka",
+              "shop assistant"
+            ],
+            [
+              "kuchař",
+              "kuchařka",
+              "cook"
+            ],
+            [
+              "programátor",
+              "programátorka",
+              "programmer"
+            ],
+            [
+              "úředník",
+              "úřednice",
+              "clerk, official"
+            ],
+            [
+              "kadeřník",
+              "kadeřnice",
+              "hairdresser"
+            ],
+            [
+              "kolega",
+              "kolegyně",
+              "colleague"
+            ],
+            [
+              "průvodce",
+              "průvodkyně",
+              "guide"
+            ],
+            [
+              "účetní",
+              "účetní",
+              "accountant"
+            ]
+          ]
+        },
+        {
+          "p": "Nouns that look like adjectives (**účetní, vedoucí**) have one form for both."
+        },
+        {
+          "p": "To say what you do, use **být** + nominative with no article: **Jsem učitelka.** (I'm a teacher.) Or **pracovat jako** + nominative: **Pracuji jako prodavač.** (I work as a shop assistant.) In formal style you may also hear the instrumental: Je lékařem."
+        },
+        {
+          "ex": [
+            [
+              "Moje sestra je učitelka.",
+              "My sister is a teacher."
+            ],
+            [
+              "Pracuji jako kuchařka.",
+              "I work as a cook. (woman)"
+            ],
+            [
+              "Petr je lékař v nemocnici.",
+              "Petr is a doctor at the hospital."
+            ],
+            [
+              "Paní Malá je naše nová kolegyně.",
+              "Mrs Malá is our new colleague."
+            ]
+          ]
+        },
+        {
+          "tip": "English has no article here, and neither has Czech: 'a teacher' is simply učitel / učitelka."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-04-g2-d1",
+          "kind": "choice",
+          "prompt": "Moje sestra je ___.",
+          "cs": "My sister is a teacher.",
+          "options": [
+            "učitelka",
+            "učitel",
+            "učitelé"
+          ],
+          "answer": 0,
+          "explain": "A woman → feminine form učitelka."
+        },
+        {
+          "id": "a2-04-g2-d2",
+          "kind": "fill",
+          "prompt": "Jana pracuje jako ___. (prodavač)",
+          "cs": "Jana works as a shop assistant.",
+          "answers": [
+            "prodavačka"
+          ],
+          "explain": "prodavač + -ka."
+        },
+        {
+          "id": "a2-04-g2-d3",
+          "kind": "choice",
+          "prompt": "Petr je ___ v nemocnici.",
+          "cs": "Petr is a doctor at the hospital.",
+          "options": [
+            "lékař",
+            "lékařka",
+            "lékaře"
+          ],
+          "answer": 0,
+          "explain": "A man, nominative: lékař."
+        },
+        {
+          "id": "a2-04-g2-d4",
+          "kind": "fill",
+          "prompt": "Moje máma je ___. (úředník)",
+          "cs": "My mum is an office clerk.",
+          "answers": [
+            "úřednice"
+          ],
+          "explain": "-ník → -nice."
+        },
+        {
+          "id": "a2-04-g2-d5",
+          "kind": "choice",
+          "prompt": "Paní Malá je naše nová ___.",
+          "cs": "Mrs Malá is our new colleague.",
+          "options": [
+            "kolegyně",
+            "kolega",
+            "kolegou"
+          ],
+          "answer": 0,
+          "explain": "kolega → kolegyně."
+        },
+        {
+          "id": "a2-04-g2-d6",
+          "kind": "fill",
+          "prompt": "Eva je ___ a stříhá vlasy. (kadeřník)",
+          "cs": "Eva is a hairdresser and cuts hair.",
+          "answers": [
+            "kadeřnice"
+          ],
+          "explain": "-ník → -nice."
+        },
+        {
+          "id": "a2-04-g2-d7",
+          "kind": "order",
+          "words": [
+            "jako",
+            "Pracuji",
+            "kuchařka"
+          ],
+          "answer": "Pracuji jako kuchařka",
+          "cs": "I work as a cook. (woman)"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a2-04-r1",
+      "title": "První den v nové práci",
+      "text": "Jmenuji se Lucie a je mi dvacet pět let. Minulý týden jsem začala pracovat jako účetní v jedné firmě v Hradci Králové. První den jsem byla trochu nervózní. Do kanceláře jsem přišla v osm hodin. Vedoucí, paní Horáková, mi ukázala celou budovu a představila mě kolegům. V našem oddělení pracuje šest lidí: čtyři ženy a dva muži. Všichni byli moc milí. V deset jsme měli poradu a dostala jsem první úkoly. O polední přestávce jsem šla s kolegyní Martinou do jídelny. Odpoledne jsem dlouho seděla u počítače a učila se nový program. Pracovní doba končí ve čtyři, ale domů jsem odešla až v pět. Byla jsem unavená, ale spokojená.",
+      "glossary": [
+        {
+          "t": "budova",
+          "s": "building"
+        },
+        {
+          "t": "představit",
+          "s": "introduce"
+        },
+        {
+          "t": "oddělení",
+          "s": "department"
+        },
+        {
+          "t": "jídelna",
+          "s": "canteen"
+        },
+        {
+          "t": "spokojený",
+          "s": "satisfied, happy"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Jako co pracuje Lucie?",
+          "options": [
+            "Jako učitelka",
+            "Jako účetní",
+            "Jako prodavačka"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kolik lidí pracuje v jejím oddělení?",
+          "options": [
+            "Čtyři",
+            "Šest",
+            "Deset"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kam šla Lucie o polední přestávce?",
+          "options": [
+            "Do jídelny",
+            "Domů",
+            "Do obchodu"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kdy odešla domů?",
+          "options": [
+            "Ve čtyři",
+            "V pět",
+            "V šest"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "My name is Lucie and I'm twenty-five. Last week I started working as an accountant for a company in Hradec Králové. On the first day I was a bit nervous. I got to the office at eight o'clock. The manager, Mrs Horáková, showed me round the whole building and introduced me to my colleagues. Six people work in our department: four women and two men. They were all very nice. At ten we had a meeting and I got my first tasks. At lunchtime I went to the canteen with my colleague Martina. In the afternoon I sat at the computer for a long time, learning a new program. Working hours end at four, but I didn't leave until five. I was tired but happy."
+    },
+    {
+      "id": "a2-04-r2",
+      "title": "Kurz češtiny",
+      "text": "Daniel je Angličan z Manchesteru. Už dva roky žije v Brně, protože jeho žena je Češka. Pracuje jako programátor a v práci mluví hlavně anglicky. Proto chodí dvakrát týdně na kurz češtiny. Ve skupině je osm studentů z různých zemí: ze Španělska, z Ukrajiny, z Vietnamu a z Ameriky. Učitelka se jmenuje paní Zedníková a je velmi trpělivá. V hodinách hodně mluví, čtou krátké texty a doma píšou úkoly. Nejtěžší je pro Daniela gramatika, hlavně pády. Minulý měsíc měl první zkoušku a udělal ji. Teď už umí mluvit česky v obchodě i na úřadě. Doma mluví česky s dcerou a ona ho opravuje.",
+      "glossary": [
+        {
+          "t": "skupina",
+          "s": "group"
+        },
+        {
+          "t": "trpělivý",
+          "s": "patient"
+        },
+        {
+          "t": "pád",
+          "s": "(grammatical) case"
+        },
+        {
+          "t": "úřad",
+          "s": "(government) office"
+        },
+        {
+          "t": "opravovat",
+          "s": "correct"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Proč žije Daniel v Brně?",
+          "options": [
+            "Studuje tam",
+            "Jeho žena je Češka",
+            "Poslala ho tam firma"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kolikrát týdně chodí na kurz?",
+          "options": [
+            "Jednou",
+            "Dvakrát",
+            "Každý den"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Co je pro Daniela nejtěžší?",
+          "options": [
+            "Výslovnost",
+            "Gramatika",
+            "Psaní"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kdo ho doma opravuje?",
+          "options": [
+            "Žena",
+            "Dcera",
+            "Učitelka"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Daniel is an Englishman from Manchester. He has been living in Brno for two years because his wife is Czech. He works as a programmer and at work he speaks mainly English. That's why he goes to a Czech course twice a week. There are eight students in the group from different countries: from Spain, Ukraine, Vietnam and America. The teacher is called Mrs Zedníková and she is very patient. In lessons they talk a lot, read short texts and do homework at home. The hardest thing for Daniel is grammar, especially the cases. Last month he had his first exam and passed it. Now he can speak Czech in shops and at offices. At home he speaks Czech with his daughter and she corrects him."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a2-04-s1",
+      "task": "Introduce your job or studies: what you do, where, since when and what you like about it. (4–5 sentences)",
+      "useful": [
+        "Jsem … / Pracuji jako …",
+        "Pracuji v … / Studuji …",
+        "Pracuji tady … let.",
+        "Mám … kolegů.",
+        "Moje pracovní doba je od … do …"
+      ],
+      "model": "Jsem programátorka. Pracuji v malé firmě v Brně. Pracuji tady už čtyři roky. Mám deset kolegů a všichni jsou moc milí. Moje pracovní doba je od devíti do pěti, ale ve středu pracuji z domova."
+    },
+    {
+      "id": "a2-04-s2",
+      "task": "Describe a typical day at work or school, from morning to the evening. (5–6 sentences)",
+      "useful": [
+        "Ráno přijdu do práce v …",
+        "Nejdřív …",
+        "V … máme poradu.",
+        "O přestávce …",
+        "Domů jdu v …"
+      ],
+      "model": "Do kanceláře přijdu v osm. Nejdřív si dám kávu a čtu e-maily. V deset máme poradu. O polední přestávce jdu s kolegy do jídelny. Odpoledne mám hodně práce se zákazníky. Domů jdu v pět."
+    },
+    {
+      "id": "a2-04-s3",
+      "task": "At a job interview: answer the questions 'Co jste studoval(a)?', 'Kde jste pracoval(a)?' and 'Proč chcete pracovat u nás?' (4–5 sentences)",
+      "useful": [
+        "Studoval / studovala jsem …",
+        "Pět let jsem pracoval / pracovala v …",
+        "Mám zkušenosti s …",
+        "Chci pracovat u vás, protože …"
+      ],
+      "model": "Studoval jsem ekonomii v Praze. Potom jsem pět let pracoval jako účetní ve velké firmě. Mám zkušenosti s malými firmami i se zákazníky. Chci pracovat u vás, protože vaše firma je moderní a líbí se mi vaše práce."
+    }
+  ]
+}

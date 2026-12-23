@@ -1,0 +1,139 @@
+{
+  "id": "a1-10",
+  "level": "A1",
+  "order": 10,
+  "title": { "t": "The body and how you feel", "s": "Tělo a jak se cítíš" },
+  "intro": "Naučíš se pojmenovat části těla, říct, co tě bolí a jak se cítíš, a domluvit se v lékárně nebo u lékaře. V gramatice se naučíš sloveso can / can't a vazby feel + přídavné jméno a have got a cold / a headache.",
+  "items": [
+    { "id": "a1-10-001", "kind": "word", "t": "body", "s": "tělo", "pos": "noun", "forms": "body, bodies", "ex": { "t": "Swimming is good for your body.", "s": "Plavání je dobré pro tělo." }, "tags": ["body"] },
+    { "id": "a1-10-002", "kind": "word", "t": "head", "s": "hlava", "pos": "noun", "ex": { "t": "My head hurts.", "s": "Bolí mě hlava." }, "tags": ["body"] },
+    { "id": "a1-10-003", "kind": "word", "t": "face", "s": "obličej, tvář", "pos": "noun", "ex": { "t": "Wash your face, please.", "s": "Umyj si obličej, prosím." }, "tags": ["body"] },
+    { "id": "a1-10-004", "kind": "word", "t": "eye", "s": "oko", "pos": "noun", "ex": { "t": "She has got green eyes.", "s": "Má zelené oči." }, "tags": ["body"] },
+    { "id": "a1-10-005", "kind": "word", "t": "ear", "s": "ucho", "pos": "noun", "ex": { "t": "My left ear hurts.", "s": "Bolí mě levé ucho." }, "tags": ["body"] },
+    { "id": "a1-10-006", "kind": "word", "t": "nose", "s": "nos", "pos": "noun", "n": "I've got a runny nose. = Teče mi z nosu.", "ex": { "t": "My nose is red because of my cold.", "s": "Mám červený nos kvůli rýmě." }, "tags": ["body"] },
+    { "id": "a1-10-007", "kind": "word", "t": "mouth", "s": "ústa, pusa", "pos": "noun", "n": "Na rozdíl od češtiny jednotné číslo: Open your mouth. = Otevřete ústa.", "ex": { "t": "Open your mouth, please.", "s": "Otevřete ústa, prosím." }, "tags": ["body"] },
+    { "id": "a1-10-008", "kind": "word", "t": "tooth", "s": "zub", "pos": "noun", "forms": "tooth, teeth", "ex": { "t": "I brush my teeth twice a day.", "s": "Čistím si zuby dvakrát denně." }, "tags": ["body"] },
+    { "id": "a1-10-009", "kind": "word", "t": "neck", "s": "krk (zvenku), šíje", "pos": "noun", "ex": { "t": "My neck is stiff.", "s": "Mám ztuhlý krk." }, "tags": ["body"] },
+    { "id": "a1-10-010", "kind": "word", "t": "throat", "s": "hrdlo, krk (uvnitř)", "pos": "noun", "n": "Bolí mě v krku = I've got a sore throat. Pozor: české angína je anglicky tonsillitis; anglické angina je onemocnění srdce.", "ex": { "t": "I've got a sore throat.", "s": "Bolí mě v krku." }, "tags": ["body", "health"] },
+    { "id": "a1-10-011", "kind": "word", "t": "arm", "s": "paže, ruka (celá)", "pos": "noun", "n": "Čeština má jedno slovo ruka, angličtina dvě: arm (paže) a hand (dlaň s prsty).", "ex": { "t": "He has got a broken arm.", "s": "Má zlomenou ruku." }, "tags": ["body"] },
+    { "id": "a1-10-012", "kind": "word", "t": "hand", "s": "ruka (dlaň s prsty)", "pos": "noun", "ex": { "t": "My hands are cold.", "s": "Mám studené ruce." }, "tags": ["body"] },
+    { "id": "a1-10-013", "kind": "word", "t": "finger", "s": "prst (na ruce)", "pos": "noun", "n": "Prst na noze = toe. Palec na ruce = thumb.", "ex": { "t": "I've got a cut on my finger.", "s": "Mám říznutý prst." }, "tags": ["body"] },
+    { "id": "a1-10-014", "kind": "word", "t": "leg", "s": "noha (celá)", "pos": "noun", "n": "Jako u ruky: leg = celá noha, foot = chodidlo.", "ex": { "t": "My legs are tired after the walk.", "s": "Po procházce mám unavené nohy." }, "tags": ["body"] },
+    { "id": "a1-10-015", "kind": "word", "t": "foot", "s": "chodidlo, noha (od kotníku dolů)", "pos": "noun", "forms": "foot, feet", "n": "on foot = pěšky.", "ex": { "t": "My feet hurt in these shoes.", "s": "V těchhle botách mě bolí nohy." }, "tags": ["body"] },
+    { "id": "a1-10-016", "kind": "word", "t": "knee", "s": "koleno", "pos": "noun", "n": "K se nevyslovuje: /niː/.", "ex": { "t": "My knee hurts when I run.", "s": "Když běhám, bolí mě koleno." }, "tags": ["body"] },
+    { "id": "a1-10-017", "kind": "word", "t": "back", "s": "záda", "pos": "noun", "n": "Na rozdíl od češtiny jednotné číslo: My back hurts. Bolest zad = backache.", "ex": { "t": "My back hurts after work.", "s": "Po práci mě bolí záda." }, "tags": ["body"] },
+    { "id": "a1-10-018", "kind": "word", "t": "stomach", "s": "břicho, žaludek", "pos": "noun", "alt": ["tummy"], "n": "Vyslovuje se /ˈstʌmək/. S dětmi se říká tummy.", "ex": { "t": "I've got stomach ache.", "s": "Bolí mě břicho." }, "tags": ["body"] },
+    { "id": "a1-10-019", "kind": "word", "t": "heart", "s": "srdce", "pos": "noun", "ex": { "t": "My grandfather has got a bad heart.", "s": "Můj dědeček má nemocné srdce." }, "tags": ["body"] },
+    { "id": "a1-10-020", "kind": "word", "t": "ill", "s": "nemocný", "pos": "adj", "alt": ["sick", "unwell"], "n": "Britsky hlavně ill (I'm ill). Pozor: be sick = zvracet, I feel sick = je mi nevolno.", "ex": { "t": "My daughter is ill today.", "s": "Moje dcera je dnes nemocná." }, "tags": ["health"] },
+    { "id": "a1-10-021", "kind": "word", "t": "healthy", "s": "zdravý", "pos": "adj", "n": "O jídle i o člověku: healthy food. Zdraví = health.", "ex": { "t": "I try to eat healthy food.", "s": "Snažím se jíst zdravé jídlo." }, "tags": ["health"] },
+    { "id": "a1-10-022", "kind": "word", "t": "tired", "s": "unavený", "pos": "adj", "ex": { "t": "I'm always tired on Mondays.", "s": "V pondělí jsem vždycky unavená." }, "tags": ["health"] },
+    { "id": "a1-10-023", "kind": "word", "t": "better", "s": "lépe, lepší", "pos": "adj", "n": "I feel better. = Je mi lépe. I'm better. = Už jsem v pořádku.", "ex": { "t": "Do you feel better today?", "s": "Je ti dnes lépe?" }, "tags": ["health"] },
+    { "id": "a1-10-024", "kind": "word", "t": "cold", "s": "nachlazení, rýma", "pos": "noun", "n": "have got a cold = být nachlazený. Catch a cold = nachladit se.", "ex": { "t": "I've got a cold.", "s": "Jsem nachlazený." }, "tags": ["health"] },
+    { "id": "a1-10-025", "kind": "word", "t": "flu", "s": "chřipka", "pos": "noun", "n": "Britsky často bez členu: I've got flu. Také: I've got the flu.", "ex": { "t": "Half my office has got flu.", "s": "Polovina mé kanceláře má chřipku." }, "tags": ["health"] },
+    { "id": "a1-10-026", "kind": "word", "t": "headache", "s": "bolest hlavy", "pos": "noun", "n": "-ache = bolest: toothache, earache, backache, stomach ache. /eɪk/", "ex": { "t": "I've got a terrible headache.", "s": "Hrozně mě bolí hlava." }, "tags": ["health"] },
+    { "id": "a1-10-027", "kind": "word", "t": "medicine", "s": "lék, léky", "pos": "noun", "n": "Tableta = tablet nebo pill. Lék proti bolesti = painkiller.", "ex": { "t": "Take this medicine three times a day.", "s": "Berte tenhle lék třikrát denně." }, "tags": ["health"] },
+    { "id": "a1-10-028", "kind": "word", "t": "prescription", "s": "recept (od lékaře)", "pos": "noun", "n": "Pozor: recipe = kuchařský recept, receipt = účtenka.", "ex": { "t": "You need a prescription for this medicine.", "s": "Na tenhle lék potřebujete recept." }, "tags": ["health"] },
+    { "id": "a1-10-029", "kind": "word", "t": "ambulance", "s": "sanitka, záchranka", "pos": "noun", "n": "Pozor: anglické ambulance je sanitka, ne ordinace. Ordinace praktického lékaře v Británii = surgery (britsky) nebo GP practice.", "ff": { "cs": "ambulance", "cs_means": "outpatient clinic" }, "ex": { "t": "Call an ambulance, please!", "s": "Zavolejte prosím sanitku!" }, "tags": ["health"] },
+    { "id": "a1-10-030", "kind": "word", "t": "hurt", "s": "bolet; zranit (se)", "pos": "verb", "forms": "hurt, hurt, hurt", "n": "Bolí mě noha = My leg hurts. (Podmětem je část těla.)", "ex": { "t": "My back hurts.", "s": "Bolí mě záda." }, "tags": ["health"] },
+    { "id": "a1-10-031", "kind": "word", "t": "feel", "s": "cítit (se)", "pos": "verb", "forms": "feel, felt, felt", "n": "Bez zvratného zájmena: I feel tired. = Cítím se unaveně.", "ex": { "t": "I feel much better today.", "s": "Dnes se cítím mnohem lépe." }, "tags": ["health"] },
+    { "id": "a1-10-032", "kind": "word", "t": "cough", "s": "kašlat; kašel", "pos": "verb", "forms": "cough, coughed, coughed", "n": "Vyslovuje se /kɒf/.", "ex": { "t": "He coughs all night.", "s": "Celou noc kašle." }, "tags": ["health"] },
+    { "id": "a1-10-033", "kind": "word", "t": "sneeze", "s": "kýchat", "pos": "verb", "forms": "sneeze, sneezed, sneezed", "n": "Když někdo kýchne, říká se Bless you! (Na zdraví!)", "ex": { "t": "I always sneeze in spring.", "s": "Na jaře pořád kýchám." }, "tags": ["health"] },
+    { "id": "a1-10-034", "kind": "phrase", "t": "How are you feeling?", "s": "Jak se cítíš?", "pos": "phrase", "alt": ["How do you feel?"], "tags": ["health"] },
+    { "id": "a1-10-035", "kind": "phrase", "t": "I don't feel well.", "s": "Necítím se dobře.", "pos": "phrase", "alt": ["I'm not feeling well.", "I don't feel very well."], "tags": ["health"] },
+    { "id": "a1-10-036", "kind": "phrase", "t": "I feel sick.", "s": "Je mi špatně (nevolno).", "pos": "phrase", "n": "Britsky feel sick = mít nucení na zvracení.", "tags": ["health"] },
+    { "id": "a1-10-037", "kind": "phrase", "t": "I've got a temperature.", "s": "Mám horečku.", "pos": "phrase", "alt": ["I've got a fever.", "I have a temperature.", "I have a fever."], "tags": ["health"] },
+    { "id": "a1-10-038", "kind": "phrase", "t": "What's the matter?", "s": "Co se děje? Co vás trápí?", "pos": "phrase", "alt": ["What's wrong?"], "n": "Častá otázka lékaře i kamaráda.", "tags": ["health"] },
+    { "id": "a1-10-039", "kind": "phrase", "t": "Get well soon!", "s": "Brzy se uzdrav!", "pos": "phrase", "tags": ["health"] },
+    { "id": "a1-10-040", "kind": "phrase", "t": "I need to see a doctor.", "s": "Potřebuju k lékaři.", "pos": "phrase", "n": "Praktický lékař v Británii = GP (general practitioner).", "tags": ["health"] }
+  ],
+  "grammar": [
+    {
+      "id": "a1-10-g1",
+      "title": "Can / can't",
+      "body": [
+        { "p": "**Can** odpovídá českému **umět, moct, smět**. Je to tvar, který se **nikdy nemění**: I can, she can (bez -s!). Po can následuje základní tvar slovesa **bez to**." },
+        { "table": [["", "tvar", "příklad"], ["kladně", "can", "She can swim."], ["záporně", "can't (cannot)", "I can't sleep."], ["otázka", "Can …?", "Can you help me?"], ["krátká odpověď", "Yes, I can. / No, I can't.", ""]] },
+        { "ex": [["I can't walk. My knee hurts.", "Nemůžu chodit. Bolí mě koleno."], ["Can you speak English?", "Umíš anglicky?"], ["Can I open the window?", "Můžu otevřít okno?"], ["You can't smoke here.", "Tady se nesmí kouřit."]] },
+        { "p": "Can se používá i pro zdvořilou prosbu (Can you help me?) a pro dovolení (Can I sit here?)." },
+        { "tip": "Typické chyby: *She cans*, *I can to swim*, *Do you can …?* Správně: She **can**, I can **swim**, **Can you** …? Britská výslovnost: can't /kɑːnt/ – s dlouhým a, aby se dobře odlišilo od can." }
+      ],
+      "drills": [
+        { "id": "a1-10-g1-d1", "kind": "choice", "prompt": "My son ___ swim very well.", "cs": "Můj syn umí velmi dobře plavat.", "options": ["can", "cans", "can to"], "answer": 0, "explain": "Can se nemění a nemá to: He can swim." },
+        { "id": "a1-10-g1-d2", "kind": "choice", "prompt": "___ you help me, please?", "cs": "Můžete mi prosím pomoct?", "options": ["Do", "Can", "Are"], "answer": 1, "explain": "Otázka: Can you …? (ne Do you can)." },
+        { "id": "a1-10-g1-d3", "kind": "choice", "prompt": "I can't ___. My back hurts.", "cs": "Nemůžu spát. Bolí mě záda.", "options": ["sleep", "to sleep", "sleeping"], "answer": 0, "explain": "Po can't základní tvar bez to." },
+        { "id": "a1-10-g1-d4", "kind": "fill", "prompt": "I ___ eat. I feel sick. (nemůžu)", "cs": "Nemůžu jíst. Je mi špatně.", "answers": ["can't", "cannot", "can not"], "explain": "Zápor: can't = cannot." },
+        { "id": "a1-10-g1-d5", "kind": "fill", "prompt": "___ I open the window? (smím)", "cs": "Můžu otevřít okno?", "answers": ["can", "Can"], "explain": "Prosba o dovolení: Can I …?" },
+        { "id": "a1-10-g1-d6", "kind": "fill", "prompt": "Can she drive? – Yes, she ___.", "cs": "Umí řídit? – Ano, umí.", "answers": ["can"], "explain": "Krátká odpověď: Yes, she can." },
+        { "id": "a1-10-g1-d7", "kind": "order", "words": ["can't", "I", "my", "move", "arm"], "answer": "I can't move my arm", "cs": "Nemůžu hýbat rukou." },
+        { "id": "a1-10-g1-d8", "kind": "order", "words": ["you", "Can", "English", "speak"], "answer": "Can you speak English", "cs": "Umíte anglicky?" }
+      ]
+    },
+    {
+      "id": "a1-10-g2",
+      "title": "feel + přídavné jméno; have got a cold / a headache",
+      "body": [
+        { "p": "Česky říkáme „cítím se **unaveně**“, „je mi **zle**“ (příslovce). Anglicky po **feel** následuje **přídavné jméno**: I feel **tired**, I feel **ill**, I feel **better**. Jedinou výjimkou je **well**: I don't feel well." },
+        { "p": "Nemoci a bolesti se v angličtině většinou **„mají“**: **have got** + nemoc. Česky „bolí mě hlava“ → anglicky „mám bolest hlavy“." },
+        { "table": [["čeština", "angličtina"], ["Bolí mě hlava.", "I've got a headache."], ["Bolí mě zub.", "I've got toothache."], ["Bolí mě v krku.", "I've got a sore throat."], ["Jsem nachlazený.", "I've got a cold."], ["Mám horečku.", "I've got a temperature."], ["Mám chřipku.", "I've got flu."], ["Bolí mě noha.", "My leg hurts."]] },
+        { "ex": [["I feel terrible. I've got a cold.", "Je mi hrozně. Jsem nachlazená."], ["Has she got a temperature?", "Má horečku?"], ["He feels better today.", "Dnes se cítí lépe."], ["My son hasn't got a cough now.", "Můj syn už nekašle."]] },
+        { "tip": "Ve 3. osobě **has got**: She's got a headache. Otázka: **Have you got** a cold? Americky se častěji říká I have a cold / Do you have a cold?" }
+      ],
+      "drills": [
+        { "id": "a1-10-g2-d1", "kind": "choice", "prompt": "I feel ___ today.", "cs": "Dnes se cítím unaveně.", "options": ["tired", "tiredly", "tire"], "answer": 0, "explain": "Po feel přídavné jméno: tired." },
+        { "id": "a1-10-g2-d2", "kind": "choice", "prompt": "I've got a ___.", "cs": "Bolí mě hlava.", "options": ["head hurts", "headache", "head pain"], "answer": 1, "explain": "Bolí mě hlava = I've got a headache." },
+        { "id": "a1-10-g2-d3", "kind": "choice", "prompt": "She ___ got a temperature.", "cs": "Má horečku.", "options": ["have", "has", "is"], "answer": 1, "explain": "3. osoba: has got." },
+        { "id": "a1-10-g2-d4", "kind": "fill", "prompt": "I've got a sore ___. (krk uvnitř)", "cs": "Bolí mě v krku.", "answers": ["throat"], "explain": "Bolest v krku = a sore throat." },
+        { "id": "a1-10-g2-d5", "kind": "fill", "prompt": "Do you feel ___ today? (lépe)", "cs": "Je ti dnes lépe?", "answers": ["better"], "explain": "feel better = cítit se lépe." },
+        { "id": "a1-10-g2-d6", "kind": "fill", "prompt": "My knee ___. (bolí)", "cs": "Bolí mě koleno.", "answers": ["hurts"], "explain": "Část těla jako podmět + hurts (3. osoba)." },
+        { "id": "a1-10-g2-d7", "kind": "order", "words": ["got", "a", "I've", "cold"], "answer": "I've got a cold", "cs": "Jsem nachlazený." },
+        { "id": "a1-10-g2-d8", "kind": "order", "words": ["don't", "well", "I", "feel"], "answer": "I don't feel well", "cs": "Necítím se dobře." }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a1-10-r1",
+      "title": "At the chemist's",
+      "text": "A: Good morning. Can I help you?\nB: Yes, please. I don't feel well. I've got a sore throat and a headache.\nA: Have you got a temperature?\nB: Yes, a small one. And I can't sleep because I cough all night.\nA: It sounds like a cold. Take these tablets for the headache, two every four hours. And this is for your cough.\nB: Thank you. Can I go to work?\nA: It's better to stay at home and drink a lot of water. If you don't feel better in a few days, see your GP.\nB: OK. Thank you very much.",
+      "glossary": [
+        { "t": "It sounds like …", "s": "Zní to jako …" },
+        { "t": "tablet", "s": "tableta, prášek" },
+        { "t": "every four hours", "s": "každé čtyři hodiny" },
+        { "t": "It's better to …", "s": "Je lepší …" },
+        { "t": "in a few days", "s": "za pár dní" },
+        { "t": "GP", "s": "praktický lékař" }
+      ],
+      "questions": [
+        { "q": "What is the problem?", "options": ["A sore throat and a headache", "A broken arm", "Stomach ache"], "answer": 0 },
+        { "q": "Why can't the customer sleep?", "options": ["Because of backache.", "Because of the cough.", "Because it is too hot."], "answer": 1 },
+        { "q": "What does the chemist think it is?", "options": ["Flu", "A cold", "Tonsillitis"], "answer": 1 },
+        { "q": "What does the chemist say?", "options": ["Go to work.", "Stay at home and drink water.", "Call an ambulance."], "answer": 1 }
+      ],
+      "translation": "A: Dobré ráno. Můžu vám pomoct?\nB: Ano, prosím. Necítím se dobře. Bolí mě v krku a bolí mě hlava.\nA: Máte horečku?\nB: Ano, trochu. A nemůžu spát, protože celou noc kašlu.\nA: Zní to jako nachlazení. Na bolest hlavy berte tyhle tablety, dvě každé čtyři hodiny. A tohle je na kašel.\nB: Děkuju. Můžu jít do práce?\nA: Je lepší zůstat doma a pít hodně vody. Pokud vám za pár dní nebude lépe, zajděte ke svému praktickému lékaři.\nB: Dobře. Moc děkuju."
+    },
+    {
+      "id": "a1-10-r2",
+      "title": "Not today!",
+      "text": "It's Saturday morning in Cardiff. Eva wants to go to the beach with her friends, but she can't. She feels terrible. She has got a temperature and her whole body hurts. She can't eat and she can't get up. Her flatmate Rhys makes her a cup of tea with honey and lemon. He feels fine, so he goes to the shops and buys some medicine for her. Eva sleeps all afternoon. In the evening she feels a bit better. Her friends send her a photo from the beach: 'Get well soon!'",
+      "glossary": [
+        { "t": "want, wants", "s": "chtít" },
+        { "t": "beach", "s": "pláž" },
+        { "t": "whole", "s": "celý" },
+        { "t": "honey", "s": "med" },
+        { "t": "send", "s": "poslat, posílat" }
+      ],
+      "questions": [
+        { "q": "Why can't Eva go to the beach?", "options": ["It's raining.", "She feels ill.", "She has to work."], "answer": 1 },
+        { "q": "What does Rhys make for her?", "options": ["Soup", "A cup of tea", "Breakfast"], "answer": 1 },
+        { "q": "What does Rhys buy?", "options": ["Medicine", "Flowers", "Food"], "answer": 0 },
+        { "q": "How does Eva feel in the evening?", "options": ["Worse", "A bit better", "Very well"], "answer": 1 }
+      ],
+      "translation": "Je sobotní ráno v Cardiffu. Eva chce jet s kamarády na pláž, ale nemůže. Cítí se hrozně. Má horečku a bolí ji celé tělo. Nemůže jíst a nemůže vstát. Její spolubydlící Rhys jí udělá čaj s medem a citronem. Jemu je dobře, tak jde do obchodu a koupí jí nějaké léky. Eva prospí celé odpoledne. Večer se cítí trochu lépe. Kamarádi jí pošlou fotku z pláže: „Brzy se uzdrav!“"
+    }
+  ],
+  "speaking": [
+    { "id": "a1-10-s1", "task": "Jsi v lékárně. Řekni, jak se cítíš a co tě bolí, a zeptej se, co si máš vzít. (4–5 vět)", "useful": ["I don't feel well.", "I've got a …", "My … hurts.", "Can you give me something for …?"], "model": "Hello. I don't feel well. I've got a cold and a sore throat. My head hurts too. I haven't got a temperature. Can you give me something for my throat, please?" },
+    { "id": "a1-10-s2", "task": "Volej do práce, že dnes nepřijdeš. Vysvětli proč a jak se cítíš. (3–4 věty)", "useful": ["I'm sorry, I can't come to work today.", "I feel …", "I've got …", "I need to see a doctor."], "model": "Hello, it's Jana. I'm sorry, I can't come to work today. I feel terrible. I've got a temperature and I can't stop coughing. I think it's flu." },
+    { "id": "a1-10-s3", "task": "Řekni, co umíš a co neumíš dobře (sport, jazyky, vaření …). Použij can a can't. (4–5 vět)", "useful": ["I can …", "I can't …", "I can … very well.", "I can … a bit."], "model": "I can speak Czech and English. I can cook very well. I can swim, but I can't ski. I can't sing at all. My husband can play the guitar." }
+  ]
+}

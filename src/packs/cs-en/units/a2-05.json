@@ -1,0 +1,1020 @@
+{
+  "id": "a2-05",
+  "level": "A2",
+  "order": 5,
+  "title": {
+    "t": "Free time",
+    "s": "Volný čas"
+  },
+  "intro": "Koníčky, sport, kultura a pozvání. Naučíš se rozlišit like (mám rád obecně) a would like (chtěl bych teď) a zjistíš, po kterých slovesech následuje tvar na -ing a po kterých to + infinitiv – čeština tu má vždy jen infinitiv.",
+  "items": [
+    {
+      "id": "a2-05-001",
+      "kind": "phrase",
+      "t": "free time",
+      "s": "volný čas",
+      "pos": "phrase",
+      "alt": [
+        "spare time"
+      ],
+      "ex": {
+        "t": "What do you do in your free time?",
+        "s": "Co děláš ve volném čase?"
+      },
+      "tags": [
+        "free time"
+      ]
+    },
+    {
+      "id": "a2-05-002",
+      "kind": "word",
+      "t": "hobby",
+      "s": "koníček",
+      "pos": "noun",
+      "forms": "hobby, hobbies",
+      "ex": {
+        "t": "My favourite hobby is photography.",
+        "s": "Můj nejoblíbenější koníček je fotografování."
+      },
+      "tags": [
+        "free time"
+      ]
+    },
+    {
+      "id": "a2-05-003",
+      "kind": "phrase",
+      "t": "be into",
+      "s": "zajímat se o, mít rád (hovorově)",
+      "pos": "phrase",
+      "ex": {
+        "t": "I'm really into old films.",
+        "s": "Hrozně mě baví staré filmy."
+      },
+      "tags": [
+        "free time"
+      ]
+    },
+    {
+      "id": "a2-05-004",
+      "kind": "phrase",
+      "t": "go hiking",
+      "s": "chodit na túry",
+      "pos": "phrase",
+      "forms": "go, went, gone",
+      "alt": [
+        "go walking"
+      ],
+      "n": "Britové často říkají go walking i o túrách v horách.",
+      "ex": {
+        "t": "At weekends we go hiking in the hills.",
+        "s": "O víkendech chodíme na túry do kopců."
+      },
+      "tags": [
+        "sport"
+      ]
+    },
+    {
+      "id": "a2-05-005",
+      "kind": "phrase",
+      "t": "go cycling",
+      "s": "jezdit na kole",
+      "pos": "phrase",
+      "forms": "go, went, gone",
+      "alt": [
+        "ride a bike"
+      ],
+      "ex": {
+        "t": "On Sundays I go cycling by the river.",
+        "s": "V neděli jezdím na kole u řeky."
+      },
+      "tags": [
+        "sport"
+      ]
+    },
+    {
+      "id": "a2-05-006",
+      "kind": "word",
+      "t": "bike",
+      "s": "kolo (jízdní)",
+      "pos": "noun",
+      "alt": [
+        "bicycle"
+      ],
+      "ex": {
+        "t": "I bought a new bike last spring.",
+        "s": "Loni na jaře jsem si koupil nové kolo."
+      },
+      "tags": [
+        "sport"
+      ]
+    },
+    {
+      "id": "a2-05-007",
+      "kind": "word",
+      "t": "swim",
+      "s": "plavat",
+      "pos": "verb",
+      "forms": "swim, swam, swum",
+      "ex": {
+        "t": "Can you swim?",
+        "s": "Umíš plavat?"
+      },
+      "tags": [
+        "sport"
+      ]
+    },
+    {
+      "id": "a2-05-008",
+      "kind": "word",
+      "t": "ski",
+      "s": "lyžovat",
+      "pos": "verb",
+      "forms": "ski, skied, skied",
+      "ex": {
+        "t": "We skied in Austria last winter.",
+        "s": "Loni v zimě jsme lyžovali v Rakousku."
+      },
+      "tags": [
+        "sport"
+      ]
+    },
+    {
+      "id": "a2-05-009",
+      "kind": "word",
+      "t": "run",
+      "s": "běžet, běhat",
+      "pos": "verb",
+      "forms": "run, ran, run",
+      "n": "Pravidelně běhat = go running.",
+      "ex": {
+        "t": "I go running three times a week.",
+        "s": "Běhám třikrát týdně."
+      },
+      "tags": [
+        "sport"
+      ]
+    },
+    {
+      "id": "a2-05-010",
+      "kind": "word",
+      "t": "play",
+      "s": "hrát",
+      "pos": "verb",
+      "forms": "play, played, played",
+      "n": "play football, play tennis (bez členu); play the guitar, play the piano (se členem).",
+      "ex": {
+        "t": "My son plays football on Saturdays.",
+        "s": "Syn hraje v sobotu fotbal."
+      },
+      "tags": [
+        "sport"
+      ]
+    },
+    {
+      "id": "a2-05-011",
+      "kind": "word",
+      "t": "match",
+      "s": "zápas",
+      "pos": "noun",
+      "alt": [
+        "game"
+      ],
+      "ex": {
+        "t": "Did you watch the match last night?",
+        "s": "Viděl jsi včera večer ten zápas?"
+      },
+      "tags": [
+        "sport"
+      ]
+    },
+    {
+      "id": "a2-05-013",
+      "kind": "word",
+      "t": "support",
+      "s": "fandit (týmu); podporovat",
+      "pos": "verb",
+      "forms": "support, supported, supported",
+      "ex": {
+        "t": "Which team do you support?",
+        "s": "Kterému týmu fandíš?"
+      },
+      "tags": [
+        "sport"
+      ]
+    },
+    {
+      "id": "a2-05-014",
+      "kind": "word",
+      "t": "theatre",
+      "s": "divadlo",
+      "pos": "noun",
+      "alt": [
+        "theater"
+      ],
+      "n": "Britsky theatre, americky theater.",
+      "ex": {
+        "t": "We go to the theatre twice a year.",
+        "s": "Do divadla chodíme dvakrát ročně."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "a2-05-015",
+      "kind": "word",
+      "t": "play",
+      "s": "divadelní hra",
+      "pos": "noun",
+      "ex": {
+        "t": "The play was very funny.",
+        "s": "Ta hra byla moc vtipná."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "a2-05-016",
+      "kind": "word",
+      "t": "exhibition",
+      "s": "výstava",
+      "pos": "noun",
+      "ex": {
+        "t": "There's a new exhibition at the museum.",
+        "s": "V muzeu je nová výstava."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "a2-05-018",
+      "kind": "word",
+      "t": "event",
+      "s": "akce, událost",
+      "pos": "noun",
+      "n": "Česká „akce“ (kulturní, sportovní) = event. Anglické action znamená čin nebo děj.",
+      "ex": {
+        "t": "There are lots of events in the town this summer.",
+        "s": "Letos v létě je ve městě spousta akcí."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "a2-05-019",
+      "kind": "word",
+      "t": "party",
+      "s": "večírek, oslava, párty",
+      "pos": "noun",
+      "forms": "party, parties",
+      "ex": {
+        "t": "We're having a party on Saturday.",
+        "s": "V sobotu pořádáme večírek."
+      },
+      "tags": [
+        "celebration"
+      ]
+    },
+    {
+      "id": "a2-05-020",
+      "kind": "word",
+      "t": "celebrate",
+      "s": "slavit, oslavovat",
+      "pos": "verb",
+      "forms": "celebrate, celebrated, celebrated",
+      "ex": {
+        "t": "How did you celebrate your birthday?",
+        "s": "Jak jsi slavil narozeniny?"
+      },
+      "tags": [
+        "celebration"
+      ]
+    },
+    {
+      "id": "a2-05-021",
+      "kind": "word",
+      "t": "invite",
+      "s": "pozvat",
+      "pos": "verb",
+      "forms": "invite, invited, invited",
+      "ex": {
+        "t": "She invited us to dinner.",
+        "s": "Pozvala nás na večeři."
+      },
+      "tags": [
+        "celebration"
+      ]
+    },
+    {
+      "id": "a2-05-022",
+      "kind": "word",
+      "t": "invitation",
+      "s": "pozvánka, pozvání",
+      "pos": "noun",
+      "ex": {
+        "t": "Thanks for the invitation!",
+        "s": "Díky za pozvání!"
+      },
+      "tags": [
+        "celebration"
+      ]
+    },
+    {
+      "id": "a2-05-023",
+      "kind": "phrase",
+      "t": "meet up",
+      "s": "sejít se, potkat se (domluveně)",
+      "pos": "verb",
+      "forms": "meet up, met up, met up",
+      "ex": {
+        "t": "Let's meet up for a drink after work.",
+        "s": "Sejdeme se po práci na skleničku."
+      },
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "a2-05-024",
+      "kind": "word",
+      "t": "dance",
+      "s": "tancovat",
+      "pos": "verb",
+      "forms": "dance, danced, danced",
+      "ex": {
+        "t": "We danced all night.",
+        "s": "Tancovali jsme celou noc."
+      },
+      "tags": [
+        "free time"
+      ]
+    },
+    {
+      "id": "a2-05-027",
+      "kind": "word",
+      "t": "interesting",
+      "s": "zajímavý",
+      "pos": "adj",
+      "ex": {
+        "t": "The exhibition was really interesting.",
+        "s": "Výstava byla opravdu zajímavá."
+      },
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "a2-05-028",
+      "kind": "word",
+      "t": "boring",
+      "s": "nudný",
+      "pos": "adj",
+      "n": "boring = nudný (věc); bored = znuděný (člověk). I'm bored = nudím se. I'm boring = jsem nudný!",
+      "ex": {
+        "t": "The match was boring.",
+        "s": "Zápas byl nudný."
+      },
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "a2-05-030",
+      "kind": "word",
+      "t": "photography",
+      "s": "fotografování, fotografie (obor)",
+      "pos": "noun",
+      "n": "Jedna fotka = a photo / a photograph.",
+      "ex": {
+        "t": "She's very good at photography.",
+        "s": "Je velmi dobrá ve fotografování."
+      },
+      "tags": [
+        "free time"
+      ]
+    },
+    {
+      "id": "a2-05-031",
+      "kind": "phrase",
+      "t": "board game",
+      "s": "společenská (desková) hra",
+      "pos": "phrase",
+      "ex": {
+        "t": "In winter we often play board games.",
+        "s": "V zimě často hrajeme deskové hry."
+      },
+      "tags": [
+        "free time"
+      ]
+    },
+    {
+      "id": "a2-05-032",
+      "kind": "word",
+      "t": "pub",
+      "s": "hospoda",
+      "pos": "noun",
+      "ex": {
+        "t": "Shall we go to the pub on Friday?",
+        "s": "Půjdeme v pátek do hospody?"
+      },
+      "tags": [
+        "free time"
+      ]
+    },
+    {
+      "id": "a2-05-033",
+      "kind": "word",
+      "t": "watch",
+      "s": "dívat se (na)",
+      "pos": "verb",
+      "forms": "watch, watched, watched",
+      "n": "watch TV, watch a film – bez předložky.",
+      "ex": {
+        "t": "We watched a film at home.",
+        "s": "Dívali jsme se doma na film."
+      },
+      "tags": [
+        "free time"
+      ]
+    },
+    {
+      "id": "a2-05-034",
+      "kind": "phrase",
+      "t": "What do you like doing in your free time?",
+      "s": "Co rád děláš ve volném čase?",
+      "pos": "phrase",
+      "alt": [
+        "What do you like to do in your free time?"
+      ],
+      "tags": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "a2-05-035",
+      "kind": "phrase",
+      "t": "Would you like to come to the cinema with me?",
+      "s": "Půjdeš se mnou do kina?",
+      "pos": "phrase",
+      "tags": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "a2-05-036",
+      "kind": "phrase",
+      "t": "I'm bored.",
+      "s": "Nudím se.",
+      "pos": "phrase",
+      "alt": [
+        "I am bored."
+      ],
+      "tags": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "a2-05-038",
+      "kind": "phrase",
+      "t": "How was the concert?",
+      "s": "Jaké to bylo na koncertě?",
+      "pos": "phrase",
+      "tags": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "a2-05-039",
+      "kind": "phrase",
+      "t": "I'm keen on …",
+      "s": "Baví mě …, mám rád …",
+      "pos": "phrase",
+      "alt": [
+        "I'm into …"
+      ],
+      "n": "Po keen on podstatné jméno nebo -ing: I'm keen on cycling.",
+      "tags": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "a2-05-040",
+      "kind": "phrase",
+      "t": "That sounds fun!",
+      "s": "To zní zábavně!",
+      "pos": "phrase",
+      "alt": [
+        "Sounds fun!",
+        "That sounds like fun!"
+      ],
+      "tags": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "a2-05-041",
+      "kind": "phrase",
+      "t": "Thanks for inviting me.",
+      "s": "Díky za pozvání.",
+      "pos": "phrase",
+      "alt": [
+        "Thanks for the invitation."
+      ],
+      "tags": [
+        "conversation"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a2-05-g1",
+      "title": "like × would like",
+      "body": [
+        {
+          "p": "**like** = mít rád, líbit se – **obecně, vždy**. Po něm podstatné jméno nebo tvar na **-ing**: I like swimming. Do you like jazz?"
+        },
+        {
+          "p": "**would like** (zkráceně **'d like**) = **chtěl bych** – teď, v konkrétní situaci; je to zdvořilejší než want. Po něm podstatné jméno nebo **to + infinitiv**: I'd like a coffee. I'd like to go swimming tomorrow."
+        },
+        {
+          "table": [
+            [
+              "",
+              "like",
+              "would like"
+            ],
+            [
+              "význam",
+              "mám rád (obecně)",
+              "chtěl bych (teď)"
+            ],
+            [
+              "otázka",
+              "Do you like dancing?",
+              "Would you like to dance?"
+            ],
+            [
+              "odpověď",
+              "Yes, I do. / No, I don't.",
+              "Yes, please. / I'd love to! / No, thanks."
+            ]
+          ]
+        },
+        {
+          "ex": [
+            [
+              "Do you like tea? – Yes, I do.",
+              "Máš rád čaj? – Ano."
+            ],
+            [
+              "Would you like a cup of tea? – Yes, please.",
+              "Dáš si šálek čaje? – Ano, prosím."
+            ],
+            [
+              "I like going to the theatre.",
+              "Rád chodím do divadla."
+            ],
+            [
+              "I'd like two tickets for Saturday.",
+              "Chtěla bych dvě vstupenky na sobotu."
+            ]
+          ]
+        },
+        {
+          "tip": "Česká věta „Chci kávu.“ zní v angličtině (I want a coffee) v obchodě nebo kavárně příliš příkře. Říkej **I'd like …** nebo **Can I have …, please?** A na pozvání Would you like to come? se neodpovídá *Yes, I like – ale **I'd love to!**"
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-05-g1-d1",
+          "kind": "choice",
+          "prompt": "___ you like a cup of tea?",
+          "cs": "Dáš si šálek čaje?",
+          "options": [
+            "Would",
+            "Do",
+            "Are"
+          ],
+          "answer": 0,
+          "explain": "Nabídka teď → Would you like …?"
+        },
+        {
+          "id": "a2-05-g1-d2",
+          "kind": "choice",
+          "prompt": "I ___ swimming. I go every week.",
+          "cs": "Rád plavu. Chodím každý týden.",
+          "options": [
+            "like",
+            "would like",
+            "'d like"
+          ],
+          "answer": 0,
+          "explain": "Obecně, pravidelně → like + -ing."
+        },
+        {
+          "id": "a2-05-g1-d3",
+          "kind": "fill",
+          "prompt": "I'd like ___ see the new exhibition.",
+          "cs": "Chtěl bych vidět tu novou výstavu.",
+          "answers": [
+            "to"
+          ],
+          "explain": "would like + to + infinitiv."
+        },
+        {
+          "id": "a2-05-g1-d4",
+          "kind": "choice",
+          "prompt": "Do you like dancing? – Yes, I ___.",
+          "cs": "Tancuješ rád? – Ano.",
+          "options": [
+            "do",
+            "would",
+            "like"
+          ],
+          "answer": 0,
+          "explain": "Otázka s Do → krátká odpověď Yes, I do."
+        },
+        {
+          "id": "a2-05-g1-d5",
+          "kind": "choice",
+          "prompt": "Would you like to come to the party? – Yes, I'd ___ to!",
+          "cs": "Přijdeš na večírek? – Moc rád!",
+          "options": [
+            "love",
+            "like it",
+            "loved"
+          ],
+          "answer": 0,
+          "explain": "Nadšené přijetí pozvání: I'd love to!"
+        },
+        {
+          "id": "a2-05-g1-d6",
+          "kind": "order",
+          "words": [
+            "like",
+            "Would",
+            "to",
+            "you",
+            "dinner",
+            "come",
+            "for"
+          ],
+          "answer": "Would you like to come for dinner?",
+          "cs": "Přijdeš na večeři?"
+        },
+        {
+          "id": "a2-05-g1-d7",
+          "kind": "fill",
+          "prompt": "She doesn't ___ football.",
+          "cs": "Nemá ráda fotbal.",
+          "answers": [
+            "like"
+          ],
+          "explain": "Obecně (nemá ráda) → like; po doesn't základní tvar."
+        },
+        {
+          "id": "a2-05-g1-d8",
+          "kind": "order",
+          "words": [
+            "I'd",
+            "two",
+            "like",
+            "tickets"
+          ],
+          "answer": "I'd like two tickets.",
+          "cs": "Chtěl bych dvě vstupenky."
+        }
+      ]
+    },
+    {
+      "id": "a2-05-g2",
+      "title": "Sloveso + -ing × to + infinitiv",
+      "body": [
+        {
+          "p": "Čeština má po slovesech vždy infinitiv (rád plavu, chci plavat, přestal kouřit). Angličtina má podle slovesa buď **tvar na -ing**, nebo **to + infinitiv**. Je třeba se to naučit u každého slovesa."
+        },
+        {
+          "table": [
+            [
+              "+ -ing",
+              "+ to + infinitiv"
+            ],
+            [
+              "enjoy, like, love, hate",
+              "want, would like, would love"
+            ],
+            [
+              "don't mind, finish, stop",
+              "decide, hope, plan, need"
+            ],
+            [
+              "go (go swimming, go shopping)",
+              "learn (learn to swim)"
+            ]
+          ]
+        },
+        {
+          "p": "Po **předložce** je vždy **-ing**: I'm interested in painting. She's good at singing. Thanks for inviting me. What about going to the cinema?"
+        },
+        {
+          "ex": [
+            [
+              "I enjoy walking in the mountains.",
+              "Baví mě chodit po horách."
+            ],
+            [
+              "We decided to stay at home.",
+              "Rozhodli jsme se zůstat doma."
+            ],
+            [
+              "Have you finished reading that book?",
+              "Dočetl jsi tu knihu?"
+            ],
+            [
+              "I want to learn to ski.",
+              "Chci se naučit lyžovat."
+            ]
+          ]
+        },
+        {
+          "tip": "like, love a hate mohou mít v britské angličtině i to + infinitiv, ale pro to, co tě baví, je přirozenější -ing: I love dancing. Po would like / would love je ale vždy to: I'd love to dance."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-05-g2-d1",
+          "kind": "choice",
+          "prompt": "I enjoy ___ in the mountains.",
+          "cs": "Baví mě chodit po horách.",
+          "options": [
+            "walking",
+            "to walk",
+            "walk"
+          ],
+          "answer": 0,
+          "explain": "enjoy + -ing."
+        },
+        {
+          "id": "a2-05-g2-d2",
+          "kind": "choice",
+          "prompt": "We decided ___ at home.",
+          "cs": "Rozhodli jsme se zůstat doma.",
+          "options": [
+            "to stay",
+            "staying",
+            "stay"
+          ],
+          "answer": 0,
+          "explain": "decide + to + infinitiv."
+        },
+        {
+          "id": "a2-05-g2-d3",
+          "kind": "fill",
+          "prompt": "She wants ___ (learn) the guitar.",
+          "cs": "Chce se naučit hrát na kytaru.",
+          "answers": [
+            "to learn"
+          ],
+          "explain": "want + to + infinitiv."
+        },
+        {
+          "id": "a2-05-g2-d4",
+          "kind": "fill",
+          "prompt": "Have you finished ___ (read) that book?",
+          "cs": "Dočetl jsi tu knihu?",
+          "answers": [
+            "reading"
+          ],
+          "explain": "finish + -ing."
+        },
+        {
+          "id": "a2-05-g2-d5",
+          "kind": "choice",
+          "prompt": "I'm interested in ___ a photography course.",
+          "cs": "Mám zájem udělat si kurz fotografování.",
+          "options": [
+            "doing",
+            "to do",
+            "do"
+          ],
+          "answer": 0,
+          "explain": "Po předložce (in) vždy -ing."
+        },
+        {
+          "id": "a2-05-g2-d6",
+          "kind": "choice",
+          "prompt": "I hope ___ you at the party.",
+          "cs": "Doufám, že tě uvidím na večírku.",
+          "options": [
+            "to see",
+            "seeing",
+            "see"
+          ],
+          "answer": 0,
+          "explain": "hope + to + infinitiv."
+        },
+        {
+          "id": "a2-05-g2-d7",
+          "kind": "order",
+          "words": [
+            "going",
+            "We",
+            "fishing",
+            "love"
+          ],
+          "answer": "We love going fishing.",
+          "cs": "Moc rádi chodíme na ryby."
+        },
+        {
+          "id": "a2-05-g2-d8",
+          "kind": "order",
+          "words": [
+            "learn",
+            "I",
+            "to",
+            "want",
+            "ski",
+            "to"
+          ],
+          "answer": "I want to learn to ski.",
+          "cs": "Chci se naučit lyžovat."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a2-05-r1",
+      "title": "Free time in the Highlands",
+      "text": "Klára moved from Liberec to Inverness three years ago. In her free time she likes being outside. At weekends she goes hiking with her husband, Ewan. Last Saturday they walked up a hill near the town. The walk was long and hard, but the view from the top was beautiful. Klára loves taking photos, so she always has her camera with her. On weekdays she goes to the gym after work, and on Wednesday evenings she plays board games with friends in a pub. She also enjoys reading and borrows books from the library every week. This winter she would like to learn to ski, but Ewan isn't keen on it. \"People think Scotland is cold and wet,\" she says, \"and they're right. But I love it here.\"",
+      "glossary": [
+        {
+          "t": "outside",
+          "s": "venku"
+        },
+        {
+          "t": "walk up a hill",
+          "s": "vyjít na kopec"
+        },
+        {
+          "t": "view",
+          "s": "výhled"
+        },
+        {
+          "t": "top",
+          "s": "vrchol"
+        },
+        {
+          "t": "wet",
+          "s": "mokrý, deštivý"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where does Klára live now?",
+          "options": [
+            "In Liberec",
+            "In Inverness",
+            "In Edinburgh"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does she always take on walks?",
+          "options": [
+            "Her camera",
+            "A book",
+            "Her bike"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does she do on Wednesday evenings?",
+          "options": [
+            "She goes to the gym.",
+            "She plays board games in a pub.",
+            "She goes to the library."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What would Klára like to do this winter?",
+          "options": [
+            "Learn to ski",
+            "Go to the theatre",
+            "Learn to swim"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "Klára se před třemi lety přestěhovala z Liberce do Inverness. Ve volném čase ráda chodí ven. O víkendech chodí s manželem Ewanem na túry. Minulou sobotu vyšli na kopec nedaleko města. Cesta byla dlouhá a náročná, ale výhled z vrcholu byl nádherný. Klára moc ráda fotí, a tak má foťák vždycky s sebou. Ve všední dny chodí po práci do posilovny a ve středu večer hraje s přáteli v hospodě deskové hry. Baví ji také čtení a každý týden si půjčuje knihy v knihovně. Letos v zimě by se ráda naučila lyžovat, ale Ewan z toho moc nadšený není. „Lidi si myslí, že Skotsko je studené a deštivé,“ říká, „a mají pravdu. Ale já to tady miluju.“"
+    },
+    {
+      "id": "a2-05-r2",
+      "title": "An invitation",
+      "text": "A: Hi Nina! What are you doing on Saturday evening?\nB: I don't know yet. Why?\nA: It's my boyfriend Jack's birthday. We're having a small party at our flat. Would you like to come?\nB: I'd love to! Thanks for inviting me. What time?\nA: At eight. You can bring Mark too.\nB: Great. What would Jack like for his birthday?\nA: Hmm … He loves reading. Maybe a book?\nB: Does he like detective stories?\nA: Yes, he does! He reads them all the time.\nB: Then I know what to buy. See you on Saturday!\nA: See you!",
+      "glossary": [
+        {
+          "t": "boyfriend",
+          "s": "přítel (partner)"
+        },
+        {
+          "t": "flat",
+          "s": "byt"
+        },
+        {
+          "t": "bring",
+          "s": "přivést, přinést"
+        },
+        {
+          "t": "detective story",
+          "s": "detektivka"
+        },
+        {
+          "t": "all the time",
+          "s": "pořád, neustále"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why is there a party on Saturday?",
+          "options": [
+            "It's Jack's birthday.",
+            "It's Nina's birthday.",
+            "They have a new flat."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What time does the party start?",
+          "options": [
+            "At six",
+            "At seven",
+            "At eight"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Jack love doing?",
+          "options": [
+            "Dancing",
+            "Reading",
+            "Cooking"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is Nina going to buy?",
+          "options": [
+            "A detective story",
+            "A board game",
+            "Concert tickets"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "A: Ahoj Nino! Co děláš v sobotu večer?\nB: Ještě nevím. Proč?\nA: Můj přítel Jack má narozeniny. Pořádáme u nás v bytě malý večírek. Přijdeš?\nB: Moc ráda! Díky za pozvání. V kolik?\nA: V osm. Můžeš přivést i Marka.\nB: Skvělé. Co by si Jack přál k narozeninám?\nA: Hmm … Moc rád čte. Třeba knížku?\nB: Má rád detektivky?\nA: Ano! Čte je pořád.\nB: Tak už vím, co koupím. Uvidíme se v sobotu!\nA: Ahoj!"
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a2-05-s1",
+      "task": "Řekni, co rád děláš ve volném čase, jak často a s kým. Přidej jednu věc, kterou bys rád zkusil. (5–6 vět)",
+      "useful": [
+        "In my free time I like …",
+        "I enjoy …",
+        "I go … twice a week.",
+        "I'm not keen on …",
+        "I'd like to try …"
+      ],
+      "model": "In my free time I like reading and cooking. I go running twice a week in the park near my house. At weekends I often meet up with friends in the pub. I'm not keen on watching football. One day I'd like to try sailing."
+    },
+    {
+      "id": "a2-05-s2",
+      "task": "Pozvi kamaráda na koncert nebo do divadla. Domluvte den a čas; on přijme pozvání. (dialog, 6–8 replik)",
+      "useful": [
+        "Would you like to …?",
+        "I've got two tickets for …",
+        "I'd love to!",
+        "What time does it start?",
+        "Shall we meet …?"
+      ],
+      "model": "A: I've got two tickets for a concert on Friday. Would you like to come?\nB: I'd love to! Thanks for inviting me. What time does it start?\nA: At half past seven.\nB: Shall we meet before it?\nA: Yes, let's meet at the pub next to the theatre at seven.\nB: That sounds fun! See you on Friday."
+    },
+    {
+      "id": "a2-05-s3",
+      "task": "Popiš nejzajímavější akci, na které jsi v poslední době byl (koncert, výstava, zápas, oslava). Co se ti líbilo a co ne? (5 vět)",
+      "useful": [
+        "Last month I went to …",
+        "It was really interesting / boring.",
+        "I enjoyed …",
+        "I didn't like …",
+        "I'd like to go again."
+      ],
+      "model": "Last month I went to a photography exhibition in the city museum. It was really interesting. I enjoyed looking at the old photos of the town. I didn't like the café there, it was too expensive. I'd like to go again with my daughter."
+    }
+  ]
+}

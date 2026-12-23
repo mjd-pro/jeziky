@@ -1,0 +1,1090 @@
+{
+  "id": "b1-01",
+  "level": "B1",
+  "order": 1,
+  "title": {
+    "t": "Příběhy a vzpomínky",
+    "s": "Stories and memories"
+  },
+  "intro": "Childhood, old photos and things that happened to you. You will learn how to tell a story in Czech: when to use imperfective and when perfective verbs, and how prefixes on jít and jet show the direction of movement.",
+  "items": [
+    {
+      "id": "b1-01-001",
+      "kind": "word",
+      "t": "vzpomínka",
+      "s": "memory (of something), recollection",
+      "pos": "noun",
+      "g": "f",
+      "forms": "vzpomínka, vzpomínky",
+      "n": "A memory of an event. The ability to remember = paměť.",
+      "ex": {
+        "t": "Na to léto mám krásné vzpomínky.",
+        "s": "I have lovely memories of that summer."
+      },
+      "tags": [
+        "memories"
+      ]
+    },
+    {
+      "id": "b1-01-002",
+      "kind": "word",
+      "t": "vzpomínat",
+      "s": "to remember, to reminisce",
+      "pos": "verb",
+      "forms": "vzpomínat, vzpomínám",
+      "n": "Imperfective; perfective vzpomenout si (vzpomenu si) = to recall. Used with na + accusative.",
+      "ex": {
+        "t": "Rád vzpomínám na dětství.",
+        "s": "I like thinking back to my childhood."
+      },
+      "tags": [
+        "memories"
+      ]
+    },
+    {
+      "id": "b1-01-003",
+      "kind": "word",
+      "t": "pamatovat si",
+      "s": "to remember",
+      "pos": "verb",
+      "forms": "pamatovat si, pamatuji si",
+      "n": "Imperfective; perfective zapamatovat si = to memorise. In speech the 1sg is pamatuju si.",
+      "ex": {
+        "t": "Pamatuješ si naši první dovolenou?",
+        "s": "Do you remember our first holiday?"
+      },
+      "tags": [
+        "memories"
+      ]
+    },
+    {
+      "id": "b1-01-005",
+      "kind": "word",
+      "t": "dětství",
+      "s": "childhood",
+      "pos": "noun",
+      "g": "n",
+      "forms": "dětství, dětství",
+      "ex": {
+        "t": "Dětství jsem prožil na vesnici u Tábora.",
+        "s": "I spent my childhood in a village near Tábor."
+      },
+      "tags": [
+        "life"
+      ]
+    },
+    {
+      "id": "b1-01-006",
+      "kind": "word",
+      "t": "mládí",
+      "s": "youth",
+      "pos": "noun",
+      "g": "n",
+      "forms": "mládí, mládí",
+      "ex": {
+        "t": "V mládí hrál můj děda fotbal.",
+        "s": "My grandad played football when he was young."
+      },
+      "tags": [
+        "life"
+      ]
+    },
+    {
+      "id": "b1-01-007",
+      "kind": "word",
+      "t": "příběh",
+      "s": "story",
+      "pos": "noun",
+      "g": "m",
+      "forms": "příběh, příběhu",
+      "n": "A fairy tale = pohádka; a short story (literature) = povídka.",
+      "ex": {
+        "t": "Babička vyprávěla zajímavý příběh.",
+        "s": "Grandma told an interesting story."
+      },
+      "tags": [
+        "stories"
+      ]
+    },
+    {
+      "id": "b1-01-008",
+      "kind": "word",
+      "t": "vyprávět",
+      "s": "to tell (a story), to narrate",
+      "pos": "verb",
+      "forms": "vyprávět, vyprávím",
+      "n": "Imperfective; perfective povyprávět (to tell briefly). 3pl: vyprávějí.",
+      "ex": {
+        "t": "Děda nám každý večer vyprávěl o válce.",
+        "s": "Every evening Grandad told us about the war."
+      },
+      "tags": [
+        "stories"
+      ]
+    },
+    {
+      "id": "b1-01-009",
+      "kind": "word",
+      "t": "zážitek",
+      "s": "experience (something you lived through)",
+      "pos": "noun",
+      "g": "m",
+      "forms": "zážitek, zážitku",
+      "n": "An event that made an impression. Experience as knowledge or skill = zkušenost.",
+      "ex": {
+        "t": "Ten výlet byl pro nás velký zážitek.",
+        "s": "That trip was a big experience for us."
+      },
+      "tags": [
+        "stories"
+      ]
+    },
+    {
+      "id": "b1-01-010",
+      "kind": "word",
+      "t": "zkušenost",
+      "s": "experience (knowledge, practice)",
+      "pos": "noun",
+      "g": "f",
+      "forms": "zkušenost, zkušenosti",
+      "ex": {
+        "t": "S tím nemám žádnou zkušenost.",
+        "s": "I have no experience of that."
+      },
+      "tags": [
+        "stories"
+      ]
+    },
+    {
+      "id": "b1-01-011",
+      "kind": "word",
+      "t": "událost",
+      "s": "event",
+      "pos": "noun",
+      "g": "f",
+      "forms": "událost, události",
+      "ex": {
+        "t": "Svatba byla největší událost roku.",
+        "s": "The wedding was the biggest event of the year."
+      },
+      "tags": [
+        "stories"
+      ]
+    },
+    {
+      "id": "b1-01-012",
+      "kind": "word",
+      "t": "fotka",
+      "s": "photo",
+      "pos": "noun",
+      "g": "f",
+      "forms": "fotka, fotky",
+      "alt": [
+        "fotografie"
+      ],
+      "n": "Everyday word; the formal word is fotografie.",
+      "ex": {
+        "t": "Našla jsem staré fotky z tábora.",
+        "s": "I found some old photos from camp."
+      },
+      "tags": [
+        "memories"
+      ]
+    },
+    {
+      "id": "b1-01-013",
+      "kind": "word",
+      "t": "album",
+      "s": "album",
+      "pos": "noun",
+      "g": "n",
+      "forms": "album, alba",
+      "ex": {
+        "t": "V albu jsou fotky z naší svatby.",
+        "s": "There are photos from our wedding in the album."
+      },
+      "tags": [
+        "memories"
+      ]
+    },
+    {
+      "id": "b1-01-014",
+      "kind": "word",
+      "t": "tábor",
+      "s": "(summer) camp",
+      "pos": "noun",
+      "g": "m",
+      "forms": "tábor, tábora",
+      "n": "Letní tábor, a summer camp for children, is a big part of a Czech childhood.",
+      "ex": {
+        "t": "Každé léto jsem jezdil na tábor.",
+        "s": "Every summer I used to go to camp."
+      },
+      "tags": [
+        "childhood"
+      ]
+    },
+    {
+      "id": "b1-01-017",
+      "kind": "word",
+      "t": "prarodiče",
+      "s": "grandparents",
+      "pos": "noun",
+      "g": "pl",
+      "forms": "prarodiče, prarodičů",
+      "ex": {
+        "t": "O víkendech jezdíme k prarodičům.",
+        "s": "At weekends we go to see our grandparents."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "b1-01-018",
+      "kind": "word",
+      "t": "dospělý",
+      "s": "adult, grown-up",
+      "pos": "adj",
+      "forms": "dospělý, dospělá, dospělé",
+      "n": "Also used as a noun: dospělý = an adult. Dospělí = adults.",
+      "ex": {
+        "t": "Jsem dospělý, ale pořád mám rád pohádky.",
+        "s": "I'm a grown-up, but I still like fairy tales."
+      },
+      "tags": [
+        "life"
+      ]
+    },
+    {
+      "id": "b1-01-019",
+      "kind": "word",
+      "t": "stěhovat se",
+      "s": "to move (house)",
+      "pos": "verb",
+      "forms": "stěhovat se, stěhuji se",
+      "n": "Imperfective; perfective přestěhovat se. In speech the 1sg is stěhuju se.",
+      "ex": {
+        "t": "Když mi bylo deset, přestěhovali jsme se do Brna.",
+        "s": "When I was ten, we moved to Brno."
+      },
+      "tags": [
+        "life"
+      ]
+    },
+    {
+      "id": "b1-01-020",
+      "kind": "word",
+      "t": "narodit se",
+      "s": "to be born",
+      "pos": "verb",
+      "forms": "narodit se, narodím se",
+      "n": "Perfective, used in the past: narodil jsem se. Imperfective: rodit se.",
+      "ex": {
+        "t": "Narodila jsem se v Plzni v roce 1990.",
+        "s": "I was born in Plzeň in 1990."
+      },
+      "tags": [
+        "life"
+      ]
+    },
+    {
+      "id": "b1-01-021",
+      "kind": "word",
+      "t": "vyrůst",
+      "s": "to grow up",
+      "pos": "verb",
+      "forms": "vyrůst, vyrostu",
+      "n": "Perfective; imperfective vyrůstat (vyrůstám). Past: vyrostl jsem.",
+      "ex": {
+        "t": "Vyrostl jsem v malém městě.",
+        "s": "I grew up in a small town."
+      },
+      "tags": [
+        "life"
+      ]
+    },
+    {
+      "id": "b1-01-022",
+      "kind": "word",
+      "t": "stát se",
+      "s": "to happen; to become",
+      "pos": "verb",
+      "forms": "stát se, stanu se",
+      "n": "Perfective; imperfective dít se (děje se) = to be happening. Co se stalo? = What happened?",
+      "ex": {
+        "t": "Stalo se to před deseti lety.",
+        "s": "It happened ten years ago."
+      },
+      "tags": [
+        "stories"
+      ]
+    },
+    {
+      "id": "b1-01-024",
+      "kind": "word",
+      "t": "seznámit se",
+      "s": "to get to know, to meet (for the first time)",
+      "pos": "verb",
+      "forms": "seznámit se, seznámím se",
+      "n": "Perfective; imperfective seznamovat se. With s + instrumental: seznámit se s Petrem.",
+      "ex": {
+        "t": "Seznámili jsme se na vysoké škole.",
+        "s": "We met at university."
+      },
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "b1-01-025",
+      "kind": "word",
+      "t": "zažít",
+      "s": "to experience, to live through",
+      "pos": "verb",
+      "forms": "zažít, zažiji",
+      "n": "Perfective; imperfective zažívat. In speech the 1sg is zažiju.",
+      "ex": {
+        "t": "Zažili jsme tam spoustu legrace.",
+        "s": "We had a lot of fun there."
+      },
+      "tags": [
+        "stories"
+      ]
+    },
+    {
+      "id": "b1-01-026",
+      "kind": "word",
+      "t": "kdysi",
+      "s": "once, at one time",
+      "pos": "adv",
+      "ex": {
+        "t": "Kdysi tady stál mlýn.",
+        "s": "There used to be a mill here."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "b1-01-027",
+      "kind": "word",
+      "t": "tehdy",
+      "s": "then, at that time",
+      "pos": "adv",
+      "ex": {
+        "t": "Tehdy jsme neměli mobily.",
+        "s": "At that time we didn't have mobile phones."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "b1-01-028",
+      "kind": "word",
+      "t": "nakonec",
+      "s": "in the end, finally",
+      "pos": "adv",
+      "ex": {
+        "t": "Nakonec všechno dobře dopadlo.",
+        "s": "In the end everything turned out well."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "b1-01-029",
+      "kind": "word",
+      "t": "najednou",
+      "s": "suddenly",
+      "pos": "adv",
+      "n": "Typical with perfective verbs: najednou začalo pršet.",
+      "ex": {
+        "t": "Najednou začalo pršet.",
+        "s": "Suddenly it started to rain."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "b1-01-030",
+      "kind": "word",
+      "t": "dávno",
+      "s": "long ago",
+      "pos": "adv",
+      "n": "Už dávno = a long time ago, for a long time.",
+      "ex": {
+        "t": "To bylo dávno.",
+        "s": "That was a long time ago."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "b1-01-031",
+      "kind": "word",
+      "t": "nezapomenutelný",
+      "s": "unforgettable",
+      "pos": "adj",
+      "forms": "nezapomenutelný, nezapomenutelná, nezapomenutelné",
+      "ex": {
+        "t": "Byl to nezapomenutelný večer.",
+        "s": "It was an unforgettable evening."
+      },
+      "tags": [
+        "memories"
+      ]
+    },
+    {
+      "id": "b1-01-032",
+      "kind": "phrase",
+      "t": "Když jsem byl malý, …",
+      "s": "When I was little, …",
+      "pos": "phrase",
+      "alt": [
+        "Když jsem byla malá, …"
+      ],
+      "n": "A woman says: Když jsem byla malá.",
+      "tags": [
+        "stories"
+      ]
+    },
+    {
+      "id": "b1-01-033",
+      "kind": "phrase",
+      "t": "Pamatuju si, že …",
+      "s": "I remember that …",
+      "pos": "phrase",
+      "alt": [
+        "Pamatuji si, že …"
+      ],
+      "n": "Written standard: pamatuji si. Pamatuju is normal in speech.",
+      "tags": [
+        "memories"
+      ]
+    },
+    {
+      "id": "b1-01-034",
+      "kind": "phrase",
+      "t": "Už si nevzpomínám.",
+      "s": "I can't remember any more.",
+      "pos": "phrase",
+      "tags": [
+        "memories"
+      ]
+    },
+    {
+      "id": "b1-01-035",
+      "kind": "phrase",
+      "t": "Před deseti lety …",
+      "s": "Ten years ago …",
+      "pos": "phrase",
+      "n": "Před + instrumental: před rokem, před týdnem, před dvěma lety.",
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "b1-01-036",
+      "kind": "phrase",
+      "t": "To byly časy!",
+      "s": "Those were the days!",
+      "pos": "phrase",
+      "tags": [
+        "memories"
+      ]
+    },
+    {
+      "id": "b1-01-037",
+      "kind": "phrase",
+      "t": "Jednou se nám stalo, že …",
+      "s": "Once it happened to us that …",
+      "pos": "phrase",
+      "tags": [
+        "stories"
+      ]
+    },
+    {
+      "id": "b1-01-038",
+      "kind": "phrase",
+      "t": "A co bylo dál?",
+      "s": "And what happened next?",
+      "pos": "phrase",
+      "tags": [
+        "stories"
+      ]
+    },
+    {
+      "id": "b1-01-039",
+      "kind": "phrase",
+      "t": "Nikdy na to nezapomenu.",
+      "s": "I'll never forget it.",
+      "pos": "phrase",
+      "n": "Zapomenout na + accusative. Note the double negative: nikdy … nezapomenu.",
+      "tags": [
+        "memories"
+      ]
+    },
+    {
+      "id": "b1-01-040",
+      "kind": "phrase",
+      "t": "Jak to dopadlo?",
+      "s": "How did it turn out?",
+      "pos": "phrase",
+      "tags": [
+        "stories"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b1-01-g1",
+      "title": "Aspect in depth",
+      "body": [
+        {
+          "p": "Almost every Czech verb comes in a pair. The **imperfective** verb shows a process, a habit or a repeated action. The **perfective** verb shows one complete action with a result. English shows this with tenses (I was writing / I wrote, I used to go / I went); Czech shows it with the verb itself."
+        },
+        {
+          "table": [
+            [
+              "how the pair is made",
+              "imperfective",
+              "perfective"
+            ],
+            [
+              "prefix",
+              "psát, dělat, číst",
+              "napsat, udělat, přečíst"
+            ],
+            [
+              "suffix change",
+              "kupovat, dávat, zapomínat",
+              "koupit, dát, zapomenout"
+            ],
+            [
+              "-va- / -ova-",
+              "vstávat, prodávat",
+              "vstát, prodat"
+            ],
+            [
+              "different word",
+              "brát, říkat",
+              "vzít, říct"
+            ]
+          ]
+        },
+        {
+          "p": "**In the past:** imperfective = background, duration, habit (Celý večer jsem psal dopis. Každé léto jsem jezdil k babičce.). Perfective = a finished event, often one of a chain (Napsal jsem dopis a šel jsem spát.)."
+        },
+        {
+          "p": "**In stories** the imperfective sets the scene and the perfective moves the story on: **Seděli** jsme na zahradě, když najednou **začalo** pršet."
+        },
+        {
+          "p": "**Perfective verbs have no present tense.** Their present forms mean the future: napíšu = I will write, přečtu = I will read. The imperfective future uses budu: budu psát = I will be writing."
+        },
+        {
+          "p": "Signal words. Imperfective: často, každý den, pořád, obvykle, dlouho, celé odpoledne. Perfective: najednou, konečně, už (with a result), za hodinu (within an hour)."
+        },
+        {
+          "ex": [
+            [
+              "Když jsem byl malý, četl jsem každý den.",
+              "When I was little, I read every day."
+            ],
+            [
+              "Včera jsem přečetl celou knihu.",
+              "Yesterday I read the whole book."
+            ],
+            [
+              "Zítra ti napíšu.",
+              "I'll write to you tomorrow."
+            ]
+          ]
+        },
+        {
+          "tip": "Never combine budu with a perfective verb: *budu napsat* is wrong. Either napíšu (I'll write it, done) or budu psát (I'll be writing)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-01-g1-d1",
+          "kind": "choice",
+          "prompt": "Když jsem byl malý, každý den jsem ___ knihy.",
+          "cs": "When I was little, I read books every day.",
+          "options": [
+            "četl",
+            "přečetl"
+          ],
+          "answer": 0,
+          "explain": "Každý den = a habit → imperfective číst."
+        },
+        {
+          "id": "b1-01-g1-d2",
+          "kind": "choice",
+          "prompt": "Včera jsem ___ celou knihu za jeden večer.",
+          "cs": "Yesterday I read the whole book in one evening.",
+          "options": [
+            "četl",
+            "přečetl"
+          ],
+          "answer": 1,
+          "explain": "A finished action with a result (the whole book) → perfective přečíst."
+        },
+        {
+          "id": "b1-01-g1-d3",
+          "kind": "fill",
+          "prompt": "Zítra ti ___ e-mail.",
+          "cs": "I'll write you an e-mail tomorrow.",
+          "answers": [
+            "napíšu",
+            "napíši"
+          ],
+          "explain": "The present form of a perfective verb means the future: napsat → napíšu (formal napíši)."
+        },
+        {
+          "id": "b1-01-g1-d4",
+          "kind": "choice",
+          "prompt": "Seděli jsme na zahradě, když najednou ___ pršet.",
+          "cs": "We were sitting in the garden when it suddenly started to rain.",
+          "options": [
+            "začínalo",
+            "začalo"
+          ],
+          "answer": 1,
+          "explain": "Najednou = one sudden event → perfective začít."
+        },
+        {
+          "id": "b1-01-g1-d5",
+          "kind": "fill",
+          "prompt": "Celé odpoledne jsme ___ staré fotky.",
+          "cs": "We spent the whole afternoon looking through old photos.",
+          "answers": [
+            "prohlíželi"
+          ],
+          "explain": "Celé odpoledne = duration → imperfective prohlížet (perfective prohlédnout)."
+        },
+        {
+          "id": "b1-01-g1-d6",
+          "kind": "choice",
+          "prompt": "Kdo ___ tu vázu?",
+          "cs": "Who broke that vase?",
+          "options": [
+            "rozbíjel",
+            "rozbil"
+          ],
+          "answer": 1,
+          "explain": "One completed act with a result → perfective rozbít."
+        },
+        {
+          "id": "b1-01-g1-d7",
+          "kind": "order",
+          "words": [
+            "byt",
+            "koupili",
+            "jsme",
+            "Konečně"
+          ],
+          "answer": "Konečně jsme koupili byt",
+          "cs": "We finally bought a flat.",
+          "explain": "Konečně + result → perfective koupit."
+        },
+        {
+          "id": "b1-01-g1-d8",
+          "kind": "fill",
+          "prompt": "Pořád ___ klíče.",
+          "cs": "I keep forgetting my keys.",
+          "answers": [
+            "zapomínám"
+          ],
+          "explain": "Pořád = again and again → imperfective zapomínat."
+        }
+      ]
+    },
+    {
+      "id": "b1-01-g2",
+      "title": "Motion verbs with prefixes (přijít, odejít, vejít)",
+      "body": [
+        {
+          "p": "**Jít** (to go on foot) and **jet** (to go by vehicle) take prefixes that show direction. A prefixed verb is **perfective**; its imperfective partner is built from **-cházet** (on foot) or **-jíždět** (by vehicle)."
+        },
+        {
+          "table": [
+            [
+              "prefix",
+              "meaning",
+              "on foot: pf / impf",
+              "by vehicle: pf / impf"
+            ],
+            [
+              "při-",
+              "arrive, come",
+              "přijít / přicházet",
+              "přijet / přijíždět"
+            ],
+            [
+              "od-",
+              "leave",
+              "odejít / odcházet",
+              "odjet / odjíždět"
+            ],
+            [
+              "v-",
+              "go in",
+              "vejít / vcházet",
+              "vjet / vjíždět"
+            ],
+            [
+              "vy-",
+              "go out; go up",
+              "vyjít / vycházet",
+              "vyjet / vyjíždět"
+            ],
+            [
+              "pře-",
+              "cross",
+              "přejít / přecházet",
+              "přejet / přejíždět"
+            ],
+            [
+              "do-",
+              "reach, get as far as",
+              "dojít / docházet",
+              "dojet / dojíždět"
+            ],
+            [
+              "s-",
+              "go down, come down",
+              "sejít / scházet",
+              "sjet / sjíždět"
+            ]
+          ]
+        },
+        {
+          "p": "The forms follow jít: přijdu (I'll come), přišel jsem (I came); odejdu, odešel; vejdu, vešel. Note the spelling: odejít, vejít, sejít, but přijít, vyjít, přejít. With jet: přijedu, přijel; odjedu, odjel."
+        },
+        {
+          "p": "Prepositions match the direction: přijít **do** / **k** / **na**, odejít **z** / **od**, vejít **do**, vyjít **z** / **na**, přejít **přes**. Zajít = to pop in, dojíždět = to commute."
+        },
+        {
+          "ex": [
+            [
+              "Přišel jsem domů v deset.",
+              "I came home at ten."
+            ],
+            [
+              "Odjeli jsme ráno v šest.",
+              "We left in the morning at six."
+            ],
+            [
+              "Vešla do pokoje a rozsvítila.",
+              "She went into the room and switched on the light."
+            ]
+          ]
+        },
+        {
+          "tip": "Přijdu is future: Přijdu v sedm = I'll come at seven. For 'I'm coming!' right now say Už jdu!"
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-01-g2-d1",
+          "kind": "choice",
+          "prompt": "Včera jsem ___ domů až o půlnoci.",
+          "cs": "Yesterday I didn't get home until midnight.",
+          "options": [
+            "přišel",
+            "odešel",
+            "vešel"
+          ],
+          "answer": 0,
+          "explain": "Arriving home → přijít, past přišel."
+        },
+        {
+          "id": "b1-01-g2-d2",
+          "kind": "fill",
+          "prompt": "Vlak ___ v 7:15 z hlavního nádraží.",
+          "cs": "The train left the main station at 7:15.",
+          "answers": [
+            "odjel"
+          ],
+          "explain": "Leaving by vehicle → odjet, past odjel."
+        },
+        {
+          "id": "b1-01-g2-d3",
+          "kind": "choice",
+          "prompt": "Babička ___ do kuchyně a začala vařit.",
+          "cs": "Grandma went into the kitchen and started cooking.",
+          "options": [
+            "vešla",
+            "vyšla",
+            "přešla"
+          ],
+          "answer": 0,
+          "explain": "Into a room → vejít, feminine past vešla."
+        },
+        {
+          "id": "b1-01-g2-d4",
+          "kind": "fill",
+          "prompt": "Turisté opatrně ___ přes most.",
+          "cs": "The tourists carefully crossed the bridge.",
+          "answers": [
+            "přešli"
+          ],
+          "explain": "pře- = across: přejít, plural past přešli."
+        },
+        {
+          "id": "b1-01-g2-d5",
+          "kind": "choice",
+          "prompt": "Každé ráno ___ do práce do Prahy.",
+          "cs": "Every morning I commute to work in Prague.",
+          "options": [
+            "dojedu",
+            "dojíždím",
+            "dojel"
+          ],
+          "answer": 1,
+          "explain": "A repeated action → imperfective dojíždět (to commute)."
+        },
+        {
+          "id": "b1-01-g2-d6",
+          "kind": "fill",
+          "prompt": "Zítra ___ v sedm, počkej na mě.",
+          "cs": "I'll come at seven tomorrow, wait for me.",
+          "answers": [
+            "přijdu"
+          ],
+          "explain": "Přijít is perfective, so přijdu means 'I will come'."
+        },
+        {
+          "id": "b1-01-g2-d7",
+          "kind": "order",
+          "words": [
+            "z",
+            "domu",
+            "Vyšli",
+            "jsme",
+            "brzy",
+            "ráno"
+          ],
+          "answer": "Vyšli jsme z domu brzy ráno",
+          "cs": "We left the house early in the morning.",
+          "explain": "vy- = out of: vyjít z domu."
+        },
+        {
+          "id": "b1-01-g2-d8",
+          "kind": "choice",
+          "prompt": "Když jsem byl student, často jsem ___ z hospody poslední.",
+          "cs": "When I was a student, I was often the last to leave the pub.",
+          "options": [
+            "odcházel",
+            "odešel"
+          ],
+          "answer": 0,
+          "explain": "Často = repeated → imperfective odcházet."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "b1-01-r1",
+      "title": "Léto u babičky",
+      "text": "Když jsem byl malý, jezdil jsem každé léto k babičce a dědovi do vesnice u Třeboně. Prarodiče měli starou chalupu s velkou zahradou a hned za plotem začínal les. Rodiče mě tam přiváželi na začátku července a pak odjížděli zpátky do Prahy. Celé dva měsíce jsem běhal venku s kamarády z vesnice, chytal ryby v rybníku a večer jsem poslouchal dědovy příběhy.\n\nNejvíc si pamatuju jedno léto, kdy mi bylo deset. Jednou jsme se s kamarádem Pavlem rozhodli, že projdeme celý les až k vedlejší vesnici. Odešli jsme ráno a babičce jsme nic neřekli. Dlouho jsme šli po cestě, pak jsme z ní sešli a najednou jsme nevěděli, kde jsme. Začalo pršet a byla nám zima. Po několika hodinách jsme konečně vyšli z lesa u silnice a jeden soused nás odvezl autem domů.\n\nBabička stála u branky a plakala. Děda se na nás zlobil, ale večer nám uvařil čaj a řekl: „Já jsem se v lese ztratil taky, když mi bylo deset.“ Tehdy jsem to nechápal, ale dnes vím, že nás chtěl jen uklidnit.\n\nOd té doby uplynulo skoro třicet let. Chalupa už prarodičům nepatří, ale když jedu kolem, vždycky si na to léto vzpomenu.",
+      "glossary": [
+        {
+          "t": "plot",
+          "s": "fence"
+        },
+        {
+          "t": "rybník",
+          "s": "fishpond"
+        },
+        {
+          "t": "rozhodnout se",
+          "s": "to decide"
+        },
+        {
+          "t": "sejít z cesty",
+          "s": "to leave the path"
+        },
+        {
+          "t": "branka",
+          "s": "garden gate"
+        },
+        {
+          "t": "zlobit se na někoho",
+          "s": "to be angry with someone"
+        },
+        {
+          "t": "uklidnit",
+          "s": "to calm down (someone)"
+        },
+        {
+          "t": "uplynout",
+          "s": "(of time) to pass"
+        },
+        {
+          "t": "patřit",
+          "s": "to belong"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kam jezdil vypravěč v létě?",
+          "options": [
+            "K prarodičům u Třeboně",
+            "K moři",
+            "Na tábor"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Proč se kluci ztratili?",
+          "options": [
+            "Zapomněli mapu",
+            "Sešli z cesty",
+            "Jeli špatným autobusem"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Jak se dostali domů?",
+          "options": [
+            "Pěšky",
+            "Odvezl je soused",
+            "Přišel pro ně děda"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Co udělal děda večer?",
+          "options": [
+            "Uvařil jim čaj",
+            "Šel spát",
+            "Zavolal policii"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "When I was little, I went to my grandma and grandad's every summer, to a village near Třeboň. My grandparents had an old cottage with a big garden, and the forest began just behind the fence. My parents would bring me there at the beginning of July and then go back to Prague. For two whole months I ran around outside with friends from the village, caught fish in the pond, and in the evenings I listened to Grandad's stories.\n\nI remember one summer best, when I was ten. One day my friend Pavel and I decided to walk right through the forest to the next village. We left in the morning and didn't tell Grandma anything. We walked along the path for a long time, then we left it and suddenly we didn't know where we were. It started to rain and we were cold. After several hours we finally came out of the forest by a road, and a neighbour drove us home.\n\nGrandma was standing at the gate, crying. Grandad was angry with us, but in the evening he made us some tea and said: 'I got lost in the forest too when I was ten.' At the time I didn't understand, but today I know he just wanted to calm us down.\n\nAlmost thirty years have passed since then. The cottage no longer belongs to my grandparents, but whenever I drive past, I always remember that summer."
+    },
+    {
+      "id": "b1-01-r2",
+      "title": "Sraz po dvaceti letech",
+      "text": "Ahoj Kláro,\n\nnevím, jestli si mě ještě pamatuješ – jsem Lenka Dvořáková, seděly jsme spolu v lavici na gymnáziu v Kolíně. Tvůj e-mail jsem našla v jednom starém seznamu a doufám, že pořád platí.\n\nLetos v červnu to bude dvacet let, co jsme odmaturovaly, a tak s Tomášem Horákem chystáme sraz třídy. Bude v sobotu 14. června od šesti večer v restauraci U Zlatého lva na náměstí. Už se přihlásilo osmnáct lidí, dokonce i Petr, který před deseti lety odjel do Kanady a teď se na léto vrací domů. Paní profesorka Šimková, naše třídní, slíbila, že přijde aspoň na hodinu, i když jí letos bude osmdesát.\n\nMinulý týden jsem uklízela půdu a našla jsem krabici se starými fotkami. Je tam i fotka z lyžařského kurzu v Krkonoších, na které máš nohu v sádře, a stejně se směješ. Pamatuješ, jak jsme tehdy celou noc hrály karty a ráno jsme zaspaly snídani? Fotky vezmu s sebou, ať se všichni pobavíme.\n\nKdybys chtěla přespat, u nás doma je volný pokoj. Dej mi prosím vědět do konce května, jestli přijdeš. Moc bych se těšila, kdybychom se zase viděly.\n\nMěj se hezky\nLenka",
+      "glossary": [
+        {
+          "t": "sedět v lavici s někým",
+          "s": "to share a desk with someone (at school)"
+        },
+        {
+          "t": "odmaturovat",
+          "s": "to pass the school-leaving exam (maturita)"
+        },
+        {
+          "t": "sraz třídy",
+          "s": "class reunion"
+        },
+        {
+          "t": "přihlásit se",
+          "s": "to sign up"
+        },
+        {
+          "t": "půda",
+          "s": "attic, loft"
+        },
+        {
+          "t": "sádra",
+          "s": "plaster cast"
+        },
+        {
+          "t": "zaspat",
+          "s": "to oversleep, to sleep through"
+        },
+        {
+          "t": "dát vědět",
+          "s": "to let (someone) know"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Odkud se Klára a Lenka znají?",
+          "options": [
+            "Z gymnázia",
+            "Z práce",
+            "Z tábora"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kdy bude sraz?",
+          "options": [
+            "V neděli v květnu",
+            "V sobotu v červnu",
+            "Na konci roku"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Co Lenka našla na půdě?",
+          "options": [
+            "Lyže",
+            "Dopis od Petra",
+            "Staré fotky"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Do kdy má Klára odpovědět?",
+          "options": [
+            "Do konce května",
+            "Do 14. června",
+            "Do zítřka"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "Hi Klára,\n\nI don't know if you still remember me – I'm Lenka Dvořáková, we shared a desk at the grammar school in Kolín. I found your e-mail address in an old list and I hope it still works.\n\nThis June it will be twenty years since we took our school-leaving exams, so Tomáš Horák and I are organising a class reunion. It will be on Saturday 14 June from six in the evening at the Golden Lion restaurant on the square. Eighteen people have already signed up, even Petr, who went to Canada ten years ago and is now coming home for the summer. Our form teacher, Mrs Šimková, has promised to come for at least an hour, even though she turns eighty this year.\n\nLast week I was tidying the attic and found a box of old photos. There's one from the ski course in the Krkonoše mountains, where you have your leg in plaster and are laughing anyway. Do you remember how we played cards all night and then slept through breakfast? I'll bring the photos so we can all have a laugh.\n\nIf you'd like to stay the night, we have a spare room at home. Please let me know by the end of May whether you're coming. I'd be really happy if we could see each other again.\n\nTake care\nLenka"
+    }
+  ],
+  "speaking": [
+    {
+      "id": "b1-01-s1",
+      "task": "Tell a childhood memory: where you were, who was with you, what happened and how it ended. Use imperfective verbs for the background and perfective ones for the events. (6–8 sentences)",
+      "useful": [
+        "Když jsem byl/a malý/á, …",
+        "Jednou se stalo, že …",
+        "Najednou …",
+        "Nakonec …",
+        "Dodnes si pamatuju, že …"
+      ],
+      "model": "Když jsem byla malá, jezdili jsme každé léto na chalupu do Jizerských hor. Jednou jsme s bratrem šli k potoku. Hráli jsme si tam celé odpoledne a stavěli jsme z kamenů hráz. Najednou bratr uklouzl a spadl do vody. Byla hrozná zima, tak jsme rychle běželi domů. Máma nás nejdřív vyhubovala, ale pak nám udělala horký čaj. Nakonec se nikomu nic nestalo a dodnes se tomu smějeme."
+    },
+    {
+      "id": "b1-01-s2",
+      "task": "Describe how you met a good friend or your partner: when and where it was, what happened, and what happened next. (5–7 sentences)",
+      "useful": [
+        "Seznámili jsme se …",
+        "Poprvé jsem ho / ji viděl/a …",
+        "Před … lety",
+        "Od té doby …"
+      ],
+      "model": "S Martinem jsme se seznámili před osmi lety ve vlaku z Brna do Prahy. Vlak měl velké zpoždění a my jsme seděli naproti sobě. Začali jsme se bavit o knize, kterou jsem zrovna četla. Když jsme přijeli do Prahy, vyměnili jsme si čísla. Za týden mi Martin napsal, jestli nepůjdeme na kafe. Od té doby jsme nejlepší přátelé."
+    },
+    {
+      "id": "b1-01-s3",
+      "task": "Choose an old photo (real or imagined) and describe it: when it was taken, who is in it, what you were doing and what you remember about that day. (5–7 sentences)",
+      "useful": [
+        "Na té fotce je …",
+        "Bylo mi asi … let.",
+        "Pamatuju si, že …",
+        "Tehdy …"
+      ],
+      "model": "Na té fotce je celá naše rodina na Vánoce u babičky. Bylo mi asi osm let. Sedím pod stromečkem a držím nové brusle. Pamatuju si, že venku tehdy hodně sněžilo a táta nemohl odjet autem. Večer jsme pak všichni hráli karty a děda vyprávěl, jak slavili Vánoce v jeho dětství. Byl to jeden z nejhezčích večerů mého dětství."
+    }
+  ]
+}

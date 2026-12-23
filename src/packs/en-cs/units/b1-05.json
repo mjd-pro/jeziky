@@ -1,0 +1,1132 @@
+{
+  "id": "b1-05",
+  "level": "B1",
+  "order": 5,
+  "title": {
+    "t": "Bydlení a sousedé",
+    "s": "Housing and neighbours"
+  },
+  "intro": "Renting, blocks of flats, house rules and life with the neighbours. You will learn the dative plural (sousedům, nájemníkům) and how numbers change their form (před dvěma lety, se třemi pokoji).",
+  "items": [
+    {
+      "id": "b1-05-001",
+      "kind": "word",
+      "t": "nájemník",
+      "s": "tenant",
+      "pos": "noun",
+      "g": "m",
+      "forms": "nájemník, nájemníka",
+      "n": "Female: nájemnice.",
+      "ex": {
+        "t": "V domě bydlí dvanáct nájemníků.",
+        "s": "Twelve tenants live in the building."
+      },
+      "tags": [
+        "renting"
+      ]
+    },
+    {
+      "id": "b1-05-002",
+      "kind": "word",
+      "t": "pronajímatel",
+      "s": "landlord",
+      "pos": "noun",
+      "g": "m",
+      "forms": "pronajímatel, pronajímatele",
+      "n": "Female: pronajímatelka. The owner of the flat = majitel bytu.",
+      "ex": {
+        "t": "Pronajímatel slíbil, že kotel opraví.",
+        "s": "The landlord promised to repair the boiler."
+      },
+      "tags": [
+        "renting"
+      ]
+    },
+    {
+      "id": "b1-05-003",
+      "kind": "word",
+      "t": "nájemní smlouva",
+      "s": "tenancy agreement, lease",
+      "pos": "noun",
+      "g": "f",
+      "forms": "nájemní smlouva, nájemní smlouvy",
+      "ex": {
+        "t": "Nájemní smlouvu máme na dva roky.",
+        "s": "Our tenancy agreement is for two years."
+      },
+      "tags": [
+        "renting"
+      ]
+    },
+    {
+      "id": "b1-05-004",
+      "kind": "word",
+      "t": "kauce",
+      "s": "deposit",
+      "pos": "noun",
+      "g": "f",
+      "forms": "kauce, kauce",
+      "n": "Money paid to the landlord at the start of a tenancy. Not 'caution' (= opatrnost).",
+      "ex": {
+        "t": "Kauce je ve výši dvou nájmů.",
+        "s": "The deposit is two months' rent."
+      },
+      "tags": [
+        "renting"
+      ]
+    },
+    {
+      "id": "b1-05-005",
+      "kind": "word",
+      "t": "zálohy",
+      "s": "advance payments (for utilities)",
+      "pos": "noun",
+      "g": "pl",
+      "forms": "zálohy, záloh",
+      "n": "Zálohy na energie = monthly advance payments for heating, water and electricity, settled once a year.",
+      "ex": {
+        "t": "Zálohy platíme každý měsíc s nájmem.",
+        "s": "We pay the advance payments every month with the rent."
+      },
+      "tags": [
+        "renting"
+      ]
+    },
+    {
+      "id": "b1-05-006",
+      "kind": "word",
+      "t": "vyúčtování",
+      "s": "annual statement, final bill",
+      "pos": "noun",
+      "g": "n",
+      "forms": "vyúčtování, vyúčtování",
+      "n": "Přeplatek = overpayment (you get money back); nedoplatek = amount still owed.",
+      "ex": {
+        "t": "Podle vyúčtování nám vrátí dva tisíce.",
+        "s": "According to the statement we'll get two thousand back."
+      },
+      "tags": [
+        "renting"
+      ]
+    },
+    {
+      "id": "b1-05-007",
+      "kind": "word",
+      "t": "energie",
+      "s": "energy; (pl.) utilities",
+      "pos": "noun",
+      "g": "f",
+      "forms": "energie, energie",
+      "n": "In the plural (energie) it often means gas, electricity and heating together.",
+      "ex": {
+        "t": "Za energie platíme čtyři tisíce měsíčně.",
+        "s": "We pay four thousand a month for utilities."
+      },
+      "tags": [
+        "renting"
+      ]
+    },
+    {
+      "id": "b1-05-008",
+      "kind": "word",
+      "t": "panelák",
+      "s": "prefab block of flats",
+      "pos": "noun",
+      "g": "m",
+      "forms": "panelák, paneláku",
+      "n": "Colloquial but used by everyone; the formal term is panelový dům.",
+      "ex": {
+        "t": "Vyrostl jsem v paneláku v Ostravě.",
+        "s": "I grew up in a prefab block in Ostrava."
+      },
+      "tags": [
+        "buildings"
+      ]
+    },
+    {
+      "id": "b1-05-009",
+      "kind": "word",
+      "t": "sídliště",
+      "s": "housing estate",
+      "pos": "noun",
+      "g": "n",
+      "forms": "sídliště, sídliště",
+      "ex": {
+        "t": "Na sídlišti je škola, obchod i hřiště.",
+        "s": "There's a school, a shop and a playground on the estate."
+      },
+      "tags": [
+        "buildings"
+      ]
+    },
+    {
+      "id": "b1-05-010",
+      "kind": "word",
+      "t": "činžovní dům",
+      "s": "(older) apartment building",
+      "pos": "noun",
+      "g": "m",
+      "forms": "činžovní dům, činžovního domu",
+      "n": "Typically a 19th- or early 20th-century building in a town centre. Colloquially činžák.",
+      "ex": {
+        "t": "Bydlíme ve starém činžovním domě bez výtahu.",
+        "s": "We live in an old apartment building without a lift."
+      },
+      "tags": [
+        "buildings"
+      ]
+    },
+    {
+      "id": "b1-05-011",
+      "kind": "word",
+      "t": "rodinný dům",
+      "s": "(family) house",
+      "pos": "noun",
+      "g": "m",
+      "forms": "rodinný dům, rodinného domu",
+      "ex": {
+        "t": "Rodiče si postavili rodinný dům za městem.",
+        "s": "My parents built a house outside town."
+      },
+      "tags": [
+        "buildings"
+      ]
+    },
+    {
+      "id": "b1-05-013",
+      "kind": "word",
+      "t": "společenství vlastníků",
+      "s": "owners' association",
+      "pos": "noun",
+      "g": "n",
+      "forms": "společenství vlastníků, společenství vlastníků",
+      "n": "Abbreviated SVJ (společenství vlastníků jednotek). It manages a block where the flats are privately owned.",
+      "ex": {
+        "t": "Společenství vlastníků rozhodlo o opravě střechy.",
+        "s": "The owners' association decided to repair the roof."
+      },
+      "tags": [
+        "neighbours"
+      ]
+    },
+    {
+      "id": "b1-05-015",
+      "kind": "word",
+      "t": "sklep",
+      "s": "cellar, basement storage room",
+      "pos": "noun",
+      "g": "m",
+      "forms": "sklep, sklepa",
+      "n": "In blocks of flats each flat usually has its own sklep in the basement.",
+      "ex": {
+        "t": "Kola máme ve sklepě.",
+        "s": "We keep our bikes in the cellar."
+      },
+      "tags": [
+        "building"
+      ]
+    },
+    {
+      "id": "b1-05-016",
+      "kind": "word",
+      "t": "schodiště",
+      "s": "staircase, stairwell",
+      "pos": "noun",
+      "g": "n",
+      "forms": "schodiště, schodiště",
+      "ex": {
+        "t": "Na schodišti nesmí stát kočárky.",
+        "s": "Prams must not be left on the stairs."
+      },
+      "tags": [
+        "building"
+      ]
+    },
+    {
+      "id": "b1-05-017",
+      "kind": "word",
+      "t": "nástěnka",
+      "s": "noticeboard",
+      "pos": "noun",
+      "g": "f",
+      "forms": "nástěnka, nástěnky",
+      "ex": {
+        "t": "Oznámení visí na nástěnce v přízemí.",
+        "s": "The notice is on the noticeboard on the ground floor."
+      },
+      "tags": [
+        "building"
+      ]
+    },
+    {
+      "id": "b1-05-018",
+      "kind": "word",
+      "t": "hluk",
+      "s": "noise",
+      "pos": "noun",
+      "g": "m",
+      "forms": "hluk, hluku",
+      "ex": {
+        "t": "Hluk z ulice je slyšet i v noci.",
+        "s": "You can hear the noise from the street even at night."
+      },
+      "tags": [
+        "neighbours"
+      ]
+    },
+    {
+      "id": "b1-05-019",
+      "kind": "word",
+      "t": "noční klid",
+      "s": "quiet hours (at night)",
+      "pos": "noun",
+      "g": "m",
+      "forms": "noční klid, nočního klidu",
+      "n": "Usually from 22:00 to 6:00.",
+      "ex": {
+        "t": "Po desáté večer platí noční klid.",
+        "s": "Quiet hours start at ten in the evening."
+      },
+      "tags": [
+        "neighbours"
+      ]
+    },
+    {
+      "id": "b1-05-021",
+      "kind": "word",
+      "t": "rušit",
+      "s": "to disturb",
+      "pos": "verb",
+      "forms": "rušit, ruším",
+      "n": "Imperfective; perfective vyrušit. Zrušit (pf) = to cancel.",
+      "ex": {
+        "t": "Hudba ze sousedního bytu nás ruší.",
+        "s": "The music from the flat next door disturbs us."
+      },
+      "tags": [
+        "neighbours"
+      ]
+    },
+    {
+      "id": "b1-05-022",
+      "kind": "word",
+      "t": "pronajmout",
+      "s": "to let, to rent out",
+      "pos": "verb",
+      "forms": "pronajmout, pronajmu",
+      "n": "Perfective; imperfective pronajímat. Pronajmout si = to rent (as a tenant).",
+      "ex": {
+        "t": "Byt jsme pronajali dvěma studentům.",
+        "s": "We've let the flat to two students."
+      },
+      "tags": [
+        "renting"
+      ]
+    },
+    {
+      "id": "b1-05-023",
+      "kind": "word",
+      "t": "opravit",
+      "s": "to repair, to fix",
+      "pos": "verb",
+      "forms": "opravit, opravím",
+      "n": "Perfective; imperfective opravovat.",
+      "ex": {
+        "t": "Kdo opraví ten kohoutek?",
+        "s": "Who's going to fix that tap?"
+      },
+      "tags": [
+        "repairs"
+      ]
+    },
+    {
+      "id": "b1-05-024",
+      "kind": "word",
+      "t": "vytopit",
+      "s": "to flood (someone's flat)",
+      "pos": "verb",
+      "forms": "vytopit, vytopím",
+      "n": "Perfective. Soused nás vytopil = our neighbour flooded our flat. (Vytápět, imperfective, usually means to heat.)",
+      "ex": {
+        "t": "Soused nad námi nás vytopil.",
+        "s": "The neighbour upstairs flooded our flat."
+      },
+      "tags": [
+        "repairs"
+      ]
+    },
+    {
+      "id": "b1-05-025",
+      "kind": "word",
+      "t": "půjčit",
+      "s": "to lend; (půjčit si) to borrow",
+      "pos": "verb",
+      "forms": "půjčit, půjčím",
+      "n": "Perfective; imperfective půjčovat. Půjčit někomu (dative) něco.",
+      "ex": {
+        "t": "Můžete mi půjčit vrtačku?",
+        "s": "Could you lend me a drill?"
+      },
+      "tags": [
+        "neighbours"
+      ]
+    },
+    {
+      "id": "b1-05-026",
+      "kind": "word",
+      "t": "nastěhovat se",
+      "s": "to move in",
+      "pos": "verb",
+      "forms": "nastěhovat se, nastěhuji se",
+      "n": "Perfective; imperfective stěhovat se. Odstěhovat se = to move out. In speech the 1sg is nastěhuju se.",
+      "ex": {
+        "t": "Do bytu pod námi se nastěhovala mladá rodina.",
+        "s": "A young family has moved into the flat below us."
+      },
+      "tags": [
+        "neighbours"
+      ]
+    },
+    {
+      "id": "b1-05-027",
+      "kind": "word",
+      "t": "porucha",
+      "s": "fault, breakdown",
+      "pos": "noun",
+      "g": "f",
+      "forms": "porucha, poruchy",
+      "ex": {
+        "t": "Kvůli poruše nejde teplá voda.",
+        "s": "There's no hot water because of a fault."
+      },
+      "tags": [
+        "repairs"
+      ]
+    },
+    {
+      "id": "b1-05-028",
+      "kind": "word",
+      "t": "hlučný",
+      "s": "noisy",
+      "pos": "adj",
+      "forms": "hlučný, hlučná, hlučné",
+      "ex": {
+        "t": "Bydlíme u hlučné silnice.",
+        "s": "We live next to a noisy road."
+      },
+      "tags": [
+        "description"
+      ]
+    },
+    {
+      "id": "b1-05-029",
+      "kind": "word",
+      "t": "ochotný",
+      "s": "helpful, willing",
+      "pos": "adj",
+      "forms": "ochotný, ochotná, ochotné",
+      "ex": {
+        "t": "Naše sousedka je moc ochotná.",
+        "s": "Our neighbour is very helpful."
+      },
+      "tags": [
+        "neighbours"
+      ]
+    },
+    {
+      "id": "b1-05-030",
+      "kind": "word",
+      "t": "zařízený",
+      "s": "furnished",
+      "pos": "adj",
+      "forms": "zařízený, zařízená, zařízené",
+      "n": "Částečně zařízený = partly furnished; nezařízený = unfurnished.",
+      "ex": {
+        "t": "Hledáme zařízený byt 2+1.",
+        "s": "We're looking for a furnished two-bedroom flat."
+      },
+      "tags": [
+        "renting"
+      ]
+    },
+    {
+      "id": "b1-05-031",
+      "kind": "word",
+      "t": "domácí mazlíček",
+      "s": "pet",
+      "pos": "noun",
+      "g": "m",
+      "forms": "domácí mazlíček, domácího mazlíčka",
+      "ex": {
+        "t": "Máte doma nějakého mazlíčka?",
+        "s": "Do you have a pet at home?"
+      },
+      "tags": [
+        "neighbours"
+      ]
+    },
+    {
+      "id": "b1-05-032",
+      "kind": "word",
+      "t": "lokalita",
+      "s": "area, location",
+      "pos": "noun",
+      "g": "f",
+      "forms": "lokalita, lokality",
+      "n": "Very common in flat adverts.",
+      "ex": {
+        "t": "Byt je v klidné lokalitě u parku.",
+        "s": "The flat is in a quiet area near a park."
+      },
+      "tags": [
+        "renting"
+      ]
+    },
+    {
+      "id": "b1-05-034",
+      "kind": "phrase",
+      "t": "Mohl byste trochu ztlumit hudbu?",
+      "s": "Could you turn the music down a little?",
+      "pos": "phrase",
+      "alt": [
+        "Mohla byste trochu ztlumit hudbu?"
+      ],
+      "n": "To a woman: Mohla byste …",
+      "tags": [
+        "neighbours"
+      ]
+    },
+    {
+      "id": "b1-05-035",
+      "kind": "phrase",
+      "t": "Bydlíme o patro výš.",
+      "s": "We live one floor up.",
+      "pos": "phrase",
+      "n": "O patro níž = one floor down.",
+      "tags": [
+        "neighbours"
+      ]
+    },
+    {
+      "id": "b1-05-036",
+      "kind": "phrase",
+      "t": "Kolik je kauce?",
+      "s": "How much is the deposit?",
+      "pos": "phrase",
+      "tags": [
+        "renting"
+      ]
+    },
+    {
+      "id": "b1-05-037",
+      "kind": "phrase",
+      "t": "Teče nám voda ze stropu.",
+      "s": "Water is coming through our ceiling.",
+      "pos": "phrase",
+      "tags": [
+        "repairs"
+      ]
+    },
+    {
+      "id": "b1-05-038",
+      "kind": "phrase",
+      "t": "Přijďte k nám na kafe.",
+      "s": "Come round to ours for a coffee.",
+      "pos": "phrase",
+      "n": "To a friend: Přijď k nám na kafe.",
+      "tags": [
+        "neighbours"
+      ]
+    },
+    {
+      "id": "b1-05-039",
+      "kind": "phrase",
+      "t": "Klíče nechám u sousedů.",
+      "s": "I'll leave the keys with the neighbours.",
+      "pos": "phrase",
+      "tags": [
+        "neighbours"
+      ]
+    },
+    {
+      "id": "b1-05-040",
+      "kind": "phrase",
+      "t": "To je mi líto.",
+      "s": "I'm sorry (about that).",
+      "pos": "phrase",
+      "n": "Sympathy or regret, not an apology. An apology = Promiňte / Omlouvám se.",
+      "tags": [
+        "neighbours"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b1-05-g1",
+      "title": "The dative plural (komu? čemu?)",
+      "body": [
+        {
+          "p": "The dative answers **komu? čemu?** (to whom? to what?). It follows verbs like **dát, poslat, napsat, půjčit, pomáhat, patřit, děkovat, věřit** and the prepositions **k / ke** (to, towards), **proti** (against), **díky** (thanks to), **kvůli** (because of)."
+        },
+        {
+          "table": [
+            [
+              "type",
+              "singular",
+              "dative plural"
+            ],
+            [
+              "masculine",
+              "soused, nájemník, student",
+              "sousedům, nájemníkům, studentům"
+            ],
+            [
+              "neuter -o",
+              "město, okno",
+              "městům, oknům"
+            ],
+            [
+              "feminine -a",
+              "žena, studentka",
+              "ženám, studentkám"
+            ],
+            [
+              "feminine -e, neuter -e / -í",
+              "ulice, moře, náměstí",
+              "ulicím, mořím, náměstím"
+            ],
+            [
+              "feminine consonant",
+              "kost, píseň",
+              "kostem, písním"
+            ]
+          ]
+        },
+        {
+          "p": "**Adjectives** end in **-ým** (hard) or **-ím** (soft): novým sousedům, ochotným nájemnicím, cizím lidem."
+        },
+        {
+          "p": "**Irregular:** lidé → **lidem**, děti → **dětem**, přátelé → **přátelům**, rodiče → **rodičům**, paní → **paním**."
+        },
+        {
+          "ex": [
+            [
+              "Napsal jsem sousedům dopis.",
+              "I wrote a letter to the neighbours."
+            ],
+            [
+              "Jdeme k sousedům na kafe.",
+              "We're going round to the neighbours' for a coffee."
+            ],
+            [
+              "Díky ochotným sousedům máme čistý dvůr.",
+              "Thanks to helpful neighbours we have a clean courtyard."
+            ]
+          ]
+        },
+        {
+          "tip": "Masculine and neuter always take -ům in the dative plural, whatever the singular looks like. It's the easiest plural ending to learn."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-05-g1-d1",
+          "kind": "choice",
+          "prompt": "Napsal jsem ___ dopis.",
+          "cs": "I wrote a letter to the neighbours.",
+          "options": [
+            "sousedům",
+            "sousedy",
+            "sousedech"
+          ],
+          "answer": 0,
+          "explain": "napsat komu → dative plural sousedům."
+        },
+        {
+          "id": "b1-05-g1-d2",
+          "kind": "fill",
+          "prompt": "Byt pronajímáme ___.",
+          "cs": "We let the flat to (female) students.",
+          "answers": [
+            "studentkám"
+          ],
+          "explain": "Feminine -a → -ám: studentkám."
+        },
+        {
+          "id": "b1-05-g1-d3",
+          "kind": "choice",
+          "prompt": "Díky ___ sousedům máme čistý dvůr.",
+          "cs": "Thanks to helpful neighbours we have a clean courtyard.",
+          "options": [
+            "ochotným",
+            "ochotných",
+            "ochotnými"
+          ],
+          "answer": 0,
+          "explain": "díky + dative; hard adjective → -ým."
+        },
+        {
+          "id": "b1-05-g1-d4",
+          "kind": "fill",
+          "prompt": "Pronajímatel poslal všem ___ e-mail.",
+          "cs": "The landlord sent all the tenants an e-mail.",
+          "answers": [
+            "nájemníkům"
+          ],
+          "explain": "Masculine → -ům: nájemníkům."
+        },
+        {
+          "id": "b1-05-g1-d5",
+          "kind": "choice",
+          "prompt": "Ten dům patří mým ___.",
+          "cs": "That house belongs to my parents.",
+          "options": [
+            "rodičům",
+            "rodiči",
+            "rodičích"
+          ],
+          "answer": 0,
+          "explain": "patřit komu → rodičům."
+        },
+        {
+          "id": "b1-05-g1-d6",
+          "kind": "fill",
+          "prompt": "Půjčili jsme vrtačku ___ odvedle.",
+          "cs": "We lent the drill to the people next door.",
+          "answers": [
+            "lidem"
+          ],
+          "explain": "Irregular: lidé → lidem."
+        },
+        {
+          "id": "b1-05-g1-d7",
+          "kind": "order",
+          "words": [
+            "k",
+            "Jdeme",
+            "na",
+            "sousedům",
+            "kafe"
+          ],
+          "answer": "Jdeme k sousedům na kafe",
+          "cs": "We're going round to the neighbours' for a coffee.",
+          "explain": "k + dative: k sousedům."
+        },
+        {
+          "id": "b1-05-g1-d8",
+          "kind": "choice",
+          "prompt": "V domě pomáháme ___.",
+          "cs": "In our building we help the elderly ladies.",
+          "options": [
+            "starým paním",
+            "starými paními",
+            "starých paní"
+          ],
+          "answer": 0,
+          "explain": "pomáhat komu → starým paním (paní → paním)."
+        }
+      ]
+    },
+    {
+      "id": "b1-05-g2",
+      "title": "Declension of numerals",
+      "body": [
+        {
+          "p": "Numbers in Czech change their form after prepositions and in different cases. **Jeden, jedna, jedno** declines like ten, ta, to (s jedním sousedem, v jedné ulici). **Dva / dvě, tři, čtyři** have their own forms:"
+        },
+        {
+          "table": [
+            [
+              "case",
+              "dva / dvě",
+              "tři",
+              "čtyři",
+              "pět"
+            ],
+            [
+              "1 nom.",
+              "dva (m), dvě (f, n)",
+              "tři",
+              "čtyři",
+              "pět"
+            ],
+            [
+              "2 gen.",
+              "dvou",
+              "tří",
+              "čtyř",
+              "pěti"
+            ],
+            [
+              "3 dat.",
+              "dvěma",
+              "třem",
+              "čtyřem",
+              "pěti"
+            ],
+            [
+              "4 acc.",
+              "dva / dvě",
+              "tři",
+              "čtyři",
+              "pět"
+            ],
+            [
+              "6 loc.",
+              "dvou",
+              "třech",
+              "čtyřech",
+              "pěti"
+            ],
+            [
+              "7 instr.",
+              "dvěma",
+              "třemi",
+              "čtyřmi",
+              "pěti"
+            ]
+          ]
+        },
+        {
+          "p": "**From five up** (pět, šest, deset, dvacet …) the numeral ends in **-i** in every case except the nominative and accusative: od pěti let, s deseti nájemníky, o dvaceti bytech."
+        },
+        {
+          "p": "In the nominative and accusative, five and more take the **genitive plural** (pět bytů). In the other cases the noun simply takes the same case as the numeral: **s pěti byty, v pěti bytech, k pěti bytům**."
+        },
+        {
+          "ex": [
+            [
+              "Přistěhovali jsme se před dvěma lety.",
+              "We moved in two years ago."
+            ],
+            [
+              "Dům má byty ve čtyřech patrech.",
+              "The building has flats on four floors."
+            ],
+            [
+              "Hledáme byt se třemi pokoji.",
+              "We're looking for a flat with three rooms."
+            ]
+          ]
+        },
+        {
+          "tip": "Oba / obě (both) declines like dva: obou, oběma. In speech you'll hear třema and čtyřma for třemi and čtyřmi."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-05-g2-d1",
+          "kind": "choice",
+          "prompt": "Přistěhovali jsme se před ___ lety.",
+          "cs": "We moved in two years ago.",
+          "options": [
+            "dva",
+            "dvěma",
+            "dvou"
+          ],
+          "answer": 1,
+          "explain": "před + instrumental: dvěma."
+        },
+        {
+          "id": "b1-05-g2-d2",
+          "kind": "fill",
+          "prompt": "Dům má pět pater a ve ___ patrech jsou byty.",
+          "cs": "The building has five floors, and there are flats on four of them.",
+          "answers": [
+            "čtyřech"
+          ],
+          "explain": "Locative: čtyři → čtyřech."
+        },
+        {
+          "id": "b1-05-g2-d3",
+          "kind": "choice",
+          "prompt": "Byt se ___ pokoji je pro nás malý.",
+          "cs": "A flat with three rooms is too small for us.",
+          "options": [
+            "tři",
+            "třemi",
+            "třech"
+          ],
+          "answer": 1,
+          "explain": "s + instrumental: třemi."
+        },
+        {
+          "id": "b1-05-g2-d4",
+          "kind": "fill",
+          "prompt": "Pronajímatel poslal e-mail ___ nájemníkům.",
+          "cs": "The landlord sent an e-mail to five tenants.",
+          "answers": [
+            "pěti"
+          ],
+          "explain": "From five up: -i in the dative: pěti."
+        },
+        {
+          "id": "b1-05-g2-d5",
+          "kind": "choice",
+          "prompt": "Kauce je ve výši ___ nájmů.",
+          "cs": "The deposit is two months' rent.",
+          "options": [
+            "dvou",
+            "dvěma",
+            "dva"
+          ],
+          "answer": 0,
+          "explain": "ve výši + genitive: dvou."
+        },
+        {
+          "id": "b1-05-g2-d6",
+          "kind": "order",
+          "words": [
+            "dvou",
+            "Vrátím",
+            "se",
+            "do",
+            "hodin"
+          ],
+          "answer": "Vrátím se do dvou hodin",
+          "cs": "I'll be back by two o'clock.",
+          "explain": "do + genitive: dvou."
+        },
+        {
+          "id": "b1-05-g2-d7",
+          "kind": "fill",
+          "prompt": "Pojedeme tam se ___ dětmi.",
+          "cs": "We'll go there with three children.",
+          "answers": [
+            "třemi"
+          ],
+          "explain": "Instrumental: tři → třemi (spoken třema)."
+        },
+        {
+          "id": "b1-05-g2-d8",
+          "kind": "choice",
+          "prompt": "Ve ___ bytech nikdo nebydlí.",
+          "cs": "Nobody lives in two of the flats.",
+          "options": [
+            "dvou",
+            "dvěma",
+            "dvě"
+          ],
+          "answer": 0,
+          "explain": "Locative: dvou."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "b1-05-r1",
+      "title": "Oznámení pro obyvatele domu",
+      "text": "Vážení sousedé,\n\nvýbor společenství vlastníků vám oznamuje, že od pondělí 14. dubna do pátku 25. dubna proběhne v našem domě oprava výtahu. Během těchto dvou týdnů nebude výtah v provozu. Omlouváme se zejména starším obyvatelům a rodinám s malými dětmi. Pokud potřebujete pomoct s nákupem nebo s kočárkem, ozvěte se prosím panu Kubátovi z prvního patra, který se nabídl, že bude pomáhat. Po dobu opravy bude také několikrát na pár hodin vypnutá elektřina na chodbách; přesné časy najdete na nástěnce v přízemí.\n\nZároveň připomínáme několik pravidel, na která si v poslední době stěžovali někteří nájemníci:\n– Od 22 do 6 hodin platí noční klid. Prosíme, nepouštějte v tuto dobu hlasitě hudbu a nevrtejte.\n– Kola a kočárky patří do kočárkárny, ne na schodiště. Schodiště je úniková cesta.\n– Odpad třiďte do kontejnerů na dvoře. Papírové krabice před vyhozením rozložte.\n\nVyúčtování záloh za loňský rok dostanou všichni vlastníci a nájemníci do konce května. Případné přeplatky budou vráceny na účet do dvou měsíců.\n\nSchůze vlastníků se koná ve čtvrtek 15. května v 18 hodin ve společenské místnosti ve sklepě. Projednáme opravu střechy a novou nabídku na úklid.\n\nDěkujeme všem za ohleduplnost.\nVýbor SVJ Jiráskova 12",
+      "glossary": [
+        {
+          "t": "výbor",
+          "s": "committee"
+        },
+        {
+          "t": "v provozu",
+          "s": "in operation, working"
+        },
+        {
+          "t": "kočárek",
+          "s": "pram, pushchair"
+        },
+        {
+          "t": "nabídnout se",
+          "s": "to offer (to do something)"
+        },
+        {
+          "t": "vrtat",
+          "s": "to drill"
+        },
+        {
+          "t": "kočárkárna",
+          "s": "storage room for prams and bikes"
+        },
+        {
+          "t": "úniková cesta",
+          "s": "escape route"
+        },
+        {
+          "t": "třídit odpad",
+          "s": "to sort rubbish for recycling"
+        },
+        {
+          "t": "přeplatek",
+          "s": "overpayment"
+        },
+        {
+          "t": "schůze",
+          "s": "meeting"
+        },
+        {
+          "t": "ohleduplnost",
+          "s": "consideration (for others)"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Jak dlouho nebude jezdit výtah?",
+          "options": [
+            "Dva týdny",
+            "Dva dny",
+            "Celý měsíc"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Komu se mají ozvat lidé, kteří potřebují pomoc?",
+          "options": [
+            "Výboru",
+            "Panu Kubátovi",
+            "Pronajímateli"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kam patří kola?",
+          "options": [
+            "Na schodiště",
+            "Na dvůr",
+            "Do kočárkárny"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "O čem se bude mluvit na schůzi?",
+          "options": [
+            "O opravě střechy a úklidu",
+            "O nočním klidu",
+            "O opravě výtahu"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "Dear neighbours,\n\nThe committee of the owners' association would like to inform you that the lift in our building will be repaired from Monday 14 April to Friday 25 April. The lift will be out of service for these two weeks. We apologise especially to older residents and families with small children. If you need help with your shopping or a pram, please contact Mr Kubát on the first floor, who has offered to help. During the repair, the electricity in the corridors will also be switched off several times for a few hours; you will find the exact times on the noticeboard on the ground floor.\n\nWe would also like to remind you of a few rules that some tenants have recently complained about:\n– Quiet hours are from 10 p.m. to 6 a.m. Please don't play loud music or drill at that time.\n– Bikes and prams belong in the pram room, not on the stairs. The staircase is an escape route.\n– Sort your rubbish into the containers in the courtyard. Please flatten cardboard boxes before throwing them away.\n\nAll owners and tenants will receive the statement of last year's advance payments by the end of May. Any overpayments will be refunded to your account within two months.\n\nThe owners' meeting will be held on Thursday 15 May at 6 p.m. in the common room in the basement. We will discuss the roof repair and a new offer for cleaning.\n\nThank you all for your consideration.\nThe Committee, Jiráskova 12 Owners' Association"
+    },
+    {
+      "id": "b1-05-r2",
+      "title": "Voda ze stropu",
+      "text": "A: Dobrý večer, promiňte, že ruším. Jsem Jana Veselá, bydlím pod vámi ve třetím patře.\nB: Dobrý večer, Ondřej Malý. Děje se něco?\nA: Bohužel ano. Teče nám voda ze stropu v koupelně. Nemáte náhodou nějakou poruchu?\nB: Proboha! Hned se podívám… Ano, pod pračkou je louže. Asi praskla hadice. Zavřu vodu.\nA: Díky. U nás je mokrý strop a kus omítky spadl do vany.\nB: To je mi strašně líto. Mám pojištění domácnosti, zítra zavolám do pojišťovny a pošlu jim fotky. Škodu vám určitě zaplatí.\nA: Dobře. Napíšu vám své číslo, ať se můžeme domluvit.\nB: Jistě. A kdybyste potřebovala, můžu vám zítra půjčit vysoušeč, mám ho ještě po rekonstrukci.\nA: To by bylo skvělé. My jsme se teprve před dvěma měsíci nastěhovali, takže ještě nikoho v domě neznáme.\nB: Tak to vás vítám, i když v takové situaci. Bydlím tu už deset let a sousedé jsou tu většinou fajn. Před Vánoci se vždycky scházíme na dvoře u svařáku.\nA: To zní hezky. Ještě jednou díky, že jste byl tak ochotný.\nB: Není zač, to já se musím omlouvat. Dobrou noc.",
+      "glossary": [
+        {
+          "t": "Děje se něco?",
+          "s": "Is something wrong?"
+        },
+        {
+          "t": "louže",
+          "s": "puddle"
+        },
+        {
+          "t": "prasknout",
+          "s": "to burst, to crack"
+        },
+        {
+          "t": "hadice",
+          "s": "hose"
+        },
+        {
+          "t": "omítka",
+          "s": "plaster (on walls)"
+        },
+        {
+          "t": "vana",
+          "s": "bath(tub)"
+        },
+        {
+          "t": "pojištění domácnosti",
+          "s": "home contents insurance"
+        },
+        {
+          "t": "škoda",
+          "s": "damage"
+        },
+        {
+          "t": "vysoušeč",
+          "s": "dehumidifier"
+        },
+        {
+          "t": "svařák",
+          "s": "mulled wine (colloquial)"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kde bydlí Jana?",
+          "options": [
+            "Nad Ondřejem",
+            "Pod Ondřejem",
+            "V jiném domě"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Co se pokazilo?",
+          "options": [
+            "Praskla hadice u pračky",
+            "Rozbilo se okno",
+            "Nejede výtah"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Co Ondřej zítra udělá?",
+          "options": [
+            "Opraví strop",
+            "Zavolá do pojišťovny",
+            "Odstěhuje se"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Jak dlouho bydlí Jana v domě?",
+          "options": [
+            "Deset let",
+            "Dva roky",
+            "Dva měsíce"
+          ],
+          "answer": 2
+        }
+      ],
+      "translation": "A: Good evening, sorry to disturb you. I'm Jana Veselá, I live below you on the third floor.\nB: Good evening, Ondřej Malý. Is something wrong?\nA: I'm afraid so. Water is coming through our bathroom ceiling. You don't have some kind of fault, do you?\nB: Oh no! I'll look straight away… Yes, there's a puddle under the washing machine. The hose must have burst. I'll turn the water off.\nA: Thanks. Our ceiling is wet and a piece of plaster has fallen into the bath.\nB: I'm terribly sorry. I have home contents insurance; tomorrow I'll call the insurance company and send them photos. They'll definitely pay for the damage.\nA: OK. I'll give you my number so we can sort it out.\nB: Of course. And if you need it, I can lend you a dehumidifier tomorrow, I still have one from the renovation.\nA: That would be great. We only moved in two months ago, so we don't know anyone in the building yet.\nB: Well, welcome, even in a situation like this. I've lived here for ten years and the neighbours are mostly nice. Before Christmas we always meet in the courtyard for mulled wine.\nA: That sounds lovely. Thanks again for being so helpful.\nB: Not at all, I'm the one who should apologise. Good night."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "b1-05-s1",
+      "task": "Describe where you live: the type of building, the area, your flat or house, and your neighbours. (6–8 sentences)",
+      "useful": [
+        "Bydlím v paneláku / v činžovním domě / v rodinném domě.",
+        "Byt je v … patře.",
+        "Lokalita je …",
+        "Sousedé jsou …",
+        "S nájmem platíme …"
+      ],
+      "model": "Bydlím v Brně ve starém činžovním domě blízko centra. Máme byt 2+1 ve třetím patře, bohužel bez výtahu. Lokalita je klidná, ale do centra je to jen deset minut pěšky. Nájem je čtrnáct tisíc a k tomu platíme zálohy na energie. Sousedé jsou většinou ochotní, s paní odvedle si často povídáme na chodbě. Jen soused nad námi občas pouští pozdě večer hlasitou hudbu. Jinak jsme tu spokojení."
+    },
+    {
+      "id": "b1-05-s2",
+      "task": "Your neighbour plays loud music late at night. Go and talk to them politely: introduce yourself, explain the problem and suggest a solution. (5–7 sentences)",
+      "useful": [
+        "Promiňte, že ruším.",
+        "Bydlím o patro níž / výš.",
+        "Mohl/a byste …?",
+        "noční klid",
+        "Děkuji za pochopení."
+      ],
+      "model": "Dobrý večer, promiňte, že ruším. Jsem Kate, bydlím o patro níž. Chtěla jsem se vás zeptat, jestli byste mohl trochu ztlumit hudbu. Je skoro půlnoc a ráno musím brzy vstávat. Chápu, že máte návštěvu, ale po desáté platí noční klid. Možná byste mohli pokračovat jindy přes den. Děkuji za pochopení a dobrou noc."
+    },
+    {
+      "id": "b1-05-s3",
+      "task": "Write a short notice for your neighbours (a party, a repair or a meeting). Include dates, times and numbers in the right forms (do dvou hodin, ve čtyřech bytech, s pěti …). (5–6 sentences)",
+      "useful": [
+        "Vážení sousedé,",
+        "oznamujeme vám, že …",
+        "od … do …",
+        "Omlouváme se za …",
+        "Děkujeme za pochopení."
+      ],
+      "model": "Vážení sousedé, v sobotu 7. června od dvou hodin budeme v bytě č. 8 slavit narozeniny našeho syna. Přijde asi deset dětí se dvěma nebo třemi rodiči. Oslava skončí nejpozději v osm večer. Omlouváme se za případný hluk. Pokud by vám něco vadilo, zazvoňte prosím. Děkujeme za pochopení. Rodina Veselých, 2. patro"
+    }
+  ]
+}

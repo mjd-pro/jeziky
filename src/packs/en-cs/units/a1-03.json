@@ -1,0 +1,146 @@
+{
+  "id": "a1-03",
+  "level": "A1",
+  "order": 3,
+  "title": { "t": "Rodina a lidé", "s": "Family and people" },
+  "intro": "Talk about your family, the people around you, their age and their jobs. You will see that every Czech noun has a gender, and that words like 'my' and 'your' change with it.",
+  "items": [
+    { "id": "a1-03-001", "kind": "word", "t": "rodina", "s": "family", "pos": "noun", "g": "f", "forms": "rodina, rodiny", "ex": { "t": "Moje rodina bydlí v Ostravě.", "s": "My family lives in Ostrava." }, "tags": ["family"] },
+    { "id": "a1-03-002", "kind": "word", "t": "matka", "s": "mother", "pos": "noun", "g": "f", "forms": "matka, matky", "n": "Everyday words: máma, maminka.", "ex": { "t": "Moje matka je učitelka.", "s": "My mother is a teacher." }, "tags": ["family"] },
+    { "id": "a1-03-003", "kind": "word", "t": "máma", "s": "mum", "pos": "noun", "g": "f", "forms": "máma, mámy", "alt": ["maminka"], "ex": { "t": "Máma je doma.", "s": "Mum is at home." }, "tags": ["family"] },
+    { "id": "a1-03-004", "kind": "word", "t": "otec", "s": "father", "pos": "noun", "g": "m", "forms": "otec, otce", "n": "Animate masculine. The e disappears in other forms: otec → otce.", "ex": { "t": "Můj otec je lékař.", "s": "My father is a doctor." }, "tags": ["family"] },
+    { "id": "a1-03-005", "kind": "word", "t": "táta", "s": "dad", "pos": "noun", "g": "m", "forms": "táta, táty", "alt": ["tatínek"], "n": "Ends in -a but is masculine, because a dad is a man: můj táta.", "ex": { "t": "Můj táta je vysoký.", "s": "My dad is tall." }, "tags": ["family"] },
+    { "id": "a1-03-006", "kind": "word", "t": "rodiče", "s": "parents", "pos": "noun", "g": "pl", "forms": "rodiče, rodičů", "n": "Plural of rodič (parent).", "ex": { "t": "Moji rodiče bydlí v Pardubicích.", "s": "My parents live in Pardubice." }, "tags": ["family"] },
+    { "id": "a1-03-007", "kind": "word", "t": "bratr", "s": "brother", "pos": "noun", "g": "m", "forms": "bratr, bratra", "ex": { "t": "Můj bratr je student.", "s": "My brother is a student." }, "tags": ["family"] },
+    { "id": "a1-03-008", "kind": "word", "t": "sestra", "s": "sister; nurse", "pos": "noun", "g": "f", "forms": "sestra, sestry", "n": "Zdravotní sestra = nurse.", "ex": { "t": "Moje sestra bydlí v Praze.", "s": "My sister lives in Prague." }, "tags": ["family"] },
+    { "id": "a1-03-009", "kind": "word", "t": "syn", "s": "son", "pos": "noun", "g": "m", "forms": "syn, syna", "ex": { "t": "Náš syn je malý.", "s": "Our son is little." }, "tags": ["family"] },
+    { "id": "a1-03-010", "kind": "word", "t": "dcera", "s": "daughter", "pos": "noun", "g": "f", "forms": "dcera, dcery", "ex": { "t": "Naše dcera je studentka.", "s": "Our daughter is a student." }, "tags": ["family"] },
+    { "id": "a1-03-011", "kind": "word", "t": "dítě", "s": "child", "pos": "noun", "g": "n", "forms": "dítě, dítěte", "n": "The plural is děti (children), and děti is feminine plural: ty děti jsou malé.", "ex": { "t": "To dítě je moc milé.", "s": "That child is very sweet." }, "tags": ["family"] },
+    { "id": "a1-03-012", "kind": "word", "t": "manžel", "s": "husband", "pos": "noun", "g": "m", "forms": "manžel, manžela", "n": "Manželé = a married couple.", "ex": { "t": "Můj manžel je z Brna.", "s": "My husband is from Brno." }, "tags": ["family"] },
+    { "id": "a1-03-013", "kind": "word", "t": "manželka", "s": "wife", "pos": "noun", "g": "f", "forms": "manželka, manželky", "n": "In speech often just žena: moje žena.", "ex": { "t": "Jeho manželka je Češka.", "s": "His wife is Czech." }, "tags": ["family"] },
+    { "id": "a1-03-014", "kind": "word", "t": "muž", "s": "man; husband", "pos": "noun", "g": "m", "forms": "muž, muže", "ex": { "t": "Kdo je ten muž?", "s": "Who is that man?" }, "tags": ["people"] },
+    { "id": "a1-03-015", "kind": "word", "t": "žena", "s": "woman; wife", "pos": "noun", "g": "f", "forms": "žena, ženy", "ex": { "t": "Ta žena je moje sousedka.", "s": "That woman is my neighbour." }, "tags": ["people"] },
+    { "id": "a1-03-016", "kind": "word", "t": "kluk", "s": "boy, lad", "pos": "noun", "g": "m", "forms": "kluk, kluka", "n": "Everyday word. More formal: chlapec.", "ex": { "t": "Ten kluk je můj syn.", "s": "That boy is my son." }, "tags": ["people"] },
+    { "id": "a1-03-017", "kind": "word", "t": "holka", "s": "girl", "pos": "noun", "g": "f", "forms": "holka, holky", "n": "Everyday word. More formal: dívka.", "ex": { "t": "Ta holka je moje dcera.", "s": "That girl is my daughter." }, "tags": ["people"] },
+    { "id": "a1-03-018", "kind": "word", "t": "dědeček", "s": "grandfather", "pos": "noun", "g": "m", "forms": "dědeček, dědečka", "alt": ["děda"], "ex": { "t": "Dědeček je důchodce.", "s": "Grandpa is retired." }, "tags": ["family"] },
+    { "id": "a1-03-019", "kind": "word", "t": "babička", "s": "grandmother", "pos": "noun", "g": "f", "forms": "babička, babičky", "ex": { "t": "Babička bydlí na vesnici.", "s": "Grandma lives in a village." }, "tags": ["family"] },
+    { "id": "a1-03-020", "kind": "word", "t": "kamarád", "s": "friend (male)", "pos": "noun", "g": "m", "forms": "kamarád, kamaráda", "n": "Female: kamarádka. The usual word for a friend.", "ex": { "t": "Pavel je můj kamarád.", "s": "Pavel is my friend." }, "tags": ["people"] },
+    { "id": "a1-03-021", "kind": "word", "t": "kamarádka", "s": "friend (female)", "pos": "noun", "g": "f", "forms": "kamarádka, kamarádky", "ex": { "t": "Moje kamarádka je z Plzně.", "s": "My friend is from Plzeň." }, "tags": ["people"] },
+    { "id": "a1-03-022", "kind": "word", "t": "přítel", "s": "boyfriend, partner; (close) friend", "pos": "noun", "g": "m", "forms": "přítel, přítele", "n": "Careful: můj přítel usually means 'my boyfriend'. For an ordinary friend say kamarád.", "ex": { "t": "Můj přítel je Slovák.", "s": "My boyfriend is Slovak." }, "tags": ["people"] },
+    { "id": "a1-03-023", "kind": "word", "t": "přítelkyně", "s": "girlfriend, partner (female)", "pos": "noun", "g": "f", "forms": "přítelkyně, přítelkyně", "ex": { "t": "Jeho přítelkyně je lékařka.", "s": "His girlfriend is a doctor." }, "tags": ["people"] },
+    { "id": "a1-03-024", "kind": "word", "t": "soused", "s": "neighbour (male)", "pos": "noun", "g": "m", "forms": "soused, souseda", "n": "Female: sousedka.", "ex": { "t": "Náš soused je velmi milý.", "s": "Our neighbour is very nice." }, "tags": ["people"] },
+    { "id": "a1-03-025", "kind": "word", "t": "člověk", "s": "person, human being", "pos": "noun", "g": "m", "forms": "člověk, člověka", "n": "Irregular plural: lidé (people), in speech lidi.", "ex": { "t": "Je to dobrý člověk.", "s": "He's a good person." }, "tags": ["people"] },
+    { "id": "a1-03-026", "kind": "phrase", "t": "Kolik je ti let?", "s": "How old are you? (informal)", "pos": "phrase", "n": "Literally 'How many years is to you?'. Formal: Kolik je vám let?", "tags": ["age"] },
+    { "id": "a1-03-027", "kind": "phrase", "t": "Je mi třicet let.", "s": "I'm thirty (years old).", "pos": "phrase", "n": "Age uses 'to me' (mi), not 'I am': je mi …, je mu … (he), je jí … (she). With 2–4: jsou mi dva roky.", "tags": ["age"] },
+    { "id": "a1-03-028", "kind": "word", "t": "starý", "s": "old", "pos": "adj", "forms": "starý, stará, staré", "ex": { "t": "Dědeček je už starý.", "s": "Grandpa is old now." }, "tags": ["description"] },
+    { "id": "a1-03-029", "kind": "word", "t": "mladý", "s": "young", "pos": "adj", "forms": "mladý, mladá, mladé", "ex": { "t": "Naše učitelka je mladá.", "s": "Our teacher is young." }, "tags": ["description"] },
+    { "id": "a1-03-030", "kind": "word", "t": "vysoký", "s": "tall, high", "pos": "adj", "forms": "vysoký, vysoká, vysoké", "ex": { "t": "Můj bratr je vysoký.", "s": "My brother is tall." }, "tags": ["description"] },
+    { "id": "a1-03-031", "kind": "word", "t": "malý", "s": "small, little; short", "pos": "adj", "forms": "malý, malá, malé", "ex": { "t": "Moje sestra je malá.", "s": "My sister is short." }, "tags": ["description"] },
+    { "id": "a1-03-032", "kind": "word", "t": "hezký", "s": "nice, pretty, good-looking", "pos": "adj", "forms": "hezký, hezká, hezké", "ex": { "t": "To je hezká fotka.", "s": "That's a nice photo." }, "tags": ["description"] },
+    { "id": "a1-03-033", "kind": "word", "t": "milý", "s": "kind, nice, sweet", "pos": "adj", "forms": "milý, milá, milé", "ex": { "t": "Babička je moc milá.", "s": "Grandma is very sweet." }, "tags": ["description"] },
+    { "id": "a1-03-034", "kind": "word", "t": "sympatický", "s": "likeable, pleasant", "pos": "adj", "forms": "sympatický, sympatická, sympatické", "n": "Means you like the person, not that they feel sorry for you.", "ex": { "t": "Nový kolega je sympatický.", "s": "The new colleague is likeable." }, "ff": { "cs": "sympathetic", "cs_means": "soucitný, chápavý" }, "tags": ["description"] },
+    { "id": "a1-03-035", "kind": "word", "t": "ženatý", "s": "married (of a man)", "pos": "adj", "forms": "ženatý", "n": "A married woman is vdaná. Single: svobodný / svobodná.", "ex": { "t": "Petr je ženatý.", "s": "Petr is married." }, "tags": ["family"] },
+    { "id": "a1-03-036", "kind": "word", "t": "vdaná", "s": "married (of a woman)", "pos": "adj", "forms": "vdaná", "ex": { "t": "Moje sestra je vdaná.", "s": "My sister is married." }, "tags": ["family"] },
+    { "id": "a1-03-037", "kind": "word", "t": "mít", "s": "to have", "pos": "verb", "forms": "mít, mám", "ex": { "t": "Mám jednu sestru.", "s": "I have one sister." }, "tags": ["family"] },
+    { "id": "a1-03-038", "kind": "phrase", "t": "Máš sourozence?", "s": "Do you have brothers or sisters?", "pos": "phrase", "n": "Sourozenci = siblings. Formal: Máte sourozence?", "tags": ["family"] },
+    { "id": "a1-03-039", "kind": "phrase", "t": "Máte děti?", "s": "Do you have children?", "pos": "phrase", "tags": ["family"] },
+    { "id": "a1-03-040", "kind": "phrase", "t": "Kdo je to?", "s": "Who is that?", "pos": "phrase", "tags": ["people"] },
+    { "id": "a1-03-041", "kind": "word", "t": "učitel", "s": "teacher (male)", "pos": "noun", "g": "m", "forms": "učitel, učitele", "n": "Female: učitelka. Most jobs have a feminine form with -ka or -kyně.", "ex": { "t": "Jsem učitel angličtiny.", "s": "I'm an English teacher." }, "tags": ["jobs"] },
+    { "id": "a1-03-042", "kind": "word", "t": "lékař", "s": "doctor (male)", "pos": "noun", "g": "m", "forms": "lékař, lékaře", "n": "Female: lékařka. Everyday word: doktor, doktorka.", "ex": { "t": "Její manžel je lékař.", "s": "Her husband is a doctor." }, "tags": ["jobs"] },
+    { "id": "a1-03-043", "kind": "word", "t": "důchodce", "s": "pensioner, retired man", "pos": "noun", "g": "m", "forms": "důchodce, důchodce", "n": "Female: důchodkyně. Být v důchodu = to be retired.", "ex": { "t": "Můj táta je důchodce.", "s": "My dad is retired." }, "tags": ["jobs"] }
+  ],
+  "grammar": [
+    {
+      "id": "a1-03-g1",
+      "title": "Gender of nouns: masculine (animate / inanimate), feminine, neuter",
+      "body": [
+        { "p": "Every Czech noun is **masculine, feminine or neuter**, even things: stůl (table) is masculine, kniha (book) feminine, okno (window) neuter. Adjectives and words like 'my' must agree with that gender. Usually the **ending** tells you the gender." },
+        { "table": [["gender", "typical ending", "examples", "he / she / it"], ["masculine", "consonant", "bratr, syn, dům, sýr", "on"], ["feminine", "-a; some -e / -ě; some consonants", "sestra, máma, neděle, kuchyň", "ona"], ["neuter", "-o; -e / -ě; -í", "pivo, město, moře, dítě, pondělí", "ono"]] },
+        { "p": "Masculine nouns are split into **animate** (people and animals: bratr, pes) and **inanimate** (things: dům, sýr). In this unit it changes nothing, but later some endings differ, e.g. Mám bratra (animate) × Mám dům (inanimate)." },
+        { "p": "**Exceptions** to learn: men's words ending in -a are masculine (táta, kolega). Endings in -e can be feminine (neděle) or neuter (moře); dictionaries and this course always show the gender." },
+        { "p": "Adjectives show gender with the ending **-ý / -á / -é**: mlad**ý** bratr, mlad**á** sestra, mal**é** dítě." },
+        { "ex": [["Můj táta je vysoký.", "My dad is tall."], ["Babička je stará.", "Grandma is old."], ["Dítě je malé.", "The child is little."]] },
+        { "tip": "'It' is not always ono: a table (stůl) is on, a book (kniha) is ona. Use the noun's gender." }
+      ],
+      "drills": [
+        { "id": "a1-03-g1-d1", "kind": "choice", "prompt": "Moje sestra je mladá. ___ je studentka.", "cs": "My sister is young. She is a student.", "options": ["On", "Ona", "Ono"], "answer": 1, "explain": "Sestra is feminine → ona." },
+        { "id": "a1-03-g1-d2", "kind": "choice", "prompt": "Táta je ___.", "cs": "Dad is tall.", "options": ["vysoký", "vysoká", "vysoké"], "answer": 0, "explain": "Táta ends in -a but is masculine → vysoký." },
+        { "id": "a1-03-g1-d3", "kind": "choice", "prompt": "Dítě je ___.", "cs": "The child is little.", "options": ["malý", "malá", "malé"], "answer": 2, "explain": "Dítě is neuter → malé." },
+        { "id": "a1-03-g1-d4", "kind": "fill", "prompt": "Babička je ___.", "cs": "Grandma is old.", "answers": ["stará"], "explain": "Babička is feminine → stará." },
+        { "id": "a1-03-g1-d5", "kind": "fill", "prompt": "Bratr je ___.", "cs": "My brother is young.", "answers": ["mladý"], "explain": "Bratr is masculine → mladý." },
+        { "id": "a1-03-g1-d6", "kind": "order", "words": ["je", "milá", "Sousedka", "velmi"], "answer": "Sousedka je velmi milá", "cs": "The neighbour is very kind. (a woman)", "explain": "Sousedka is feminine → milá." },
+        { "id": "a1-03-g1-d7", "kind": "choice", "prompt": "Pan Novák je ___ člověk.", "cs": "Mr Novák is a likeable person.", "options": ["sympatický", "sympatická", "sympatické"], "answer": 0, "explain": "Člověk is masculine → sympatický." }
+      ]
+    },
+    {
+      "id": "a1-03-g2",
+      "title": "Possessives: můj, tvůj, náš, váš",
+      "body": [
+        { "p": "'My', 'your', 'our' change with the gender of the **thing owned**, not of the owner. A woman also says **můj** bratr, and a man says **moje** sestra." },
+        { "table": [["", "masculine", "feminine", "neuter"], ["my", "můj bratr", "moje sestra", "moje dítě"], ["your (ty)", "tvůj bratr", "tvoje sestra", "tvoje dítě"], ["our", "náš bratr", "naše sestra", "naše dítě"], ["your (vy)", "váš bratr", "vaše sestra", "vaše dítě"]] },
+        { "p": "**His, her, their** never change: **jeho** (his), **její** (her), **jejich** (their): jeho sestra, její bratr, jejich dítě." },
+        { "p": "Instead of moje, tvoje you will also see the shorter **má, tvá** (feminine) and **mé, tvé** (neuter). They are correct but sound more formal or written." },
+        { "ex": [["To je můj manžel.", "This is my husband."], ["Jak se jmenuje vaše dcera?", "What is your daughter's name?"], ["To je Pavel a jeho žena.", "This is Pavel and his wife."]] },
+        { "tip": "Plural with people: moji rodiče, naši rodiče, vaši rodiče (my, our, your parents)." }
+      ],
+      "drills": [
+        { "id": "a1-03-g2-d1", "kind": "choice", "prompt": "To je ___ bratr.", "cs": "This is my brother.", "options": ["můj", "moje"], "answer": 0, "explain": "Bratr is masculine → můj." },
+        { "id": "a1-03-g2-d2", "kind": "choice", "prompt": "To je ___ sestra.", "cs": "This is my sister.", "options": ["můj", "moje"], "answer": 1, "explain": "Sestra is feminine → moje." },
+        { "id": "a1-03-g2-d3", "kind": "fill", "prompt": "Jak se jmenuje ___ syn, paní Malá?", "cs": "What is your son's name, Mrs Malá?", "answers": ["váš"], "explain": "Formal 'your' with a masculine noun → váš." },
+        { "id": "a1-03-g2-d4", "kind": "fill", "prompt": "___ dcera je studentka.", "cs": "Our daughter is a student.", "answers": ["naše"], "explain": "Dcera is feminine → naše." },
+        { "id": "a1-03-g2-d5", "kind": "choice", "prompt": "Petr a ___ žena bydlí v Brně.", "cs": "Petr and his wife live in Brno.", "options": ["jeho", "její", "jejich"], "answer": 0, "explain": "His = jeho, whatever the gender of the wife." },
+        { "id": "a1-03-g2-d6", "kind": "choice", "prompt": "To je Jana. A to je ___ manžel.", "cs": "This is Jana. And this is her husband.", "options": ["jeho", "její", "jejich"], "answer": 1, "explain": "Her = její." },
+        { "id": "a1-03-g2-d7", "kind": "order", "words": ["tvůj", "Je", "kamarád", "to"], "answer": "Je to tvůj kamarád", "cs": "Is that your friend?", "explain": "Kamarád is masculine → tvůj." },
+        { "id": "a1-03-g2-d8", "kind": "fill", "prompt": "To jsou ___ rodiče.", "cs": "These are my parents.", "answers": ["moji", "mí"], "explain": "Parents are people in the plural → moji (or mí)." }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a1-03-r1",
+      "title": "Moje rodina",
+      "text": "Jmenuji se Pavla a je mi třicet pět let. Bydlím v Hradci Králové. Můj manžel se jmenuje Ondřej. Je lékař a je velmi milý. Máme dvě děti, syna Matyáše a dceru Elišku. Matyáš je malý, je mu šest let. Eliška je ještě menší, jsou jí dva roky. Moji rodiče bydlí v Pardubicích. Táta je důchodce a máma je učitelka. Můj bratr Tomáš bydlí v Praze. Není ženatý, ale má přítelkyni.",
+      "glossary": [
+        { "t": "je mi … let", "s": "I am … years old" },
+        { "t": "je mu / je jí", "s": "he is / she is (with age)" },
+        { "t": "syna, dceru", "s": "son, daughter (after mít, máme)" },
+        { "t": "ještě menší", "s": "even smaller" },
+        { "t": "v Pardubicích", "s": "in Pardubice" },
+        { "t": "přítelkyni", "s": "a girlfriend (after má)" }
+      ],
+      "questions": [
+        { "q": "Co dělá Ondřej?", "options": ["Je učitel.", "Je lékař.", "Je důchodce."], "answer": 1 },
+        { "q": "Kolik dětí má Pavla?", "options": ["Jedno", "Dvě", "Tři"], "answer": 1 },
+        { "q": "Kde bydlí Pavlini rodiče?", "options": ["V Praze", "V Pardubicích", "V Hradci Králové"], "answer": 1 },
+        { "q": "Je Tomáš ženatý?", "options": ["Ano, je.", "Ne, není."], "answer": 1 }
+      ],
+      "translation": "My name is Pavla and I'm thirty-five. I live in Hradec Králové. My husband's name is Ondřej. He is a doctor and he is very kind. We have two children, a son, Matyáš, and a daughter, Eliška. Matyáš is little, he's six. Eliška is even smaller, she's two. My parents live in Pardubice. Dad is retired and Mum is a teacher. My brother Tomáš lives in Prague. He isn't married, but he has a girlfriend."
+    },
+    {
+      "id": "a1-03-r2",
+      "title": "Rodinná fotka",
+      "text": "A: Kdo je to na fotce?\nB: To je moje babička Věra. Je jí osmdesát let.\nA: Vypadá mladě! A kdo je ten vysoký muž?\nB: To je můj strýc Karel, mámin bratr. Bydlí v Ostravě.\nA: A ta holka?\nB: To je jeho dcera Klára, moje sestřenice. Je moc sympatická.\nA: Máš velkou rodinu!\nB: Ano. A ty máš sourozence?\nA: Mám jednoho bratra. Bydlí v Anglii.",
+      "glossary": [
+        { "t": "fotka, na fotce", "s": "photo, in the photo" },
+        { "t": "osmdesát", "s": "eighty" },
+        { "t": "vypadá mladě", "s": "she looks young" },
+        { "t": "strýc", "s": "uncle" },
+        { "t": "mámin", "s": "mum's" },
+        { "t": "sestřenice", "s": "cousin (female)" },
+        { "t": "sourozenci", "s": "brothers and sisters, siblings" },
+        { "t": "jednoho bratra", "s": "one brother (after mít)" }
+      ],
+      "questions": [
+        { "q": "Kolik let je babičce?", "options": ["Šedesát", "Osmdesát", "Třicet"], "answer": 1 },
+        { "q": "Kde bydlí strýc Karel?", "options": ["V Ostravě", "V Brně", "V Anglii"], "answer": 0 },
+        { "q": "Kdo je Klára?", "options": ["Sestra", "Sestřenice", "Babička"], "answer": 1 }
+      ],
+      "translation": "A: Who is that in the photo?\nB: That's my grandma Věra. She's eighty.\nA: She looks young! And who is the tall man?\nB: That's my uncle Karel, my mum's brother. He lives in Ostrava.\nA: And the girl?\nB: That's his daughter Klára, my cousin. She's really likeable.\nA: You have a big family!\nB: Yes. And do you have brothers or sisters?\nA: I have one brother. He lives in England."
+    }
+  ],
+  "speaking": [
+    { "id": "a1-03-s1", "task": "Describe your family: who is in it, their names, ages and where they live. (5–6 sentences)", "useful": ["Moje rodina je malá / velká.", "Mám jednoho bratra / jednu sestru.", "Můj táta se jmenuje …", "Je mu … let.", "Moji rodiče bydlí v …"], "model": "Moje rodina není velká. Mám jednu sestru, jmenuje se Emily. Je jí dvacet osm let a bydlí v Londýně. Moji rodiče bydlí v Yorku. Táta je důchodce a máma je učitelka." },
+    { "id": "a1-03-s2", "task": "Describe one person you know well: who they are to you, their age, job and what they are like.", "useful": ["To je můj kamarád / moje kamarádka …", "Je mu / jí … let.", "Je to učitel / lékař …", "Je vysoký / mladý / milý.", "Je velmi sympatická."], "model": "Moje kamarádka se jmenuje Zuzana. Je jí třicet let. Je to lékařka a bydlí v Olomouci. Je malá, hezká a velmi sympatická." },
+    { "id": "a1-03-s3", "task": "Ask a new Czech friend four questions about their family (brothers and sisters, children, parents, age).", "useful": ["Máš sourozence?", "Máš děti?", "Kde bydlí tvoji rodiče?", "Kolik je ti let?", "Jak se jmenuje tvoje sestra?"], "model": "Máš sourozence? Jak se jmenuje tvůj bratr? Kde bydlí tvoji rodiče? A máš děti?" }
+  ]
+}

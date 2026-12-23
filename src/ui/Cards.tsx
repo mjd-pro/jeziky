@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { LookUp } from './Tools';
 import { createEmptyCard, type Card } from 'ts-fsrs';
 import type { PackItem, Rating, ReviewMode } from '../core/types';
 import { applyRating, chooseMode, comesBackToday, type CourseView, type QueueCard } from '../core/engine';
@@ -97,6 +98,9 @@ function ItemDetails({ item, view, showWord = true }: { item: PackItem; view: Co
       )}
       <div className="gram">{gramLine(item, lang)}</div>
       <div className="meaning">{item.s}</div>
+      <div className="row" style={{ justifyContent: 'center' }}>
+        <LookUp word={item.t} />
+      </div>
       {item.ff && (
         <div className="ff">
           <b>{t('falseFriend')}</b> {t('ffLine', { cs: item.ff.cs, means: item.ff.cs_means })}

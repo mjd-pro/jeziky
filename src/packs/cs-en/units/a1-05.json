@@ -1,0 +1,1138 @@
+{
+  "id": "a1-05",
+  "level": "A1",
+  "order": 5,
+  "title": {
+    "t": "Home",
+    "s": "Domov a bydlení"
+  },
+  "intro": "Naučíš se popsat byt nebo dům a zeptat se na podnájem. V gramatice: there is / there are (česky „je tam / jsou tam“) a předložky místa.",
+  "items": [
+    {
+      "id": "a1-05-001",
+      "kind": "word",
+      "t": "house",
+      "s": "dům",
+      "pos": "noun",
+      "ex": {
+        "t": "Their house is very big.",
+        "s": "Jejich dům je hodně velký."
+      },
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-002",
+      "kind": "word",
+      "t": "flat",
+      "s": "byt",
+      "pos": "noun",
+      "alt": [
+        "apartment"
+      ],
+      "n": "Americky apartment.",
+      "ex": {
+        "t": "We live in a small flat.",
+        "s": "Bydlíme v malém bytě."
+      },
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-003",
+      "kind": "word",
+      "t": "room",
+      "s": "pokoj, místnost",
+      "pos": "noun",
+      "ex": {
+        "t": "The flat has got three rooms.",
+        "s": "Byt má tři místnosti."
+      },
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-004",
+      "kind": "word",
+      "t": "kitchen",
+      "s": "kuchyně",
+      "pos": "noun",
+      "ex": {
+        "t": "The kitchen is small but nice.",
+        "s": "Kuchyně je malá, ale hezká."
+      },
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-005",
+      "kind": "word",
+      "t": "living room",
+      "s": "obývací pokoj, obývák",
+      "pos": "noun",
+      "alt": [
+        "lounge",
+        "sitting room"
+      ],
+      "ex": {
+        "t": "The sofa is in the living room.",
+        "s": "Gauč je v obýváku."
+      },
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-006",
+      "kind": "word",
+      "t": "bedroom",
+      "s": "ložnice",
+      "pos": "noun",
+      "n": "Britské inzeráty počítají ložnice: two-bedroom flat = dvě ložnice + obývák (česky zhruba 3+1 nebo 3+kk).",
+      "ex": {
+        "t": "The bedroom is upstairs.",
+        "s": "Ložnice je nahoře."
+      },
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-007",
+      "kind": "word",
+      "t": "bathroom",
+      "s": "koupelna",
+      "pos": "noun",
+      "n": "V americké angličtině bathroom znamená i záchod.",
+      "ex": {
+        "t": "There's a bath in the bathroom.",
+        "s": "V koupelně je vana."
+      },
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-008",
+      "kind": "word",
+      "t": "toilet",
+      "s": "záchod, toaleta",
+      "pos": "noun",
+      "alt": [
+        "loo"
+      ],
+      "n": "Hovorově britsky loo.",
+      "ex": {
+        "t": "The toilet is next to the bathroom.",
+        "s": "Záchod je vedle koupelny."
+      },
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-009",
+      "kind": "word",
+      "t": "hall",
+      "s": "předsíň, chodba",
+      "pos": "noun",
+      "alt": [
+        "hallway"
+      ],
+      "ex": {
+        "t": "Our coats are in the hall.",
+        "s": "Kabáty máme v předsíni."
+      },
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-010",
+      "kind": "word",
+      "t": "balcony",
+      "s": "balkon",
+      "pos": "noun",
+      "ex": {
+        "t": "There's a small balcony.",
+        "s": "Je tam malý balkon."
+      },
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-011",
+      "kind": "word",
+      "t": "garden",
+      "s": "zahrada",
+      "pos": "noun",
+      "alt": [
+        "yard"
+      ],
+      "n": "Americky yard.",
+      "ex": {
+        "t": "The children are in the garden.",
+        "s": "Děti jsou na zahradě."
+      },
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-012",
+      "kind": "word",
+      "t": "floor",
+      "s": "patro; podlaha",
+      "pos": "noun",
+      "n": "Ground floor = přízemí, first floor = první patro. Pozor: v americké angličtině je first floor přízemí.",
+      "ex": {
+        "t": "We live on the third floor.",
+        "s": "Bydlíme ve třetím patře."
+      },
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-013",
+      "kind": "word",
+      "t": "upstairs",
+      "s": "nahoře, nahoru (v patře)",
+      "pos": "adv",
+      "n": "Opak je downstairs (dole, dolů).",
+      "ex": {
+        "t": "The bedrooms are upstairs.",
+        "s": "Ložnice jsou nahoře."
+      },
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-014",
+      "kind": "word",
+      "t": "chair",
+      "s": "židle",
+      "pos": "noun",
+      "ex": {
+        "t": "There are four chairs in the kitchen.",
+        "s": "V kuchyni jsou čtyři židle."
+      },
+      "tags": [
+        "furniture"
+      ]
+    },
+    {
+      "id": "a1-05-015",
+      "kind": "word",
+      "t": "table",
+      "s": "stůl",
+      "pos": "noun",
+      "ex": {
+        "t": "The keys are on the table.",
+        "s": "Klíče jsou na stole."
+      },
+      "tags": [
+        "furniture"
+      ]
+    },
+    {
+      "id": "a1-05-016",
+      "kind": "word",
+      "t": "bed",
+      "s": "postel",
+      "pos": "noun",
+      "ex": {
+        "t": "The bed is very big.",
+        "s": "Postel je hodně velká."
+      },
+      "tags": [
+        "furniture"
+      ]
+    },
+    {
+      "id": "a1-05-017",
+      "kind": "word",
+      "t": "wardrobe",
+      "s": "šatní skříň",
+      "pos": "noun",
+      "alt": [
+        "closet"
+      ],
+      "n": "Kuchyňská skříňka je cupboard.",
+      "ex": {
+        "t": "My clothes are in the wardrobe.",
+        "s": "Oblečení mám ve skříni."
+      },
+      "tags": [
+        "furniture"
+      ]
+    },
+    {
+      "id": "a1-05-018",
+      "kind": "word",
+      "t": "sofa",
+      "s": "gauč, pohovka",
+      "pos": "noun",
+      "alt": [
+        "couch",
+        "settee"
+      ],
+      "ex": {
+        "t": "The cat is on the sofa.",
+        "s": "Kočka je na gauči."
+      },
+      "tags": [
+        "furniture"
+      ]
+    },
+    {
+      "id": "a1-05-019",
+      "kind": "word",
+      "t": "window",
+      "s": "okno",
+      "pos": "noun",
+      "ex": {
+        "t": "The window is open.",
+        "s": "Okno je otevřené."
+      },
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-020",
+      "kind": "word",
+      "t": "door",
+      "s": "dveře",
+      "pos": "noun",
+      "n": "Jednotné číslo: the door = jedny dveře.",
+      "ex": {
+        "t": "The front door is blue.",
+        "s": "Vchodové dveře jsou modré."
+      },
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-021",
+      "kind": "word",
+      "t": "lamp",
+      "s": "lampa",
+      "pos": "noun",
+      "ex": {
+        "t": "There's a lamp next to the bed.",
+        "s": "Vedle postele je lampa."
+      },
+      "tags": [
+        "furniture"
+      ]
+    },
+    {
+      "id": "a1-05-022",
+      "kind": "word",
+      "t": "fridge",
+      "s": "lednice",
+      "pos": "noun",
+      "alt": [
+        "refrigerator"
+      ],
+      "ex": {
+        "t": "The milk is in the fridge.",
+        "s": "Mléko je v lednici."
+      },
+      "tags": [
+        "appliance"
+      ]
+    },
+    {
+      "id": "a1-05-023",
+      "kind": "word",
+      "t": "washing machine",
+      "s": "pračka",
+      "pos": "noun",
+      "n": "V britských bytech bývá pračka často v kuchyni.",
+      "ex": {
+        "t": "The washing machine is in the kitchen.",
+        "s": "Pračka je v kuchyni."
+      },
+      "tags": [
+        "appliance"
+      ]
+    },
+    {
+      "id": "a1-05-024",
+      "kind": "word",
+      "t": "cooker",
+      "s": "sporák",
+      "pos": "noun",
+      "alt": [
+        "stove"
+      ],
+      "n": "Pozor: a cooker je spotřebič, kuchař je a cook.",
+      "ex": {
+        "t": "The cooker is quite old.",
+        "s": "Sporák je dost starý."
+      },
+      "tags": [
+        "appliance"
+      ]
+    },
+    {
+      "id": "a1-05-025",
+      "kind": "word",
+      "t": "key",
+      "s": "klíč",
+      "pos": "noun",
+      "ex": {
+        "t": "Here are the keys.",
+        "s": "Tady jsou klíče."
+      },
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-026",
+      "kind": "word",
+      "t": "rent",
+      "s": "nájemné; pronajmout si",
+      "pos": "noun",
+      "n": "Také sloveso: rent a flat = pronajmout si byt.",
+      "ex": {
+        "t": "The rent is nine hundred pounds a month.",
+        "s": "Nájemné je devět set liber měsíčně."
+      },
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-027",
+      "kind": "word",
+      "t": "furniture",
+      "s": "nábytek",
+      "pos": "noun",
+      "n": "Nepočitatelné: some furniture, a piece of furniture – nikdy „furnitures“.",
+      "ex": {
+        "t": "The flat hasn't got any furniture.",
+        "s": "Byt nemá žádný nábytek."
+      },
+      "tags": [
+        "furniture"
+      ]
+    },
+    {
+      "id": "a1-05-028",
+      "kind": "word",
+      "t": "live",
+      "s": "bydlet, žít",
+      "pos": "verb",
+      "forms": "live, lived, lived",
+      "ex": {
+        "t": "I live in a flat in Bristol.",
+        "s": "Bydlím v bytě v Bristolu."
+      },
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-029",
+      "kind": "word",
+      "t": "big",
+      "s": "velký",
+      "pos": "adj",
+      "ex": {
+        "t": "The living room is big.",
+        "s": "Obývák je velký."
+      },
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-030",
+      "kind": "word",
+      "t": "small",
+      "s": "malý",
+      "pos": "adj",
+      "ex": {
+        "t": "The bathroom is very small.",
+        "s": "Koupelna je hodně malá."
+      },
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-031",
+      "kind": "word",
+      "t": "comfortable",
+      "s": "pohodlný",
+      "pos": "adj",
+      "n": "Vyslovuje se [ˈkʌmftəbl] – jen tři slabiky.",
+      "ex": {
+        "t": "The sofa is very comfortable.",
+        "s": "Gauč je moc pohodlný."
+      },
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-032",
+      "kind": "phrase",
+      "t": "Where do you live?",
+      "s": "Kde bydlíš?, Kde bydlíte?",
+      "pos": "phrase",
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-033",
+      "kind": "phrase",
+      "t": "I'm looking for a flat.",
+      "s": "Hledám byt.",
+      "pos": "phrase",
+      "alt": [
+        "I am looking for a flat."
+      ],
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-034",
+      "kind": "phrase",
+      "t": "How much is the rent?",
+      "s": "Kolik je nájemné?",
+      "pos": "phrase",
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-035",
+      "kind": "phrase",
+      "t": "Are bills included?",
+      "s": "Jsou v tom zahrnuté poplatky?",
+      "pos": "phrase",
+      "alt": [
+        "Are the bills included?"
+      ],
+      "n": "Bills = účty za energie, vodu, internet apod.",
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-036",
+      "kind": "phrase",
+      "t": "I'm at home.",
+      "s": "Jsem doma.",
+      "pos": "phrase",
+      "alt": [
+        "I am at home."
+      ],
+      "n": "Doma = at home, ale jít domů = go home (bez to).",
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-037",
+      "kind": "phrase",
+      "t": "The flat is on the ground floor.",
+      "s": "Byt je v přízemí.",
+      "pos": "phrase",
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-038",
+      "kind": "phrase",
+      "t": "Where's the toilet, please?",
+      "s": "Kde je prosím záchod?",
+      "pos": "phrase",
+      "alt": [
+        "Where is the toilet, please?",
+        "Where's the loo, please?",
+        "Where's the bathroom, please?"
+      ],
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-039",
+      "kind": "phrase",
+      "t": "Make yourself at home.",
+      "s": "Buď jako doma., Buďte jako doma.",
+      "pos": "phrase",
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-040",
+      "kind": "phrase",
+      "t": "Come in!",
+      "s": "Pojď dál!, Pojďte dál!",
+      "pos": "phrase",
+      "alt": [
+        "Come in, please."
+      ],
+      "tags": [
+        "home"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a1-05-g1",
+      "title": "there is / there are",
+      "body": [
+        {
+          "p": "Když říkáš, že něco někde **je** nebo **existuje**, angličtina začíná větu **there is** (jednotné číslo a nepočitatelné) nebo **there are** (množné číslo). Místo jde obvykle na konec: **There is a table in the kitchen.** = V kuchyni je stůl."
+        },
+        {
+          "table": [
+            [
+              "",
+              "jednotné číslo",
+              "množné číslo"
+            ],
+            [
+              "kladně",
+              "There is (There's) a sofa.",
+              "There are two bedrooms."
+            ],
+            [
+              "zápor",
+              "There isn't a garden.",
+              "There aren't any chairs."
+            ],
+            [
+              "otázka",
+              "Is there a balcony?",
+              "Are there any shops?"
+            ],
+            [
+              "krátká odpověď",
+              "Yes, there is. / No, there isn't.",
+              "Yes, there are. / No, there aren't."
+            ]
+          ]
+        },
+        {
+          "p": "Česká věta začíná často místem („V kuchyni je …“), anglická větou there is. Když už o věci mluvíme, pokračujeme zájmenem **it / they**: There's a big kitchen. **It's** very bright."
+        },
+        {
+          "ex": [
+            [
+              "There's a sofa in the living room.",
+              "V obýváku je gauč."
+            ],
+            [
+              "There are two bedrooms upstairs.",
+              "Nahoře jsou dvě ložnice."
+            ],
+            [
+              "Is there a washing machine? – No, there isn't.",
+              "Je tam pračka? – Ne, není."
+            ]
+          ]
+        },
+        {
+          "tip": "Na rozdíl od češtiny nestačí „Is a table in the kitchen.“ – anglická věta potřebuje podmět, a tím je tady there. V záporu a otázce s množným číslem přidej any: There aren't any chairs."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-05-g1-d1",
+          "kind": "choice",
+          "prompt": "___ a sofa in the living room.",
+          "cs": "V obýváku je gauč.",
+          "options": [
+            "There is",
+            "There are",
+            "It is"
+          ],
+          "answer": 0,
+          "explain": "Jedna věc: there is."
+        },
+        {
+          "id": "a1-05-g1-d2",
+          "kind": "choice",
+          "prompt": "There ___ two bedrooms.",
+          "cs": "Jsou tam dvě ložnice.",
+          "options": [
+            "is",
+            "are",
+            "be"
+          ],
+          "answer": 1,
+          "explain": "Množné číslo: there are."
+        },
+        {
+          "id": "a1-05-g1-d3",
+          "kind": "fill",
+          "prompt": "___ there a balcony?",
+          "cs": "Je tam balkon?",
+          "answers": [
+            "Is",
+            "is"
+          ],
+          "explain": "Otázka: Is there …?"
+        },
+        {
+          "id": "a1-05-g1-d4",
+          "kind": "choice",
+          "prompt": "Are there any chairs? – No, there ___.",
+          "cs": "Jsou tam židle? – Ne, nejsou.",
+          "options": [
+            "isn't",
+            "aren't",
+            "not"
+          ],
+          "answer": 1,
+          "explain": "Množné číslo: No, there aren't."
+        },
+        {
+          "id": "a1-05-g1-d5",
+          "kind": "fill",
+          "prompt": "There ___ a garden.",
+          "cs": "Není tam zahrada.",
+          "answers": [
+            "isn't",
+            "is not"
+          ],
+          "explain": "Zápor v jednotném čísle: there isn't."
+        },
+        {
+          "id": "a1-05-g1-d6",
+          "kind": "choice",
+          "prompt": "There's a big kitchen. ___ very bright.",
+          "cs": "Je tam velká kuchyně. Je hodně světlá.",
+          "options": [
+            "There's",
+            "It's",
+            "Is"
+          ],
+          "answer": 1,
+          "explain": "O věci, kterou už známe, mluvíme pomocí it: It's bright."
+        },
+        {
+          "id": "a1-05-g1-d7",
+          "kind": "order",
+          "words": [
+            "flat",
+            "in",
+            "washing",
+            "there",
+            "Is",
+            "a",
+            "machine",
+            "the"
+          ],
+          "answer": "Is there a washing machine in the flat?",
+          "cs": "Je v bytě pračka?"
+        },
+        {
+          "id": "a1-05-g1-d8",
+          "kind": "order",
+          "words": [
+            "the",
+            "chairs",
+            "are",
+            "There",
+            "four",
+            "in",
+            "kitchen"
+          ],
+          "answer": "There are four chairs in the kitchen.",
+          "cs": "V kuchyni jsou čtyři židle."
+        }
+      ]
+    },
+    {
+      "id": "a1-05-g2",
+      "title": "Předložky místa",
+      "body": [
+        {
+          "p": "Na otázku **Where?** (Kde?) odpovídáme předložkou místa. Na rozdíl od češtiny se za předložkou nic neskloňuje: on **the table**, under **the bed**, next to **the window**."
+        },
+        {
+          "table": [
+            [
+              "angličtina",
+              "čeština",
+              "příklad"
+            ],
+            [
+              "in",
+              "v",
+              "in the kitchen, in the fridge"
+            ],
+            [
+              "on",
+              "na",
+              "on the table, on the wall"
+            ],
+            [
+              "under",
+              "pod",
+              "under the bed"
+            ],
+            [
+              "next to",
+              "vedle",
+              "next to the window"
+            ],
+            [
+              "between",
+              "mezi",
+              "between the sofa and the door"
+            ],
+            [
+              "behind",
+              "za",
+              "behind the house"
+            ],
+            [
+              "in front of",
+              "před",
+              "in front of the house"
+            ],
+            [
+              "opposite",
+              "naproti",
+              "opposite the station"
+            ],
+            [
+              "above",
+              "nad",
+              "above the bed"
+            ]
+          ]
+        },
+        {
+          "p": "Některá česká spojení se překládají jinak: doma = **at home**, v práci = **at work**, na zahradě = **in the garden**, v prvním patře = **on the first floor**."
+        },
+        {
+          "ex": [
+            [
+              "The keys are on the table.",
+              "Klíče jsou na stole."
+            ],
+            [
+              "The cat is under the bed.",
+              "Kočka je pod postelí."
+            ],
+            [
+              "The bus stop is opposite our house.",
+              "Zastávka je naproti našemu domu."
+            ]
+          ]
+        },
+        {
+          "tip": "In front of = před (hned u něčeho), opposite = naproti (z druhé strany ulice). Na zahradě je in the garden, ne „on the garden“."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-05-g2-d1",
+          "kind": "choice",
+          "prompt": "The keys are ___ the table.",
+          "cs": "Klíče jsou na stole.",
+          "options": [
+            "on",
+            "in",
+            "at"
+          ],
+          "answer": 0,
+          "explain": "Na povrchu: on."
+        },
+        {
+          "id": "a1-05-g2-d2",
+          "kind": "choice",
+          "prompt": "The milk is ___ the fridge.",
+          "cs": "Mléko je v lednici.",
+          "options": [
+            "on",
+            "in",
+            "under"
+          ],
+          "answer": 1,
+          "explain": "Uvnitř: in."
+        },
+        {
+          "id": "a1-05-g2-d3",
+          "kind": "fill",
+          "prompt": "The cat is ___ the bed.",
+          "cs": "Kočka je pod postelí.",
+          "answers": [
+            "under"
+          ],
+          "explain": "Pod = under."
+        },
+        {
+          "id": "a1-05-g2-d4",
+          "kind": "choice",
+          "prompt": "The lamp is ___ the sofa and the window.",
+          "cs": "Lampa je mezi gaučem a oknem.",
+          "options": [
+            "next to",
+            "between",
+            "opposite"
+          ],
+          "answer": 1,
+          "explain": "Mezi dvěma věcmi: between … and …"
+        },
+        {
+          "id": "a1-05-g2-d5",
+          "kind": "choice",
+          "prompt": "Our flat is ___ the first floor.",
+          "cs": "Náš byt je v prvním patře.",
+          "options": [
+            "on",
+            "in",
+            "at"
+          ],
+          "answer": 0,
+          "explain": "U pater on: on the first floor. Přízemí je ground floor."
+        },
+        {
+          "id": "a1-05-g2-d6",
+          "kind": "fill",
+          "prompt": "The car park is ___ the house.",
+          "cs": "Parkoviště je za domem.",
+          "answers": [
+            "behind"
+          ],
+          "explain": "Za = behind."
+        },
+        {
+          "id": "a1-05-g2-d7",
+          "kind": "choice",
+          "prompt": "The bus stop is ___ our house, across the road.",
+          "cs": "Zastávka je naproti našemu domu, přes silnici.",
+          "options": [
+            "in front of",
+            "opposite",
+            "behind"
+          ],
+          "answer": 1,
+          "explain": "Z druhé strany ulice: opposite."
+        },
+        {
+          "id": "a1-05-g2-d8",
+          "kind": "order",
+          "words": [
+            "the",
+            "next",
+            "bathroom",
+            "The",
+            "is",
+            "to",
+            "bedroom"
+          ],
+          "answer": "The bathroom is next to the bedroom.",
+          "cs": "Koupelna je vedle ložnice."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a1-05-r1",
+      "title": "A flat in Bristol",
+      "text": "Petra and Tomáš need a flat in Bristol. They find an advert online: ‘Flat to rent. One bedroom, second floor. Rent: £950 a month.’ The flat has got a big kitchen, a living room, a bedroom and a bathroom. In the kitchen there is a table with four chairs. In the living room there is a comfortable sofa. There is a balcony, but there isn't a garden. Bills aren't included. Petra is happy because the flat is very bright. Tomáš says: ‘It's near the station. That's good.’",
+      "glossary": [
+        {
+          "t": "need",
+          "s": "potřebují"
+        },
+        {
+          "t": "find",
+          "s": "najdou"
+        },
+        {
+          "t": "advert",
+          "s": "inzerát"
+        },
+        {
+          "t": "online",
+          "s": "na internetu"
+        },
+        {
+          "t": "to rent",
+          "s": "k pronájmu"
+        },
+        {
+          "t": "bright",
+          "s": "světlý"
+        },
+        {
+          "t": "near",
+          "s": "blízko"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How much is the rent?",
+          "options": [
+            "£590 a month",
+            "£950 a month",
+            "£950 a week"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Is there a garden?",
+          "options": [
+            "Yes, there is.",
+            "No, there isn't."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why is Petra happy?",
+          "options": [
+            "The flat is bright.",
+            "The flat is cheap.",
+            "There is a garden."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where is the flat?",
+          "options": [
+            "Near the station",
+            "Next to a park",
+            "On the ground floor"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "Petra a Tomáš potřebují byt v Bristolu. Na internetu najdou inzerát: „Byt k pronájmu. Jedna ložnice, druhé patro. Nájemné: 950 liber měsíčně.“ Byt má velkou kuchyň, obývací pokoj, ložnici a koupelnu. V kuchyni je stůl se čtyřmi židlemi. V obýváku je pohodlný gauč. Je tam balkon, ale zahrada ne. Poplatky nejsou zahrnuté. Petra je ráda, protože byt je hodně světlý. Tomáš říká: „Je blízko nádraží. To je dobře.“"
+    },
+    {
+      "id": "a1-05-r2",
+      "title": "Viewing a flat in Glasgow",
+      "text": "A: Hello, Mrs Campbell. I'm here about the flat.\nB: Hello! Come in, please.\nA: Thank you. Oh, the kitchen is nice. Is the flat furnished?\nB: Yes, it is. In the kitchen there's a fridge and a cooker, and in the bedroom there's a bed and a wardrobe.\nA: Is there a washing machine in the bathroom?\nB: No, the washing machine is in the kitchen, next to the fridge.\nA: How much is the rent?\nB: Eight hundred pounds a month. Bills aren't included.\nA: OK. Is there a car park?\nB: No, but there's parking in the street, in front of the house.",
+      "glossary": [
+        {
+          "t": "I'm here about the flat.",
+          "s": "Jdu kvůli bytu."
+        },
+        {
+          "t": "Come in.",
+          "s": "Pojďte dál."
+        },
+        {
+          "t": "furnished",
+          "s": "zařízený"
+        },
+        {
+          "t": "cooker",
+          "s": "sporák"
+        },
+        {
+          "t": "car park",
+          "s": "parkoviště"
+        },
+        {
+          "t": "parking",
+          "s": "parkování, místo k parkování"
+        },
+        {
+          "t": "in the street",
+          "s": "na ulici"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Is the flat furnished?",
+          "options": [
+            "Yes, it is.",
+            "No, it isn't."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where is the washing machine?",
+          "options": [
+            "In the bathroom",
+            "In the kitchen",
+            "In the bedroom"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How much is the rent?",
+          "options": [
+            "£800 a month",
+            "£80 a week",
+            "£1,800 a month"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where is the parking?",
+          "options": [
+            "Behind the house",
+            "In the street",
+            "In a car park"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "A: Dobrý den, paní Campbellová. Jdu kvůli bytu.\nB: Dobrý den! Pojďte dál, prosím.\nA: Děkuji. Ó, kuchyně je hezká. Je byt zařízený?\nB: Ano. V kuchyni je lednice a sporák a v ložnici postel a skříň.\nA: Je v koupelně pračka?\nB: Ne, pračka je v kuchyni, vedle lednice.\nA: Kolik je nájemné?\nB: Osm set liber měsíčně. Poplatky nejsou zahrnuté.\nA: Dobře. Je tu parkoviště?\nB: Ne, ale dá se parkovat na ulici před domem."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a1-05-s1",
+      "task": "Popiš svůj byt nebo dům: kde je, kolik má místností a co je kde. (4–6 vět)",
+      "useful": [
+        "I live in a flat / house in …",
+        "There is / There are …",
+        "The kitchen is next to …",
+        "It's on the … floor."
+      ],
+      "model": "I live in a small flat in Leeds. It's on the second floor. There are two rooms: a living room and a bedroom. There's a small kitchen next to the living room. There isn't a balcony, but there's a park opposite the house."
+    },
+    {
+      "id": "a1-05-s2",
+      "task": "Hledáš byt k pronájmu. Představ se pronajímateli a zeptej se na nájemné, poplatky, balkon a parkování. (4–5 otázek/vět)",
+      "useful": [
+        "I'm here about the flat.",
+        "How much is the rent?",
+        "Are bills included?",
+        "Is there a balcony / a car park?"
+      ],
+      "model": "Hello, my name is Tomáš. I'm here about the flat. How much is the rent? Are bills included? Is there a balcony? And is there a car park?"
+    },
+    {
+      "id": "a1-05-s3",
+      "task": "Řekni, co u tebe doma je a co tam není. Použij there is / there isn't a there are / there aren't any. (4–5 vět)",
+      "useful": [
+        "There's a …",
+        "There are some …",
+        "There isn't a …",
+        "There aren't any …"
+      ],
+      "model": "In my flat there's a big table and four chairs. There are some books in the living room. There isn't a dishwasher. There aren't any pictures on the walls."
+    }
+  ]
+}

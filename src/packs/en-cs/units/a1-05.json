@@ -1,0 +1,147 @@
+{
+  "id": "a1-05",
+  "level": "A1",
+  "order": 5,
+  "title": { "t": "Domov a bydlení", "s": "Home" },
+  "intro": "Rooms, furniture and looking for a flat. You learn how to say where something is (v kuchyni, na stole) with the locative case, and how to say what you have and don't have with mít / nemít.",
+  "items": [
+    { "id": "a1-05-001", "kind": "word", "t": "dům", "s": "house", "pos": "noun", "g": "m", "forms": "dům, domu", "n": "Ů changes to o in other forms: dům → v domě. Doma = at home, domů = (to) home.", "ex": { "t": "Bydlíme v malém domě.", "s": "We live in a small house." }, "tags": ["home"] },
+    { "id": "a1-05-002", "kind": "word", "t": "byt", "s": "flat, apartment", "pos": "noun", "g": "m", "forms": "byt, bytu", "n": "Flats are described by rooms + kitchen: 2+1 (two rooms and a kitchen), 2+kk (two rooms with a kitchenette, kuchyňský kout).", "ex": { "t": "Hledám byt v centru.", "s": "I'm looking for a flat in the centre." }, "tags": ["home"] },
+    { "id": "a1-05-003", "kind": "word", "t": "pokoj", "s": "room", "pos": "noun", "g": "m", "forms": "pokoj, pokoje", "n": "Also a hotel room. In a room = v pokoji.", "ex": { "t": "Můj pokoj je malý.", "s": "My room is small." }, "tags": ["home"] },
+    { "id": "a1-05-004", "kind": "word", "t": "kuchyň", "s": "kitchen", "pos": "noun", "g": "f", "forms": "kuchyň, kuchyně", "alt": ["kuchyně"], "n": "Both kuchyň and kuchyně are correct. In the kitchen = v kuchyni.", "ex": { "t": "Kuchyň je nová.", "s": "The kitchen is new." }, "tags": ["rooms"] },
+    { "id": "a1-05-005", "kind": "word", "t": "obývací pokoj", "s": "living room", "pos": "noun", "g": "m", "forms": "obývací pokoj, obývacího pokoje", "alt": ["obývák"], "n": "Spoken: obývák.", "ex": { "t": "Televize je v obývacím pokoji.", "s": "The TV is in the living room." }, "tags": ["rooms"] },
+    { "id": "a1-05-006", "kind": "word", "t": "ložnice", "s": "bedroom", "pos": "noun", "g": "f", "forms": "ložnice, ložnice", "ex": { "t": "Ložnice má velké okno.", "s": "The bedroom has a big window." }, "tags": ["rooms"] },
+    { "id": "a1-05-007", "kind": "word", "t": "koupelna", "s": "bathroom", "pos": "noun", "g": "f", "forms": "koupelna, koupelny", "n": "In Czech flats the toilet is often a separate room.", "ex": { "t": "Pračka je v koupelně.", "s": "The washing machine is in the bathroom." }, "tags": ["rooms"] },
+    { "id": "a1-05-008", "kind": "word", "t": "záchod", "s": "toilet", "pos": "noun", "g": "m", "forms": "záchod, záchodu", "alt": ["toaleta", "WC"], "n": "WC is read 'vé cé'. Toalety is the polite word in public places.", "ex": { "t": "Promiňte, kde je záchod?", "s": "Excuse me, where is the toilet?" }, "tags": ["rooms"] },
+    { "id": "a1-05-009", "kind": "word", "t": "chodba", "s": "hall, corridor", "pos": "noun", "g": "f", "forms": "chodba, chodby", "n": "Also předsíň for the entrance hall of a flat.", "ex": { "t": "Boty jsou na chodbě.", "s": "The shoes are in the hall." }, "tags": ["rooms"] },
+    { "id": "a1-05-010", "kind": "word", "t": "balkon", "s": "balcony", "pos": "noun", "g": "m", "forms": "balkon, balkonu", "alt": ["balkón"], "n": "On the balcony = na balkoně.", "ex": { "t": "Snídáme na balkoně.", "s": "We have breakfast on the balcony." }, "tags": ["home"] },
+    { "id": "a1-05-011", "kind": "word", "t": "zahrada", "s": "garden", "pos": "noun", "g": "f", "forms": "zahrada, zahrady", "n": "In the garden = na zahradě (with na!).", "ex": { "t": "Děti jsou na zahradě.", "s": "The children are in the garden." }, "tags": ["home"] },
+    { "id": "a1-05-012", "kind": "word", "t": "patro", "s": "floor, storey", "pos": "noun", "g": "n", "forms": "patro, patra", "n": "Czech counts like British English: přízemí = ground floor, první patro = first floor (one up).", "ex": { "t": "Bydlím ve druhém patře.", "s": "I live on the second floor." }, "tags": ["home"] },
+    { "id": "a1-05-013", "kind": "word", "t": "židle", "s": "chair", "pos": "noun", "g": "f", "forms": "židle, židle", "ex": { "t": "V kuchyni jsou čtyři židle.", "s": "There are four chairs in the kitchen." }, "tags": ["furniture"] },
+    { "id": "a1-05-014", "kind": "word", "t": "stůl", "s": "table; desk", "pos": "noun", "g": "m", "forms": "stůl, stolu", "n": "Ů changes to o: on the table = na stole.", "ex": { "t": "Klíč je na stole.", "s": "The key is on the table." }, "tags": ["furniture"] },
+    { "id": "a1-05-015", "kind": "word", "t": "postel", "s": "bed", "pos": "noun", "g": "f", "forms": "postel, postele", "n": "Feminine although it ends in a consonant. In bed = v posteli.", "ex": { "t": "Postel je pohodlná.", "s": "The bed is comfortable." }, "tags": ["furniture"] },
+    { "id": "a1-05-016", "kind": "word", "t": "skříň", "s": "wardrobe, cupboard", "pos": "noun", "g": "f", "forms": "skříň, skříně", "n": "In the wardrobe = ve skříni.", "ex": { "t": "Oblečení je ve skříni.", "s": "The clothes are in the wardrobe." }, "tags": ["furniture"] },
+    { "id": "a1-05-017", "kind": "word", "t": "gauč", "s": "sofa, couch", "pos": "noun", "g": "m", "forms": "gauč, gauče", "alt": ["pohovka"], "ex": { "t": "Kočka spí na gauči.", "s": "The cat is sleeping on the sofa." }, "tags": ["furniture"] },
+    { "id": "a1-05-018", "kind": "word", "t": "okno", "s": "window", "pos": "noun", "g": "n", "forms": "okno, okna", "ex": { "t": "Okno je otevřené.", "s": "The window is open." }, "tags": ["home"] },
+    { "id": "a1-05-019", "kind": "word", "t": "dveře", "s": "door", "pos": "noun", "g": "pl", "forms": "dveře, dveří", "n": "Always plural in Czech, even for one door: Dveře jsou zavřené.", "ex": { "t": "Dveře jsou zavřené.", "s": "The door is closed." }, "tags": ["home"] },
+    { "id": "a1-05-020", "kind": "word", "t": "lampa", "s": "lamp", "pos": "noun", "g": "f", "forms": "lampa, lampy", "n": "Světlo = light.", "ex": { "t": "Lampa je vedle postele.", "s": "The lamp is next to the bed." }, "tags": ["furniture"] },
+    { "id": "a1-05-021", "kind": "word", "t": "lednička", "s": "fridge", "pos": "noun", "g": "f", "forms": "lednička, ledničky", "alt": ["lednice"], "ex": { "t": "Mléko je v ledničce.", "s": "The milk is in the fridge." }, "tags": ["appliances"] },
+    { "id": "a1-05-022", "kind": "word", "t": "pračka", "s": "washing machine", "pos": "noun", "g": "f", "forms": "pračka, pračky", "ex": { "t": "Máte pračku?", "s": "Do you have a washing machine?" }, "tags": ["appliances"] },
+    { "id": "a1-05-023", "kind": "word", "t": "klíč", "s": "key", "pos": "noun", "g": "m", "forms": "klíč, klíče", "ex": { "t": "Kde je můj klíč?", "s": "Where is my key?" }, "tags": ["home"] },
+    { "id": "a1-05-024", "kind": "word", "t": "nájem", "s": "rent", "pos": "noun", "g": "m", "forms": "nájem, nájmu", "alt": ["nájemné"], "n": "Poplatky = utilities and service charges, often paid on top of the rent.", "ex": { "t": "Nájem je dvanáct tisíc měsíčně.", "s": "The rent is twelve thousand a month." }, "tags": ["renting"] },
+    { "id": "a1-05-025", "kind": "word", "t": "bydlet", "s": "to live (somewhere)", "pos": "verb", "forms": "bydlet, bydlím", "n": "For where you live use bydlet. Žít = to live, to be alive.", "ex": { "t": "Bydlím v Olomouci.", "s": "I live in Olomouc." }, "tags": ["home"] },
+    { "id": "a1-05-026", "kind": "word", "t": "hledat", "s": "to look for", "pos": "verb", "forms": "hledat, hledám", "ex": { "t": "Hledám klíč.", "s": "I'm looking for my key." }, "tags": ["renting"] },
+    { "id": "a1-05-027", "kind": "word", "t": "velký", "s": "big, large", "pos": "adj", "forms": "velký, velká, velké", "ex": { "t": "Máme velkou zahradu.", "s": "We have a big garden." }, "tags": ["description"] },
+    { "id": "a1-05-028", "kind": "word", "t": "nový", "s": "new", "pos": "adj", "forms": "nový, nová, nové", "ex": { "t": "To je nový dům.", "s": "That is a new house." }, "tags": ["description"] },
+    { "id": "a1-05-029", "kind": "word", "t": "světlý", "s": "bright, light", "pos": "adj", "forms": "světlý, světlá, světlé", "n": "Opposite: tmavý (dark).", "ex": { "t": "Byt je světlý a tichý.", "s": "The flat is bright and quiet." }, "tags": ["description"] },
+    { "id": "a1-05-030", "kind": "word", "t": "pohodlný", "s": "comfortable", "pos": "adj", "forms": "pohodlný, pohodlná, pohodlné", "ex": { "t": "Ten gauč je pohodlný.", "s": "That sofa is comfortable." }, "tags": ["description"] },
+    { "id": "a1-05-031", "kind": "word", "t": "doma", "s": "at home", "pos": "adv", "n": "Where? doma (at home). Where to? domů (home).", "ex": { "t": "Večer jsem doma.", "s": "In the evening I'm at home." }, "tags": ["home"] },
+    { "id": "a1-05-032", "kind": "phrase", "t": "Kde bydlíš?", "s": "Where do you live?", "pos": "phrase", "n": "Formal: Kde bydlíte?", "tags": ["home"] },
+    { "id": "a1-05-033", "kind": "phrase", "t": "Hledám byt.", "s": "I'm looking for a flat.", "pos": "phrase", "tags": ["renting"] },
+    { "id": "a1-05-034", "kind": "phrase", "t": "Kolik stojí nájem?", "s": "How much is the rent?", "pos": "phrase", "tags": ["renting"] },
+    { "id": "a1-05-035", "kind": "phrase", "t": "Jsou v tom zahrnuté poplatky?", "s": "Are utilities included?", "pos": "phrase", "n": "Literally 'Are the charges included in it?'.", "tags": ["renting"] },
+    { "id": "a1-05-036", "kind": "phrase", "t": "Byt je v přízemí.", "s": "The flat is on the ground floor.", "pos": "phrase", "tags": ["home"] },
+    { "id": "a1-05-037", "kind": "phrase", "t": "Nemám balkon.", "s": "I don't have a balcony.", "pos": "phrase", "tags": ["home"] },
+    { "id": "a1-05-038", "kind": "phrase", "t": "Pojďte dál!", "s": "Come in!", "pos": "phrase", "n": "To a friend: Pojď dál!", "tags": ["guests"] },
+    { "id": "a1-05-039", "kind": "phrase", "t": "Buďte jako doma.", "s": "Make yourself at home.", "pos": "phrase", "n": "To a friend: Buď jako doma.", "tags": ["guests"] },
+    { "id": "a1-05-040", "kind": "phrase", "t": "Kde je záchod?", "s": "Where is the toilet?", "pos": "phrase", "tags": ["home"] }
+  ],
+  "grammar": [
+    {
+      "id": "a1-05-g1",
+      "title": "The locative with v / na (Kde? – Where?)",
+      "body": [
+        { "p": "To say **where** something is, Czech uses **v** (in) or **na** (on, at) + a special case, the **locative**. The noun changes its ending: Praha → v Praze, stůl → na stole, kuchyň → v kuchyni." },
+        { "table": [["noun", "ending", "Kde?"], ["byt, obchod (m)", "-ě / -e", "v bytě, v obchodě"], ["pokoj, gauč (m, soft)", "-i", "v pokoji, na gauči"], ["dům, stůl (m)", "-ě / -e, ů → o", "v domě, na stole"], ["okno, patro (n)", "-ě / -e", "v okně, v patře"], ["koupelna, zahrada (f -a)", "-ě / -e", "v koupelně, na zahradě"], ["ložnice, kuchyň, postel (f soft)", "-i", "v ložnici, v kuchyni, v posteli"]] },
+        { "p": "Before -e / -ě some consonants change: **h → z** (Praha → v Praze), **k → c** (lednička → v ledničce), **r → ř** (sestra → o sestře), **ch → š** (střecha → na střeše). Don't worry: learn the common places as chunks." },
+        { "p": "**v or na?** **v** = inside (v kuchyni, v Brně). **na** = on a surface, and with some places you just have to learn: **na** stole, **na** balkoně, **na** zahradě, **na** chodbě, **na** poště, **na** nádraží." },
+        { "p": "**v** becomes **ve** when the next word starts with v, f, s, z, š, ž or a group of consonants: **ve** skříni, **ve** druhém patře, **ve** Zlíně." },
+        { "ex": [["Bydlím v Praze.", "I live in Prague."], ["Klíč je na stole.", "The key is on the table."], ["Mléko je v ledničce.", "The milk is in the fridge."]] },
+        { "tip": "Town names you need often: v Praze, v Brně, v Plzni, v Olomouci, v Ostravě, v Českých Budějovicích." }
+      ],
+      "drills": [
+        { "id": "a1-05-g1-d1", "kind": "choice", "prompt": "Máma je v ___.", "cs": "Mum is in the kitchen.", "options": ["kuchyň", "kuchyni", "kuchyně"], "answer": 1, "explain": "Soft feminine → -i: v kuchyni." },
+        { "id": "a1-05-g1-d2", "kind": "choice", "prompt": "Klíč je na ___.", "cs": "The key is on the table.", "options": ["stůl", "stole", "stolu"], "answer": 1, "explain": "stůl → na stole (ů changes to o)." },
+        { "id": "a1-05-g1-d3", "kind": "fill", "prompt": "Děti jsou na ___.", "cs": "The children are in the garden.", "answers": ["zahradě"], "explain": "Garden takes na: na zahradě." },
+        { "id": "a1-05-g1-d4", "kind": "fill", "prompt": "Bydlím v ___.", "cs": "I live in Prague.", "answers": ["Praze"], "explain": "Praha → v Praze (h changes to z)." },
+        { "id": "a1-05-g1-d5", "kind": "choice", "prompt": "Lampa je v ___.", "cs": "The lamp is in the bedroom.", "options": ["ložnice", "ložnici", "ložnicí"], "answer": 1, "explain": "Soft feminine -e → -i: v ložnici." },
+        { "id": "a1-05-g1-d6", "kind": "choice", "prompt": "Tomáš je ___ balkoně.", "cs": "Tomáš is on the balcony.", "options": ["v", "na"], "answer": 1, "explain": "On the balcony = na balkoně." },
+        { "id": "a1-05-g1-d7", "kind": "order", "words": ["v", "koupelně", "Pračka", "je"], "answer": "Pračka je v koupelně", "cs": "The washing machine is in the bathroom.", "explain": "koupelna → v koupelně." },
+        { "id": "a1-05-g1-d8", "kind": "fill", "prompt": "Kočka spí v ___.", "cs": "The cat is sleeping in the bed.", "answers": ["posteli"], "explain": "postel is feminine → v posteli." }
+      ]
+    },
+    {
+      "id": "a1-05-g2",
+      "title": "Mít / nemít (to have / not to have)",
+      "body": [
+        { "p": "**Mít** is a regular -á- verb. The negative is again **ne-** written together with the verb." },
+        { "table": [["", "mít", "nemít"], ["já", "mám", "nemám"], ["ty", "máš", "nemáš"], ["on, ona, ono", "má", "nemá"], ["my", "máme", "nemáme"], ["vy", "máte", "nemáte"], ["oni", "mají", "nemají"]] },
+        { "p": "What you have is in the **accusative** (unit 4): Mám zahrad**u**. Nemám pračk**u**. Masculine things and neuter nouns don't change: Mám balkon. Nemám auto." },
+        { "p": "Czech often uses **mít** where English says 'there is': **Byt má dva pokoje.** = The flat has two rooms / There are two rooms in the flat. **Nemáme výtah.** = There is no lift." },
+        { "p": "Mít is also used in many fixed phrases: **mít čas** (to have time), **mít hlad** (to be hungry), **mít žízeň** (to be thirsty)." },
+        { "ex": [["Máte balkon?", "Do you have a balcony?"], ["Ne, nemáme, ale máme zahradu.", "No, we don't, but we have a garden."], ["Pokoj nemá okno.", "The room has no window."]] },
+        { "tip": "In older texts you may see the genitive after a negative (Nemám času). Today the accusative is normal: Nemám čas." }
+      ],
+      "drills": [
+        { "id": "a1-05-g2-d1", "kind": "choice", "prompt": "___ velký byt.", "cs": "We have a big flat.", "options": ["Mám", "Máme", "Mají"], "answer": 1, "explain": "My → máme." },
+        { "id": "a1-05-g2-d2", "kind": "fill", "prompt": "Oni ___ zahradu.", "cs": "They have a garden.", "answers": ["mají"], "explain": "Oni → mají." },
+        { "id": "a1-05-g2-d3", "kind": "choice", "prompt": "Bohužel ___ balkon.", "cs": "Unfortunately I don't have a balcony.", "options": ["nemám", "nejsem", "není"], "answer": 0, "explain": "Not to have = nemít: já nemám." },
+        { "id": "a1-05-g2-d4", "kind": "fill", "prompt": "___ pračku?", "cs": "Do you have a washing machine? (formal)", "answers": ["máte"], "explain": "Formal vy → máte." },
+        { "id": "a1-05-g2-d5", "kind": "choice", "prompt": "Byt nemá ___.", "cs": "The flat has no kitchen.", "options": ["kuchyň", "kuchyni", "kuchyňu"], "answer": 0, "explain": "Feminine nouns ending in a consonant don't change in the accusative: kuchyň." },
+        { "id": "a1-05-g2-d6", "kind": "order", "words": ["nemá", "Pokoj", "okno"], "answer": "Pokoj nemá okno", "cs": "The room has no window.", "explain": "Neuter okno doesn't change in the accusative." },
+        { "id": "a1-05-g2-d7", "kind": "fill", "prompt": "Petr ___ klíč.", "cs": "Petr doesn't have a key.", "answers": ["nemá"], "explain": "On → nemá." },
+        { "id": "a1-05-g2-d8", "kind": "order", "words": ["čas", "Nemáme", "dnes"], "answer": "Dnes nemáme čas", "cs": "We don't have time today.", "explain": "Nemít + accusative: čas." }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a1-05-r1",
+      "title": "Můj byt v Brně",
+      "text": "Bydlím v Brně, v centru. Mám malý byt 2+kk ve třetím patře. V obývacím pokoji je gauč, stůl a dvě židle. Kuchyňský kout je také v obývacím pokoji. V ložnici mám postel a velkou skříň. Koupelna je malá, ale má okno. Pračka je v koupelně. Byt nemá balkon, ale je světlý a tichý. Moje kamarádka Jitka bydlí v domě na kraji města. Má velkou zahradu a psa.",
+      "glossary": [
+        { "t": "v centru", "s": "in the centre" },
+        { "t": "2+kk (dva plus ka ka)", "s": "two rooms with a kitchenette" },
+        { "t": "ve třetím patře", "s": "on the third floor" },
+        { "t": "kuchyňský kout", "s": "kitchenette, kitchen corner" },
+        { "t": "tichý", "s": "quiet" },
+        { "t": "na kraji města", "s": "on the edge of town" },
+        { "t": "pes, psa", "s": "dog (after má)" }
+      ],
+      "questions": [
+        { "q": "Kde je byt?", "options": ["V centru Brna", "Na kraji města", "V Praze"], "answer": 0 },
+        { "q": "Ve kterém patře je byt?", "options": ["V prvním", "Ve druhém", "Ve třetím"], "answer": 2 },
+        { "q": "Kde je pračka?", "options": ["V kuchyni", "V koupelně", "V ložnici"], "answer": 1 },
+        { "q": "Co byt nemá?", "options": ["Okno", "Balkon", "Gauč"], "answer": 1 }
+      ],
+      "translation": "I live in Brno, in the centre. I have a small 2+kk flat on the third floor. In the living room there is a sofa, a table and two chairs. The kitchenette is also in the living room. In the bedroom I have a bed and a big wardrobe. The bathroom is small, but it has a window. The washing machine is in the bathroom. The flat has no balcony, but it is bright and quiet. My friend Jitka lives in a house on the edge of town. She has a big garden and a dog."
+    },
+    {
+      "id": "a1-05-r2",
+      "title": "Prohlídka bytu v Ostravě",
+      "text": "A: Dobrý den, jsem Martin Král. Hledám byt.\nB: Dobrý den, pojďte dál. Tady je chodba a vlevo je koupelna se záchodem.\nA: Kde je kuchyň?\nB: Kuchyň je vpravo. Je malá, ale má ledničku i pračku.\nA: A pokoj?\nB: Pokoj je tady. Je velký a má balkon.\nA: Hezký! Kolik stojí nájem?\nB: Dvanáct tisíc korun měsíčně a poplatky jsou tři tisíce.\nA: Hm, to je dost. Můžu se ještě podívat na balkon?\nB: Samozřejmě.",
+      "glossary": [
+        { "t": "prohlídka bytu", "s": "flat viewing" },
+        { "t": "vlevo / vpravo", "s": "on the left / on the right" },
+        { "t": "se záchodem", "s": "with a toilet" },
+        { "t": "i", "s": "and also, as well as" },
+        { "t": "tisíc", "s": "thousand" },
+        { "t": "měsíčně", "s": "a month, monthly" },
+        { "t": "to je dost", "s": "that's quite a lot" },
+        { "t": "Můžu se podívat …?", "s": "Can I have a look …?" },
+        { "t": "samozřejmě", "s": "of course" }
+      ],
+      "questions": [
+        { "q": "Kde je koupelna?", "options": ["Vlevo", "Vpravo", "Na balkoně"], "answer": 0 },
+        { "q": "Co má kuchyň?", "options": ["Balkon", "Ledničku a pračku", "Gauč"], "answer": 1 },
+        { "q": "Kolik stojí nájem?", "options": ["Tři tisíce korun", "Dvanáct tisíc korun", "Sto korun"], "answer": 1 }
+      ],
+      "translation": "A: Hello, I'm Martin Král. I'm looking for a flat.\nB: Hello, come in. Here is the hall, and on the left is the bathroom with a toilet.\nA: Where is the kitchen?\nB: The kitchen is on the right. It's small, but it has a fridge and a washing machine.\nA: And the room?\nB: The room is here. It's big and it has a balcony.\nA: Nice! How much is the rent?\nB: Twelve thousand crowns a month, and the utilities are three thousand.\nA: Hm, that's quite a lot. Can I have another look at the balcony?\nB: Of course."
+    }
+  ],
+  "speaking": [
+    { "id": "a1-05-s1", "task": "Describe your home: house or flat, which floor, the rooms, and what is in them. (5–6 sentences)", "useful": ["Bydlím v bytě / v domě.", "Byt je ve … patře.", "V obývacím pokoji je …", "V kuchyni mám …", "Byt je malý / velký / světlý."], "model": "Bydlím v bytě v Plzni. Byt je ve druhém patře. Má dva pokoje, kuchyň a koupelnu. V obývacím pokoji je gauč a velký stůl. V ložnici mám postel a skříň. Byt je malý, ale světlý." },
+    { "id": "a1-05-s2", "task": "Say what your home has and what it doesn't have (balcony, garden, washing machine, lift …).", "useful": ["Mám …", "Nemám …", "Byt má …", "Byt nemá …", "ale"], "model": "Můj byt má balkon, ale nemá zahradu. V kuchyni mám ledničku a v koupelně pračku. Nemám gauč, ale mám dvě pohodlné židle." },
+    { "id": "a1-05-s3", "task": "You phone about a flat for rent. Ask about the rent, the utilities, the floor and the balcony.", "useful": ["Hledám byt.", "Kolik stojí nájem?", "Jsou v tom zahrnuté poplatky?", "Ve kterém patře je byt?", "Má byt balkon?"], "model": "Dobrý den, hledám byt. Kolik stojí nájem? Jsou v tom zahrnuté poplatky? Ve kterém patře je byt? A má balkon?" }
+  ]
+}

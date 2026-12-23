@@ -1,0 +1,1160 @@
+{
+  "id": "a1-03",
+  "level": "A1",
+  "order": 3,
+  "title": {
+    "t": "Family and people",
+    "s": "Rodina a lidé"
+  },
+  "intro": "Naučíš se mluvit o rodině, věku a povolání. Angličtina nemá zájmeno „svůj“ a věk vyjadřuje slovesem být: I'm thirty.",
+  "items": [
+    {
+      "id": "a1-03-001",
+      "kind": "word",
+      "t": "family",
+      "s": "rodina",
+      "pos": "noun",
+      "ex": {
+        "t": "My family is in Brno.",
+        "s": "Moje rodina je v Brně."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-002",
+      "kind": "word",
+      "t": "mum",
+      "s": "máma, maminka",
+      "pos": "noun",
+      "alt": [
+        "mother",
+        "mom"
+      ],
+      "n": "Mum je britské, mom americké; formálně mother.",
+      "ex": {
+        "t": "My mum is a nurse.",
+        "s": "Moje máma je zdravotní sestra."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-003",
+      "kind": "word",
+      "t": "dad",
+      "s": "táta",
+      "pos": "noun",
+      "alt": [
+        "father"
+      ],
+      "n": "Formálně father.",
+      "ex": {
+        "t": "My dad is sixty.",
+        "s": "Mému tátovi je šedesát."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-004",
+      "kind": "word",
+      "t": "parents",
+      "s": "rodiče",
+      "pos": "noun",
+      "n": "Jen otec a matka. Příbuzní jsou relatives.",
+      "ex": {
+        "t": "My parents live in Olomouc.",
+        "s": "Moji rodiče bydlí v Olomouci."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-005",
+      "kind": "word",
+      "t": "brother",
+      "s": "bratr",
+      "pos": "noun",
+      "ex": {
+        "t": "I've got one brother.",
+        "s": "Mám jednoho bratra."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-006",
+      "kind": "word",
+      "t": "sister",
+      "s": "sestra",
+      "pos": "noun",
+      "n": "Zdravotní sestra je nurse.",
+      "ex": {
+        "t": "My sister is in Prague.",
+        "s": "Moje sestra je v Praze."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-007",
+      "kind": "word",
+      "t": "son",
+      "s": "syn",
+      "pos": "noun",
+      "ex": {
+        "t": "Our son is ten.",
+        "s": "Našemu synovi je deset."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-008",
+      "kind": "word",
+      "t": "daughter",
+      "s": "dcera",
+      "pos": "noun",
+      "n": "Vyslovuje se [ˈdɔːtə], gh se nečte.",
+      "ex": {
+        "t": "Their daughter is a student.",
+        "s": "Jejich dcera je studentka."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-009",
+      "kind": "word",
+      "t": "child",
+      "s": "dítě",
+      "pos": "noun",
+      "forms": "child, children",
+      "ex": {
+        "t": "Their child is two.",
+        "s": "Jejich dítěti jsou dva roky."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-010",
+      "kind": "word",
+      "t": "baby",
+      "s": "miminko",
+      "pos": "noun",
+      "forms": "baby, babies",
+      "ex": {
+        "t": "The baby is asleep.",
+        "s": "Miminko spí."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-011",
+      "kind": "word",
+      "t": "husband",
+      "s": "manžel",
+      "pos": "noun",
+      "ex": {
+        "t": "My husband is Scottish.",
+        "s": "Můj manžel je Skot."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-012",
+      "kind": "word",
+      "t": "wife",
+      "s": "manželka",
+      "pos": "noun",
+      "forms": "wife, wives",
+      "ex": {
+        "t": "This is my wife, Eva.",
+        "s": "To je moje manželka Eva."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-013",
+      "kind": "word",
+      "t": "man",
+      "s": "muž",
+      "pos": "noun",
+      "forms": "man, men",
+      "ex": {
+        "t": "Who is that man?",
+        "s": "Kdo je ten muž?"
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-014",
+      "kind": "word",
+      "t": "woman",
+      "s": "žena",
+      "pos": "noun",
+      "forms": "woman, women",
+      "n": "Women se vyslovuje [ˈwɪmɪn]. Manželka je wife.",
+      "ex": {
+        "t": "The woman at the door is my neighbour.",
+        "s": "Ta žena u dveří je moje sousedka."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-015",
+      "kind": "word",
+      "t": "boy",
+      "s": "chlapec, kluk",
+      "pos": "noun",
+      "ex": {
+        "t": "Their boys are six and nine.",
+        "s": "Jejich klukům je šest a devět."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-016",
+      "kind": "word",
+      "t": "girl",
+      "s": "dívka, holka",
+      "pos": "noun",
+      "ex": {
+        "t": "Ella is a happy little girl.",
+        "s": "Ella je veselá holčička."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-017",
+      "kind": "word",
+      "t": "grandad",
+      "s": "děda, dědeček",
+      "pos": "noun",
+      "alt": [
+        "grandpa",
+        "grandfather",
+        "granddad"
+      ],
+      "ex": {
+        "t": "My grandad is eighty.",
+        "s": "Mému dědovi je osmdesát."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-018",
+      "kind": "word",
+      "t": "grandma",
+      "s": "babička",
+      "pos": "noun",
+      "alt": [
+        "granny",
+        "grandmother"
+      ],
+      "ex": {
+        "t": "Our grandma lives in a village.",
+        "s": "Naše babička bydlí na vesnici."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-019",
+      "kind": "word",
+      "t": "grandparents",
+      "s": "prarodiče",
+      "pos": "noun",
+      "ex": {
+        "t": "The children are with their grandparents.",
+        "s": "Děti jsou u prarodičů."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-020",
+      "kind": "word",
+      "t": "friend",
+      "s": "přítel, kamarád",
+      "pos": "noun",
+      "n": "Partner nebo partnerka je boyfriend / girlfriend.",
+      "ex": {
+        "t": "Tom is my friend from work.",
+        "s": "Tom je můj kamarád z práce."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-021",
+      "kind": "word",
+      "t": "boyfriend",
+      "s": "přítel (partner)",
+      "pos": "noun",
+      "ex": {
+        "t": "Her boyfriend is Irish.",
+        "s": "Její přítel je Ir."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-022",
+      "kind": "word",
+      "t": "girlfriend",
+      "s": "přítelkyně (partnerka)",
+      "pos": "noun",
+      "ex": {
+        "t": "His girlfriend is a nurse.",
+        "s": "Jeho přítelkyně je zdravotní sestra."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-023",
+      "kind": "word",
+      "t": "neighbour",
+      "s": "soused, sousedka",
+      "pos": "noun",
+      "alt": [
+        "neighbor"
+      ],
+      "n": "Britský pravopis neighbour, americký neighbor.",
+      "ex": {
+        "t": "Our neighbours are very nice.",
+        "s": "Naši sousedé jsou moc milí."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-024",
+      "kind": "word",
+      "t": "person",
+      "s": "člověk, osoba",
+      "pos": "noun",
+      "forms": "person, people",
+      "n": "Množné číslo je people (lidé).",
+      "ex": {
+        "t": "She's a very nice person.",
+        "s": "Je to moc milý člověk."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-025",
+      "kind": "phrase",
+      "t": "How old are you?",
+      "s": "Kolik ti je let?, Kolik je vám let?",
+      "pos": "phrase",
+      "n": "Věk se v angličtině vyjadřuje slovesem be: I am thirty – ne „I have thirty“.",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-026",
+      "kind": "phrase",
+      "t": "I'm thirty.",
+      "s": "Je mi třicet (let).",
+      "pos": "phrase",
+      "alt": [
+        "I'm thirty years old.",
+        "I am thirty.",
+        "I am thirty years old."
+      ],
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-027",
+      "kind": "word",
+      "t": "old",
+      "s": "starý",
+      "pos": "adj",
+      "n": "Také u věku: How old is he?",
+      "ex": {
+        "t": "Our house is very old.",
+        "s": "Náš dům je hodně starý."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-028",
+      "kind": "word",
+      "t": "young",
+      "s": "mladý",
+      "pos": "adj",
+      "ex": {
+        "t": "Her parents are young.",
+        "s": "Její rodiče jsou mladí."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-029",
+      "kind": "word",
+      "t": "tall",
+      "s": "vysoký (o člověku)",
+      "pos": "adj",
+      "n": "O lidech vždy tall, ne high.",
+      "ex": {
+        "t": "My brother is very tall.",
+        "s": "Můj bratr je hodně vysoký."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-030",
+      "kind": "word",
+      "t": "short",
+      "s": "malý (o člověku); krátký",
+      "pos": "adj",
+      "ex": {
+        "t": "My grandma is short.",
+        "s": "Moje babička je malá."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-031",
+      "kind": "word",
+      "t": "kind",
+      "s": "laskavý, hodný",
+      "pos": "adj",
+      "ex": {
+        "t": "Our neighbour is very kind.",
+        "s": "Náš soused je moc hodný."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-032",
+      "kind": "word",
+      "t": "married",
+      "s": "ženatý, vdaná",
+      "pos": "adj",
+      "n": "Pro muže i ženu stejně. Být ženatý / vdaná s někým = be married to someone.",
+      "ex": {
+        "t": "Are you married? – Yes, I am.",
+        "s": "Jsi ženatý? – Ano."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-033",
+      "kind": "word",
+      "t": "single",
+      "s": "svobodný, svobodná",
+      "pos": "adj",
+      "ex": {
+        "t": "My brother is single.",
+        "s": "Můj bratr je svobodný."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-034",
+      "kind": "phrase",
+      "t": "Have you got any children?",
+      "s": "Máte děti?, Máš děti?",
+      "pos": "phrase",
+      "alt": [
+        "Have you got children?",
+        "Do you have any children?",
+        "Do you have children?"
+      ],
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-035",
+      "kind": "phrase",
+      "t": "What do you do?",
+      "s": "Čím jste?, Co děláte (za práci)?",
+      "pos": "phrase",
+      "alt": [
+        "What's your job?",
+        "What is your job?"
+      ],
+      "n": "Ptá se na povolání. Odpověď: I'm a nurse. (Nezapomeň na člen a.)",
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-036",
+      "kind": "word",
+      "t": "teacher",
+      "s": "učitel, učitelka",
+      "pos": "noun",
+      "ex": {
+        "t": "She's a teacher at a primary school.",
+        "s": "Je učitelka na základní škole."
+      },
+      "tags": [
+        "job"
+      ]
+    },
+    {
+      "id": "a1-03-037",
+      "kind": "word",
+      "t": "doctor",
+      "s": "lékař, lékařka",
+      "pos": "noun",
+      "ex": {
+        "t": "My sister is a doctor.",
+        "s": "Moje sestra je lékařka."
+      },
+      "tags": [
+        "job"
+      ]
+    },
+    {
+      "id": "a1-03-038",
+      "kind": "word",
+      "t": "nurse",
+      "s": "zdravotní sestra, zdravotník",
+      "pos": "noun",
+      "n": "I o muži: He's a nurse.",
+      "ex": {
+        "t": "He's a nurse in a big hospital.",
+        "s": "Je zdravotník ve velké nemocnici."
+      },
+      "tags": [
+        "job"
+      ]
+    },
+    {
+      "id": "a1-03-039",
+      "kind": "word",
+      "t": "shop assistant",
+      "s": "prodavač, prodavačka",
+      "pos": "noun",
+      "ex": {
+        "t": "My daughter is a shop assistant.",
+        "s": "Moje dcera je prodavačka."
+      },
+      "tags": [
+        "job"
+      ]
+    },
+    {
+      "id": "a1-03-040",
+      "kind": "word",
+      "t": "waiter",
+      "s": "číšník",
+      "pos": "noun",
+      "n": "Číšnice je waitress.",
+      "ex": {
+        "t": "The waiter is from Poland.",
+        "s": "Číšník je z Polska."
+      },
+      "tags": [
+        "job"
+      ]
+    },
+    {
+      "id": "a1-03-041",
+      "kind": "word",
+      "t": "engineer",
+      "s": "inženýr, technik",
+      "pos": "noun",
+      "n": "Povolání, ne titul – titul Ing. se v angličtině před jméno nepíše.",
+      "ex": {
+        "t": "My husband is an engineer.",
+        "s": "Můj manžel je inženýr."
+      },
+      "tags": [
+        "job"
+      ]
+    },
+    {
+      "id": "a1-03-042",
+      "kind": "word",
+      "t": "student",
+      "s": "student, studentka",
+      "pos": "noun",
+      "ex": {
+        "t": "I'm a student in Edinburgh.",
+        "s": "Jsem student v Edinburghu."
+      },
+      "tags": [
+        "job"
+      ]
+    },
+    {
+      "id": "a1-03-043",
+      "kind": "word",
+      "t": "retired",
+      "s": "v důchodu",
+      "pos": "adj",
+      "n": "Důchodce je pensioner, ale běžněji se řekne: He's retired.",
+      "ex": {
+        "t": "My parents are retired.",
+        "s": "Moji rodiče jsou v důchodu."
+      },
+      "tags": [
+        "job"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a1-03-g1",
+      "title": "Přivlastňovací zájmena a 's",
+      "body": [
+        {
+          "p": "Každé osobní zájmeno má své přivlastňovací zájmeno. Na rozdíl od češtiny se **nemění** podle rodu ani čísla: my brother, my sister, my parents."
+        },
+        {
+          "table": [
+            [
+              "osoba",
+              "přivlastňovací",
+              "čeština"
+            ],
+            [
+              "I",
+              "my",
+              "můj, moje"
+            ],
+            [
+              "you",
+              "your",
+              "tvůj, váš"
+            ],
+            [
+              "he",
+              "his",
+              "jeho"
+            ],
+            [
+              "she",
+              "her",
+              "její"
+            ],
+            [
+              "it",
+              "its",
+              "jeho, její (věci)"
+            ],
+            [
+              "we",
+              "our",
+              "náš"
+            ],
+            [
+              "they",
+              "their",
+              "jejich"
+            ]
+          ]
+        },
+        {
+          "p": "Angličtina **nemá zájmeno „svůj“**. Místo něj použij zájmeno podle osoby: Jana lives with **her** husband. (Jana bydlí se **svým** manželem.)"
+        },
+        {
+          "p": "Vlastníka vyjádříš také koncovkou **'s**: **Tom's** sister = Tomova sestra, **Jana's** car = Janino auto. U množného čísla na -s přidáš jen apostrof: my **parents'** house = dům mých rodičů."
+        },
+        {
+          "ex": [
+            [
+              "This is my brother. His name is Pavel.",
+              "To je můj bratr. Jmenuje se Pavel."
+            ],
+            [
+              "Anna is my brother's wife.",
+              "Anna je manželka mého bratra."
+            ],
+            [
+              "Their flat is small.",
+              "Jejich byt je malý."
+            ]
+          ]
+        },
+        {
+          "tip": "Pozor na its × it's: its = jeho (přivlastňovací), it's = it is. A his × her se řídí vlastníkem, ne věcí: Jana a její bratr = Jana and her brother."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-03-g1-d1",
+          "kind": "choice",
+          "prompt": "This is my brother. ___ name is Pavel.",
+          "cs": "To je můj bratr. Jmenuje se Pavel.",
+          "options": [
+            "His",
+            "Her",
+            "Its"
+          ],
+          "answer": 0,
+          "explain": "Vlastník je muž → his."
+        },
+        {
+          "id": "a1-03-g1-d2",
+          "kind": "choice",
+          "prompt": "Jana lives with ___ husband in York.",
+          "cs": "Jana bydlí se svým manželem v Yorku.",
+          "options": [
+            "his",
+            "her",
+            "their"
+          ],
+          "answer": 1,
+          "explain": "Angličtina nemá svůj: vlastník je Jana → her."
+        },
+        {
+          "id": "a1-03-g1-d3",
+          "kind": "fill",
+          "prompt": "We love ___ children.",
+          "cs": "Milujeme své děti.",
+          "answers": [
+            "our"
+          ],
+          "explain": "We → our."
+        },
+        {
+          "id": "a1-03-g1-d4",
+          "kind": "choice",
+          "prompt": "This is ___ car.",
+          "cs": "To je Tomovo auto.",
+          "options": [
+            "Tom's",
+            "Toms",
+            "Tom"
+          ],
+          "answer": 0,
+          "explain": "Vlastník + 's: Tom's."
+        },
+        {
+          "id": "a1-03-g1-d5",
+          "kind": "fill",
+          "prompt": "My parents live in Brno. ___ flat is small.",
+          "cs": "Moji rodiče bydlí v Brně. Jejich byt je malý.",
+          "answers": [
+            "Their",
+            "their"
+          ],
+          "explain": "They → their."
+        },
+        {
+          "id": "a1-03-g1-d6",
+          "kind": "choice",
+          "prompt": "Where is ___ bag, Petr?",
+          "cs": "Kde máš tašku, Petře?",
+          "options": [
+            "your",
+            "you",
+            "yours"
+          ],
+          "answer": 0,
+          "explain": "Před podstatným jménem: your."
+        },
+        {
+          "id": "a1-03-g1-d7",
+          "kind": "choice",
+          "prompt": "This is my ___ house.",
+          "cs": "To je dům mých rodičů.",
+          "options": [
+            "parent's",
+            "parents'",
+            "parents"
+          ],
+          "answer": 1,
+          "explain": "Množné číslo na -s: jen apostrof – parents'."
+        },
+        {
+          "id": "a1-03-g1-d8",
+          "kind": "order",
+          "words": [
+            "brother's",
+            "is",
+            "Anna",
+            "my",
+            "wife"
+          ],
+          "answer": "Anna is my brother's wife.",
+          "cs": "Anna je manželka mého bratra."
+        }
+      ]
+    },
+    {
+      "id": "a1-03-g2",
+      "title": "have got / has got (mít)",
+      "body": [
+        {
+          "p": "V britské angličtině se pro „mít“ (rodinu, věci, vlastnosti) velmi často používá **have got**. Ve třetí osobě jednotného čísla **has got**."
+        },
+        {
+          "table": [
+            [
+              "",
+              "kladně",
+              "zápor",
+              "otázka"
+            ],
+            [
+              "I / you / we / they",
+              "have got ('ve got)",
+              "haven't got",
+              "Have you got …?"
+            ],
+            [
+              "he / she / it",
+              "has got ('s got)",
+              "hasn't got",
+              "Has she got …?"
+            ]
+          ]
+        },
+        {
+          "p": "Krátké odpovědi: Yes, I **have**. / No, I **haven't**. – Yes, she **has**. / No, she **hasn't**. (Bez got.)"
+        },
+        {
+          "p": "Správně je i **have** bez got s pomocným do: Do you have any children? To je běžné hlavně v americké angličtině, ale rozumí se mu všude."
+        },
+        {
+          "ex": [
+            [
+              "I've got two sisters.",
+              "Mám dvě sestry."
+            ],
+            [
+              "She's got a brother.",
+              "Má bratra."
+            ],
+            [
+              "Have you got any children? – No, I haven't.",
+              "Máte děti? – Ne, nemám."
+            ]
+          ]
+        },
+        {
+          "tip": "Na rozdíl od češtiny se věk a pocity nevyjadřují slovesem mít: Je mi třicet = I'm thirty, mám hlad = I'm hungry. Pozor také: she's got = she has got, ale she's Czech = she is Czech."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-03-g2-d1",
+          "kind": "choice",
+          "prompt": "I ___ two sisters.",
+          "cs": "Mám dvě sestry.",
+          "options": [
+            "have got",
+            "has got",
+            "am got"
+          ],
+          "answer": 0,
+          "explain": "I → have got."
+        },
+        {
+          "id": "a1-03-g2-d2",
+          "kind": "choice",
+          "prompt": "She ___ a brother.",
+          "cs": "Má bratra.",
+          "options": [
+            "have got",
+            "has got",
+            "got has"
+          ],
+          "answer": 1,
+          "explain": "He / she / it → has got."
+        },
+        {
+          "id": "a1-03-g2-d3",
+          "kind": "fill",
+          "prompt": "___ you got any children?",
+          "cs": "Máte děti?",
+          "answers": [
+            "Have",
+            "have"
+          ],
+          "explain": "Otázka: Have you got …?"
+        },
+        {
+          "id": "a1-03-g2-d4",
+          "kind": "choice",
+          "prompt": "Has Tom got a car? – No, he ___.",
+          "cs": "Má Tom auto? – Ne, nemá.",
+          "options": [
+            "hasn't",
+            "haven't",
+            "isn't"
+          ],
+          "answer": 0,
+          "explain": "Krátká odpověď: No, he hasn't."
+        },
+        {
+          "id": "a1-03-g2-d5",
+          "kind": "fill",
+          "prompt": "We ___ got a dog.",
+          "cs": "Nemáme psa.",
+          "answers": [
+            "haven't",
+            "have not"
+          ],
+          "explain": "Zápor: haven't got."
+        },
+        {
+          "id": "a1-03-g2-d6",
+          "kind": "choice",
+          "prompt": "How old are you? – I ___ thirty.",
+          "cs": "Kolik ti je let? – Je mi třicet.",
+          "options": [
+            "have got",
+            "am",
+            "has"
+          ],
+          "answer": 1,
+          "explain": "Věk se vyjadřuje slovesem be, ne have."
+        },
+        {
+          "id": "a1-03-g2-d7",
+          "kind": "order",
+          "words": [
+            "family",
+            "a",
+            "you",
+            "Have",
+            "got",
+            "big"
+          ],
+          "answer": "Have you got a big family?",
+          "cs": "Máš velkou rodinu?"
+        },
+        {
+          "id": "a1-03-g2-d8",
+          "kind": "order",
+          "words": [
+            "children",
+            "got",
+            "sister",
+            "My",
+            "has",
+            "two"
+          ],
+          "answer": "My sister has got two children.",
+          "cs": "Moje sestra má dvě děti."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a1-03-r1",
+      "title": "My family",
+      "text": "My name is Jana. I'm thirty-four. I'm from Brno, but now I live in York. My husband is English. His name is Mark and he's a teacher. We've got two children: a son, Tom, and a daughter, Ella. Tom is eight and Ella is five. My parents live in Brno. I've also got a brother. My brother is a doctor in Prague. Mark's parents live in Leeds. His mum is retired, but his dad still works.",
+      "glossary": [
+        {
+          "t": "thirty-four",
+          "s": "třicet čtyři"
+        },
+        {
+          "t": "also",
+          "s": "také"
+        },
+        {
+          "t": "still",
+          "s": "pořád, ještě"
+        },
+        {
+          "t": "works",
+          "s": "pracuje"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Mark's job?",
+          "options": [
+            "He's a doctor.",
+            "He's a teacher.",
+            "He's retired."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How many children have Jana and Mark got?",
+          "options": [
+            "One",
+            "Two",
+            "Three"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where do Jana's parents live?",
+          "options": [
+            "In York",
+            "In Leeds",
+            "In Brno"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "How old is Ella?",
+          "options": [
+            "Five",
+            "Eight",
+            "Thirty-four"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "Jmenuji se Jana. Je mi třicet čtyři let. Jsem z Brna, ale teď bydlím v Yorku. Můj manžel je Angličan. Jmenuje se Mark a je učitel. Máme dvě děti: syna Toma a dceru Ellu. Tomovi je osm a Elle pět. Moji rodiče bydlí v Brně. Mám také bratra. Můj bratr je lékař v Praze. Markovi rodiče bydlí v Leedsu. Jeho máma je v důchodu, ale jeho táta ještě pracuje."
+    },
+    {
+      "id": "a1-03-r2",
+      "title": "At the nursery",
+      "text": "A: Hello! Are you Ella's mum?\nB: Yes, I'm Jana. Are you Ella's teacher?\nA: Yes, I'm Sarah. Ella is a lovely little girl.\nB: Thank you. At home she's sometimes very loud.\nA: That's normal. Has Ella got a brother or a sister?\nB: She's got a brother. Tom is eight. He's at primary school.\nA: Is Ella's dad Czech too?\nB: No, my husband is English. He's from Leeds.\nA: Oh, so Ella speaks two languages!\nB: Yes, Czech with me and English with her dad.",
+      "glossary": [
+        {
+          "t": "nursery",
+          "s": "školka"
+        },
+        {
+          "t": "lovely",
+          "s": "moc milý, rozkošný"
+        },
+        {
+          "t": "little",
+          "s": "malý"
+        },
+        {
+          "t": "sometimes",
+          "s": "někdy"
+        },
+        {
+          "t": "loud",
+          "s": "hlučný"
+        },
+        {
+          "t": "primary school",
+          "s": "základní škola"
+        },
+        {
+          "t": "with",
+          "s": "s"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Who is Sarah?",
+          "options": [
+            "Ella's mum",
+            "Ella's teacher",
+            "Tom's sister"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How old is Tom?",
+          "options": [
+            "Five",
+            "Eight",
+            "He's a baby."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where is Jana's husband from?",
+          "options": [
+            "Leeds",
+            "Brno",
+            "Prague"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "A: Dobrý den! Vy jste Ellina maminka?\nB: Ano, já jsem Jana. Vy jste Ellina paní učitelka?\nA: Ano, jmenuji se Sarah. Ella je moc milá holčička.\nB: Děkuji. Doma je někdy hodně hlučná.\nA: To je normální. Má Ella bratra, nebo sestru?\nB: Má bratra. Tomovi je osm. Chodí do základní školy.\nA: Je Ellin táta taky Čech?\nB: Ne, můj manžel je Angličan. Je z Leedsu.\nA: Aha, takže Ella mluví dvěma jazyky!\nB: Ano, se mnou česky a s tátou anglicky."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a1-03-s1",
+      "task": "Představ svou rodinu: kdo do ní patří, kde žijí, kolik je jim let a čím jsou. (5–6 vět)",
+      "useful": [
+        "I've got …",
+        "My … is a …",
+        "He's / She's … (years old).",
+        "They live in …"
+      ],
+      "model": "I've got a small family. My husband is English and he's a nurse. We've got a son. He's six. My parents live in Ostrava. My mum is a teacher and my dad is retired."
+    },
+    {
+      "id": "a1-03-s2",
+      "task": "Popiš kamaráda nebo kolegu: jak se jmenuje, kolik mu je let, čím je a jaký je.",
+      "useful": [
+        "Her / His name is …",
+        "She's / He's … (years old).",
+        "She's a …",
+        "She's very nice / tall."
+      ],
+      "model": "This is my friend Lucie. She's thirty. She's a shop assistant in Bristol. She's tall and very nice. She's married and she's got a daughter."
+    },
+    {
+      "id": "a1-03-s3",
+      "task": "Na dětském hřišti v Bristolu se seznámíš s maminkou. Polož jí 3–4 otázky o rodině.",
+      "useful": [
+        "Have you got …?",
+        "How old is …?",
+        "Is your husband …?",
+        "What's his / her name?"
+      ],
+      "model": "Hi! Is that your son? How old is he? What's his name? Has he got a brother or a sister? Is your husband from Bristol too?"
+    }
+  ]
+}

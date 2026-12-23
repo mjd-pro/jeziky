@@ -1,0 +1,985 @@
+{
+  "id": "b1-08",
+  "level": "B1",
+  "order": 8,
+  "title": {
+    "t": "Relationships",
+    "s": "Vztahy"
+  },
+  "intro": "Naučíš se mluvit o rodině, přátelství a partnerských vztazích – o seznámení, hádkách i usmíření. V gramatice: tázací dovětky (že?, ne?) a třetí kondicionál pro věci, které se v minulosti mohly stát jinak.",
+  "items": [
+    {
+      "id": "b1-08-001",
+      "kind": "word",
+      "t": "relationship",
+      "s": "vztah",
+      "pos": "noun",
+      "ex": {
+        "t": "They have a very good relationship.",
+        "s": "Mají spolu moc dobrý vztah."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-002",
+      "kind": "word",
+      "t": "partner",
+      "s": "partner, partnerka",
+      "pos": "noun",
+      "ex": {
+        "t": "You can bring your partner to the party.",
+        "s": "Na oslavu můžeš vzít svého partnera."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-005",
+      "kind": "word",
+      "t": "fall in love",
+      "s": "zamilovat se",
+      "pos": "verb",
+      "forms": "fall in love, fell in love, fallen in love",
+      "n": "Zamilovat se do někoho = fall in love with someone.",
+      "ex": {
+        "t": "They fell in love on holiday in Cornwall.",
+        "s": "Zamilovali se na dovolené v Cornwallu."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-006",
+      "kind": "word",
+      "t": "go out with",
+      "s": "chodit s (někým)",
+      "pos": "verb",
+      "forms": "go out with, went out with, gone out with",
+      "ex": {
+        "t": "How long have you been going out with him?",
+        "s": "Jak dlouho s ním chodíš?"
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-007",
+      "kind": "word",
+      "t": "break up",
+      "s": "rozejít se",
+      "pos": "verb",
+      "forms": "break up, broke up, broken up",
+      "ex": {
+        "t": "They broke up after five years.",
+        "s": "Po pěti letech se rozešli."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-008",
+      "kind": "word",
+      "t": "get married",
+      "s": "vzít se",
+      "pos": "verb",
+      "forms": "get married, got married, got married",
+      "n": "Vzít si někoho = marry someone (bez předložky) nebo get married to someone.",
+      "ex": {
+        "t": "We got married in a small church in Galway.",
+        "s": "Vzali jsme se v malém kostele v Galway."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-009",
+      "kind": "word",
+      "t": "engaged",
+      "s": "zasnoubený",
+      "pos": "adj",
+      "ex": {
+        "t": "They got engaged at Christmas.",
+        "s": "O Vánocích se zasnoubili."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-010",
+      "kind": "word",
+      "t": "wedding",
+      "s": "svatba",
+      "pos": "noun",
+      "ex": {
+        "t": "We were invited to a wedding in Scotland.",
+        "s": "Byli jsme pozvaní na svatbu ve Skotsku."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-011",
+      "kind": "word",
+      "t": "divorced",
+      "s": "rozvedený",
+      "pos": "adj",
+      "n": "Rozvést se = get divorced.",
+      "ex": {
+        "t": "My parents are divorced.",
+        "s": "Moji rodiče jsou rozvedení."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-014",
+      "kind": "word",
+      "t": "trust",
+      "s": "důvěřovat; důvěra",
+      "pos": "verb",
+      "forms": "trust, trusted, trusted",
+      "ex": {
+        "t": "I trust her completely.",
+        "s": "Úplně jí důvěřuju."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-015",
+      "kind": "word",
+      "t": "argue",
+      "s": "hádat se",
+      "pos": "verb",
+      "forms": "argue, argued, argued",
+      "n": "argue with someone about something.",
+      "ex": {
+        "t": "We sometimes argue about money.",
+        "s": "Občas se hádáme kvůli penězům."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-016",
+      "kind": "word",
+      "t": "argument",
+      "s": "hádka; argument",
+      "pos": "noun",
+      "ex": {
+        "t": "They had a big argument last night.",
+        "s": "Včera večer se pořádně pohádali."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-017",
+      "kind": "word",
+      "t": "apologise",
+      "s": "omluvit se",
+      "pos": "verb",
+      "forms": "apologise, apologised, apologised",
+      "alt": [
+        "apologize"
+      ],
+      "n": "apologise to someone for something.",
+      "ex": {
+        "t": "He apologised for being late.",
+        "s": "Omluvil se, že přišel pozdě."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-018",
+      "kind": "word",
+      "t": "forgive",
+      "s": "odpustit",
+      "pos": "verb",
+      "forms": "forgive, forgave, forgiven",
+      "ex": {
+        "t": "I'll never forgive him for that.",
+        "s": "To mu nikdy neodpustím."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-020",
+      "kind": "word",
+      "t": "jealous",
+      "s": "žárlivý; závistivý",
+      "pos": "adj",
+      "n": "Vyslovuje se [ˈdʒeləs].",
+      "ex": {
+        "t": "He gets jealous when she talks to other men.",
+        "s": "Žárlí, když se baví s jinými muži."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-023",
+      "kind": "word",
+      "t": "sensitive",
+      "s": "citlivý, vnímavý",
+      "pos": "adj",
+      "ex": {
+        "t": "He's very sensitive, so don't criticise him in front of others.",
+        "s": "Je hodně citlivý, tak ho nekritizuj před ostatními."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-025",
+      "kind": "word",
+      "t": "close",
+      "s": "blízký",
+      "pos": "adj",
+      "n": "Vyslovuje se [kləʊs]; sloveso close (zavřít) je [kləʊz].",
+      "ex": {
+        "t": "My sister and I are very close.",
+        "s": "Se sestrou si jsme velmi blízké."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-028",
+      "kind": "word",
+      "t": "relative",
+      "s": "příbuzný",
+      "pos": "noun",
+      "ex": {
+        "t": "We've got relatives in Canada.",
+        "s": "Máme příbuzné v Kanadě."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-029",
+      "kind": "word",
+      "t": "in-laws",
+      "s": "tchán a tchyně, partnerova rodina",
+      "pos": "noun",
+      "n": "mother-in-law = tchyně, brother-in-law = švagr.",
+      "ex": {
+        "t": "We're spending Christmas with my in-laws.",
+        "s": "Vánoce trávíme u tchána a tchyně."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-030",
+      "kind": "word",
+      "t": "stepfather",
+      "s": "nevlastní otec",
+      "pos": "noun",
+      "n": "Podobně stepmother, stepbrother, stepsister.",
+      "ex": {
+        "t": "My stepfather has two children from his first marriage.",
+        "s": "Můj nevlastní otec má dvě děti z prvního manželství."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-031",
+      "kind": "word",
+      "t": "respect",
+      "s": "respektovat, vážit si; respekt",
+      "pos": "verb",
+      "forms": "respect, respected, respected",
+      "ex": {
+        "t": "I respect his opinion, but I disagree.",
+        "s": "Respektuju jeho názor, ale nesouhlasím."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-032",
+      "kind": "word",
+      "t": "keep in touch",
+      "s": "zůstat v kontaktu",
+      "pos": "verb",
+      "forms": "keep in touch, kept in touch, kept in touch",
+      "ex": {
+        "t": "We keep in touch by phone.",
+        "s": "Jsme v kontaktu po telefonu."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-033",
+      "kind": "word",
+      "t": "lose touch",
+      "s": "ztratit kontakt",
+      "pos": "verb",
+      "forms": "lose touch, lost touch, lost touch",
+      "ex": {
+        "t": "We lost touch after school.",
+        "s": "Po škole jsme ztratili kontakt."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-034",
+      "kind": "word",
+      "t": "make up",
+      "s": "usmířit se",
+      "pos": "verb",
+      "forms": "make up, made up, made up",
+      "ex": {
+        "t": "They argued, but they made up the next day.",
+        "s": "Pohádali se, ale druhý den se usmířili."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-035",
+      "kind": "phrase",
+      "t": "How did you two meet?",
+      "s": "Jak jste se vy dva seznámili?",
+      "pos": "phrase",
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-036",
+      "kind": "phrase",
+      "t": "We've known each other for years.",
+      "s": "Známe se už roky.",
+      "pos": "phrase",
+      "alt": [
+        "We have known each other for years."
+      ],
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-037",
+      "kind": "phrase",
+      "t": "It's not your fault.",
+      "s": "Není to tvoje vina.",
+      "pos": "phrase",
+      "alt": [
+        "It isn't your fault.",
+        "It is not your fault."
+      ],
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-038",
+      "kind": "phrase",
+      "t": "I'm sorry, I didn't mean it.",
+      "s": "Promiň, nemyslel/a jsem to tak.",
+      "pos": "phrase",
+      "alt": [
+        "I am sorry, I did not mean it."
+      ],
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-039",
+      "kind": "phrase",
+      "t": "Congratulations!",
+      "s": "Gratuluju!, Blahopřeji!",
+      "pos": "phrase",
+      "n": "Congratulations on your wedding! = Blahopřeji ke svatbě!",
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-040",
+      "kind": "phrase",
+      "t": "I miss you.",
+      "s": "Chybíš mi.",
+      "pos": "phrase",
+      "n": "Pozor na slovosled: I miss you = chybíš mi (doslova „postrádám tě“).",
+      "tags": [
+        "relationships"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b1-08-g1",
+      "title": "Tázací dovětky (question tags)",
+      "body": [
+        {
+          "p": "Česky na konec věty přidáme „že?“, „ne?“ nebo „viď?“. Angličtina má místo toho **tázací dovětek**, který se mění podle slovesa ve větě. Platí: **kladná věta → záporný dovětek**, **záporná věta → kladný dovětek**."
+        },
+        {
+          "table": [
+            [
+              "věta",
+              "dovětek",
+              "pravidlo"
+            ],
+            [
+              "You're Czech,",
+              "aren't you?",
+              "be → be"
+            ],
+            [
+              "She isn't married,",
+              "is she?",
+              "zápor → kladný"
+            ],
+            [
+              "They've met before,",
+              "haven't they?",
+              "have → have"
+            ],
+            [
+              "You can swim,",
+              "can't you?",
+              "modální sloveso se opakuje"
+            ],
+            [
+              "He lives in Cork,",
+              "doesn't he?",
+              "bez pomocného slovesa → do / does"
+            ],
+            [
+              "You didn't call him,",
+              "did you?",
+              "minulý čas → did"
+            ],
+            [
+              "I'm late,",
+              "aren't I?",
+              "výjimka"
+            ],
+            [
+              "Let's go,",
+              "shall we?",
+              "výjimka"
+            ]
+          ]
+        },
+        {
+          "p": "V dovětku je vždy **zájmeno**, ne jméno: Tom is nice, isn't **he**? Intonace mění význam: **klesavá** = jsem si jistý, čekám souhlas; **stoupavá** = opravdu se ptám."
+        },
+        {
+          "ex": [
+            [
+              "You're coming to the wedding, aren't you?",
+              "Na svatbu přijdeš, že?"
+            ],
+            [
+              "You haven't told her, have you?",
+              "Tys jí to neřekl, že ne?"
+            ],
+            [
+              "They got married last year, didn't they?",
+              "Vzali se loni, ne?"
+            ]
+          ]
+        },
+        {
+          "tip": "Nepoužívej jeden univerzální dovětek pro všechno („…, isn't it?“ nebo „…, yes?“). Dovětek musí odpovídat slovesu ve větě."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-08-g1-d1",
+          "kind": "choice",
+          "prompt": "You're from Brno, ___?",
+          "cs": "Jsi z Brna, že?",
+          "options": [
+            "aren't you",
+            "isn't it",
+            "don't you"
+          ],
+          "answer": 0,
+          "explain": "Věta s are → aren't you?"
+        },
+        {
+          "id": "b1-08-g1-d2",
+          "kind": "choice",
+          "prompt": "She lives with her parents, ___?",
+          "cs": "Bydlí s rodiči, že?",
+          "options": [
+            "isn't she",
+            "doesn't she",
+            "does she"
+          ],
+          "answer": 1,
+          "explain": "Přítomný čas bez pomocného slovesa → does: doesn't she?"
+        },
+        {
+          "id": "b1-08-g1-d3",
+          "kind": "fill",
+          "prompt": "You didn't tell him, ___ you?",
+          "cs": "Neřekl jsi mu to, že ne?",
+          "answers": [
+            "did"
+          ],
+          "explain": "Záporná věta → kladný dovětek: did you?"
+        },
+        {
+          "id": "b1-08-g1-d4",
+          "kind": "choice",
+          "prompt": "They've been married for ten years, ___?",
+          "cs": "Jsou svoji deset let, že?",
+          "options": [
+            "haven't they",
+            "aren't they",
+            "didn't they"
+          ],
+          "answer": 0,
+          "explain": "They've = they have → haven't they?"
+        },
+        {
+          "id": "b1-08-g1-d5",
+          "kind": "choice",
+          "prompt": "I'm late again, ___?",
+          "cs": "Zase jdu pozdě, že?",
+          "options": [
+            "amn't I",
+            "aren't I",
+            "am not I"
+          ],
+          "answer": 1,
+          "explain": "Výjimka: I am → aren't I?"
+        },
+        {
+          "id": "b1-08-g1-d6",
+          "kind": "fill",
+          "prompt": "You can come to the wedding, ___ you?",
+          "cs": "Na svatbu přijít můžeš, ne?",
+          "answers": [
+            "can't"
+          ],
+          "explain": "Modální sloveso se opakuje v záporu: can't you?"
+        },
+        {
+          "id": "b1-08-g1-d7",
+          "kind": "choice",
+          "prompt": "Let's call your mum, ___?",
+          "cs": "Zavoláme mamce, ne?",
+          "options": [
+            "shall we",
+            "don't we",
+            "will we"
+          ],
+          "answer": 0,
+          "explain": "Let's … → shall we?"
+        },
+        {
+          "id": "b1-08-g1-d8",
+          "kind": "order",
+          "words": [
+            "forget",
+            "He",
+            "will",
+            "our",
+            "won't",
+            "he",
+            "anniversary"
+          ],
+          "answer": "He won't forget our anniversary, will he?",
+          "cs": "Nezapomene na naše výročí, že ne?"
+        }
+      ]
+    },
+    {
+      "id": "b1-08-g2",
+      "title": "Třetí kondicionál (úvod)",
+      "body": [
+        {
+          "p": "Třetí kondicionál mluví o **minulosti, která se nestala**: představujeme si, co by bylo, kdyby se něco stalo jinak. Už se to změnit nedá – často jde o lítost nebo úlevu."
+        },
+        {
+          "table": [
+            [
+              "část",
+              "tvar",
+              "příklad"
+            ],
+            [
+              "if-věta",
+              "if + past perfect (had + 3. tvar)",
+              "If I had known, …"
+            ],
+            [
+              "hlavní věta",
+              "would have + 3. tvar",
+              "… I would have come."
+            ],
+            [
+              "zápor",
+              "hadn't + 3. tvar / wouldn't have + 3. tvar",
+              "If she hadn't called, I wouldn't have gone."
+            ]
+          ]
+        },
+        {
+          "p": "Zkratka **'d** může znamenat **had** i **would**: If I**'d** known (= had), I**'d** have come (= would). V hlavní větě je po 'd vždy **have**."
+        },
+        {
+          "p": "Česky se tu dá říct „Kdybych to byl věděl, byl bych přišel“, ale v běžné řeči stačí „Kdybych to věděl, přišel bych“. V angličtině je rozdíl mezi přítomností a minulostí **povinný**: If I knew, I would come (teď) × If I had known, I would have come (tehdy)."
+        },
+        {
+          "ex": [
+            [
+              "If I hadn't missed the bus, I wouldn't have met him.",
+              "Kdybych nezmeškala autobus, nepotkala bych ho."
+            ],
+            [
+              "If you had asked me, I would have helped you.",
+              "Kdybys mě požádal, byl bych ti pomohl."
+            ],
+            [
+              "We'd have come to the party if we'd known about it.",
+              "Přišli bychom na oslavu, kdybychom o ní věděli."
+            ]
+          ]
+        },
+        {
+          "tip": "Ve větě s if nikdy nepoužívej would: ne „If I would have known“, ale If I had known."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-08-g2-d1",
+          "kind": "choice",
+          "prompt": "If I had known about the party, I ___ come.",
+          "cs": "Kdybych o té oslavě věděl, byl bych přišel.",
+          "options": [
+            "would have",
+            "would",
+            "will have"
+          ],
+          "answer": 0,
+          "explain": "Hlavní věta: would have + 3. tvar."
+        },
+        {
+          "id": "b1-08-g2-d2",
+          "kind": "choice",
+          "prompt": "If she ___ the bus, she wouldn't have met Tom.",
+          "cs": "Kdyby nezmeškala autobus, nepotkala by Toma.",
+          "options": [
+            "hadn't missed",
+            "didn't miss",
+            "wouldn't have missed"
+          ],
+          "answer": 0,
+          "explain": "Ve větě s if je past perfect: hadn't missed."
+        },
+        {
+          "id": "b1-08-g2-d3",
+          "kind": "fill",
+          "prompt": "We would have called you if we ___ your number.",
+          "cs": "Byli bychom ti zavolali, kdybychom měli tvoje číslo.",
+          "answers": [
+            "had had",
+            "'d had"
+          ],
+          "explain": "Past perfect od have: had had."
+        },
+        {
+          "id": "b1-08-g2-d4",
+          "kind": "fill",
+          "prompt": "If you had apologised, she would ___ forgiven you.",
+          "cs": "Kdyby ses omluvil, byla by ti odpustila.",
+          "answers": [
+            "have"
+          ],
+          "explain": "would have + 3. tvar (forgiven)."
+        },
+        {
+          "id": "b1-08-g2-d5",
+          "kind": "choice",
+          "prompt": "If they ___ more, they wouldn't have broken up.",
+          "cs": "Kdyby spolu víc mluvili, nebyli by se rozešli.",
+          "options": [
+            "had talked",
+            "talked",
+            "would have talked"
+          ],
+          "answer": 0,
+          "explain": "if + had + 3. tvar."
+        },
+        {
+          "id": "b1-08-g2-d6",
+          "kind": "choice",
+          "prompt": "What would you have done if he ___?",
+          "cs": "Co bys dělala, kdyby ti nebyl zavolal?",
+          "options": [
+            "hadn't called",
+            "didn't call",
+            "wouldn't have called"
+          ],
+          "answer": 0,
+          "explain": "Minulost, která se nestala: hadn't called."
+        },
+        {
+          "id": "b1-08-g2-d7",
+          "kind": "order",
+          "words": [
+            "that",
+            "met",
+            "gone",
+            "wouldn't",
+            "I",
+            "party",
+            "my",
+            "to",
+            "have",
+            "hadn't",
+            "I",
+            "wife",
+            "If"
+          ],
+          "answer": "If I hadn't gone to that party, I wouldn't have met my wife.",
+          "cs": "Kdybych nešel na ten večírek, nepoznal bych svou ženu."
+        },
+        {
+          "id": "b1-08-g2-d8",
+          "kind": "order",
+          "words": [
+            "have",
+            "had",
+            "I",
+            "if",
+            "helped",
+            "asked",
+            "would",
+            "you",
+            "you",
+            "me"
+          ],
+          "answer": "I would have helped you if you had asked me.",
+          "cs": "Byl bych ti pomohl, kdybys mě požádal."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "b1-08-r1",
+      "title": "The broken umbrella",
+      "text": "Tereza Nováková came to Dublin eight years ago for a six-month job in a hotel. She's still there – and the reason is a broken umbrella.\n‘It was my second week in Ireland,’ she remembers. ‘It was raining, of course, and my umbrella broke on the way to the bus stop. I was standing there, completely wet, when a man offered to share his umbrella with me. We were waiting for the same bus, so we started talking.’\nThe man was Cian, a nurse at a hospital near Tereza's hotel. They got on well from the start. He showed her the city, and she tried to teach him to cook svíčková – not very successfully. A year later they moved in together, and three years after that they got married in a small church in Cian's home village in County Clare.\nOf course, not everything has been easy. At the beginning they sometimes argued, because Tereza missed her family and wanted to spend every holiday in the Czech Republic. ‘We had to learn to compromise,’ says Cian. ‘Now we spend Christmas in Ireland and Easter in Moravia.’\nTereza often thinks about that rainy afternoon. ‘If my umbrella hadn't broken, I wouldn't have spoken to him. I'd probably have gone back to Prague after six months.’ She laughs. ‘So I always tell my friends: never buy an expensive umbrella.’",
+      "glossary": [
+        {
+          "t": "offer",
+          "s": "nabídnout"
+        },
+        {
+          "t": "share",
+          "s": "dělit se, sdílet"
+        },
+        {
+          "t": "nurse",
+          "s": "zdravotní sestra, ošetřovatel"
+        },
+        {
+          "t": "successfully",
+          "s": "úspěšně"
+        },
+        {
+          "t": "move in together",
+          "s": "sestěhovat se"
+        },
+        {
+          "t": "compromise",
+          "s": "dělat kompromisy"
+        },
+        {
+          "t": "probably",
+          "s": "pravděpodobně"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why did Tereza first come to Dublin?",
+          "options": [
+            "For a job in a hotel",
+            "To study nursing",
+            "To visit Cian"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How did Tereza and Cian meet?",
+          "options": [
+            "At work",
+            "At a bus stop in the rain",
+            "At a wedding"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why did they sometimes argue at the beginning?",
+          "options": [
+            "Tereza missed her family.",
+            "Cian didn't like Czech food.",
+            "They didn't have enough money."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What would probably have happened if the umbrella hadn't broken?",
+          "options": [
+            "She would have moved to County Clare.",
+            "She would have gone back to Prague.",
+            "She would have bought a new umbrella."
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Tereza Nováková přijela do Dublinu před osmi lety na půlroční práci v hotelu. Je tam pořád – a důvodem je rozbitý deštník.\n„Byl to můj druhý týden v Irsku,“ vzpomíná. „Pršelo, samozřejmě, a cestou na zastávku se mi rozbil deštník. Stála jsem tam úplně mokrá, když mi jeden muž nabídl, že se se mnou podělí o deštník. Čekali jsme na stejný autobus, tak jsme se dali do řeči.“\nTím mužem byl Cian, zdravotní bratr v nemocnici kousek od Tereziina hotelu. Od začátku si rozuměli. Ukázal jí město a ona ho zkoušela naučit vařit svíčkovou – nepříliš úspěšně. O rok později se sestěhovali a o tři roky později se vzali v malém kostele v Cianově rodné vesnici v hrabství Clare.\nSamozřejmě ne všechno bylo snadné. Zpočátku se občas hádali, protože Tereze chyběla rodina a chtěla trávit všechny svátky v Česku. „Museli jsme se naučit dělat kompromisy,“ říká Cian. „Teď trávíme Vánoce v Irsku a Velikonoce na Moravě.“\nTereza na to deštivé odpoledne často myslí. „Kdyby se mi nebyl rozbil deštník, nedala bych se s ním do řeči. Nejspíš bych se po půl roce vrátila do Prahy.“ Směje se. „Tak vždycky říkám kamarádkám: nikdy si nekupujte drahý deštník.“"
+    },
+    {
+      "id": "b1-08-r2",
+      "title": "After the argument",
+      "text": "A: You look tired. You didn't sleep much, did you?\nB: Not really. Martin and I had a big argument last night.\nA: Oh no. What happened?\nB: It was my birthday on Saturday, wasn't it? He forgot. Completely. No card, no message, nothing.\nA: He didn't! But he's usually so reliable, isn't he?\nB: That's what I thought. He said he'd been working late all week and he was too tired to look at the calendar. Then I said some things I shouldn't have said, and he walked out.\nA: Have you spoken to him since then?\nB: He sent me a message this morning. He apologised and asked if we could meet for dinner tonight.\nA: Well, that's a good sign, isn't it?\nB: I suppose so. But I'm still upset. If he had really cared, he would have remembered.\nA: Come on, Jana. People forget things. My dad forgot my mum's birthday once, and they've been together for thirty years.\nB: Really? What did your mum do?\nA: She didn't speak to him for two days. Then he cooked her a lovely dinner and they made up.\nB: Ha. Martin can't cook, can he?\nA: Then you can choose the restaurant. Go and talk to him. You love him, don't you?\nB: Yes, I do. OK, I'll text him back.\nA: Good. And next year, put your birthday in his phone yourself!",
+      "glossary": [
+        {
+          "t": "card",
+          "s": "přání (kartička)"
+        },
+        {
+          "t": "calendar",
+          "s": "kalendář"
+        },
+        {
+          "t": "walk out",
+          "s": "odejít (naštvaně)"
+        },
+        {
+          "t": "a good sign",
+          "s": "dobré znamení"
+        },
+        {
+          "t": "upset",
+          "s": "rozrušený, smutný"
+        },
+        {
+          "t": "care",
+          "s": "záležet (komu na kom)"
+        },
+        {
+          "t": "text",
+          "s": "napsat zprávu (SMS)"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why did Jana and Martin argue?",
+          "options": [
+            "Martin forgot her birthday.",
+            "Jana forgot his birthday.",
+            "Martin was late for dinner."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What did Martin do this morning?",
+          "options": [
+            "He bought her a card.",
+            "He apologised in a message.",
+            "He cooked dinner."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What happened when A's dad forgot the birthday?",
+          "options": [
+            "Her parents broke up.",
+            "Her mum didn't speak to him for two days.",
+            "Her mum forgot his birthday too."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Jana decide to do?",
+          "options": [
+            "Reply to Martin",
+            "Stay at home tonight",
+            "Call A's mum"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "A: Vypadáš unaveně. Moc jsi nespala, že?\nB: Moc ne. Včera večer jsme se s Martinem pořádně pohádali.\nA: Ale ne. Co se stalo?\nB: V sobotu jsem měla narozeniny, ne? Zapomněl. Úplně. Žádné přání, žádná zpráva, nic.\nA: To snad ne! Vždyť je jinak tak spolehlivý, ne?\nB: To jsem si taky myslela. Říkal, že celý týden pracoval dlouho do noci a byl moc unavený, aby se podíval do kalendáře. Pak jsem řekla pár věcí, které jsem říct neměla, a on odešel.\nA: Mluvila jsi s ním od té doby?\nB: Ráno mi poslal zprávu. Omluvil se a zeptal se, jestli bychom mohli jít dnes večer na večeři.\nA: No, to je dobré znamení, ne?\nB: Asi jo. Ale pořád jsem rozrušená. Kdyby mu na mně opravdu záleželo, byl by si vzpomněl.\nA: No tak, Jano. Lidi zapomínají. Můj táta jednou zapomněl na máminy narozeniny, a jsou spolu třicet let.\nB: Fakt? A co máma udělala?\nA: Dva dny s ním nemluvila. Pak jí uvařil krásnou večeři a usmířili se.\nB: Cha. Martin vařit neumí, že ne?\nA: Tak si můžeš vybrat restauraci. Jdi a promluv si s ním. Máš ho ráda, ne?\nB: Jo, mám. Dobře, odepíšu mu.\nA: Fajn. A příští rok si narozeniny zapiš do jeho telefonu sama!"
+    }
+  ],
+  "speaking": [
+    {
+      "id": "b1-08-s1",
+      "task": "Vyprávěj, jak ses seznámil/a s někým důležitým – s partnerem, nejlepším kamarádem nebo kamarádkou. Na konci řekni, co by se stalo, kdyby … (7–9 vět)",
+      "useful": [
+        "We met at / in …",
+        "We got on well from the start.",
+        "We've known each other for …",
+        "If I hadn't …, I wouldn't have …"
+      ],
+      "model": "I met my best friend Klára on my first day at university in Glasgow. We were both lost and looking for the same lecture room. We started talking and we got on well from the start. Later we shared a flat for two years. Of course we sometimes argued, usually about the washing-up, but we always made up quickly. Now she lives in Prague and I live in Scotland, but we keep in touch every week. We've known each other for twelve years. If I hadn't got lost that day, I wouldn't have met her."
+    },
+    {
+      "id": "b1-08-s2",
+      "task": "Jsi na první schůzce a ověřuješ si, co o druhém člověku víš. Polož aspoň pět otázek s tázacími dovětky. (5–7 vět)",
+      "useful": [
+        "You're from …, aren't you?",
+        "You work as …, don't you?",
+        "You haven't been to …, have you?",
+        "You can …, can't you?"
+      ],
+      "model": "So, you're from Belfast, aren't you? And you work as a teacher, don't you? You've got a sister in London, haven't you? You haven't been to the Czech Republic yet, have you? You can speak a bit of German, can't you? And you don't eat meat, do you? Good, then let's look at the vegetarian menu."
+    },
+    {
+      "id": "b1-08-s3",
+      "task": "Napiš omluvnou zprávu kamarádovi nebo kamarádce: slíbil/a jsi pomoc a nepřišel/nepřišla jsi. Vysvětli, co se stalo a co bys byl/a udělal/a jinak. (5–7 vět)",
+      "useful": [
+        "I'm really sorry about …",
+        "I should have …",
+        "If I had known …, I would have …",
+        "Can I make it up to you?"
+      ],
+      "model": "Hi Ellie, I'm really sorry about Saturday. I promised to help you move and then I didn't come. My train was cancelled and my phone battery was dead, so I couldn't call you. If I had known about the train, I would have taken the bus the night before. I should have written to you as soon as I got home. Can I make it up to you? I'll bring dinner to your new flat this week."
+    }
+  ]
+}

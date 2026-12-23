@@ -1,0 +1,975 @@
+{
+  "id": "b1-09",
+  "level": "B1",
+  "order": 9,
+  "title": {
+    "t": "Money and services",
+    "s": "Peníze a služby"
+  },
+  "intro": "Naučíš se zařídit si účet v bance, mluvit o půjčkách a pojištění a napsat stížnost, když něco nefunguje. V gramatice: I wish / If only (kéž by, škoda, že) a členy u institucí a zeměpisných názvů.",
+  "items": [
+    {
+      "id": "b1-09-002",
+      "kind": "word",
+      "t": "current account",
+      "s": "běžný účet",
+      "pos": "noun",
+      "ex": {
+        "t": "My salary goes into my current account.",
+        "s": "Výplata mi chodí na běžný účet."
+      },
+      "tags": [
+        "money"
+      ]
+    },
+    {
+      "id": "b1-09-003",
+      "kind": "word",
+      "t": "savings account",
+      "s": "spořicí účet",
+      "pos": "noun",
+      "ex": {
+        "t": "I put a little into my savings account every month.",
+        "s": "Každý měsíc si dám trochu na spořicí účet."
+      },
+      "tags": [
+        "money"
+      ]
+    },
+    {
+      "id": "b1-09-004",
+      "kind": "word",
+      "t": "debit card",
+      "s": "debetní karta, platební karta",
+      "pos": "noun",
+      "ex": {
+        "t": "My new debit card arrived by post.",
+        "s": "Nová platební karta mi přišla poštou."
+      },
+      "tags": [
+        "money"
+      ]
+    },
+    {
+      "id": "b1-09-006",
+      "kind": "word",
+      "t": "withdraw",
+      "s": "vybrat (peníze)",
+      "pos": "verb",
+      "forms": "withdraw, withdrew, withdrawn",
+      "ex": {
+        "t": "I withdrew fifty pounds from the cash machine.",
+        "s": "Vybral/a jsem z bankomatu padesát liber."
+      },
+      "tags": [
+        "money"
+      ]
+    },
+    {
+      "id": "b1-09-007",
+      "kind": "word",
+      "t": "transfer",
+      "s": "převést; převod",
+      "pos": "verb",
+      "forms": "transfer, transferred, transferred",
+      "ex": {
+        "t": "I'll transfer the money tomorrow.",
+        "s": "Peníze převedu zítra."
+      },
+      "tags": [
+        "money"
+      ]
+    },
+    {
+      "id": "b1-09-008",
+      "kind": "word",
+      "t": "balance",
+      "s": "zůstatek (na účtu)",
+      "pos": "noun",
+      "ex": {
+        "t": "You can check your balance in the app.",
+        "s": "Zůstatek si můžeš zkontrolovat v aplikaci."
+      },
+      "tags": [
+        "money"
+      ]
+    },
+    {
+      "id": "b1-09-009",
+      "kind": "word",
+      "t": "statement",
+      "s": "výpis (z účtu)",
+      "pos": "noun",
+      "ex": {
+        "t": "I checked my bank statement and found a mistake.",
+        "s": "Zkontroloval/a jsem výpis z účtu a našel/našla chybu."
+      },
+      "tags": [
+        "money"
+      ]
+    },
+    {
+      "id": "b1-09-010",
+      "kind": "word",
+      "t": "overdraft",
+      "s": "povolený debet, kontokorent",
+      "pos": "noun",
+      "n": "Be overdrawn = být na účtu v mínusu.",
+      "ex": {
+        "t": "I had to use my overdraft this month.",
+        "s": "Tento měsíc jsem musel/a sáhnout do debetu."
+      },
+      "tags": [
+        "money"
+      ]
+    },
+    {
+      "id": "b1-09-011",
+      "kind": "word",
+      "t": "loan",
+      "s": "půjčka, úvěr",
+      "pos": "noun",
+      "ex": {
+        "t": "They took out a loan to buy a car.",
+        "s": "Vzali si půjčku na auto."
+      },
+      "tags": [
+        "money"
+      ]
+    },
+    {
+      "id": "b1-09-013",
+      "kind": "word",
+      "t": "interest",
+      "s": "úrok",
+      "pos": "noun",
+      "n": "Interest rate = úroková sazba. Interest také = zájem.",
+      "ex": {
+        "t": "The interest on this loan is very high.",
+        "s": "Úrok u této půjčky je velmi vysoký."
+      },
+      "tags": [
+        "money"
+      ]
+    },
+    {
+      "id": "b1-09-014",
+      "kind": "word",
+      "t": "save",
+      "s": "šetřit, spořit",
+      "pos": "verb",
+      "forms": "save, saved, saved",
+      "ex": {
+        "t": "We're saving for a holiday in Ireland.",
+        "s": "Šetříme na dovolenou v Irsku."
+      },
+      "tags": [
+        "money"
+      ]
+    },
+    {
+      "id": "b1-09-015",
+      "kind": "word",
+      "t": "afford",
+      "s": "dovolit si (finančně)",
+      "pos": "verb",
+      "forms": "afford, afforded, afforded",
+      "n": "Skoro vždy s can / can't / be able to.",
+      "ex": {
+        "t": "We can't afford a new car.",
+        "s": "Nemůžeme si dovolit nové auto."
+      },
+      "tags": [
+        "money"
+      ]
+    },
+    {
+      "id": "b1-09-016",
+      "kind": "word",
+      "t": "bill",
+      "s": "účet (za služby, v restauraci)",
+      "pos": "noun",
+      "ex": {
+        "t": "The electricity bill was higher than usual.",
+        "s": "Účet za elektřinu byl vyšší než obvykle."
+      },
+      "tags": [
+        "money"
+      ]
+    },
+    {
+      "id": "b1-09-021",
+      "kind": "word",
+      "t": "faulty",
+      "s": "vadný",
+      "pos": "adj",
+      "ex": {
+        "t": "The kettle was faulty, so I took it back.",
+        "s": "Rychlovarná konvice byla vadná, tak jsem ji vrátil/a."
+      },
+      "tags": [
+        "money"
+      ]
+    },
+    {
+      "id": "b1-09-022",
+      "kind": "word",
+      "t": "insurance",
+      "s": "pojištění",
+      "pos": "noun",
+      "ex": {
+        "t": "Have you got travel insurance?",
+        "s": "Máš cestovní pojištění?"
+      },
+      "tags": [
+        "money"
+      ]
+    },
+    {
+      "id": "b1-09-023",
+      "kind": "word",
+      "t": "claim",
+      "s": "nárok, žádost (o pojistné plnění)",
+      "pos": "noun",
+      "n": "Také sloveso: claim money back = žádat peníze zpět.",
+      "ex": {
+        "t": "We made a claim after the flood.",
+        "s": "Po povodni jsme žádali o pojistné plnění."
+      },
+      "tags": [
+        "money"
+      ]
+    },
+    {
+      "id": "b1-09-026",
+      "kind": "word",
+      "t": "fee",
+      "s": "poplatek",
+      "pos": "noun",
+      "n": "Tuition fees = školné.",
+      "ex": {
+        "t": "Some cash machines charge a fee.",
+        "s": "Některé bankomaty si účtují poplatek."
+      },
+      "tags": [
+        "money"
+      ]
+    },
+    {
+      "id": "b1-09-027",
+      "kind": "word",
+      "t": "billion",
+      "s": "miliarda",
+      "pos": "num",
+      "n": "Český bilion je 10¹², anglicky trillion.",
+      "ex": {
+        "t": "The project cost two billion pounds.",
+        "s": "Projekt stál dvě miliardy liber."
+      },
+      "ff": {
+        "cs": "bilion",
+        "cs_means": "trillion"
+      },
+      "tags": [
+        "money"
+      ]
+    },
+    {
+      "id": "b1-09-028",
+      "kind": "word",
+      "t": "customer service",
+      "s": "zákaznický servis, zákaznická linka",
+      "pos": "noun",
+      "ex": {
+        "t": "I called customer service three times.",
+        "s": "Volal/a jsem na zákaznickou linku třikrát."
+      },
+      "tags": [
+        "money"
+      ]
+    },
+    {
+      "id": "b1-09-029",
+      "kind": "word",
+      "t": "contactless",
+      "s": "bezkontaktní",
+      "pos": "adj",
+      "ex": {
+        "t": "Most shops accept contactless payments.",
+        "s": "Většina obchodů přijímá bezkontaktní platby."
+      },
+      "tags": [
+        "money"
+      ]
+    },
+    {
+      "id": "b1-09-030",
+      "kind": "word",
+      "t": "owe",
+      "s": "dlužit",
+      "pos": "verb",
+      "forms": "owe, owed, owed",
+      "ex": {
+        "t": "I owe you ten pounds.",
+        "s": "Dlužím ti deset liber."
+      },
+      "tags": [
+        "money"
+      ]
+    },
+    {
+      "id": "b1-09-031",
+      "kind": "word",
+      "t": "lend",
+      "s": "půjčit (někomu)",
+      "pos": "verb",
+      "forms": "lend, lent, lent",
+      "n": "Lend = půjčit někomu, borrow = půjčit si od někoho.",
+      "ex": {
+        "t": "Could you lend me twenty pounds?",
+        "s": "Mohl bys mi půjčit dvacet liber?"
+      },
+      "tags": [
+        "money"
+      ]
+    },
+    {
+      "id": "b1-09-032",
+      "kind": "word",
+      "t": "borrow",
+      "s": "půjčit si",
+      "pos": "verb",
+      "forms": "borrow, borrowed, borrowed",
+      "ex": {
+        "t": "Can I borrow your pen?",
+        "s": "Můžu si půjčit tvoje pero?"
+      },
+      "tags": [
+        "money"
+      ]
+    },
+    {
+      "id": "b1-09-033",
+      "kind": "word",
+      "t": "debt",
+      "s": "dluh",
+      "pos": "noun",
+      "n": "b se nevyslovuje: [det].",
+      "ex": {
+        "t": "He was in debt for years.",
+        "s": "Byl roky zadlužený."
+      },
+      "tags": [
+        "money"
+      ]
+    },
+    {
+      "id": "b1-09-034",
+      "kind": "word",
+      "t": "broke",
+      "s": "bez peněz, švorc",
+      "pos": "adj",
+      "n": "Hovorové.",
+      "ex": {
+        "t": "I'm broke until payday.",
+        "s": "Do výplaty jsem švorc."
+      },
+      "tags": [
+        "money"
+      ]
+    },
+    {
+      "id": "b1-09-036",
+      "kind": "phrase",
+      "t": "I'd like to make a complaint.",
+      "s": "Chtěl/a bych si stěžovat.",
+      "pos": "phrase",
+      "alt": [
+        "I would like to make a complaint."
+      ],
+      "tags": [
+        "money"
+      ]
+    },
+    {
+      "id": "b1-09-037",
+      "kind": "phrase",
+      "t": "Could I speak to the manager, please?",
+      "s": "Mohl/a bych mluvit s vedoucím, prosím?",
+      "pos": "phrase",
+      "tags": [
+        "money"
+      ]
+    },
+    {
+      "id": "b1-09-038",
+      "kind": "phrase",
+      "t": "It's good value for money.",
+      "s": "Za ty peníze to stojí.",
+      "pos": "phrase",
+      "alt": [
+        "It is good value for money."
+      ],
+      "tags": [
+        "money"
+      ]
+    },
+    {
+      "id": "b1-09-039",
+      "kind": "phrase",
+      "t": "I've been charged twice.",
+      "s": "Peníze mi strhli dvakrát.",
+      "pos": "phrase",
+      "alt": [
+        "I have been charged twice."
+      ],
+      "tags": [
+        "money"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b1-09-g1",
+      "title": "I wish / If only (úvod)",
+      "body": [
+        {
+          "p": "**I wish** vyjadřuje přání, že by věci byly jinak, než jsou nebo byly. Česky odpovídá „kéž by“, „škoda, že“ nebo „chtěl/a bych, aby“. **If only** znamená totéž, jen důrazněji."
+        },
+        {
+          "table": [
+            [
+              "situace",
+              "tvar",
+              "příklad"
+            ],
+            [
+              "teď je to jinak, než chci",
+              "wish + minulý čas",
+              "I wish I had more money. (Škoda, že nemám víc peněz.)"
+            ],
+            [
+              "sloveso be",
+              "wish + were (hovorově was)",
+              "I wish I were richer."
+            ],
+            [
+              "v minulosti se stalo něco, čeho lituju",
+              "wish + past perfect",
+              "I wish I hadn't bought it. (Škoda, že jsem to koupil/a.)"
+            ],
+            [
+              "vadí mi, co dělá někdo jiný",
+              "wish + would",
+              "I wish the bank would answer!"
+            ]
+          ]
+        },
+        {
+          "p": "Všimni si posunu o jeden čas zpátky: o **přítomnosti** mluvíme **minulým časem** (I wish I **knew**), o **minulosti** časem **předminulým** (I wish I **had known**)."
+        },
+        {
+          "ex": [
+            [
+              "I wish I could save more.",
+              "Kéž bych mohl/a víc šetřit."
+            ],
+            [
+              "I wish I hadn't lent him the money.",
+              "Škoda, že jsem mu ty peníze půjčil/a."
+            ],
+            [
+              "If only we had a bigger flat!",
+              "Kdybychom tak měli větší byt!"
+            ],
+            [
+              "I wish you would stop complaining.",
+              "Kéž bys už přestal/a fňukat."
+            ]
+          ]
+        },
+        {
+          "tip": "Wish + would nepoužíváme o sobě: ne „I wish I would have more money“, ale I wish I had more money."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-09-g1-d1",
+          "kind": "choice",
+          "prompt": "I wish I ___ more money.",
+          "cs": "Kéž bych měl/a víc peněz.",
+          "options": [
+            "had",
+            "have",
+            "would have"
+          ],
+          "answer": 0,
+          "explain": "Přání o přítomnosti: wish + minulý čas."
+        },
+        {
+          "id": "b1-09-g1-d2",
+          "kind": "choice",
+          "prompt": "I wish I ___ that expensive phone.",
+          "cs": "Škoda, že jsem si koupil ten drahý telefon.",
+          "options": [
+            "didn't buy",
+            "hadn't bought",
+            "wouldn't buy"
+          ],
+          "answer": 1,
+          "explain": "Lítost nad minulostí: wish + past perfect (hadn't bought)."
+        },
+        {
+          "id": "b1-09-g1-d3",
+          "kind": "fill",
+          "prompt": "If only I ___ better with money!",
+          "cs": "Kéž bych uměl/a líp hospodařit s penězi!",
+          "answers": [
+            "were",
+            "was"
+          ],
+          "explain": "Sloveso be: were (hovorově was)."
+        },
+        {
+          "id": "b1-09-g1-d4",
+          "kind": "choice",
+          "prompt": "I wish the bank ___ answer the phone!",
+          "cs": "Kdyby ta banka už konečně zvedla telefon!",
+          "options": [
+            "would",
+            "will",
+            "had"
+          ],
+          "answer": 0,
+          "explain": "Vadí mi, co dělá (nedělá) někdo jiný: wish + would."
+        },
+        {
+          "id": "b1-09-g1-d5",
+          "kind": "fill",
+          "prompt": "I wish I ___ read the contract before I signed it.",
+          "cs": "Škoda, že jsem si smlouvu nepřečetl/a, než jsem ji podepsal/a.",
+          "answers": [
+            "had"
+          ],
+          "explain": "Lítost nad minulostí: wish + had + 3. tvar."
+        },
+        {
+          "id": "b1-09-g1-d6",
+          "kind": "choice",
+          "prompt": "She wishes she ___ in London – the rent is so high.",
+          "cs": "Ráda by nebydlela v Londýně – nájem je tak vysoký.",
+          "options": [
+            "didn't live",
+            "doesn't live",
+            "won't live"
+          ],
+          "answer": 0,
+          "explain": "Přítomnost → minulý čas: didn't live."
+        },
+        {
+          "id": "b1-09-g1-d7",
+          "kind": "order",
+          "words": [
+            "him",
+            "hadn't",
+            "wish",
+            "the",
+            "lent",
+            "I",
+            "money",
+            "I"
+          ],
+          "answer": "I wish I hadn't lent him the money.",
+          "cs": "Škoda, že jsem mu ty peníze půjčil."
+        },
+        {
+          "id": "b1-09-g1-d8",
+          "kind": "order",
+          "words": [
+            "we",
+            "flat",
+            "If",
+            "a",
+            "could",
+            "only",
+            "bigger",
+            "afford"
+          ],
+          "answer": "If only we could afford a bigger flat.",
+          "cs": "Kdybychom si tak mohli dovolit větší byt."
+        }
+      ]
+    },
+    {
+      "id": "b1-09-g2",
+      "title": "Členy u institucí a míst",
+      "body": [
+        {
+          "p": "U některých institucí **nepíšeme člen**, když tam jdeme kvůli jejich hlavnímu účelu: go to **school** (učit se), be in **hospital** (jako pacient), at **university**, go to **church** (na bohoslužbu), in **prison**, at **work**, at **home**, go to **bed**. Když myslíme jen budovu, člen tam je: Mum went to **the school** to talk to the teacher."
+        },
+        {
+          "p": "U služeb, které běžně používáme, je **the**: the bank, the post office, the doctor's, the dentist's, the hairdresser's."
+        },
+        {
+          "table": [
+            [
+              "bez členu",
+              "se členem the"
+            ],
+            [
+              "většina zemí: France, Ireland, Czechia",
+              "státy s Republic, Kingdom, States: the Czech Republic, the UK, the USA"
+            ],
+            [
+              "města: Leeds, Cardiff",
+              "množné číslo: the Netherlands"
+            ],
+            [
+              "ulice, náměstí: Oxford Street",
+              "řeky, moře, oceány: the Thames, the Atlantic"
+            ],
+            [
+              "jezera a jednotlivé hory: Lake Windermere, Ben Nevis",
+              "pohoří: the Alps, the Highlands"
+            ],
+            [
+              "letiště, nádraží: Heathrow, Victoria Station",
+              "hotely, muzea, divadla, kina: the Grand Hotel, the British Museum"
+            ]
+          ]
+        },
+        {
+          "ex": [
+            [
+              "My son is in hospital.",
+              "Syn leží v nemocnici."
+            ],
+            [
+              "I need to go to the bank.",
+              "Musím zajít do banky."
+            ],
+            [
+              "I come from the Czech Republic.",
+              "Jsem z České republiky."
+            ],
+            [
+              "She works in Oxford Street.",
+              "Pracuje na Oxford Street."
+            ]
+          ]
+        },
+        {
+          "tip": "Americky se říká in the hospital, britsky in hospital. A pozor: the Czech Republic se členem, ale Czechia bez členu."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-09-g2-d1",
+          "kind": "choice",
+          "prompt": "My son is ___ hospital with a broken leg.",
+          "cs": "Syn je v nemocnici se zlomenou nohou.",
+          "options": [
+            "in",
+            "in the",
+            "at the"
+          ],
+          "answer": 0,
+          "explain": "Britsky in hospital (jako pacient), bez členu."
+        },
+        {
+          "id": "b1-09-g2-d2",
+          "kind": "choice",
+          "prompt": "I need to go to ___ bank to pay in some cash.",
+          "cs": "Musím zajít do banky uložit nějakou hotovost.",
+          "options": [
+            "the",
+            "a",
+            "–"
+          ],
+          "answer": 0,
+          "explain": "Banka, kterou běžně používáme: the bank."
+        },
+        {
+          "id": "b1-09-g2-d3",
+          "kind": "fill",
+          "prompt": "I come from ___ Czech Republic.",
+          "cs": "Jsem z České republiky.",
+          "answers": [
+            "the"
+          ],
+          "explain": "Názvy států s Republic mají člen: the Czech Republic."
+        },
+        {
+          "id": "b1-09-g2-d4",
+          "kind": "choice",
+          "prompt": "Our office is near ___ Thames.",
+          "cs": "Naše kancelář je blízko Temže.",
+          "options": [
+            "the",
+            "–",
+            "a"
+          ],
+          "answer": 0,
+          "explain": "Řeky mají člen: the Thames."
+        },
+        {
+          "id": "b1-09-g2-d5",
+          "kind": "choice",
+          "prompt": "She works in ___ Oxford Street.",
+          "cs": "Pracuje na Oxford Street.",
+          "options": [
+            "–",
+            "the",
+            "a"
+          ],
+          "answer": 0,
+          "explain": "Ulice bývají bez členu."
+        },
+        {
+          "id": "b1-09-g2-d6",
+          "kind": "choice",
+          "prompt": "The kids go to ___ school by bus.",
+          "cs": "Děti jezdí do školy autobusem.",
+          "options": [
+            "–",
+            "the",
+            "a"
+          ],
+          "answer": 0,
+          "explain": "Škola jako instituce (chodí se tam učit) – bez členu."
+        },
+        {
+          "id": "b1-09-g2-d7",
+          "kind": "fill",
+          "prompt": "I've got an appointment at ___ dentist's at ten.",
+          "cs": "V deset jsem objednaný u zubaře.",
+          "answers": [
+            "the"
+          ],
+          "explain": "Služby: the dentist's, the doctor's, the hairdresser's."
+        },
+        {
+          "id": "b1-09-g2-d8",
+          "kind": "order",
+          "words": [
+            "to",
+            "work",
+            "We",
+            "office",
+            "the",
+            "went",
+            "after",
+            "post"
+          ],
+          "answer": "We went to the post office after work.",
+          "cs": "Po práci jsme šli na poštu."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "b1-09-r1",
+      "title": "A complaint",
+      "text": "Subject: Complaint – charged twice in March\nDear Customer Service team,\nI am writing to complain about my broadband account (customer number 4471 2093).\nOn 2 March, £34.99 was taken from my bank account for my monthly bill. However, when I checked my statement last week, I saw that the same amount had been taken again on 5 March. I have not changed my contract, and I have only one account with you.\nI called your helpline on 12 March. The person I spoke to was very polite and promised that I would get a refund within five working days. It is now 26 March and I have still not received the money. I have called twice more since then, and each time I had to wait over forty minutes before anyone answered. I wish I had asked for a reference number during the first call.\nIn addition, my internet connection has stopped working several times this month, usually in the evening. As I work from home two days a week, this is a serious problem for me.\nI would be grateful if you could:\n– refund the £34.99 as soon as possible,\n– send an engineer to check the connection, and\n– confirm both of these in writing.\nIf I do not hear from you within fourteen days, I will consider cancelling my contract.\nYours faithfully,\nPavel Kratochvíl\nBristol",
+      "glossary": [
+        {
+          "t": "broadband",
+          "s": "internetové připojení"
+        },
+        {
+          "t": "amount",
+          "s": "částka"
+        },
+        {
+          "t": "helpline",
+          "s": "zákaznická linka"
+        },
+        {
+          "t": "working day",
+          "s": "pracovní den"
+        },
+        {
+          "t": "reference number",
+          "s": "číslo požadavku, referenční číslo"
+        },
+        {
+          "t": "in addition",
+          "s": "kromě toho"
+        },
+        {
+          "t": "I would be grateful if …",
+          "s": "byl bych vděčný, kdyby …"
+        },
+        {
+          "t": "engineer",
+          "s": "technik"
+        },
+        {
+          "t": "in writing",
+          "s": "písemně"
+        },
+        {
+          "t": "Yours faithfully",
+          "s": "S pozdravem (formálně, adresát bez jména)"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why is Pavel writing?",
+          "options": [
+            "He was charged twice.",
+            "He wants a new contract.",
+            "He lost his bank card."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What did the helpline promise?",
+          "options": [
+            "A new router",
+            "A refund within five working days",
+            "A cheaper contract"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Pavel wish he had done?",
+          "options": [
+            "Asked for a reference number",
+            "Changed his bank",
+            "Called later in the evening"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What will he do if they don't reply within fourteen days?",
+          "options": [
+            "Call the helpline again",
+            "Think about cancelling his contract",
+            "Go to the bank"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Předmět: Stížnost – v březnu stržena platba dvakrát\nVážený týme zákaznického servisu,\npíšu, abych si stěžoval na svůj účet za internetové připojení (zákaznické číslo 4471 2093).\nDruhého března mi bylo z bankovního účtu strženo 34,99 £ za měsíční vyúčtování. Když jsem ale minulý týden kontroloval výpis, zjistil jsem, že stejná částka byla stržena znovu 5. března. Smlouvu jsem neměnil a mám u vás jen jeden účet.\nDvanáctého března jsem volal na vaši zákaznickou linku. Pracovník, se kterým jsem mluvil, byl velmi zdvořilý a slíbil mi, že peníze dostanu zpět do pěti pracovních dnů. Dnes je 26. března a peníze jsem stále neobdržel. Od té doby jsem volal ještě dvakrát a pokaždé jsem musel čekat přes čtyřicet minut, než to někdo vzal. Škoda, že jsem si při prvním hovoru nevyžádal číslo požadavku.\nKromě toho mi tento měsíc několikrát přestalo fungovat připojení, obvykle večer. Protože dva dny v týdnu pracuji z domova, je to pro mě vážný problém.\nByl bych vděčný, kdybyste:\n– co nejdříve vrátili 34,99 £,\n– poslali technika, aby zkontroloval připojení, a\n– obojí mi písemně potvrdili.\nPokud se mi do čtrnácti dnů neozvete, zvážím zrušení smlouvy.\nS pozdravem\nPavel Kratochvíl\nBristol"
+    },
+    {
+      "id": "b1-09-r2",
+      "title": "Opening an account",
+      "text": "A: Good morning. How can I help you?\nB: Hi. I'd like to open a bank account, please. I moved here from the Czech Republic last month and I've just started a new job.\nA: Congratulations! Is it a current account you're looking for?\nB: Yes, I need an account for my salary. My employer wants me to give them the details by Friday.\nA: No problem. Have you got your passport with you?\nB: Yes, here it is.\nA: Thank you. We'll also need proof of address – a utility bill or a letter from your employer, for example.\nB: Oh. I haven't got any bills yet. I live in a shared flat and all the bills are in my landlord's name. I wish I'd known that before I came.\nA: Don't worry. Your tenancy agreement would be fine too.\nB: I've got it on my phone. Is that OK?\nA: I'm afraid we need a printed copy. You can bring it in tomorrow. Would you also like a savings account?\nB: Maybe later. At the moment I can't afford to save much – the rent here is so high!\nA: I understand. Your debit card will arrive by post in about a week, and the PIN will come in a separate letter. You can also use our app to check your balance and transfer money.\nB: Great. And can I withdraw cash at any cash machine?\nA: Yes, but some machines charge a fee, so read the screen before you continue.\nB: Thanks, that's really helpful.",
+      "glossary": [
+        {
+          "t": "salary",
+          "s": "plat, výplata"
+        },
+        {
+          "t": "employer",
+          "s": "zaměstnavatel"
+        },
+        {
+          "t": "details",
+          "s": "údaje"
+        },
+        {
+          "t": "proof of address",
+          "s": "doklad o adrese bydliště"
+        },
+        {
+          "t": "utility bill",
+          "s": "účet za energie (vodu, plyn, elektřinu)"
+        },
+        {
+          "t": "landlord",
+          "s": "pronajímatel"
+        },
+        {
+          "t": "tenancy agreement",
+          "s": "nájemní smlouva"
+        },
+        {
+          "t": "printed copy",
+          "s": "vytištěná kopie"
+        },
+        {
+          "t": "separate",
+          "s": "samostatný, zvláštní"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why does the customer need a bank account?",
+          "options": [
+            "For her salary",
+            "To buy a flat",
+            "To get a loan"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What problem does she have?",
+          "options": [
+            "She hasn't got a passport.",
+            "She hasn't got a bill in her name.",
+            "She has lost her phone."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why doesn't she want a savings account now?",
+          "options": [
+            "Her rent is very high.",
+            "The interest is too low.",
+            "She is going back home soon."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How will the PIN arrive?",
+          "options": [
+            "By e-mail",
+            "In a separate letter",
+            "With the card"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "A: Dobré ráno. Jak vám můžu pomoct?\nB: Dobrý den. Chtěla bych si založit účet, prosím. Minulý měsíc jsem se sem přestěhovala z Česka a právě jsem nastoupila do nové práce.\nA: Gratuluju! Hledáte běžný účet?\nB: Ano, potřebuju účet na výplatu. Zaměstnavatel chce, abych mu údaje dala do pátku.\nA: Žádný problém. Máte s sebou pas?\nB: Ano, tady je.\nA: Děkuji. Budeme potřebovat ještě doklad o adrese – třeba účet za energie nebo dopis od zaměstnavatele.\nB: Aha. Zatím nemám žádné účty. Bydlím ve sdíleném bytě a všechny účty jsou na jméno pronajímatele. Škoda, že jsem to nevěděla dřív.\nA: Nedělejte si starosti. Stačí i vaše nájemní smlouva.\nB: Mám ji v telefonu. Půjde to?\nA: Bohužel potřebujeme vytištěnou kopii. Můžete ji přinést zítra. Chtěla byste také spořicí účet?\nB: Možná později. Teď si nemůžu dovolit moc šetřit – nájem je tady tak vysoký!\nA: Rozumím. Platební karta vám přijde poštou zhruba za týden a PIN přijde v samostatném dopise. Zůstatek si můžete kontrolovat a peníze převádět i v naší aplikaci.\nB: Skvělé. A můžu vybírat hotovost z jakéhokoli bankomatu?\nA: Ano, ale některé bankomaty si účtují poplatek, tak si než budete pokračovat, přečtěte, co píšou na obrazovce.\nB: Díky, to mi moc pomohlo."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "b1-09-s1",
+      "task": "Napiš krátkou stížnost obchodu: koupil/a jsi spotřebič, který po týdnu přestal fungovat, a chceš vrátit peníze. (6–8 vět)",
+      "useful": [
+        "I am writing to complain about …",
+        "It stopped working after …",
+        "I would like a full refund.",
+        "I have attached a copy of the receipt."
+      ],
+      "model": "Dear Sir or Madam,\nI am writing to complain about a coffee machine that I bought in your shop on 3 May. After only one week it stopped working. I took it back to the shop, but the assistant said that I had to contact customer service. I have called twice, but nobody has helped me. I would like a full refund. I have attached a copy of the receipt.\nYours faithfully,\nKateřina Malá"
+    },
+    {
+      "id": "b1-09-s2",
+      "task": "Mluv o tom, co bys ve svém finančním životě chtěl/a mít jinak. Použij aspoň třikrát I wish nebo If only. (5–7 vět)",
+      "useful": [
+        "I wish I had …",
+        "I wish I hadn't …",
+        "If only I could …",
+        "I wish my bank would …"
+      ],
+      "model": "I wish I had more money for travelling. Last year I bought a new car on a loan, and now I wish I hadn't done it. The monthly payments are quite high. If only I could save a bit more every month! I also wish my bank would answer e-mails faster. Next year I want to be more sensible with money."
+    },
+    {
+      "id": "b1-09-s3",
+      "task": "Vysvětli kamarádovi z Británie, co se v Česku obvykle zařizuje v bance, na poště a u lékaře. Dávej pozor na členy (the bank, the post office, at work, in hospital …). (6–8 vět)",
+      "useful": [
+        "In the Czech Republic people usually …",
+        "You go to the post office to …",
+        "You need to register at the doctor's …",
+        "Most people pay by card / online."
+      ],
+      "model": "In the Czech Republic most people do their banking online, so they don't go to the bank very often. You go to the post office to send letters or pick up a parcel. If you're ill, you go to the doctor's, and you have to show your insurance card. If it's serious, you might stay in hospital for a few days. Most shops accept cards, and contactless is very common. I think it's quite similar to the UK."
+    }
+  ]
+}

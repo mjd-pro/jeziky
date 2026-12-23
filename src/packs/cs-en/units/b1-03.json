@@ -1,0 +1,961 @@
+{
+  "id": "b1-03",
+  "level": "B1",
+  "order": 3,
+  "title": {
+    "t": "Work and job hunting",
+    "s": "Práce a hledání zaměstnání"
+  },
+  "intro": "Naučíš se mluvit o práci, hledat volná místa, napsat motivační dopis a zvládnout pohovor. V gramatice: trpný rod v přítomném a minulém čase (is made, was hired) a nepřímá řeč (He said that …).",
+  "items": [
+    {
+      "id": "b1-03-001",
+      "kind": "word",
+      "t": "job hunting",
+      "s": "hledání práce",
+      "pos": "noun",
+      "ex": {
+        "t": "Job hunting can be really stressful.",
+        "s": "Hledání práce umí být hodně stresující."
+      },
+      "tags": [
+        "job search"
+      ]
+    },
+    {
+      "id": "b1-03-002",
+      "kind": "word",
+      "t": "vacancy",
+      "s": "volné (pracovní) místo",
+      "pos": "noun",
+      "n": "Na hotelu No vacancies = obsazeno.",
+      "ex": {
+        "t": "There's a vacancy for a receptionist at the hotel.",
+        "s": "V hotelu je volné místo na recepci."
+      },
+      "tags": [
+        "job search"
+      ]
+    },
+    {
+      "id": "b1-03-006",
+      "kind": "word",
+      "t": "cover letter",
+      "s": "motivační dopis",
+      "pos": "noun",
+      "alt": [
+        "covering letter"
+      ],
+      "ex": {
+        "t": "A good cover letter should be short and clear.",
+        "s": "Dobrý motivační dopis by měl být krátký a jasný."
+      },
+      "tags": [
+        "job search"
+      ]
+    },
+    {
+      "id": "b1-03-007",
+      "kind": "word",
+      "t": "candidate",
+      "s": "uchazeč, kandidát",
+      "pos": "noun",
+      "ex": {
+        "t": "They interviewed six candidates for the job.",
+        "s": "Na to místo udělali pohovor se šesti uchazeči."
+      },
+      "tags": [
+        "job search"
+      ]
+    },
+    {
+      "id": "b1-03-008",
+      "kind": "word",
+      "t": "job interview",
+      "s": "pracovní pohovor",
+      "pos": "noun",
+      "ex": {
+        "t": "I've got a job interview on Monday morning.",
+        "s": "V pondělí ráno mám pracovní pohovor."
+      },
+      "tags": [
+        "job search"
+      ]
+    },
+    {
+      "id": "b1-03-009",
+      "kind": "word",
+      "t": "recruitment agency",
+      "s": "personální agentura",
+      "pos": "noun",
+      "ex": {
+        "t": "I found my first job in London through a recruitment agency.",
+        "s": "První práci v Londýně jsem našel přes personální agenturu."
+      },
+      "tags": [
+        "job search"
+      ]
+    },
+    {
+      "id": "b1-03-010",
+      "kind": "word",
+      "t": "employer",
+      "s": "zaměstnavatel",
+      "pos": "noun",
+      "ex": {
+        "t": "My employer pays for my English course.",
+        "s": "Zaměstnavatel mi platí kurz angličtiny."
+      },
+      "tags": [
+        "workplace"
+      ]
+    },
+    {
+      "id": "b1-03-011",
+      "kind": "word",
+      "t": "employee",
+      "s": "zaměstnanec",
+      "pos": "noun",
+      "ex": {
+        "t": "The company has about two hundred employees.",
+        "s": "Firma má asi dvě stě zaměstnanců."
+      },
+      "tags": [
+        "workplace"
+      ]
+    },
+    {
+      "id": "b1-03-014",
+      "kind": "word",
+      "t": "manager",
+      "s": "vedoucí, manažer",
+      "pos": "noun",
+      "ex": {
+        "t": "I'll ask my manager if I can leave early.",
+        "s": "Zeptám se vedoucího, jestli můžu odejít dřív."
+      },
+      "tags": [
+        "workplace"
+      ]
+    },
+    {
+      "id": "b1-03-017",
+      "kind": "word",
+      "t": "wage",
+      "s": "mzda (hodinová, týdenní)",
+      "pos": "noun",
+      "n": "Minimum wage = minimální mzda.",
+      "ex": {
+        "t": "The hourly wage is quite low.",
+        "s": "Hodinová mzda je dost nízká."
+      },
+      "tags": [
+        "money"
+      ]
+    },
+    {
+      "id": "b1-03-018",
+      "kind": "word",
+      "t": "experience",
+      "s": "zkušenost(i), praxe",
+      "pos": "noun",
+      "n": "Pracovní praxe je nepočitatelná: some experience, ne „experiences“.",
+      "ex": {
+        "t": "Do you have any experience in customer service?",
+        "s": "Máte nějakou praxi v zákaznickém servisu?"
+      },
+      "tags": [
+        "skills"
+      ]
+    },
+    {
+      "id": "b1-03-019",
+      "kind": "word",
+      "t": "qualification",
+      "s": "kvalifikace, doklad o vzdělání",
+      "pos": "noun",
+      "ex": {
+        "t": "Are Czech qualifications recognised in the UK?",
+        "s": "Uznávají se v Británii české kvalifikace?"
+      },
+      "tags": [
+        "skills"
+      ]
+    },
+    {
+      "id": "b1-03-020",
+      "kind": "word",
+      "t": "skill",
+      "s": "dovednost",
+      "pos": "noun",
+      "ex": {
+        "t": "Communication skills are important in this job.",
+        "s": "V této práci jsou důležité komunikační dovednosti."
+      },
+      "tags": [
+        "skills"
+      ]
+    },
+    {
+      "id": "b1-03-021",
+      "kind": "word",
+      "t": "reference",
+      "s": "reference, doporučení",
+      "pos": "noun",
+      "n": "Kdo doporučení píše: referee.",
+      "ex": {
+        "t": "My last employer gave me an excellent reference.",
+        "s": "Bývalý zaměstnavatel mi dal výborné doporučení."
+      },
+      "tags": [
+        "job search"
+      ]
+    },
+    {
+      "id": "b1-03-022",
+      "kind": "word",
+      "t": "full-time",
+      "s": "na plný úvazek",
+      "pos": "adj",
+      "n": "Opak: part-time = na částečný úvazek.",
+      "ex": {
+        "t": "She's looking for a full-time job.",
+        "s": "Hledá práci na plný úvazek."
+      },
+      "tags": [
+        "contract"
+      ]
+    },
+    {
+      "id": "b1-03-023",
+      "kind": "word",
+      "t": "temporary",
+      "s": "dočasný",
+      "pos": "adj",
+      "n": "Opak: permanent = stálý.",
+      "ex": {
+        "t": "It's only a temporary contract, for six months.",
+        "s": "Je to jen dočasná smlouva na šest měsíců."
+      },
+      "tags": [
+        "contract"
+      ]
+    },
+    {
+      "id": "b1-03-024",
+      "kind": "word",
+      "t": "contract",
+      "s": "smlouva",
+      "pos": "noun",
+      "ex": {
+        "t": "Read the contract carefully before you sign it.",
+        "s": "Než smlouvu podepíšeš, pozorně si ji přečti."
+      },
+      "tags": [
+        "contract"
+      ]
+    },
+    {
+      "id": "b1-03-025",
+      "kind": "word",
+      "t": "shift",
+      "s": "směna",
+      "pos": "noun",
+      "ex": {
+        "t": "I'm working the night shift this week.",
+        "s": "Tento týden mám noční směnu."
+      },
+      "tags": [
+        "workplace"
+      ]
+    },
+    {
+      "id": "b1-03-026",
+      "kind": "word",
+      "t": "overtime",
+      "s": "přesčas(y)",
+      "pos": "noun",
+      "ex": {
+        "t": "Do you get paid for overtime?",
+        "s": "Platí ti přesčasy?"
+      },
+      "tags": [
+        "workplace"
+      ]
+    },
+    {
+      "id": "b1-03-028",
+      "kind": "word",
+      "t": "promotion",
+      "s": "povýšení",
+      "pos": "noun",
+      "n": "Sloveso: be promoted = být povýšen.",
+      "ex": {
+        "t": "She got a promotion after only a year.",
+        "s": "Povýšili ji už po roce."
+      },
+      "tags": [
+        "career"
+      ]
+    },
+    {
+      "id": "b1-03-029",
+      "kind": "word",
+      "t": "career",
+      "s": "kariéra, profesní dráha",
+      "pos": "noun",
+      "ex": {
+        "t": "He started his career as a waiter.",
+        "s": "Kariéru začínal jako číšník."
+      },
+      "tags": [
+        "career"
+      ]
+    },
+    {
+      "id": "b1-03-030",
+      "kind": "word",
+      "t": "internship",
+      "s": "stáž",
+      "pos": "noun",
+      "ex": {
+        "t": "I did a three-month internship at a law firm in Dublin.",
+        "s": "Absolvoval jsem tříměsíční stáž v advokátní kanceláři v Dublinu."
+      },
+      "tags": [
+        "career"
+      ]
+    },
+    {
+      "id": "b1-03-031",
+      "kind": "word",
+      "t": "hire",
+      "s": "přijmout (do práce), zaměstnat",
+      "pos": "verb",
+      "forms": "hire, hired, hired",
+      "ex": {
+        "t": "The shop is hiring extra staff for Christmas.",
+        "s": "Obchod na Vánoce přijímá další personál."
+      },
+      "tags": [
+        "career"
+      ]
+    },
+    {
+      "id": "b1-03-032",
+      "kind": "word",
+      "t": "resign",
+      "s": "dát výpověď (sám), odstoupit",
+      "pos": "verb",
+      "forms": "resign, resigned, resigned",
+      "ex": {
+        "t": "He resigned because he wanted to start his own business.",
+        "s": "Dal výpověď, protože chtěl začít podnikat."
+      },
+      "tags": [
+        "career"
+      ]
+    },
+    {
+      "id": "b1-03-033",
+      "kind": "phrase",
+      "t": "be made redundant",
+      "s": "přijít o práci (kvůli rušení místa)",
+      "pos": "phrase",
+      "ex": {
+        "t": "Fifty workers were made redundant when the factory closed.",
+        "s": "Když továrna zavřela, padesát dělníků přišlo o práci."
+      },
+      "tags": [
+        "career"
+      ]
+    },
+    {
+      "id": "b1-03-034",
+      "kind": "phrase",
+      "t": "I'm writing to apply for …",
+      "s": "Píši, abych se ucházel(a) o …",
+      "pos": "phrase",
+      "tags": [
+        "letter"
+      ]
+    },
+    {
+      "id": "b1-03-035",
+      "kind": "phrase",
+      "t": "I look forward to hearing from you.",
+      "s": "Těším se na vaši odpověď.",
+      "pos": "phrase",
+      "n": "Ustálený závěr formálního dopisu; po to následuje -ing.",
+      "tags": [
+        "letter"
+      ]
+    },
+    {
+      "id": "b1-03-036",
+      "kind": "phrase",
+      "t": "Tell me about yourself.",
+      "s": "Řekněte mi něco o sobě.",
+      "pos": "phrase",
+      "tags": [
+        "interview"
+      ]
+    },
+    {
+      "id": "b1-03-037",
+      "kind": "phrase",
+      "t": "What are your strengths?",
+      "s": "Jaké jsou vaše silné stránky?",
+      "pos": "phrase",
+      "n": "Slabé stránky: weaknesses.",
+      "tags": [
+        "interview"
+      ]
+    },
+    {
+      "id": "b1-03-038",
+      "kind": "phrase",
+      "t": "I work well under pressure.",
+      "s": "Umím pracovat pod tlakem.",
+      "pos": "phrase",
+      "tags": [
+        "interview"
+      ]
+    },
+    {
+      "id": "b1-03-039",
+      "kind": "phrase",
+      "t": "When could you start?",
+      "s": "Kdy byste mohl(a) nastoupit?",
+      "pos": "phrase",
+      "tags": [
+        "interview"
+      ]
+    },
+    {
+      "id": "b1-03-040",
+      "kind": "phrase",
+      "t": "Yours sincerely",
+      "s": "S pozdravem (formální dopis se jménem adresáta)",
+      "pos": "phrase",
+      "n": "Když jméno adresáta neznáš (Dear Sir or Madam), píše se Yours faithfully.",
+      "tags": [
+        "letter"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b1-03-g1",
+      "title": "Trpný rod (passive): přítomný a minulý čas",
+      "body": [
+        {
+          "p": "Trpný rod použiješ, když je důležitější **co se děje nebo stalo** než kdo to dělá. Tvar: **be + příčestí minulé** (3. tvar). Přítomný čas: am / is / are + 3. tvar. Minulý čas: was / were + 3. tvar."
+        },
+        {
+          "table": [
+            [
+              "",
+              "činný rod",
+              "trpný rod"
+            ],
+            [
+              "přítomný",
+              "They make cars here.",
+              "Cars are made here."
+            ],
+            [
+              "minulý",
+              "They hired me in 2019.",
+              "I was hired in 2019."
+            ],
+            [
+              "zápor",
+              "They didn't advertise it.",
+              "It wasn't advertised."
+            ],
+            [
+              "otázka",
+              "Do they pay you weekly?",
+              "Are you paid weekly?"
+            ]
+          ]
+        },
+        {
+          "ex": [
+            [
+              "Applications are sent by e-mail only.",
+              "Žádosti se posílají jen e-mailem."
+            ],
+            [
+              "The interviews were held last Tuesday.",
+              "Pohovory se konaly minulé úterý."
+            ],
+            [
+              "The letter was written by the manager.",
+              "Dopis napsal vedoucí."
+            ]
+          ]
+        },
+        {
+          "p": "Kdo děj vykonává, uvedeš pomocí **by**, ale jen když je to důležité: The building was designed by a Czech architect."
+        },
+        {
+          "tip": "Čeština často používá zvratné „se“ (Žádosti se posílají…) nebo činný rod s „oni“ (Přijali mě…). V angličtině je trpný rod v pracovních textech, inzerátech a dopisech velmi častý: I was offered the job = Nabídli mi to místo. Pozor: osoba může být podmětem i v trpném rodě – I was told, I was asked."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-03-g1-d1",
+          "kind": "choice",
+          "prompt": "Applications ___ by e-mail only.",
+          "cs": "Žádosti se posílají jen e-mailem.",
+          "options": [
+            "are sent",
+            "send",
+            "are sending"
+          ],
+          "answer": 0,
+          "explain": "Přítomný trpný rod: are + sent."
+        },
+        {
+          "id": "b1-03-g1-d2",
+          "kind": "fill",
+          "prompt": "The interviews ___ held last Tuesday.",
+          "cs": "Pohovory se konaly minulé úterý.",
+          "answers": [
+            "were"
+          ],
+          "explain": "Minulý trpný rod, množné číslo: were + held."
+        },
+        {
+          "id": "b1-03-g1-d3",
+          "kind": "choice",
+          "prompt": "I ___ for the job in 2019.",
+          "cs": "Na to místo mě přijali v roce 2019.",
+          "options": [
+            "hired",
+            "was hired",
+            "have hired"
+          ],
+          "answer": 1,
+          "explain": "Mě přijali = I was hired (trpný rod)."
+        },
+        {
+          "id": "b1-03-g1-d4",
+          "kind": "fill",
+          "prompt": "Our products ___ (make) in Leeds.",
+          "cs": "Naše výrobky se vyrábějí v Leedsu.",
+          "answers": [
+            "are made"
+          ],
+          "explain": "Přítomný trpný rod: are + made."
+        },
+        {
+          "id": "b1-03-g1-d5",
+          "kind": "order",
+          "words": [
+            "The",
+            "letter",
+            "was",
+            "written",
+            "by",
+            "the",
+            "manager"
+          ],
+          "answer": "The letter was written by the manager.",
+          "cs": "Ten dopis napsal vedoucí."
+        },
+        {
+          "id": "b1-03-g1-d6",
+          "kind": "choice",
+          "prompt": "English ___ in many international companies.",
+          "cs": "V mnoha mezinárodních firmách se mluví anglicky.",
+          "options": [
+            "speaks",
+            "is spoken",
+            "is speaking"
+          ],
+          "answer": 1,
+          "explain": "Mluví se = is spoken."
+        },
+        {
+          "id": "b1-03-g1-d7",
+          "kind": "fill",
+          "prompt": "The vacancy ___ (not / advertise) online last month.",
+          "cs": "To místo nebylo minulý měsíc inzerované na internetu.",
+          "answers": [
+            "wasn't advertised",
+            "was not advertised"
+          ],
+          "explain": "Minulý trpný rod v záporu: wasn't + 3. tvar."
+        },
+        {
+          "id": "b1-03-g1-d8",
+          "kind": "choice",
+          "prompt": "Where ___ these jobs advertised last year?",
+          "cs": "Kde se loni ta místa inzerovala?",
+          "options": [
+            "did",
+            "was",
+            "were"
+          ],
+          "answer": 2,
+          "explain": "Otázka v minulém trpném rodě, množné číslo: were."
+        }
+      ]
+    },
+    {
+      "id": "b1-03-g2",
+      "title": "Nepřímá řeč: oznamovací věty (He said that …)",
+      "body": [
+        {
+          "p": "Když převádíš, co někdo řekl, uvozovací sloveso je obvykle v minulém čase (**said, told**) a čas v nepřímé řeči se **posouvá o krok do minulosti**. Spojku that lze vynechat."
+        },
+        {
+          "table": [
+            [
+              "přímá řeč",
+              "nepřímá řeč"
+            ],
+            [
+              "‘I'm tired.’",
+              "She said (that) she was tired."
+            ],
+            [
+              "‘I work in a hotel.’",
+              "He said he worked in a hotel."
+            ],
+            [
+              "‘I worked in a bank.’",
+              "He said he had worked in a bank."
+            ],
+            [
+              "‘We will call you.’",
+              "They said they would call me."
+            ],
+            [
+              "‘I can start on Monday.’",
+              "She said she could start on Monday."
+            ]
+          ]
+        },
+        {
+          "ex": [
+            [
+              "He told me that the job was still available.",
+              "Řekl mi, že místo je ještě volné."
+            ],
+            [
+              "She said she didn't like her boss.",
+              "Řekla, že nemá ráda svého šéfa."
+            ]
+          ]
+        },
+        {
+          "p": "**Say** se používá bez osoby (She said that…), **tell** vždy s osobou (She told me that…). Mění se i zájmena a časové údaje: tomorrow → the next day, yesterday → the day before, here → there."
+        },
+        {
+          "tip": "Čeština čas v nepřímé řeči neposouvá: „Řekl, že je unavený.“ Anglicky ale He said he **was** tired. Pokud informace platí pořád, posun je možný, ale ne nutný: She said she lives in Leeds."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-03-g2-d1",
+          "kind": "choice",
+          "prompt": "‘I'm tired.’ → She said that she ___ tired.",
+          "cs": "Řekla, že je unavená.",
+          "options": [
+            "is",
+            "was",
+            "has been"
+          ],
+          "answer": 1,
+          "explain": "Posun času: am → was."
+        },
+        {
+          "id": "b1-03-g2-d2",
+          "kind": "fill",
+          "prompt": "‘We will call you.’ → They said they ___ call me.",
+          "cs": "Řekli, že mi zavolají.",
+          "answers": [
+            "would",
+            "'d"
+          ],
+          "explain": "Posun: will → would."
+        },
+        {
+          "id": "b1-03-g2-d3",
+          "kind": "choice",
+          "prompt": "He ___ me that the job was still available.",
+          "cs": "Řekl mi, že místo je ještě volné.",
+          "options": [
+            "said",
+            "told",
+            "spoke"
+          ],
+          "answer": 1,
+          "explain": "S osobou (me) se používá told."
+        },
+        {
+          "id": "b1-03-g2-d4",
+          "kind": "fill",
+          "prompt": "‘I can start on Monday.’ → She said she ___ start on Monday.",
+          "cs": "Řekla, že může nastoupit v pondělí.",
+          "answers": [
+            "could"
+          ],
+          "explain": "Posun: can → could."
+        },
+        {
+          "id": "b1-03-g2-d5",
+          "kind": "choice",
+          "prompt": "‘I worked in a hotel.’ → He said he ___ in a hotel.",
+          "cs": "Řekl, že pracoval v hotelu.",
+          "options": [
+            "had worked",
+            "has worked",
+            "works"
+          ],
+          "answer": 0,
+          "explain": "Minulý čas → past perfect: had worked (v mluvě se objevuje i worked)."
+        },
+        {
+          "id": "b1-03-g2-d6",
+          "kind": "order",
+          "words": [
+            "She",
+            "said",
+            "that",
+            "she",
+            "didn't",
+            "like",
+            "her",
+            "boss"
+          ],
+          "answer": "She said that she didn't like her boss.",
+          "cs": "Řekla, že nemá ráda svého šéfa."
+        },
+        {
+          "id": "b1-03-g2-d7",
+          "kind": "fill",
+          "prompt": "‘The interview is tomorrow.’ → He said the interview was ___.",
+          "cs": "Řekl, že pohovor je druhý den.",
+          "answers": [
+            "the next day",
+            "the following day"
+          ],
+          "explain": "Tomorrow → the next day / the following day."
+        },
+        {
+          "id": "b1-03-g2-d8",
+          "kind": "choice",
+          "prompt": "My manager said ___ I could leave early.",
+          "cs": "Vedoucí řekl, že můžu odejít dřív.",
+          "options": [
+            "what",
+            "that",
+            "to"
+          ],
+          "answer": 1,
+          "explain": "Oznamovací věta v nepřímé řeči: (that) + věta."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "b1-03-r1",
+      "title": "The best job adverts",
+      "text": "When Pavel Novák arrived in Edinburgh, he had a degree in engineering and two years of experience, but no British references. He sent his CV to more than forty companies. Most of his applications were ignored, and the few replies he received all said the same thing: the position had already been filled.\n\nAfter three months he took a part-time job in a hotel kitchen. The wages were low and the shifts were long, but the head chef, a cheerful woman from Glasgow, was very kind to him. One evening she told him that her brother worked for an engineering firm in Leith and that they were looking for staff.\n\nPavel applied the next day, and a week later he was invited to an interview. He was asked about his previous projects and he was given a short technical test. At the end, the manager said that she was impressed, but that they would need to speak to his referees. Pavel explained that his last employer was in Ostrava. ‘That's no problem,’ she said. ‘We'll call them.’\n\nHe was offered the job on a Friday afternoon. He still remembers how he told the head chef. She laughed and said she had always known he wouldn't stay in the kitchen for long.\n\n‘Sometimes,’ Pavel says, ‘the best job adverts aren't published anywhere.’",
+      "glossary": [
+        {
+          "t": "degree",
+          "s": "vysokoškolský titul"
+        },
+        {
+          "t": "ignore",
+          "s": "nevšímat si, ignorovat"
+        },
+        {
+          "t": "position",
+          "s": "pracovní pozice"
+        },
+        {
+          "t": "fill (a position)",
+          "s": "obsadit (místo)"
+        },
+        {
+          "t": "firm",
+          "s": "firma"
+        },
+        {
+          "t": "previous",
+          "s": "předchozí"
+        },
+        {
+          "t": "impressed",
+          "s": "ohromený, příjemně překvapený"
+        },
+        {
+          "t": "referee",
+          "s": "kdo dává doporučení"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What happened to most of Pavel's applications?",
+          "options": [
+            "They were ignored.",
+            "They were accepted.",
+            "They were sent back by post."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How did Pavel hear about the job in Leith?",
+          "options": [
+            "From a recruitment agency",
+            "From the head chef",
+            "From an advert online"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What was Pavel given at the interview?",
+          "options": [
+            "A contract",
+            "A uniform",
+            "A short technical test"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What did the head chef say when Pavel told her the news?",
+          "options": [
+            "She was sad that he was leaving.",
+            "She had always known he wouldn't stay in the kitchen.",
+            "She wanted to work in Leith too."
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Když Pavel Novák přijel do Edinburghu, měl vysokoškolský titul ze strojírenství a dva roky praxe, ale žádné britské reference. Poslal životopis víc než čtyřiceti firmám. Většinu jeho žádostí nikdo nevzal na vědomí a těch pár odpovědí, které dostal, říkalo totéž: místo už bylo obsazeno.\n\nPo třech měsících vzal práci na částečný úvazek v hotelové kuchyni. Mzda byla nízká a směny dlouhé, ale šéfkuchařka, veselá žena z Glasgow, k němu byla moc laskavá. Jednoho večera mu řekla, že její bratr pracuje pro strojírenskou firmu v Leithu a že tam hledají lidi.\n\nPavel se druhý den přihlásil a o týden později ho pozvali na pohovor. Ptali se ho na jeho předchozí projekty a dostal krátký technický test. Na konci vedoucí řekla, že na ni udělal dojem, ale že budou potřebovat mluvit s lidmi, kteří mu dali doporučení. Pavel vysvětlil, že jeho poslední zaměstnavatel je v Ostravě. „To nevadí,“ řekla. „Zavoláme jim.“\n\nMísto mu nabídli v pátek odpoledne. Dodnes si pamatuje, jak to řekl šéfkuchařce. Zasmála se a řekla, že vždycky věděla, že v kuchyni dlouho nezůstane.\n\n„Někdy,“ říká Pavel, „ty nejlepší pracovní inzeráty nejsou nikde zveřejněné.“"
+    },
+    {
+      "id": "b1-03-r2",
+      "title": "A cover letter",
+      "text": "Subject: Application for the position of Office Assistant\n\nDear Ms Walsh,\n\nI am writing to apply for the position of Office Assistant, which was advertised on your website last week.\n\nI have been living in Bristol for two years and I currently work part-time as a receptionist at a language school. My responsibilities include answering phone calls, organising the timetable and dealing with students' questions. Before I moved to the UK, I worked for four years in the accounts department of a building company in Pardubice, where I was promoted to team leader.\n\nI am organised and reliable, and I work well under pressure. My colleagues often say that I am the calmest person in the office. I speak Czech, English and some German, and I am confident using spreadsheets and most office software.\n\nI am particularly interested in this role because your company works with clients from Central Europe, and I believe my languages and experience would be useful to your team.\n\nMy CV and two references are attached. I am available for an interview at any time and could start in September.\n\nI look forward to hearing from you.\n\nYours sincerely,\nLucie Králová",
+      "glossary": [
+        {
+          "t": "currently",
+          "s": "v současné době"
+        },
+        {
+          "t": "responsibilities",
+          "s": "povinnosti, náplň práce"
+        },
+        {
+          "t": "deal with",
+          "s": "vyřizovat, řešit"
+        },
+        {
+          "t": "accounts department",
+          "s": "účetní oddělení"
+        },
+        {
+          "t": "confident",
+          "s": "jistý, sebejistý"
+        },
+        {
+          "t": "spreadsheet",
+          "s": "tabulka (Excel apod.)"
+        },
+        {
+          "t": "role",
+          "s": "pozice, role"
+        },
+        {
+          "t": "attached",
+          "s": "v příloze"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where did Lucie see the job advert?",
+          "options": [
+            "In a newspaper",
+            "On the company's website",
+            "At a recruitment agency"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does Lucie do now?",
+          "options": [
+            "She works part-time as a receptionist.",
+            "She works in an accounts department.",
+            "She teaches German."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why is she interested in this job?",
+          "options": [
+            "The salary is high.",
+            "It is near her home.",
+            "The company works with clients from Central Europe."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "When could she start?",
+          "options": [
+            "Immediately",
+            "In September",
+            "After Christmas"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Předmět: Žádost o místo asistentky v kanceláři\n\nVážená paní Walshová,\n\npíši, abych se ucházela o místo asistentky v kanceláři, které jste minulý týden inzerovali na svém webu.\n\nV Bristolu žiji dva roky a v současné době pracuji na částečný úvazek jako recepční v jazykové škole. K mým povinnostem patří vyřizování telefonátů, sestavování rozvrhu a řešení dotazů studentů. Než jsem se přestěhovala do Spojeného království, pracovala jsem čtyři roky v účetním oddělení stavební firmy v Pardubicích, kde mě povýšili na vedoucí týmu.\n\nJsem pořádná a spolehlivá a umím pracovat pod tlakem. Kolegové často říkají, že jsem v kanceláři nejklidnější člověk. Mluvím česky, anglicky a trochu německy a dobře ovládám tabulkové procesory a většinu kancelářského softwaru.\n\nO tuto pozici mám zájem hlavně proto, že vaše firma spolupracuje s klienty ze střední Evropy, a věřím, že moje jazyky a zkušenosti by byly pro váš tým užitečné.\n\nŽivotopis a dvě doporučení přikládám. Na pohovor mohu přijít kdykoli a nastoupit bych mohla v září.\n\nTěším se na vaši odpověď.\n\nS pozdravem\nLucie Králová"
+    }
+  ],
+  "speaking": [
+    {
+      "id": "b1-03-s1",
+      "task": "Popiš svou současnou nebo poslední práci: kde, jak dlouho, co děláš a jak jsi ji získal(a). Použij aspoň tři věty v trpném rodě. (6–8 vět)",
+      "useful": [
+        "I work as … at …",
+        "I was hired in …",
+        "I'm paid …",
+        "I was offered the job after …",
+        "Most of the work is done …"
+      ],
+      "model": "I work as a nurse at a hospital in Manchester. I was hired three years ago through a recruitment agency. At first I was given a temporary contract, but now it's permanent. I'm paid every month and overtime is paid extra. Most of my work is done at night, because I prefer night shifts. Last year I was promoted to senior nurse. I like my job, but the shifts are long."
+    },
+    {
+      "id": "b1-03-s2",
+      "task": "Byl(a) jsi na pohovoru. Vyprávěj kamarádovi, co ti na pohovoru řekli. Použij nepřímou řeč (They said …, She told me …). (5–7 vět)",
+      "useful": [
+        "The manager said that …",
+        "She told me that …",
+        "They said they would …",
+        "He said I could …"
+      ],
+      "model": "The interview went quite well, I think. The manager told me that they needed someone who spoke Czech. She said that the job was full-time and that the salary was thirty thousand a year. She also said I would work with a small team. At the end they told me they would call me on Friday. They said I could start in October if they chose me."
+    },
+    {
+      "id": "b1-03-s3",
+      "task": "Odpověz na typické otázky z pohovoru: Tell me about yourself. What are your strengths? Why do you want this job? (6–8 vět)",
+      "useful": [
+        "I've been working as … for …",
+        "My strengths are …",
+        "I work well under pressure.",
+        "I'm interested in this role because …",
+        "I could start …"
+      ],
+      "model": "I'm from Ostrava, and I've been living in Leeds for three years. I've been working as a shop assistant since I arrived, and before that I worked in a bank. My strengths are that I'm organised and I work well under pressure. I'm also good with numbers. I'm interested in this role because I'd like to use my experience from the bank again. I could start in two weeks."
+    }
+  ]
+}

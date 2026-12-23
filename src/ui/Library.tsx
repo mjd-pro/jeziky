@@ -8,6 +8,7 @@ import { ReadingView } from './Reading';
 import { SpeakingView } from './Speaking';
 import { gramLine } from './Cards';
 import { setReportContext } from '../core/report';
+import { LookUp } from './Tools';
 
 export function Library({ unitId }: { unitId?: string }) {
   const { nav } = useApp();
@@ -19,7 +20,15 @@ export function Library({ unitId }: { unitId?: string }) {
 
   return (
     <>
-      <TopBar title={t('library')} onBack={() => nav({ name: 'home' })} />
+      <TopBar
+        title={t('library')}
+        onBack={() => nav({ name: 'home' })}
+        right={
+          <button className="btn small" onClick={() => nav({ name: 'tools' })}>
+            🧰 {t('tools')}
+          </button>
+        }
+      />
       {LEVELS.map((level) => {
         const units = view.pack.units.filter((u) => u.level === level);
         if (!units.length) return null;
@@ -96,6 +105,7 @@ function UnitView({ unitId }: { unitId: string }) {
                     </td>
                     <td style={{ width: 44 }}>
                       <Speak text={it.t} lang={tts} />
+                      <LookUp word={it.t} />
                     </td>
                   </tr>
                 );

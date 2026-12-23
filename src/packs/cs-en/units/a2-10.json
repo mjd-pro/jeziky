@@ -1,0 +1,1024 @@
+{
+  "id": "a2-10",
+  "level": "A2",
+  "order": 10,
+  "title": {
+    "t": "Offices and forms",
+    "s": "Úřady a formuláře"
+  },
+  "intro": "Naučíš se vyřídit věci na poště, v bance a na úřadě: vyplnit formulář, doložit totožnost a adresu, napsat formální e-mail a zdvořile telefonovat. Z gramatiky: zdvořilé žádosti (Could you …?, Would you mind …?) a slova se some-, any-, no- a every- – v angličtině bez dvojího záporu.",
+  "items": [
+    {
+      "id": "a2-10-001",
+      "kind": "word",
+      "t": "the council",
+      "s": "městský / obecní úřad, místní samospráva",
+      "pos": "noun",
+      "n": "Řeší místní záležitosti, například odpad, parkování nebo knihovny.",
+      "ex": {
+        "t": "I need to call the council about the parking.",
+        "s": "Musím zavolat na městský úřad kvůli parkování."
+      },
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "id": "a2-10-003",
+      "kind": "word",
+      "t": "counter",
+      "s": "přepážka",
+      "pos": "noun",
+      "ex": {
+        "t": "Please go to counter number three.",
+        "s": "Jděte prosím k přepážce číslo tři."
+      },
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "id": "a2-10-004",
+      "kind": "word",
+      "t": "staff",
+      "s": "personál, zaměstnanci",
+      "pos": "noun",
+      "n": "Pozor: personál = staff; anglické personal = osobní.",
+      "ex": {
+        "t": "The staff at the bank were very helpful.",
+        "s": "Personál v bance byl velmi ochotný."
+      },
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "id": "a2-10-005",
+      "kind": "word",
+      "t": "form",
+      "s": "formulář",
+      "pos": "noun",
+      "ex": {
+        "t": "Please fill in this form.",
+        "s": "Vyplňte prosím tento formulář."
+      },
+      "tags": [
+        "forms"
+      ]
+    },
+    {
+      "id": "a2-10-006",
+      "kind": "phrase",
+      "t": "fill in",
+      "s": "vyplnit (formulář)",
+      "pos": "phrase",
+      "alt": [
+        "fill out"
+      ],
+      "n": "Britsky fill in, americky fill out. Minulý čas filled in.",
+      "ex": {
+        "t": "I filled in the form online.",
+        "s": "Formulář jsem vyplnil online."
+      },
+      "tags": [
+        "forms"
+      ]
+    },
+    {
+      "id": "a2-10-007",
+      "kind": "word",
+      "t": "sign",
+      "s": "podepsat",
+      "pos": "verb",
+      "forms": "sign, signed, signed",
+      "n": "Výslovnost [saɪn], g se nevyslovuje.",
+      "ex": {
+        "t": "Please sign here at the bottom.",
+        "s": "Podepište se prosím tady dole."
+      },
+      "tags": [
+        "forms"
+      ]
+    },
+    {
+      "id": "a2-10-008",
+      "kind": "word",
+      "t": "signature",
+      "s": "podpis",
+      "pos": "noun",
+      "ex": {
+        "t": "We need your signature on both pages.",
+        "s": "Potřebujeme váš podpis na obou stranách."
+      },
+      "tags": [
+        "forms"
+      ]
+    },
+    {
+      "id": "a2-10-009",
+      "kind": "word",
+      "t": "ID",
+      "s": "průkaz totožnosti, doklad",
+      "pos": "noun",
+      "alt": [
+        "ID card",
+        "identity card"
+      ],
+      "n": "Britové nemají občanské průkazy; jako ID se obvykle používá pas nebo řidičský průkaz.",
+      "ex": {
+        "t": "Could I see some ID, please?",
+        "s": "Mohu vidět nějaký doklad totožnosti?"
+      },
+      "tags": [
+        "documents"
+      ]
+    },
+    {
+      "id": "a2-10-011",
+      "kind": "word",
+      "t": "proof of address",
+      "s": "doklad o adrese (bydlišti)",
+      "pos": "noun",
+      "n": "Obvykle dopis nebo vyúčtování s vaším jménem a adresou.",
+      "ex": {
+        "t": "You need to bring proof of address.",
+        "s": "Musíte přinést doklad o adrese."
+      },
+      "tags": [
+        "documents"
+      ]
+    },
+    {
+      "id": "a2-10-012",
+      "kind": "word",
+      "t": "address",
+      "s": "adresa",
+      "pos": "noun",
+      "forms": "address, addresses",
+      "n": "Anglicky dvě d a dvě s.",
+      "ex": {
+        "t": "What's your address?",
+        "s": "Jaká je vaše adresa?"
+      },
+      "tags": [
+        "forms"
+      ]
+    },
+    {
+      "id": "a2-10-013",
+      "kind": "word",
+      "t": "postcode",
+      "s": "PSČ",
+      "pos": "noun",
+      "alt": [
+        "zip code"
+      ],
+      "ex": {
+        "t": "Don't forget to write the postcode.",
+        "s": "Nezapomeňte napsat PSČ."
+      },
+      "tags": [
+        "forms",
+        "post"
+      ]
+    },
+    {
+      "id": "a2-10-014",
+      "kind": "word",
+      "t": "date of birth",
+      "s": "datum narození",
+      "pos": "noun",
+      "ex": {
+        "t": "Write your date of birth in this box.",
+        "s": "Do tohoto políčka napište datum narození."
+      },
+      "tags": [
+        "forms"
+      ]
+    },
+    {
+      "id": "a2-10-016",
+      "kind": "word",
+      "t": "application",
+      "s": "žádost (úřední)",
+      "pos": "noun",
+      "ex": {
+        "t": "Your application is not complete.",
+        "s": "Vaše žádost není úplná."
+      },
+      "tags": [
+        "forms"
+      ]
+    },
+    {
+      "id": "a2-10-017",
+      "kind": "word",
+      "t": "apply for",
+      "s": "žádat o, podat žádost o",
+      "pos": "verb",
+      "forms": "apply for, applied for, applied for",
+      "ex": {
+        "t": "She applied for a new passport.",
+        "s": "Požádala o nový pas."
+      },
+      "tags": [
+        "forms"
+      ]
+    },
+    {
+      "id": "a2-10-019",
+      "kind": "word",
+      "t": "valid",
+      "s": "platný",
+      "pos": "adj",
+      "ex": {
+        "t": "Is your passport still valid?",
+        "s": "Je váš pas ještě platný?"
+      },
+      "tags": [
+        "documents"
+      ]
+    },
+    {
+      "id": "a2-10-020",
+      "kind": "word",
+      "t": "expire",
+      "s": "vypršet, skončit (o platnosti)",
+      "pos": "verb",
+      "forms": "expire, expired, expired",
+      "ex": {
+        "t": "My driving licence expired last month.",
+        "s": "Minulý měsíc mi skončila platnost řidičáku."
+      },
+      "tags": [
+        "documents"
+      ]
+    },
+    {
+      "id": "a2-10-021",
+      "kind": "word",
+      "t": "register",
+      "s": "zaregistrovat (se), přihlásit (se)",
+      "pos": "verb",
+      "forms": "register, registered, registered",
+      "n": "register with a GP = přihlásit se k praktickému lékaři.",
+      "ex": {
+        "t": "You can register online.",
+        "s": "Zaregistrovat se můžete online."
+      },
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "id": "a2-10-022",
+      "kind": "word",
+      "t": "parcel",
+      "s": "balík",
+      "pos": "noun",
+      "alt": [
+        "package"
+      ],
+      "ex": {
+        "t": "I'd like to send this parcel to the Czech Republic.",
+        "s": "Chtěla bych poslat tento balík do Česka."
+      },
+      "tags": [
+        "post"
+      ]
+    },
+    {
+      "id": "a2-10-023",
+      "kind": "word",
+      "t": "letter",
+      "s": "dopis",
+      "pos": "noun",
+      "ex": {
+        "t": "I got a letter from the bank.",
+        "s": "Přišel mi dopis z banky."
+      },
+      "tags": [
+        "post"
+      ]
+    },
+    {
+      "id": "a2-10-024",
+      "kind": "word",
+      "t": "stamp",
+      "s": "poštovní známka; razítko",
+      "pos": "noun",
+      "ex": {
+        "t": "Two stamps for Europe, please.",
+        "s": "Dvě známky do Evropy, prosím."
+      },
+      "tags": [
+        "post"
+      ]
+    },
+    {
+      "id": "a2-10-025",
+      "kind": "word",
+      "t": "send",
+      "s": "poslat, posílat",
+      "pos": "verb",
+      "forms": "send, sent, sent",
+      "ex": {
+        "t": "I sent the documents last week.",
+        "s": "Dokumenty jsem poslal minulý týden."
+      },
+      "tags": [
+        "post"
+      ]
+    },
+    {
+      "id": "a2-10-026",
+      "kind": "word",
+      "t": "receive",
+      "s": "obdržet, dostat",
+      "pos": "verb",
+      "forms": "receive, received, received",
+      "n": "Formálnější než get.",
+      "ex": {
+        "t": "Have you received my e-mail?",
+        "s": "Obdržel jste můj e-mail?"
+      },
+      "tags": [
+        "post"
+      ]
+    },
+    {
+      "id": "a2-10-027",
+      "kind": "word",
+      "t": "bank account",
+      "s": "bankovní účet",
+      "pos": "noun",
+      "n": "Účet v restauraci = bill.",
+      "ex": {
+        "t": "I'd like to open a bank account.",
+        "s": "Chtěl bych si založit bankovní účet."
+      },
+      "tags": [
+        "bank"
+      ]
+    },
+    {
+      "id": "a2-10-028",
+      "kind": "word",
+      "t": "cash machine",
+      "s": "bankomat",
+      "pos": "noun",
+      "alt": [
+        "cashpoint",
+        "ATM"
+      ],
+      "ex": {
+        "t": "Is there a cash machine near here?",
+        "s": "Je tady blízko bankomat?"
+      },
+      "tags": [
+        "bank"
+      ]
+    },
+    {
+      "id": "a2-10-029",
+      "kind": "word",
+      "t": "bank transfer",
+      "s": "bankovní převod",
+      "pos": "noun",
+      "ex": {
+        "t": "You can pay by bank transfer.",
+        "s": "Můžete zaplatit bankovním převodem."
+      },
+      "tags": [
+        "bank"
+      ]
+    },
+    {
+      "id": "a2-10-030",
+      "kind": "word",
+      "t": "check",
+      "s": "zkontrolovat, ověřit",
+      "pos": "verb",
+      "forms": "check, checked, checked",
+      "n": "Pozor: kontrolovat = check; anglické control = řídit, ovládat.",
+      "ex": {
+        "t": "Please check your details before you sign.",
+        "s": "Před podpisem si prosím zkontrolujte své údaje."
+      },
+      "tags": [
+        "forms"
+      ]
+    },
+    {
+      "id": "a2-10-031",
+      "kind": "word",
+      "t": "opening hours",
+      "s": "otevírací doba, úřední hodiny",
+      "pos": "noun",
+      "ex": {
+        "t": "The opening hours are on the website.",
+        "s": "Otevírací doba je na webu."
+      },
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "id": "a2-10-032",
+      "kind": "phrase",
+      "t": "Could you help me, please?",
+      "s": "Mohl(a) byste mi prosím pomoct?",
+      "pos": "phrase",
+      "tags": [
+        "polite"
+      ]
+    },
+    {
+      "id": "a2-10-033",
+      "kind": "phrase",
+      "t": "What do I need to bring?",
+      "s": "Co mám s sebou přinést?",
+      "pos": "phrase",
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "id": "a2-10-034",
+      "kind": "phrase",
+      "t": "Could I speak to Mrs Brown, please?",
+      "s": "Mohu mluvit s paní Brownovou?",
+      "pos": "phrase",
+      "n": "Mrs = vdaná žena, Ms = žena obecně, Mr = pán. Používají se jen s příjmením.",
+      "tags": [
+        "phone",
+        "polite"
+      ]
+    },
+    {
+      "id": "a2-10-035",
+      "kind": "phrase",
+      "t": "Hold on a moment, please.",
+      "s": "Moment, prosím (počkejte na lince).",
+      "pos": "phrase",
+      "alt": [
+        "Just a moment, please."
+      ],
+      "tags": [
+        "phone"
+      ]
+    },
+    {
+      "id": "a2-10-036",
+      "kind": "phrase",
+      "t": "Could you spell that, please?",
+      "s": "Mohl(a) byste to prosím vyhláskovat?",
+      "pos": "phrase",
+      "tags": [
+        "phone",
+        "polite"
+      ]
+    },
+    {
+      "id": "a2-10-037",
+      "kind": "phrase",
+      "t": "Dear Sir or Madam",
+      "s": "Vážená paní, vážený pane (neznámý adresát)",
+      "pos": "phrase",
+      "n": "Když znáte jméno: Dear Mr Smith / Dear Ms Smith.",
+      "tags": [
+        "email"
+      ]
+    },
+    {
+      "id": "a2-10-038",
+      "kind": "phrase",
+      "t": "Please find attached …",
+      "s": "V příloze vám zasílám …",
+      "pos": "phrase",
+      "alt": [
+        "I have attached …"
+      ],
+      "tags": [
+        "email"
+      ]
+    },
+    {
+      "id": "a2-10-039",
+      "kind": "phrase",
+      "t": "Kind regards",
+      "s": "S pozdravem",
+      "pos": "phrase",
+      "alt": [
+        "Best regards"
+      ],
+      "n": "Běžný závěr formálního e-mailu.",
+      "tags": [
+        "email"
+      ]
+    },
+    {
+      "id": "a2-10-040",
+      "kind": "phrase",
+      "t": "I'm afraid I don't understand.",
+      "s": "Promiňte, ale nerozumím.",
+      "pos": "phrase",
+      "tags": [
+        "polite"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a2-10-g1",
+      "title": "Zdvořilé žádosti: Could you …? Would you mind …?",
+      "body": [
+        {
+          "p": "Angličtina je ve žádostech zdvořilejší než čeština. Rozkaz (Give me the form.) zní hrubě i s please. Místo toho se ptáme: **Can / Could you …?** (Mohl byste …?), **Can / Could I …?** (Mohu …?), **Would you …?**"
+        },
+        {
+          "p": "**Would you mind + -ing?** = Vadilo by vám …? Je velmi zdvořilé. Pozor na odpověď: souhlas je **No, not at all.** (Vůbec ne = nevadí mi to, udělám to)."
+        },
+        {
+          "table": [
+            [
+              "žádost",
+              "česky"
+            ],
+            [
+              "Could you help me, please?",
+              "Mohl(a) byste mi pomoct?"
+            ],
+            [
+              "Could I pay by card?",
+              "Mohu platit kartou?"
+            ],
+            [
+              "Would you mind waiting a moment?",
+              "Počkal(a) byste chvilku?"
+            ],
+            [
+              "Would you mind speaking more slowly?",
+              "Mohl(a) byste mluvit pomaleji?"
+            ]
+          ]
+        },
+        {
+          "ex": [
+            [
+              "Could you tell me where counter five is?",
+              "Mohl byste mi říct, kde je přepážka pět?"
+            ],
+            [
+              "Would you mind filling in this form?",
+              "Vyplnil byste prosím tento formulář?"
+            ],
+            [
+              "– Would you mind closing the door? – No, not at all.",
+              "– Zavřel byste dveře? – Jistě."
+            ]
+          ]
+        },
+        {
+          "tip": "Could je zdvořilejší než can a na úřadě nebo s cizími lidmi je jistější volba. Po **would you mind** vždy **-ing**: Would you mind repeating that? – ne *to repeat*."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-10-g1-d1",
+          "kind": "choice",
+          "prompt": "___ you help me with this form, please?",
+          "cs": "Mohl byste mi prosím pomoct s tímto formulářem?",
+          "options": [
+            "Could",
+            "Must",
+            "Should"
+          ],
+          "answer": 0,
+          "explain": "Zdvořilá žádost: Could you …?"
+        },
+        {
+          "id": "a2-10-g1-d2",
+          "kind": "fill",
+          "prompt": "Would you mind ___ that again, please? (say)",
+          "cs": "Mohl byste to prosím zopakovat?",
+          "answers": [
+            "saying"
+          ],
+          "explain": "Po would you mind vždy -ing."
+        },
+        {
+          "id": "a2-10-g1-d3",
+          "kind": "choice",
+          "prompt": "Would you mind ___ the window?",
+          "cs": "Otevřel byste okno?",
+          "options": [
+            "open",
+            "opening",
+            "to open"
+          ],
+          "answer": 1,
+          "explain": "Would you mind + -ing."
+        },
+        {
+          "id": "a2-10-g1-d4",
+          "kind": "choice",
+          "prompt": "– Would you mind waiting a moment? – ___",
+          "cs": "– Počkal byste chvilku? – Jistě, nevadí.",
+          "options": [
+            "No, not at all.",
+            "Yes, of course."
+          ],
+          "answer": 0,
+          "explain": "Mind = vadit. No, not at all = vůbec mi to nevadí. Yes by znamenalo, že vám to vadí."
+        },
+        {
+          "id": "a2-10-g1-d5",
+          "kind": "fill",
+          "prompt": "___ I pay by card? (Mohu …)",
+          "cs": "Mohu platit kartou?",
+          "answers": [
+            "Can",
+            "Could",
+            "May"
+          ],
+          "explain": "Žádost o svolení: Can / Could / May I …?"
+        },
+        {
+          "id": "a2-10-g1-d6",
+          "kind": "order",
+          "words": [
+            "you",
+            "Could",
+            "speak",
+            "slowly",
+            "more"
+          ],
+          "answer": "Could you speak more slowly",
+          "cs": "Mohl byste mluvit pomaleji?"
+        },
+        {
+          "id": "a2-10-g1-d7",
+          "kind": "order",
+          "words": [
+            "mind",
+            "Would",
+            "you",
+            "your",
+            "spelling",
+            "name"
+          ],
+          "answer": "Would you mind spelling your name",
+          "cs": "Mohl byste prosím vyhláskovat své jméno?"
+        }
+      ]
+    },
+    {
+      "id": "a2-10-g2",
+      "title": "some-, any-, no-, every- (someone, anything, nowhere …)",
+      "body": [
+        {
+          "p": "Z **some / any / no / every** a **-one / -body / -thing / -where** vznikají neurčitá a záporná zájmena. -one a -body znamenají totéž."
+        },
+        {
+          "table": [
+            [
+              "",
+              "osoba",
+              "věc",
+              "místo"
+            ],
+            [
+              "some-",
+              "someone, somebody (někdo)",
+              "something (něco)",
+              "somewhere (někde)"
+            ],
+            [
+              "any-",
+              "anyone, anybody",
+              "anything",
+              "anywhere"
+            ],
+            [
+              "no-",
+              "no one, nobody (nikdo)",
+              "nothing (nic)",
+              "nowhere (nikde)"
+            ],
+            [
+              "every-",
+              "everyone, everybody (všichni)",
+              "everything (všechno)",
+              "everywhere (všude)"
+            ]
+          ]
+        },
+        {
+          "p": "**some-** v kladných větách (a nabídkách), **any-** v otázkách a po záporném slovese, **no-** s kladným slovesem. **every-** má sloveso v jednotném čísle: Everybody **is** here."
+        },
+        {
+          "ex": [
+            [
+              "Somebody called you.",
+              "Někdo ti volal."
+            ],
+            [
+              "Is there anyone at the counter?",
+              "Je někdo u přepážky?"
+            ],
+            [
+              "I didn't see anything. = I saw nothing.",
+              "Nic jsem neviděl."
+            ],
+            [
+              "Nobody told me anything.",
+              "Nikdo mi nic neřekl."
+            ],
+            [
+              "Everything is ready.",
+              "Všechno je připravené."
+            ]
+          ]
+        },
+        {
+          "tip": "Čeština má dvojí zápor (**Nikdo nic** neví), angličtina jen jeden: **Nobody knows anything.** Buď zápor ve slovese (I don't know anybody), nebo ve slově s no- (I know nobody) – nikdy obojí."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-10-g2-d1",
+          "kind": "choice",
+          "prompt": "Is there ___ I can talk to about my application?",
+          "cs": "Je tu někdo, s kým můžu mluvit o své žádosti?",
+          "options": [
+            "anyone",
+            "no one",
+            "everyone"
+          ],
+          "answer": 0,
+          "explain": "Otázka: any-."
+        },
+        {
+          "id": "a2-10-g2-d2",
+          "kind": "choice",
+          "prompt": "I didn't see ___ at the counter.",
+          "cs": "U přepážky jsem nikoho neviděl.",
+          "options": [
+            "nobody",
+            "anybody"
+          ],
+          "answer": 1,
+          "explain": "Sloveso už je záporné (didn't), proto anybody – jen jeden zápor."
+        },
+        {
+          "id": "a2-10-g2-d3",
+          "kind": "fill",
+          "prompt": "___ knows the answer.",
+          "cs": "Nikdo nezná odpověď.",
+          "answers": [
+            "Nobody",
+            "No one"
+          ],
+          "explain": "Nikdo + kladné sloveso: Nobody knows."
+        },
+        {
+          "id": "a2-10-g2-d4",
+          "kind": "choice",
+          "prompt": "___ is ready. You can sign here.",
+          "cs": "Všechno je připravené. Můžete se podepsat tady.",
+          "options": [
+            "Everything",
+            "Anything",
+            "Nothing"
+          ],
+          "answer": 0,
+          "explain": "Všechno = everything."
+        },
+        {
+          "id": "a2-10-g2-d5",
+          "kind": "fill",
+          "prompt": "I've lost my passport. I can't find it ___.",
+          "cs": "Ztratila jsem pas. Nemůžu ho nikde najít.",
+          "answers": [
+            "anywhere"
+          ],
+          "explain": "Záporné sloveso (can't) + anywhere."
+        },
+        {
+          "id": "a2-10-g2-d6",
+          "kind": "choice",
+          "prompt": "Everybody ___ to fill in this form.",
+          "cs": "Všichni musí vyplnit tento formulář.",
+          "options": [
+            "has",
+            "have"
+          ],
+          "answer": 0,
+          "explain": "Everybody má sloveso v jednotném čísle: has."
+        },
+        {
+          "id": "a2-10-g2-d7",
+          "kind": "order",
+          "words": [
+            "Nobody",
+            "me",
+            "told",
+            "anything"
+          ],
+          "answer": "Nobody told me anything",
+          "cs": "Nikdo mi nic neřekl."
+        },
+        {
+          "id": "a2-10-g2-d8",
+          "kind": "order",
+          "words": [
+            "something",
+            "sign",
+            "to",
+            "need",
+            "You"
+          ],
+          "answer": "You need to sign something",
+          "cs": "Potřebujete něco podepsat."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a2-10-r1",
+      "title": "An e-mail to the council",
+      "text": "Subject: New address – recycling bins\n\nDear Sir or Madam,\n\nMy name is Jakub Novotný and I moved to 14 Elm Road last month. Unfortunately, there are no recycling bins at the house. The people who lived here before took them with them. Could you tell me how I can get new ones? Is there a form that I need to fill in, and do I have to pay for them?\n\nI have tried to call your office twice, but nobody answered. Would you mind replying by e-mail? I work during the day, so it is difficult for me to phone.\n\nPlease find attached a copy of my tenancy agreement as proof of address.\n\nThank you for your help.\n\nKind regards,\nJakub Novotný",
+      "glossary": [
+        {
+          "t": "recycling bin",
+          "s": "popelnice na tříděný odpad"
+        },
+        {
+          "t": "unfortunately",
+          "s": "bohužel"
+        },
+        {
+          "t": "replying",
+          "s": "odpovídat"
+        },
+        {
+          "t": "during the day",
+          "s": "přes den"
+        },
+        {
+          "t": "tenancy agreement",
+          "s": "nájemní smlouva"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why is Jakub writing?",
+          "options": [
+            "He has no recycling bins.",
+            "He wants a new passport.",
+            "He wants to pay a bill."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What did he try before writing?",
+          "options": [
+            "He visited the office.",
+            "He called twice.",
+            "He sent a letter."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why would he like an answer by e-mail?",
+          "options": [
+            "His English isn't good.",
+            "He works during the day.",
+            "His phone doesn't work."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What did he attach?",
+          "options": [
+            "His passport",
+            "His tenancy agreement",
+            "A photo of the house"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Předmět: Nová adresa – popelnice na tříděný odpad\n\nVážená paní, vážený pane,\n\njmenuji se Jakub Novotný a minulý měsíc jsem se přestěhoval na adresu Elm Road 14. U domu bohužel nejsou žádné popelnice na tříděný odpad. Lidé, kteří tu bydleli předtím, si je vzali s sebou. Mohli byste mi sdělit, jak mohu získat nové? Musím vyplnit nějaký formulář a musím za ně platit?\n\nDvakrát jsem se pokusil dovolat do vaší kanceláře, ale nikdo to nezvedl. Mohli byste mi prosím odpovědět e-mailem? Přes den pracuji, takže je pro mě obtížné telefonovat.\n\nV příloze zasílám kopii nájemní smlouvy jako doklad o adrese.\n\nDěkuji za pomoc.\n\nS pozdravem\nJakub Novotný"
+    },
+    {
+      "id": "a2-10-r2",
+      "title": "Opening a bank account",
+      "text": "A: Good morning. How can I help you?\nB: Good morning. I'd like to open a bank account, please.\nA: Of course. Have you got an appointment?\nB: No, I'm afraid I haven't. Is that a problem?\nA: No, someone can see you in about ten minutes. Could I see some ID, please?\nB: Yes, here's my passport.\nA: Thank you. And have you got proof of address, a bill or a letter with your name and address on it?\nB: I've got this letter from my employer. Is that OK?\nA: Let me check. Yes, that's fine. Would you mind filling in this form while you wait? Please write your surname in capital letters.\nB: Sure. Sorry, what does 'previous address' mean?\nA: That's the address where you lived before. If you moved here recently, please write your old address there.\nB: I see. I lived in Brno before, so I'll write that.\nA: Perfect. And please sign here at the bottom.",
+      "glossary": [
+        {
+          "t": "I'm afraid I haven't",
+          "s": "bohužel nemám"
+        },
+        {
+          "t": "employer",
+          "s": "zaměstnavatel"
+        },
+        {
+          "t": "while you wait",
+          "s": "zatímco čekáte"
+        },
+        {
+          "t": "capital letters",
+          "s": "velká (tiskací) písmena"
+        },
+        {
+          "t": "previous",
+          "s": "předchozí"
+        },
+        {
+          "t": "recently",
+          "s": "nedávno"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does B want to do?",
+          "options": [
+            "Send a parcel",
+            "Open a bank account",
+            "Change money"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What ID does B show?",
+          "options": [
+            "A driving licence",
+            "A passport",
+            "An ID card"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does B use as proof of address?",
+          "options": [
+            "A bill",
+            "A letter from the employer",
+            "A bank statement"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is a 'previous address'?",
+          "options": [
+            "The address where you lived before",
+            "Your work address",
+            "Your parents' address"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "A: Dobré ráno. Jak vám mohu pomoci?\nB: Dobré ráno. Chtěl bych si založit bankovní účet.\nA: Samozřejmě. Jste objednaný?\nB: Ne, bohužel nejsem. Je to problém?\nA: Ne, asi za deset minut se vám někdo bude moct věnovat. Mohu vidět nějaký doklad totožnosti?\nB: Ano, tady je můj pas.\nA: Děkuji. A máte doklad o adrese, nějaké vyúčtování nebo dopis s vaším jménem a adresou?\nB: Mám tento dopis od zaměstnavatele. Stačí to?\nA: Podívám se. Ano, to je v pořádku. Vyplnil byste prosím tento formulář, zatímco čekáte? Příjmení napište prosím velkými písmeny.\nB: Jistě. Promiňte, co znamená „previous address“?\nA: To je adresa, kde jste bydlel předtím. Pokud jste se sem nedávno přestěhoval, napište tam svou starou adresu.\nB: Aha. Předtím jsem bydlel v Brně, tak napíšu tu.\nA: Výborně. A tady dole se prosím podepište."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a2-10-s1",
+      "task": "Voláš na úřad. Pozdrav, řekni, co potřebuješ vyřídit, zeptej se na úřední hodiny a co máš přinést. Použij zdvořilé žádosti. (5–6 vět)",
+      "useful": [
+        "Could you tell me …?",
+        "What are your opening hours?",
+        "What do I need to bring?",
+        "Could you spell that, please?",
+        "Would you mind repeating that?"
+      ],
+      "model": "Good morning. My name is Tereza Dvořáková. I've just moved to the area and I'd like to register for a parking permit. Could you tell me what your opening hours are? And what do I need to bring? Sorry, would you mind repeating that more slowly? Thank you very much for your help."
+    },
+    {
+      "id": "a2-10-s2",
+      "task": "Napiš krátký formální e-mail: posíláš vyplněný formulář a ptáš se, jestli je všechno v pořádku. (5–7 vět)",
+      "useful": [
+        "Dear Sir or Madam,",
+        "Please find attached …",
+        "Could you let me know if …?",
+        "If you need anything else, …",
+        "Kind regards,"
+      ],
+      "model": "Dear Sir or Madam,\nPlease find attached my completed application form and a copy of my passport. Could you let me know if everything is correct? If you need anything else, please contact me by e-mail. Thank you for your help.\nKind regards,\nOndřej Malý"
+    },
+    {
+      "id": "a2-10-s3",
+      "task": "Jsi na poště a posíláš balík do Česka. Řekni, co chceš, zeptej se na cenu a jak dlouho to potrvá, a zaplať. (4–6 vět)",
+      "useful": [
+        "I'd like to send this parcel to …",
+        "How much is it?",
+        "How long will it take?",
+        "Could I have a receipt?",
+        "Can I pay by card?"
+      ],
+      "model": "Hello. I'd like to send this parcel to the Czech Republic, please. There's nothing dangerous in it, just clothes and books. How much is it? And how long will it take? OK, that's fine. Can I pay by card? Could I have a receipt, please?"
+    }
+  ]
+}

@@ -3,6 +3,8 @@ import { useApp, useCourseView, useT } from './ctx';
 import { TopBar } from './common';
 import { canExportFile, downloadText, speak, voiceNames } from '../platform';
 import { getPack } from '../packs';
+import { LANG_NAMES } from '../i18n';
+import type { UiLang } from '../core/types';
 
 export function Settings() {
   const { store, nav, person, course, toast } = useApp();
@@ -35,6 +37,19 @@ export function Settings() {
             </button>
           ))}
         </div>
+        {person && (
+          <div className="field" style={{ marginTop: 14 }}>
+            <span>{t('uiLanguage')}</span>
+            {/* the interface language belongs to the person; courses and their content stay as they are */}
+            <div className="seg">
+              {(Object.keys(LANG_NAMES) as UiLang[]).map((l) => (
+                <button key={l} className={person.ui === l ? 'on' : ''} onClick={() => void store.putDoc(`person:${person.id}`, { ...person, ui: l })}>
+                  {LANG_NAMES[l]}
+                </button>
+              ))}
+            </div>
+          </div>
+        )}
         <label className="field" style={{ marginTop: 14, marginBottom: 0 }}>
           <span>{t('deviceName')}</span>
           <input value={devName} onChange={(e) => setDevName(e.target.value)} onBlur={() => devName.trim() && void store.saveMeta({ deviceName: devName.trim() })} maxLength={30} />
@@ -50,7 +65,7 @@ export function Settings() {
         ) : (
           <p className="muted">{t('voiceMissing', { lang: targetName })}</p>
         )}
-        <button className="btn small" onClick={() => void speak('Dober dan! Kako ste? Danes je lep dan.', tts)}>
+        <button className="btn small" onClick={() => void speak(pack?.meta.sample ?? '', tts)}>
           🔊 {t('test')}
         </button>
       </div>

@@ -1,0 +1,1015 @@
+{
+  "id": "a2-09",
+  "level": "A2",
+  "order": 9,
+  "title": {
+    "t": "Feelings and opinions",
+    "s": "Pocity a názory"
+  },
+  "intro": "Naučíš se říct, jak se cítíš, vyjádřit názor, souhlasit i nesouhlasit a zdůvodnit to. Z gramatiky: spojky because, so, when, if (s první podmínkou: If it rains, I'll …) a vztažná zájmena who / which / that. Pozor na zrádná slova sympathetic, actually a eventually.",
+  "items": [
+    {
+      "id": "a2-09-001",
+      "kind": "word",
+      "t": "feeling",
+      "s": "pocit, cit",
+      "pos": "noun",
+      "ex": {
+        "t": "I have a strange feeling about this.",
+        "s": "Mám z toho zvláštní pocit."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-002",
+      "kind": "word",
+      "t": "happy",
+      "s": "šťastný; rád (že …)",
+      "pos": "adj",
+      "forms": "happy, happier, the happiest",
+      "ex": {
+        "t": "I'm happy that you came.",
+        "s": "Jsem rád, že jsi přišel."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-003",
+      "kind": "word",
+      "t": "sad",
+      "s": "smutný",
+      "pos": "adj",
+      "forms": "sad, sadder, the saddest",
+      "ex": {
+        "t": "She was sad when her friend left.",
+        "s": "Byla smutná, když její kamarádka odjela."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-004",
+      "kind": "word",
+      "t": "angry",
+      "s": "naštvaný, rozzlobený",
+      "pos": "adj",
+      "forms": "angry, angrier, the angriest",
+      "n": "angry with somebody = naštvaný na někoho; angry about something = kvůli něčemu.",
+      "ex": {
+        "t": "Are you angry with me?",
+        "s": "Zlobíš se na mě?"
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-005",
+      "kind": "word",
+      "t": "worried",
+      "s": "ustaraný, znepokojený",
+      "pos": "adj",
+      "n": "worried about = dělat si starosti o / kvůli.",
+      "ex": {
+        "t": "I'm worried about my exam.",
+        "s": "Dělám si starosti kvůli zkoušce."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-006",
+      "kind": "word",
+      "t": "afraid",
+      "s": "vystrašený; mít strach",
+      "pos": "adj",
+      "n": "be afraid of = bát se. Zdvořile I'm afraid … = bohužel: I'm afraid I can't come.",
+      "ex": {
+        "t": "My son is afraid of dogs.",
+        "s": "Můj syn se bojí psů."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-007",
+      "kind": "word",
+      "t": "nervous",
+      "s": "nervózní",
+      "pos": "adj",
+      "ex": {
+        "t": "I always feel nervous before an interview.",
+        "s": "Před pohovorem jsem vždycky nervózní."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-008",
+      "kind": "word",
+      "t": "surprised",
+      "s": "překvapený",
+      "pos": "adj",
+      "ex": {
+        "t": "We were surprised to see him there.",
+        "s": "Byli jsme překvapení, že jsme ho tam viděli."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-009",
+      "kind": "word",
+      "t": "disappointed",
+      "s": "zklamaný",
+      "pos": "adj",
+      "ex": {
+        "t": "He was disappointed with the result.",
+        "s": "Byl zklamaný z výsledku."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-010",
+      "kind": "word",
+      "t": "proud",
+      "s": "hrdý, pyšný",
+      "pos": "adj",
+      "n": "proud of = pyšný na.",
+      "ex": {
+        "t": "I'm very proud of my daughter.",
+        "s": "Jsem na svou dceru moc pyšná."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-011",
+      "kind": "word",
+      "t": "bored",
+      "s": "znuděný",
+      "pos": "adj",
+      "n": "Pozor: bored = znuděný (jak se cítím), boring = nudný (jaká věc je). I'm bored, the film is boring.",
+      "ex": {
+        "t": "The children are bored. Let's go out.",
+        "s": "Děti se nudí. Pojďme ven."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-012",
+      "kind": "word",
+      "t": "excited",
+      "s": "nadšený, natěšený",
+      "pos": "adj",
+      "n": "Ne „excitovaný“: I'm so excited! = Strašně se těším!",
+      "ex": {
+        "t": "The kids are excited about the holiday.",
+        "s": "Děti se strašně těší na prázdniny."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-013",
+      "kind": "word",
+      "t": "embarrassed",
+      "s": "v rozpacích; je mi trapně",
+      "pos": "adj",
+      "ex": {
+        "t": "I was so embarrassed when I forgot his name.",
+        "s": "Bylo mi strašně trapně, když jsem zapomněla jeho jméno."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-014",
+      "kind": "word",
+      "t": "lonely",
+      "s": "osamělý",
+      "pos": "adj",
+      "ex": {
+        "t": "In the first months abroad I felt lonely.",
+        "s": "První měsíce v cizině jsem se cítil osamělý."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-015",
+      "kind": "word",
+      "t": "sympathetic",
+      "s": "soucitný, chápavý",
+      "pos": "adj",
+      "n": "Sympatický člověk = nice, likeable. Sympathetic znamená, že s někým soucítíte.",
+      "ff": {
+        "cs": "sympatický",
+        "cs_means": "nice, likeable"
+      },
+      "ex": {
+        "t": "My boss was very sympathetic when I was ill.",
+        "s": "Šéf byl moc chápavý, když jsem byla nemocná."
+      },
+      "tags": [
+        "feelings",
+        "false-friend"
+      ]
+    },
+    {
+      "id": "a2-09-016",
+      "kind": "word",
+      "t": "sensible",
+      "s": "rozumný",
+      "pos": "adj",
+      "n": "Citlivý = sensitive.",
+      "ff": {
+        "cs": "senzibilní",
+        "cs_means": "sensitive"
+      },
+      "ex": {
+        "t": "That's a sensible idea.",
+        "s": "To je rozumný nápad."
+      },
+      "tags": [
+        "opinions",
+        "false-friend"
+      ]
+    },
+    {
+      "id": "a2-09-019",
+      "kind": "word",
+      "t": "opinion",
+      "s": "názor",
+      "pos": "noun",
+      "ex": {
+        "t": "What's your opinion?",
+        "s": "Jaký je tvůj názor?"
+      },
+      "tags": [
+        "opinions"
+      ]
+    },
+    {
+      "id": "a2-09-020",
+      "kind": "word",
+      "t": "think",
+      "s": "myslet (si)",
+      "pos": "verb",
+      "forms": "think, thought, thought",
+      "ex": {
+        "t": "I think it's a good idea.",
+        "s": "Myslím, že je to dobrý nápad."
+      },
+      "tags": [
+        "opinions"
+      ]
+    },
+    {
+      "id": "a2-09-021",
+      "kind": "word",
+      "t": "agree",
+      "s": "souhlasit",
+      "pos": "verb",
+      "forms": "agree, agreed, agreed",
+      "n": "I agree (ne „I am agree“). agree with somebody = souhlasit s někým.",
+      "ex": {
+        "t": "I agree with you.",
+        "s": "Souhlasím s tebou."
+      },
+      "tags": [
+        "opinions"
+      ]
+    },
+    {
+      "id": "a2-09-022",
+      "kind": "word",
+      "t": "disagree",
+      "s": "nesouhlasit",
+      "pos": "verb",
+      "forms": "disagree, disagreed, disagreed",
+      "ex": {
+        "t": "We often disagree about politics.",
+        "s": "O politice se často neshodneme."
+      },
+      "tags": [
+        "opinions"
+      ]
+    },
+    {
+      "id": "a2-09-024",
+      "kind": "phrase",
+      "t": "look forward to",
+      "s": "těšit se na",
+      "pos": "phrase",
+      "n": "Po to následuje podstatné jméno nebo -ing: I'm looking forward to seeing you.",
+      "ex": {
+        "t": "I'm looking forward to the weekend.",
+        "s": "Těším se na víkend."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-025",
+      "kind": "word",
+      "t": "laugh",
+      "s": "smát se",
+      "pos": "verb",
+      "forms": "laugh, laughed, laughed",
+      "n": "gh se čte jako f: [lɑːf]. laugh at = smát se čemu / komu.",
+      "ex": {
+        "t": "We laughed a lot at the film.",
+        "s": "U filmu jsme se hodně nasmáli."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-026",
+      "kind": "word",
+      "t": "cry",
+      "s": "plakat",
+      "pos": "verb",
+      "forms": "cry, cried, cried",
+      "ex": {
+        "t": "The baby cried all night.",
+        "s": "Miminko plakalo celou noc."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-027",
+      "kind": "word",
+      "t": "worry",
+      "s": "dělat si starosti, bát se",
+      "pos": "verb",
+      "forms": "worry, worried, worried",
+      "ex": {
+        "t": "My mum worries about me a lot.",
+        "s": "Máma si o mě dělá velké starosti."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-028",
+      "kind": "word",
+      "t": "reason",
+      "s": "důvod",
+      "pos": "noun",
+      "ex": {
+        "t": "There's no reason to be afraid.",
+        "s": "Není důvod se bát."
+      },
+      "tags": [
+        "opinions"
+      ]
+    },
+    {
+      "id": "a2-09-029",
+      "kind": "word",
+      "t": "sure",
+      "s": "jistý",
+      "pos": "adj",
+      "ex": {
+        "t": "Are you sure? – Yes, I'm sure.",
+        "s": "Jsi si jistý? – Ano, jsem si jistý."
+      },
+      "tags": [
+        "opinions"
+      ]
+    },
+    {
+      "id": "a2-09-030",
+      "kind": "word",
+      "t": "because",
+      "s": "protože",
+      "pos": "conj",
+      "ex": {
+        "t": "I'm tired because I didn't sleep well.",
+        "s": "Jsem unavená, protože jsem špatně spala."
+      },
+      "tags": [
+        "linking"
+      ]
+    },
+    {
+      "id": "a2-09-031",
+      "kind": "word",
+      "t": "so",
+      "s": "takže, a tak, proto",
+      "pos": "conj",
+      "ex": {
+        "t": "It was raining, so we stayed at home.",
+        "s": "Pršelo, a tak jsme zůstali doma."
+      },
+      "tags": [
+        "linking"
+      ]
+    },
+    {
+      "id": "a2-09-032",
+      "kind": "word",
+      "t": "if",
+      "s": "jestli, jestliže, když (podmínka)",
+      "pos": "conj",
+      "ex": {
+        "t": "If you're tired, go to bed.",
+        "s": "Jestli jsi unavený, jdi spát."
+      },
+      "tags": [
+        "linking"
+      ]
+    },
+    {
+      "id": "a2-09-033",
+      "kind": "word",
+      "t": "when",
+      "s": "když (časově), až",
+      "pos": "conj",
+      "ex": {
+        "t": "Call me when you get home.",
+        "s": "Zavolej mi, až přijdeš domů."
+      },
+      "tags": [
+        "linking"
+      ]
+    },
+    {
+      "id": "a2-09-034",
+      "kind": "phrase",
+      "t": "You're right.",
+      "s": "Máš pravdu.",
+      "pos": "phrase",
+      "n": "Ne „You have right“. Pravdu mít = be right.",
+      "tags": [
+        "opinions"
+      ]
+    },
+    {
+      "id": "a2-09-035",
+      "kind": "phrase",
+      "t": "I don't agree.",
+      "s": "Nesouhlasím.",
+      "pos": "phrase",
+      "alt": [
+        "I disagree."
+      ],
+      "tags": [
+        "opinions"
+      ]
+    },
+    {
+      "id": "a2-09-036",
+      "kind": "phrase",
+      "t": "I think so.",
+      "s": "Myslím, že ano.",
+      "pos": "phrase",
+      "n": "Myslím, že ne = I don't think so.",
+      "tags": [
+        "opinions"
+      ]
+    },
+    {
+      "id": "a2-09-037",
+      "kind": "phrase",
+      "t": "in my opinion",
+      "s": "podle mého názoru",
+      "pos": "phrase",
+      "tags": [
+        "opinions"
+      ]
+    },
+    {
+      "id": "a2-09-038",
+      "kind": "phrase",
+      "t": "What's wrong?",
+      "s": "Co se děje? Co ti je?",
+      "pos": "phrase",
+      "alt": [
+        "What's the matter?"
+      ],
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-039",
+      "kind": "phrase",
+      "t": "I'm sorry to hear that.",
+      "s": "To mě mrzí.",
+      "pos": "phrase",
+      "n": "Reakce na špatnou zprávu.",
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-040",
+      "kind": "phrase",
+      "t": "Don't worry!",
+      "s": "Neboj se! Bez obav!",
+      "pos": "phrase",
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-041",
+      "kind": "phrase",
+      "t": "That's a good point.",
+      "s": "To je dobrá poznámka. V tom máš pravdu.",
+      "pos": "phrase",
+      "tags": [
+        "opinions"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a2-09-g1",
+      "title": "because, so, when, if (první podmínka)",
+      "body": [
+        {
+          "p": "**because** = protože (důvod), **so** = takže, a tak (následek). Stejnou situaci řekneš oběma způsoby: I stayed at home because I was ill. = I was ill, so I stayed at home."
+        },
+        {
+          "p": "**if** = jestli, když (podmínka), **when** = když, až (čas). **První podmínka** mluví o skutečné možnosti v budoucnosti: **if + přítomný čas, will + infinitiv**."
+        },
+        {
+          "table": [
+            [
+              "věta s if / when",
+              "hlavní věta"
+            ],
+            [
+              "If it rains tomorrow,",
+              "we'll stay at home."
+            ],
+            [
+              "If you call me,",
+              "I'll help you."
+            ],
+            [
+              "When I get home,",
+              "I'll phone you."
+            ]
+          ]
+        },
+        {
+          "ex": [
+            [
+              "If you're late, she'll be angry.",
+              "Jestli přijdeš pozdě, bude naštvaná."
+            ],
+            [
+              "I'll be happy if you come.",
+              "Budu rád, když přijdeš."
+            ],
+            [
+              "When I was a child, I was afraid of the dark.",
+              "Když jsem byl malý, bál jsem se tmy."
+            ]
+          ]
+        },
+        {
+          "tip": "Česky říkáme budoucí čas v obou částech (Jestli **bude** pršet, **zůstaneme** doma). Anglicky je po **if** a **when** přítomný čas: If it **rains** – ne *If it will rain*. A české **až** v budoucnosti = **when**, ne if."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-09-g1-d1",
+          "kind": "choice",
+          "prompt": "I stayed at home ___ I was tired.",
+          "cs": "Zůstala jsem doma, protože jsem byla unavená.",
+          "options": [
+            "because",
+            "so",
+            "if"
+          ],
+          "answer": 0,
+          "explain": "Důvod: because."
+        },
+        {
+          "id": "a2-09-g1-d2",
+          "kind": "choice",
+          "prompt": "I was tired, ___ I stayed at home.",
+          "cs": "Byla jsem unavená, a tak jsem zůstala doma.",
+          "options": [
+            "because",
+            "so",
+            "when"
+          ],
+          "answer": 1,
+          "explain": "Následek: so."
+        },
+        {
+          "id": "a2-09-g1-d3",
+          "kind": "fill",
+          "prompt": "If it ___ tomorrow, we'll stay at home. (rain)",
+          "cs": "Jestli bude zítra pršet, zůstaneme doma.",
+          "answers": [
+            "rains"
+          ],
+          "explain": "Po if přítomný čas, it → rains."
+        },
+        {
+          "id": "a2-09-g1-d4",
+          "kind": "choice",
+          "prompt": "If you ___ me, I'll help you.",
+          "cs": "Když mi zavoláš, pomůžu ti.",
+          "options": [
+            "call",
+            "will call",
+            "called"
+          ],
+          "answer": 0,
+          "explain": "Po if nikdy will: If you call …"
+        },
+        {
+          "id": "a2-09-g1-d5",
+          "kind": "fill",
+          "prompt": "I'll phone you when I ___ home. (get)",
+          "cs": "Zavolám ti, až přijdu domů.",
+          "answers": [
+            "get"
+          ],
+          "explain": "Až = when + přítomný čas."
+        },
+        {
+          "id": "a2-09-g1-d6",
+          "kind": "choice",
+          "prompt": "___ I was a child, I was afraid of the dark.",
+          "cs": "Když jsem byl malý, bál jsem se tmy.",
+          "options": [
+            "When",
+            "If",
+            "So"
+          ],
+          "answer": 0,
+          "explain": "Časové když = when."
+        },
+        {
+          "id": "a2-09-g1-d7",
+          "kind": "order",
+          "words": [
+            "If",
+            "we're",
+            "late,",
+            "she",
+            "will",
+            "be",
+            "angry"
+          ],
+          "answer": "If we're late, she will be angry",
+          "cs": "Jestli přijdeme pozdě, bude naštvaná."
+        }
+      ]
+    },
+    {
+      "id": "a2-09-g2",
+      "title": "Vztažné věty: who, which, that",
+      "body": [
+        {
+          "p": "Čeština má pro všechno **který / která / které**. Angličtina vybírá podle toho, jestli jde o **osobu** nebo **věc**."
+        },
+        {
+          "table": [
+            [
+              "",
+              "osoby",
+              "věci, zvířata"
+            ],
+            [
+              "vždy správně",
+              "who",
+              "which"
+            ],
+            [
+              "v mluvené řeči často",
+              "that",
+              "that"
+            ]
+          ]
+        },
+        {
+          "ex": [
+            [
+              "She's the woman who helped me.",
+              "To je ta žena, která mi pomohla."
+            ],
+            [
+              "It's a film which makes me cry.",
+              "Je to film, u kterého vždycky brečím."
+            ],
+            [
+              "I have a friend that lives in Dublin.",
+              "Mám kamaráda, který bydlí v Dublinu."
+            ],
+            [
+              "The book that you gave me was great.",
+              "Kniha, kterou jsi mi dal, byla skvělá."
+            ]
+          ]
+        },
+        {
+          "tip": "Na rozdíl od češtiny se tyto vztažné věty **neoddělují čárkou**: The man who lives next door is nice. Když vztažné zájmeno není podmět, dá se vynechat: The book (that) you gave me …"
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-09-g2-d1",
+          "kind": "choice",
+          "prompt": "She's the woman ___ helped me.",
+          "cs": "To je ta žena, která mi pomohla.",
+          "options": [
+            "who",
+            "which"
+          ],
+          "answer": 0,
+          "explain": "Osoba: who."
+        },
+        {
+          "id": "a2-09-g2-d2",
+          "kind": "choice",
+          "prompt": "This is the film ___ made me cry.",
+          "cs": "To je ten film, u kterého jsem brečela.",
+          "options": [
+            "who",
+            "which"
+          ],
+          "answer": 1,
+          "explain": "Věc: which."
+        },
+        {
+          "id": "a2-09-g2-d3",
+          "kind": "fill",
+          "prompt": "I have a friend ___ lives in Dublin.",
+          "cs": "Mám kamarádku, která bydlí v Dublinu.",
+          "answers": [
+            "who",
+            "that"
+          ],
+          "explain": "Osoba: who nebo that."
+        },
+        {
+          "id": "a2-09-g2-d4",
+          "kind": "fill",
+          "prompt": "The book ___ you gave me was great.",
+          "cs": "Kniha, kterou jsi mi dal, byla skvělá.",
+          "answers": [
+            "that",
+            "which"
+          ],
+          "explain": "Věc: that nebo which (dá se i vynechat)."
+        },
+        {
+          "id": "a2-09-g2-d5",
+          "kind": "choice",
+          "prompt": "People ___ are always late make me angry.",
+          "cs": "Lidi, kteří pořád chodí pozdě, mě rozčilují.",
+          "options": [
+            "which",
+            "who"
+          ],
+          "answer": 1,
+          "explain": "Osoby: who."
+        },
+        {
+          "id": "a2-09-g2-d6",
+          "kind": "order",
+          "words": [
+            "man",
+            "is",
+            "the",
+            "He",
+            "who",
+            "lives",
+            "next",
+            "door"
+          ],
+          "answer": "He is the man who lives next door",
+          "cs": "To je ten muž, který bydlí vedle."
+        },
+        {
+          "id": "a2-09-g2-d7",
+          "kind": "order",
+          "words": [
+            "that",
+            "a",
+            "It's",
+            "song",
+            "me",
+            "makes",
+            "happy"
+          ],
+          "answer": "It's a song that makes me happy",
+          "cs": "Je to písnička, která mi dělá radost."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a2-09-r1",
+      "title": "My first year in Scotland",
+      "text": "When Eva moved from Prague to Edinburgh last year, she was excited but also a bit nervous. She didn't know anybody, and the Scottish accent was difficult for her. In the first few weeks she often felt sad and lonely, because she missed her family and friends. But then she joined a choir which meets every Tuesday. The people who sing there are very friendly, and now some of them are her best friends. 'At first I was afraid to speak,' Eva says, 'because I was worried about my English. But nobody laughed at me. People here are very patient.' Eva is proud that she can now understand almost everything. She still misses Czech bread, so she bakes it herself. 'If my mum visits me in the summer,' she says, 'I'll show her the whole city. I think she'll love it.'",
+      "glossary": [
+        {
+          "t": "accent",
+          "s": "přízvuk"
+        },
+        {
+          "t": "missed",
+          "s": "stýskalo se jí po"
+        },
+        {
+          "t": "joined",
+          "s": "přidala se k"
+        },
+        {
+          "t": "choir",
+          "s": "pěvecký sbor"
+        },
+        {
+          "t": "patient",
+          "s": "trpělivý"
+        },
+        {
+          "t": "bakes",
+          "s": "peče"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How did Eva feel when she moved to Edinburgh?",
+          "options": [
+            "Bored and tired",
+            "Excited but nervous",
+            "Angry"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why was she sad in the first weeks?",
+          "options": [
+            "She missed her family and friends.",
+            "The weather was bad.",
+            "She lost her job."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What helped her?",
+          "options": [
+            "A language course",
+            "A choir",
+            "A new job"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What will she do if her mum visits?",
+          "options": [
+            "Bake bread for her",
+            "Show her the city",
+            "Go back to Prague with her"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Když se Eva loni přestěhovala z Prahy do Edinburghu, byla nadšená, ale taky trochu nervózní. Nikoho neznala a skotský přízvuk byl pro ni těžký. V prvních týdnech se často cítila smutná a osamělá, protože se jí stýskalo po rodině a přátelích. Pak se ale přidala k pěveckému sboru, který se schází každé úterý. Lidé, kteří tam zpívají, jsou moc přátelští a teď jsou někteří z nich jejími nejlepšími přáteli. „Zpočátku jsem se bála mluvit,“ říká Eva, „protože jsem si dělala starosti se svou angličtinou. Ale nikdo se mi nesmál. Lidé jsou tady velmi trpěliví.“ Eva je pyšná, že teď rozumí skoro všemu. Pořád jí chybí český chleba, a tak si ho peče sama. „Jestli mě máma v létě navštíví,“ říká, „ukážu jí celé město. Myslím, že se jí bude moc líbit.“"
+    },
+    {
+      "id": "a2-09-r2",
+      "title": "No cars in the town centre?",
+      "text": "A: Have you heard? The council wants to close the town centre to cars.\nB: Really? I think that's a great idea. The air will be cleaner and the streets will be quieter.\nA: I'm not sure. My mum lives outside town, so she always drives in. If they close the centre, she won't be able to come shopping.\nB: She can take the bus. There's a bus which stops right outside her house.\nA: Yes, but she's eighty and the bus is often late.\nB: That's a good point. But in my opinion most people who drive into town don't really need the car.\nA: Maybe you're right. But I think the shops will lose customers.\nB: I don't agree. When the streets are nicer, more people will come.\nA: Well, we'll see. I hope you're right!",
+      "glossary": [
+        {
+          "t": "council",
+          "s": "městský úřad, zastupitelstvo"
+        },
+        {
+          "t": "close … to cars",
+          "s": "uzavřít … pro auta"
+        },
+        {
+          "t": "drives in",
+          "s": "jezdí (do města) autem"
+        },
+        {
+          "t": "won't be able to",
+          "s": "nebude moct"
+        },
+        {
+          "t": "lose customers",
+          "s": "přijít o zákazníky"
+        },
+        {
+          "t": "we'll see",
+          "s": "uvidíme"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does the council want to do?",
+          "options": [
+            "Build a new car park",
+            "Close the town centre to cars",
+            "Open new shops"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why is A worried about her mum?",
+          "options": [
+            "She can't drive.",
+            "She won't be able to come shopping by car.",
+            "She doesn't like the town centre."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does B think will happen when the streets are nicer?",
+          "options": [
+            "More people will come.",
+            "The shops will close.",
+            "The buses will be late."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Who likes the idea more?",
+          "options": [
+            "A",
+            "B",
+            "Both the same"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "A: Slyšela jsi? Radnice chce uzavřít centrum města pro auta.\nB: Vážně? Myslím, že je to skvělý nápad. Vzduch bude čistší a ulice tišší.\nA: Nevím. Moje máma bydlí za městem, a tak do centra vždycky jezdí autem. Jestli centrum zavřou, nebude moct jezdit nakupovat.\nB: Může jet autobusem. Jezdí tam autobus, který staví hned před jejím domem.\nA: Ano, ale je jí osmdesát a autobus má často zpoždění.\nB: To je dobrá poznámka. Ale podle mě většina lidí, kteří jezdí do města autem, auto vlastně nepotřebuje.\nA: Možná máš pravdu. Ale myslím, že obchody přijdou o zákazníky.\nB: Nesouhlasím. Když budou ulice hezčí, přijde víc lidí.\nA: No, uvidíme. Doufám, že máš pravdu!"
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a2-09-s1",
+      "task": "Popiš, jak ses cítil/a, když jsi poprvé přišel/přišla někam nového (nová práce, nové město, nová škola), a co ti pomohlo. (5–6 vět)",
+      "useful": [
+        "At first I felt …",
+        "… because …",
+        "I was worried about …",
+        "… so I …",
+        "Now I'm …"
+      ],
+      "model": "When I started my new job in London, I was excited but very nervous. At first I felt lonely, because I didn't know anybody. I was worried about my English, so I didn't speak much. Then a colleague who sits next to me invited me for lunch. Now I'm much happier, and I'm proud of my English."
+    },
+    {
+      "id": "a2-09-s2",
+      "task": "Řekni svůj názor: je lepší žít ve městě, nebo na venkově? Uveď aspoň dva důvody a jednu podmínku s if. (5–7 vět)",
+      "useful": [
+        "In my opinion …",
+        "I think …",
+        "… because …",
+        "… so …",
+        "If I …, I'll …"
+      ],
+      "model": "In my opinion it's better to live in the country. The air is cleaner and it's quieter, so you sleep better. In the city people are always in a hurry. But I agree that there are more jobs in the city. If I find a job near a small village, I'll move there."
+    },
+    {
+      "id": "a2-09-s3",
+      "task": "Kamarád ti řekne jednu dobrou a jednu špatnou zprávu (dostal novou práci; jeho babička je v nemocnici). Reaguj vhodně na obě a zeptej se na podrobnosti. (4–6 vět)",
+      "useful": [
+        "That's great news!",
+        "I'm so happy for you.",
+        "I'm sorry to hear that.",
+        "What's wrong with her?",
+        "Don't worry, …"
+      ],
+      "model": "A new job? That's great news! I'm so happy for you. When do you start? Oh no, I'm sorry to hear that about your grandma. What's wrong with her? Don't worry, I'm sure the doctors will help her."
+    }
+  ]
+}

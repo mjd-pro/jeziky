@@ -1,0 +1,1055 @@
+{
+  "id": "b1-02",
+  "level": "B1",
+  "order": 2,
+  "title": {
+    "t": "Media and news",
+    "s": "Média a zprávy"
+  },
+  "intro": "Naučíš se mluvit o zprávách, novinách a sociálních sítích a rozlišovat spolehlivé zdroje od fám. V gramatice: druhý kondicionál (kdybych … , tak bych …) a předpřítomný čas průběhový (I've been reading …).",
+  "items": [
+    {
+      "id": "b1-02-001",
+      "kind": "word",
+      "t": "news",
+      "s": "zprávy, novinky",
+      "pos": "noun",
+      "n": "Nepočitatelné a v jednotném čísle: The news is bad. Jedna zpráva = a piece of news.",
+      "ex": {
+        "t": "The news is on at six o'clock.",
+        "s": "Zprávy jsou v šest."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-002",
+      "kind": "word",
+      "t": "headline",
+      "s": "titulek",
+      "pos": "noun",
+      "ex": {
+        "t": "I only had time to read the headlines.",
+        "s": "Stihl jsem si přečíst jen titulky."
+      },
+      "tags": [
+        "press"
+      ]
+    },
+    {
+      "id": "b1-02-003",
+      "kind": "word",
+      "t": "article",
+      "s": "článek",
+      "pos": "noun",
+      "ex": {
+        "t": "There's an interesting article about Czech beer in today's paper.",
+        "s": "V dnešních novinách je zajímavý článek o českém pivu."
+      },
+      "tags": [
+        "press"
+      ]
+    },
+    {
+      "id": "b1-02-004",
+      "kind": "word",
+      "t": "front page",
+      "s": "titulní strana",
+      "pos": "noun",
+      "ex": {
+        "t": "The story was on the front page of every newspaper.",
+        "s": "Ta zpráva byla na titulní straně všech novin."
+      },
+      "tags": [
+        "press"
+      ]
+    },
+    {
+      "id": "b1-02-005",
+      "kind": "word",
+      "t": "journalist",
+      "s": "novinář",
+      "pos": "noun",
+      "ex": {
+        "t": "She works as a journalist for a local paper in Cardiff.",
+        "s": "Pracuje jako novinářka v místních novinách v Cardiffu."
+      },
+      "tags": [
+        "press"
+      ]
+    },
+    {
+      "id": "b1-02-006",
+      "kind": "word",
+      "t": "editor",
+      "s": "redaktor, šéfredaktor",
+      "pos": "noun",
+      "ex": {
+        "t": "The editor decided not to publish the photo.",
+        "s": "Šéfredaktor se rozhodl fotku neotisknout."
+      },
+      "tags": [
+        "press"
+      ]
+    },
+    {
+      "id": "b1-02-007",
+      "kind": "word",
+      "t": "the press",
+      "s": "tisk, novináři",
+      "pos": "noun",
+      "ex": {
+        "t": "The minister refused to speak to the press.",
+        "s": "Ministr odmítl mluvit s novináři."
+      },
+      "tags": [
+        "press"
+      ]
+    },
+    {
+      "id": "b1-02-008",
+      "kind": "word",
+      "t": "broadcast",
+      "s": "vysílat",
+      "pos": "verb",
+      "forms": "broadcast, broadcast, broadcast",
+      "ex": {
+        "t": "The match will be broadcast live on Saturday.",
+        "s": "Zápas budou v sobotu vysílat živě."
+      },
+      "tags": [
+        "tv"
+      ]
+    },
+    {
+      "id": "b1-02-009",
+      "kind": "word",
+      "t": "channel",
+      "s": "(televizní) kanál, stanice",
+      "pos": "noun",
+      "ex": {
+        "t": "Which channel is the documentary on?",
+        "s": "Na jakém kanálu ten dokument běží?"
+      },
+      "tags": [
+        "tv"
+      ]
+    },
+    {
+      "id": "b1-02-010",
+      "kind": "word",
+      "t": "programme",
+      "s": "pořad",
+      "pos": "noun",
+      "n": "Britský pravopis; americky program. Počítačový program je i britsky program.",
+      "ex": {
+        "t": "It's my favourite programme on the radio.",
+        "s": "Je to můj oblíbený pořad v rádiu."
+      },
+      "tags": [
+        "tv"
+      ]
+    },
+    {
+      "id": "b1-02-011",
+      "kind": "word",
+      "t": "presenter",
+      "s": "moderátor",
+      "pos": "noun",
+      "n": "Kdo čte zprávy: newsreader.",
+      "ex": {
+        "t": "The presenter asked the politician a difficult question.",
+        "s": "Moderátor položil politikovi těžkou otázku."
+      },
+      "tags": [
+        "tv"
+      ]
+    },
+    {
+      "id": "b1-02-012",
+      "kind": "word",
+      "t": "viewer",
+      "s": "divák",
+      "pos": "noun",
+      "n": "Posluchač rádia: listener; čtenář: reader.",
+      "ex": {
+        "t": "Millions of viewers watched the final.",
+        "s": "Finále sledovaly miliony diváků."
+      },
+      "tags": [
+        "tv"
+      ]
+    },
+    {
+      "id": "b1-02-013",
+      "kind": "word",
+      "t": "audience",
+      "s": "publikum, diváci",
+      "pos": "noun",
+      "ex": {
+        "t": "The podcast has a large audience in Ireland.",
+        "s": "Ten podcast má v Irsku velké publikum."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-014",
+      "kind": "word",
+      "t": "subscription",
+      "s": "předplatné",
+      "pos": "noun",
+      "n": "Sloveso: subscribe to = předplatit si, odebírat.",
+      "ex": {
+        "t": "I've cancelled my subscription to the magazine.",
+        "s": "Zrušil jsem si předplatné toho časopisu."
+      },
+      "tags": [
+        "press"
+      ]
+    },
+    {
+      "id": "b1-02-015",
+      "kind": "word",
+      "t": "advert",
+      "s": "reklama (jedna), inzerát",
+      "pos": "noun",
+      "alt": [
+        "ad",
+        "advertisement"
+      ],
+      "n": "Reklama obecně je advertising (nepočitatelné).",
+      "ex": {
+        "t": "There are too many adverts during the film.",
+        "s": "Během filmu je moc reklam."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-016",
+      "kind": "word",
+      "t": "social media",
+      "s": "sociální sítě",
+      "pos": "noun",
+      "ex": {
+        "t": "Most young people get their news from social media.",
+        "s": "Většina mladých lidí se o zprávách dozvídá ze sociálních sítí."
+      },
+      "tags": [
+        "online"
+      ]
+    },
+    {
+      "id": "b1-02-017",
+      "kind": "word",
+      "t": "post",
+      "s": "zveřejnit (příspěvek), postnout",
+      "pos": "verb",
+      "forms": "post, posted, posted",
+      "n": "Také podstatné jméno: a post = příspěvek. Britsky post také = pošta.",
+      "ex": {
+        "t": "He posted a photo of the flood on Instagram.",
+        "s": "Dal na Instagram fotku povodně."
+      },
+      "tags": [
+        "online"
+      ]
+    },
+    {
+      "id": "b1-02-018",
+      "kind": "word",
+      "t": "share",
+      "s": "sdílet",
+      "pos": "verb",
+      "forms": "share, shared, shared",
+      "ex": {
+        "t": "Please don't share this video – it isn't true.",
+        "s": "Prosím, nesdílej to video – není to pravda."
+      },
+      "tags": [
+        "online"
+      ]
+    },
+    {
+      "id": "b1-02-019",
+      "kind": "word",
+      "t": "reliable",
+      "s": "spolehlivý",
+      "pos": "adj",
+      "ex": {
+        "t": "Is this website a reliable source?",
+        "s": "Je tenhle web spolehlivý zdroj?"
+      },
+      "tags": [
+        "facts"
+      ]
+    },
+    {
+      "id": "b1-02-020",
+      "kind": "word",
+      "t": "source",
+      "s": "zdroj",
+      "pos": "noun",
+      "ex": {
+        "t": "Journalists must check their sources.",
+        "s": "Novináři si musí ověřovat zdroje."
+      },
+      "tags": [
+        "facts"
+      ]
+    },
+    {
+      "id": "b1-02-021",
+      "kind": "word",
+      "t": "biased",
+      "s": "zaujatý, jednostranný",
+      "pos": "adj",
+      "ex": {
+        "t": "I think that newspaper is a bit biased.",
+        "s": "Myslím, že ty noviny jsou trochu zaujaté."
+      },
+      "tags": [
+        "facts"
+      ]
+    },
+    {
+      "id": "b1-02-022",
+      "kind": "word",
+      "t": "rumour",
+      "s": "fáma, drb",
+      "pos": "noun",
+      "n": "Americky rumor.",
+      "ex": {
+        "t": "There's a rumour that the factory will close.",
+        "s": "Kolují fámy, že továrna zavře."
+      },
+      "tags": [
+        "facts"
+      ]
+    },
+    {
+      "id": "b1-02-023",
+      "kind": "word",
+      "t": "claim",
+      "s": "tvrdit",
+      "pos": "verb",
+      "forms": "claim, claimed, claimed",
+      "n": "Také podstatné jméno: a claim = tvrzení.",
+      "ex": {
+        "t": "The article claims that coffee makes you live longer.",
+        "s": "Článek tvrdí, že díky kávě se žije déle."
+      },
+      "tags": [
+        "facts"
+      ]
+    },
+    {
+      "id": "b1-02-024",
+      "kind": "word",
+      "t": "report",
+      "s": "informovat, podat zprávu",
+      "pos": "verb",
+      "forms": "report, reported, reported",
+      "ex": {
+        "t": "The BBC reported that the road was closed.",
+        "s": "BBC informovala, že je silnice uzavřená."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-025",
+      "kind": "word",
+      "t": "investigate",
+      "s": "vyšetřovat, zkoumat",
+      "pos": "verb",
+      "forms": "investigate, investigated, investigated",
+      "ex": {
+        "t": "Two journalists spent a year investigating the story.",
+        "s": "Dva novináři ten případ zkoumali celý rok."
+      },
+      "tags": [
+        "press"
+      ]
+    },
+    {
+      "id": "b1-02-026",
+      "kind": "word",
+      "t": "interview",
+      "s": "rozhovor",
+      "pos": "noun",
+      "n": "Také pracovní pohovor (job interview).",
+      "ex": {
+        "t": "I heard an interview with the author on the radio.",
+        "s": "Slyšel jsem v rádiu rozhovor s autorem."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-027",
+      "kind": "word",
+      "t": "according to",
+      "s": "podle (koho, čeho)",
+      "pos": "prep",
+      "ex": {
+        "t": "According to the weather forecast, it'll snow tomorrow.",
+        "s": "Podle předpovědi bude zítra sněžit."
+      },
+      "tags": [
+        "facts"
+      ]
+    },
+    {
+      "id": "b1-02-028",
+      "kind": "word",
+      "t": "actual",
+      "s": "skutečný",
+      "pos": "adj",
+      "n": "Actual neznamená „aktuální“! To je current nebo up-to-date.",
+      "ff": {
+        "cs": "aktuální",
+        "cs_means": "current"
+      },
+      "ex": {
+        "t": "The actual number of visitors was much lower.",
+        "s": "Skutečný počet návštěvníků byl mnohem nižší."
+      },
+      "tags": [
+        "facts"
+      ]
+    },
+    {
+      "id": "b1-02-029",
+      "kind": "word",
+      "t": "current affairs",
+      "s": "aktuální dění, politika a společnost (ve zprávách)",
+      "pos": "noun",
+      "ex": {
+        "t": "She listens to a current affairs programme every morning.",
+        "s": "Každé ráno poslouchá publicistický pořad o aktuálním dění."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-030",
+      "kind": "word",
+      "t": "podcast",
+      "s": "podcast",
+      "pos": "noun",
+      "ex": {
+        "t": "I listen to podcasts on my way to work.",
+        "s": "Cestou do práce poslouchám podcasty."
+      },
+      "tags": [
+        "online"
+      ]
+    },
+    {
+      "id": "b1-02-031",
+      "kind": "word",
+      "t": "local paper",
+      "s": "místní noviny",
+      "pos": "noun",
+      "ex": {
+        "t": "Our local paper comes out every Thursday.",
+        "s": "Naše místní noviny vycházejí každý čtvrtek."
+      },
+      "tags": [
+        "press"
+      ]
+    },
+    {
+      "id": "b1-02-032",
+      "kind": "phrase",
+      "t": "fake news",
+      "s": "falešné zprávy, fake news",
+      "pos": "phrase",
+      "ex": {
+        "t": "Fake news spreads faster than the truth.",
+        "s": "Falešné zprávy se šíří rychleji než pravda."
+      },
+      "tags": [
+        "facts"
+      ]
+    },
+    {
+      "id": "b1-02-033",
+      "kind": "phrase",
+      "t": "go viral",
+      "s": "stát se virálním, rychle se rozšířit",
+      "pos": "phrase",
+      "ex": {
+        "t": "Her video went viral overnight.",
+        "s": "Její video se přes noc rozšířilo po celém internetu."
+      },
+      "tags": [
+        "online"
+      ]
+    },
+    {
+      "id": "b1-02-034",
+      "kind": "phrase",
+      "t": "check the facts",
+      "s": "ověřit si fakta",
+      "pos": "phrase",
+      "ex": {
+        "t": "Always check the facts before you share something.",
+        "s": "Než něco nasdílíš, vždycky si ověř fakta."
+      },
+      "tags": [
+        "facts"
+      ]
+    },
+    {
+      "id": "b1-02-035",
+      "kind": "phrase",
+      "t": "keep up with the news",
+      "s": "sledovat dění, být v obraze",
+      "pos": "phrase",
+      "ex": {
+        "t": "It's hard to keep up with the news when you work nights.",
+        "s": "Když pracuješ v noci, je těžké být v obraze."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-037",
+      "kind": "phrase",
+      "t": "Have you heard about …?",
+      "s": "Slyšel(a) jsi o …?",
+      "pos": "phrase",
+      "tags": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "b1-02-038",
+      "kind": "phrase",
+      "t": "I read somewhere that …",
+      "s": "Někde jsem četl(a), že …",
+      "pos": "phrase",
+      "tags": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "b1-02-039",
+      "kind": "phrase",
+      "t": "What's it about?",
+      "s": "O čem to je?",
+      "pos": "phrase",
+      "tags": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "b1-02-040",
+      "kind": "phrase",
+      "t": "It turned out to be a hoax.",
+      "s": "Ukázalo se, že to byl podvrh.",
+      "pos": "phrase",
+      "tags": [
+        "facts"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b1-02-g1",
+      "title": "Druhý kondicionál (If I had …, I would …)",
+      "body": [
+        {
+          "p": "Druhý kondicionál použiješ pro **nereálné nebo nepravděpodobné situace v přítomnosti či budoucnosti**: kdybych (teď) měl…, udělal bych…. Tvar: **If + minulý čas prostý, would + infinitiv**."
+        },
+        {
+          "table": [
+            [
+              "vedlejší věta (if)",
+              "hlavní věta"
+            ],
+            [
+              "If I had more time,",
+              "I would read the paper every day."
+            ],
+            [
+              "If she lived in London,",
+              "she would work for the BBC."
+            ],
+            [
+              "If I were you,",
+              "I wouldn't believe it."
+            ]
+          ]
+        },
+        {
+          "ex": [
+            [
+              "If I were a journalist, I would write about the environment.",
+              "Kdybych byl novinář, psal bych o životním prostředí."
+            ],
+            [
+              "What would you do if you won the lottery?",
+              "Co bys dělal, kdybys vyhrál v loterii?"
+            ],
+            [
+              "If people checked the facts, fake news wouldn't spread so fast.",
+              "Kdyby si lidé ověřovali fakta, falešné zprávy by se nešířily tak rychle."
+            ]
+          ]
+        },
+        {
+          "p": "Věty lze prohodit: I would read more if I had time. Čárka se píše jen tehdy, když věta s if stojí první. Stažené tvary: I'd, wouldn't."
+        },
+        {
+          "tip": "Na rozdíl od češtiny, kde je „by“ v obou částech (kdybych měl…, četl bych), v angličtině **nikdy nedávej would do věty s if**: ne „If I would have time“. Po if se používá were i pro I/he/she (If I were you); was je hovorové."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-02-g1-d1",
+          "kind": "choice",
+          "prompt": "If I ___ more time, I would read the news every day.",
+          "cs": "Kdybych měl víc času, četl bych zprávy každý den.",
+          "options": [
+            "had",
+            "have",
+            "would have"
+          ],
+          "answer": 0,
+          "explain": "Ve větě s if je minulý čas prostý: had."
+        },
+        {
+          "id": "b1-02-g1-d2",
+          "kind": "fill",
+          "prompt": "If I were a journalist, I ___ write about the environment.",
+          "cs": "Kdybych byl novinář, psal bych o životním prostředí.",
+          "answers": [
+            "would",
+            "'d"
+          ],
+          "explain": "Hlavní věta: would + infinitiv."
+        },
+        {
+          "id": "b1-02-g1-d3",
+          "kind": "choice",
+          "prompt": "What would you do if you ___ the lottery?",
+          "cs": "Co bys dělal, kdybys vyhrál v loterii?",
+          "options": [
+            "would win",
+            "won",
+            "win"
+          ],
+          "answer": 1,
+          "explain": "Po if nikdy would; minulý čas won."
+        },
+        {
+          "id": "b1-02-g1-d4",
+          "kind": "fill",
+          "prompt": "If I ___ you, I wouldn't believe that article.",
+          "cs": "Být tebou, tomu článku bych nevěřil.",
+          "answers": [
+            "were",
+            "was"
+          ],
+          "explain": "Ustálená rada: If I were you (was je hovorové)."
+        },
+        {
+          "id": "b1-02-g1-d5",
+          "kind": "order",
+          "words": [
+            "She",
+            "would",
+            "sleep",
+            "better",
+            "if",
+            "she",
+            "didn't",
+            "watch",
+            "the",
+            "news"
+          ],
+          "answer": "She would sleep better if she didn't watch the news.",
+          "cs": "Spala by líp, kdyby se nedívala na zprávy."
+        },
+        {
+          "id": "b1-02-g1-d6",
+          "kind": "choice",
+          "prompt": "If people ___ the facts, fake news wouldn't spread so fast.",
+          "cs": "Kdyby si lidé ověřovali fakta, falešné zprávy by se nešířily tak rychle.",
+          "options": [
+            "check",
+            "would check",
+            "checked"
+          ],
+          "answer": 2,
+          "explain": "Nereálná situace: minulý čas checked."
+        },
+        {
+          "id": "b1-02-g1-d7",
+          "kind": "fill",
+          "prompt": "I ___ (not / share) that post if I were you.",
+          "cs": "Být tebou, ten příspěvek bych nesdílel.",
+          "answers": [
+            "wouldn't share",
+            "would not share"
+          ],
+          "explain": "Hlavní věta v záporu: wouldn't + infinitiv."
+        }
+      ]
+    },
+    {
+      "id": "b1-02-g2",
+      "title": "Předpřítomný čas průběhový (I've been reading)",
+      "body": [
+        {
+          "p": "Present perfect continuous vyjadřuje děj, který **začal v minulosti a trvá dosud** (často s for a since), nebo děj, který právě skončil a je vidět jeho výsledek. Tvar: **have / has been + -ing**."
+        },
+        {
+          "table": [
+            [
+              "",
+              "tvar",
+              "příklad"
+            ],
+            [
+              "oznamovací",
+              "have/has been + -ing",
+              "She has been working here since 2015."
+            ],
+            [
+              "zápor",
+              "haven't/hasn't been + -ing",
+              "I haven't been sleeping well."
+            ],
+            [
+              "otázka",
+              "Have/Has … been + -ing?",
+              "How long have you been waiting?"
+            ]
+          ]
+        },
+        {
+          "ex": [
+            [
+              "I've been listening to this podcast for two years.",
+              "Ten podcast poslouchám už dva roky."
+            ],
+            [
+              "It's been raining all morning.",
+              "Celé dopoledne prší."
+            ],
+            [
+              "You look tired. Have you been working late?",
+              "Vypadáš unaveně. Pracoval jsi dlouho do noci?"
+            ]
+          ]
+        },
+        {
+          "p": "For + doba (for two years = dva roky), since + začátek (since Monday = od pondělí). Slovesa stavu (know, like, believe, own) průběhový tvar nemají: I've known him for years."
+        },
+        {
+          "tip": "Čeština tu používá přítomný čas: „Bydlím tu pět let.“ Angličtina ale nemůže říct „I live here for five years“ – správně je I've been living here for five years (nebo I've lived here for five years)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-02-g2-d1",
+          "kind": "choice",
+          "prompt": "I ___ this podcast for two years.",
+          "cs": "Ten podcast poslouchám už dva roky.",
+          "options": [
+            "have been listening to",
+            "am listening to",
+            "listen to"
+          ],
+          "answer": 0,
+          "explain": "Děj trvá od minulosti dodnes, s for: have been + -ing."
+        },
+        {
+          "id": "b1-02-g2-d2",
+          "kind": "fill",
+          "prompt": "She has been ___ (work) for the BBC since 2015.",
+          "cs": "Pro BBC pracuje od roku 2015.",
+          "answers": [
+            "working"
+          ],
+          "explain": "has been + -ing."
+        },
+        {
+          "id": "b1-02-g2-d3",
+          "kind": "choice",
+          "prompt": "How long ___ waiting for the interview?",
+          "cs": "Jak dlouho čekáš na ten pohovor?",
+          "options": [
+            "are you",
+            "have you been",
+            "do you"
+          ],
+          "answer": 1,
+          "explain": "How long … ? o ději, který trvá dosud: have you been + -ing."
+        },
+        {
+          "id": "b1-02-g2-d4",
+          "kind": "fill",
+          "prompt": "It ___ raining all morning.",
+          "cs": "Celé dopoledne prší.",
+          "answers": [
+            "has been",
+            "'s been"
+          ],
+          "explain": "It + has been + -ing."
+        },
+        {
+          "id": "b1-02-g2-d5",
+          "kind": "choice",
+          "prompt": "I ___ him since we were at school.",
+          "cs": "Znám ho od školy.",
+          "options": [
+            "have been knowing",
+            "am knowing",
+            "have known"
+          ],
+          "answer": 2,
+          "explain": "Know je sloveso stavu, průběhový tvar nemá: have known."
+        },
+        {
+          "id": "b1-02-g2-d6",
+          "kind": "fill",
+          "prompt": "We've been following the story ___ Monday.",
+          "cs": "Ten případ sledujeme od pondělí.",
+          "answers": [
+            "since"
+          ],
+          "explain": "Since + začátek děje."
+        },
+        {
+          "id": "b1-02-g2-d7",
+          "kind": "order",
+          "words": [
+            "They",
+            "have",
+            "been",
+            "investigating",
+            "the",
+            "story",
+            "for",
+            "months"
+          ],
+          "answer": "They have been investigating the story for months.",
+          "cs": "Ten případ zkoumají už měsíce."
+        },
+        {
+          "id": "b1-02-g2-d8",
+          "kind": "choice",
+          "prompt": "You look tired. ___ you been working late?",
+          "cs": "Vypadáš unaveně. Pracoval jsi dlouho do noci?",
+          "options": [
+            "Did",
+            "Have",
+            "Are"
+          ],
+          "answer": 1,
+          "explain": "Viditelný výsledek nedávného děje: Have you been + -ing?"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "b1-02-r1",
+      "title": "Why I stopped reading the news on my phone",
+      "text": "Jana Horáková has been living in Manchester for six years. She works as a nurse, and until last spring she checked the news on her phone about fifty times a day.\n\n‘I used to read the headlines before I even got out of bed,’ she says. ‘Then I scrolled through social media on the bus. By the time I got to work, I felt anxious and tired.’\n\nIn April she decided to try an experiment. She deleted the news apps from her phone and bought a subscription to a weekly paper instead. Since then she has been reading the news only on Sunday mornings, with a cup of coffee.\n\n‘At first I was worried that I'd miss something important,’ she admits. ‘But if something really serious happened, my colleagues would tell me anyway. And most of the stories I used to read every hour weren't really news at all. They were rumours, opinions or adverts.’\n\nJana says she has been sleeping much better. She has also been reading more books – four since the summer.\n\nWould she recommend it to others? ‘If you felt stressed every time you looked at your phone, I'd say yes. Give it a month. You can always go back.’",
+      "glossary": [
+        {
+          "t": "scroll through",
+          "s": "projíždět, scrollovat"
+        },
+        {
+          "t": "anxious",
+          "s": "úzkostný, nervózní"
+        },
+        {
+          "t": "delete",
+          "s": "smazat"
+        },
+        {
+          "t": "weekly paper",
+          "s": "týdeník"
+        },
+        {
+          "t": "admit",
+          "s": "přiznat"
+        },
+        {
+          "t": "anyway",
+          "s": "stejně, tak jako tak"
+        },
+        {
+          "t": "recommend",
+          "s": "doporučit"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How often did Jana use to check the news?",
+          "options": [
+            "Once a week",
+            "About fifty times a day",
+            "Only in the evening"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What did she do in April?",
+          "options": [
+            "She deleted the news apps from her phone.",
+            "She stopped using her phone.",
+            "She started working nights."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why isn't she worried about missing important news?",
+          "options": [
+            "She listens to the radio at work.",
+            "She reads a daily paper.",
+            "Her colleagues would tell her."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What has changed since she stopped?",
+          "options": [
+            "She has been sleeping better.",
+            "She has been working less.",
+            "She has started a podcast."
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "Jana Horáková žije v Manchesteru šest let. Pracuje jako zdravotní sestra a do loňského jara kontrolovala zprávy v telefonu zhruba padesátkrát denně.\n\n„Titulky jsem si čítala ještě dřív, než jsem vstala z postele,“ říká. „Pak jsem v autobuse projížděla sociální sítě. Než jsem dorazila do práce, byla jsem nervózní a unavená.“\n\nV dubnu se rozhodla zkusit experiment. Smazala si z telefonu zpravodajské aplikace a místo toho si předplatila týdeník. Od té doby čte zprávy jen v neděli ráno u šálku kávy.\n\n„Zpočátku jsem se bála, že mi unikne něco důležitého,“ přiznává. „Jenže kdyby se stalo něco opravdu vážného, kolegové by mi to stejně řekli. A většina článků, které jsem dřív četla každou hodinu, vlastně vůbec nebyly zprávy. Byly to fámy, názory nebo reklamy.“\n\nJana říká, že spí mnohem líp. Také čte víc knih – od léta čtyři.\n\nDoporučila by to ostatním? „Kdybyste byli ve stresu pokaždé, když se podíváte do telefonu, řekla bych, že ano. Dejte tomu měsíc. Vrátit se můžete vždycky.“"
+    },
+    {
+      "id": "b1-02-r2",
+      "title": "Is it true?",
+      "text": "A: Have you seen this? Everyone's been sharing it all morning.\nB: What's it about?\nA: It's an article saying that the council is going to close all the libraries in town next year.\nB: Really? Who wrote it?\nA: I don't know. There's no name. It's been shared thousands of times, though.\nB: That doesn't mean it's true. Which website is it from?\nA: Some site I've never heard of. The headline's all in capital letters.\nB: That's usually a bad sign. If it were true, the local paper would be reporting it. Let me check… No, there's nothing on the council's website either.\nA: Hmm. My aunt has been posting about it since breakfast. She's furious.\nB: Well, if I were you, I'd send her a message before she starts a petition. Look, according to the local paper, it's an old rumour from three years ago. It turned out to be a hoax even then.\nA: Seriously? So the whole article is wrong.\nB: Exactly. Always check the source before you share something.\nA: You sound like my old teacher. But you're right.",
+      "glossary": [
+        {
+          "t": "council",
+          "s": "městský úřad, zastupitelstvo"
+        },
+        {
+          "t": "though",
+          "s": "ale, nicméně (na konci věty)"
+        },
+        {
+          "t": "capital letters",
+          "s": "velká písmena"
+        },
+        {
+          "t": "either",
+          "s": "také ne (v záporu)"
+        },
+        {
+          "t": "furious",
+          "s": "zuřivý, rozzuřený"
+        },
+        {
+          "t": "petition",
+          "s": "petice"
+        },
+        {
+          "t": "hoax",
+          "s": "podvrh, výmysl"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What does the article say?",
+          "options": [
+            "The council will open new libraries.",
+            "The council will close all the libraries in town.",
+            "The local paper will close."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why does B think the article might not be true?",
+          "options": [
+            "It has no author and comes from an unknown website.",
+            "It was written by A's aunt.",
+            "It is very short."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does B advise A to do?",
+          "options": [
+            "Start a petition",
+            "Share the article",
+            "Send a message to her aunt"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does the local paper say?",
+          "options": [
+            "The story is true.",
+            "It's an old rumour that turned out to be a hoax.",
+            "The libraries will close in three years."
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "A: Viděl jsi tohle? Všichni to celé dopoledne sdílejí.\nB: O čem to je?\nA: Je to článek o tom, že město příští rok zavře všechny knihovny.\nB: Vážně? Kdo to napsal?\nA: Nevím. Není tam jméno. Ale sdílely to tisíce lidí.\nB: To ještě neznamená, že je to pravda. Z jakého je to webu?\nA: Z nějaké stránky, o které jsem nikdy neslyšel. Titulek je celý velkými písmeny.\nB: To bývá špatné znamení. Kdyby to byla pravda, místní noviny by o tom psaly. Počkej, podívám se… Ne, ani na webu města nic není.\nA: Hm. Moje teta o tom od snídaně píše příspěvky. Zuří.\nB: No, být tebou, napsal bych jí, než začne sepisovat petici. Podívej, podle místních novin je to stará fáma z doby před třemi lety. Už tenkrát se ukázalo, že to byl výmysl.\nA: Fakt? Takže celý ten článek je špatně.\nB: Přesně tak. Než něco nasdílíš, vždycky si ověř zdroj.\nA: Mluvíš jako moje bývalá učitelka. Ale máš pravdu."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "b1-02-s1",
+      "task": "Řekni, odkud bereš zprávy, jak dlouho sleduješ své oblíbené zdroje a proč jim věříš (nebo nevěříš). Použij I've been … for/since. (5–7 vět)",
+      "useful": [
+        "I get most of my news from …",
+        "I've been reading / listening to … for …",
+        "I think it's reliable because …",
+        "I don't trust … because …",
+        "According to …"
+      ],
+      "model": "I get most of my news from the radio and from one Czech news website. I've been listening to the same morning programme for about ten years. I think it's reliable because they always say where their information comes from. I don't trust most posts on social media, because anyone can write anything. I've also been reading a British newspaper online since I moved to Bristol. It helps me to keep up with what's happening here."
+    },
+    {
+      "id": "b1-02-s2",
+      "task": "Představ si, že jsi šéfredaktor(ka) místních novin. Co bys změnil(a) a o čem bys psal(a)? Použij druhý kondicionál. (5–7 vět)",
+      "useful": [
+        "If I were the editor, I would …",
+        "I wouldn't …",
+        "If we had more money, we could …",
+        "Readers would …"
+      ],
+      "model": "If I were the editor of our local paper, I would write more about ordinary people in the town. I wouldn't put celebrity news on the front page. If we had more money, we would pay journalists to investigate local problems. I would also start a podcast, because a lot of people don't have time to read. If the paper were more interesting, more young people would buy a subscription."
+    },
+    {
+      "id": "b1-02-s3",
+      "task": "Kamarád(ka) chce nasdílet podezřelý článek. Poraď mu/jí, jak poznat fake news. (5–6 vět)",
+      "useful": [
+        "If I were you, I'd …",
+        "Check who wrote it.",
+        "Is the source reliable?",
+        "If it were true, …",
+        "It might be a hoax."
+      ],
+      "model": "Wait, don't share it yet. If I were you, I'd check who wrote it first. There's no author and I've never heard of this website. If it were true, the BBC would be reporting it too. Look at the headline – it's all in capital letters, which is a bad sign. Let's check the facts before we believe it."
+    }
+  ]
+}

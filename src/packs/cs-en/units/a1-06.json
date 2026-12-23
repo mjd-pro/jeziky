@@ -1,0 +1,136 @@
+{
+  "id": "a1-06",
+  "level": "A1",
+  "order": 6,
+  "title": { "t": "Town and directions", "s": "Město a směry" },
+  "intro": "Naučíš se pojmenovat místa ve městě, zeptat se na cestu a cestu vysvětlit. V gramatice se naučíš rozkazovací způsob (Turn left, Don't cross) a předmětová zájmena (me, him, her, us, them).",
+  "items": [
+    { "id": "a1-06-001", "kind": "word", "t": "town", "s": "město, městečko", "pos": "noun", "n": "Town je menší nebo střední město. Go into town = jít do centra (do města).", "ex": { "t": "It's a small town near the sea.", "s": "Je to malé město u moře." }, "tags": ["town"] },
+    { "id": "a1-06-002", "kind": "word", "t": "city", "s": "velké město, velkoměsto", "pos": "noun", "forms": "city, cities", "n": "City je velké město (v Británii často s katedrálou). Menší město je town.", "ex": { "t": "Manchester is a big city.", "s": "Manchester je velké město." }, "tags": ["town"] },
+    { "id": "a1-06-003", "kind": "word", "t": "town centre", "s": "centrum města", "pos": "noun", "alt": ["city centre", "town center", "city center", "downtown"], "n": "Britský pravopis: centre. Americký: center.", "ex": { "t": "The bank is in the town centre.", "s": "Banka je v centru města." }, "tags": ["town"] },
+    { "id": "a1-06-004", "kind": "word", "t": "street", "s": "ulice", "pos": "noun", "n": "Na rozdíl od češtiny: in Mill Street (Br.), ale on Mill Street (Am.). Obojí je správně.", "ex": { "t": "Our street is very quiet.", "s": "Naše ulice je velmi klidná." }, "tags": ["town"] },
+    { "id": "a1-06-005", "kind": "word", "t": "road", "s": "silnice, ulice", "pos": "noun", "n": "Road je silnice, ale i název ulice (London Road). Cross the road = přejít silnici.", "ex": { "t": "This road goes to the station.", "s": "Tahle silnice vede k nádraží." }, "tags": ["town"] },
+    { "id": "a1-06-006", "kind": "word", "t": "square", "s": "náměstí", "pos": "noun", "n": "Square znamená také čtverec.", "ex": { "t": "There's a café in the main square.", "s": "Na hlavním náměstí je kavárna." }, "tags": ["town"] },
+    { "id": "a1-06-007", "kind": "word", "t": "post office", "s": "pošta", "pos": "noun", "ex": { "t": "The post office is next to the bank.", "s": "Pošta je vedle banky." }, "tags": ["town"] },
+    { "id": "a1-06-008", "kind": "word", "t": "bank", "s": "banka", "pos": "noun", "n": "Bank znamená také břeh řeky.", "ex": { "t": "Is there a bank near here?", "s": "Je tady blízko banka?" }, "tags": ["town"] },
+    { "id": "a1-06-009", "kind": "word", "t": "chemist's", "s": "lékárna, drogerie", "pos": "noun", "alt": ["chemist", "pharmacy"], "n": "V Británii se říká hlavně the chemist's; pharmacy je oficiálnější a americké.", "ex": { "t": "The chemist's is open on Sundays.", "s": "Lékárna má otevřeno i v neděli." }, "tags": ["town", "health"] },
+    { "id": "a1-06-010", "kind": "word", "t": "station", "s": "nádraží, stanice", "pos": "noun", "n": "Station bez dalšího slova je obvykle vlakové nádraží. Autobusové nádraží = bus station.", "ex": { "t": "The station is five minutes from here.", "s": "Nádraží je odsud pět minut." }, "tags": ["town", "transport"] },
+    { "id": "a1-06-011", "kind": "word", "t": "bus stop", "s": "autobusová zastávka", "pos": "noun", "ex": { "t": "The bus stop is opposite the school.", "s": "Autobusová zastávka je naproti škole." }, "tags": ["town", "transport"] },
+    { "id": "a1-06-012", "kind": "word", "t": "car park", "s": "parkoviště", "pos": "noun", "alt": ["parking lot"], "n": "Britsky car park, americky parking lot.", "ex": { "t": "The car park is behind the supermarket.", "s": "Parkoviště je za supermarketem." }, "tags": ["town", "transport"] },
+    { "id": "a1-06-013", "kind": "word", "t": "hospital", "s": "nemocnice", "pos": "noun", "n": "Pozor: hospital není hospoda (= pub). Be in hospital = být v nemocnici (britsky bez the).", "ex": { "t": "The hospital is on the left.", "s": "Nemocnice je vlevo." }, "tags": ["town", "health"] },
+    { "id": "a1-06-014", "kind": "word", "t": "church", "s": "kostel", "pos": "noun", "forms": "church, churches", "ex": { "t": "The church is at the end of the street.", "s": "Kostel je na konci ulice." }, "tags": ["town"] },
+    { "id": "a1-06-015", "kind": "word", "t": "library", "s": "knihovna", "pos": "noun", "forms": "library, libraries", "n": "Pozor: library = knihovna. Knihkupectví je bookshop.", "ex": { "t": "The library is in the town centre.", "s": "Knihovna je v centru města." }, "tags": ["town"] },
+    { "id": "a1-06-016", "kind": "word", "t": "shopping centre", "s": "nákupní centrum", "pos": "noun", "alt": ["shopping center", "shopping mall", "mall"], "ex": { "t": "The shopping centre is near the station.", "s": "Nákupní centrum je blízko nádraží." }, "tags": ["town", "shopping"] },
+    { "id": "a1-06-017", "kind": "word", "t": "gym", "s": "posilovna, tělocvična", "pos": "noun", "n": "Gym (z gymnasium) je posilovna nebo tělocvična, ne škola. České gymnázium je secondary school (výběrová škola v Británii: grammar school).", "ff": { "cs": "gymnázium", "cs_means": "secondary school" }, "ex": { "t": "The gym is open every day.", "s": "Posilovna je otevřená každý den." }, "tags": ["town"] },
+    { "id": "a1-06-018", "kind": "word", "t": "traffic lights", "s": "semafor", "pos": "noun", "n": "V angličtině množné číslo: at the traffic lights = na semaforu. Často jen at the lights.", "ex": { "t": "Turn right at the traffic lights.", "s": "Na semaforu odbočte doprava." }, "tags": ["directions"] },
+    { "id": "a1-06-019", "kind": "word", "t": "crossroads", "s": "křižovatka", "pos": "noun", "forms": "crossroads, crossroads", "n": "Stejný tvar v jednotném i množném čísle: a crossroads.", "ex": { "t": "Go left at the crossroads.", "s": "Na křižovatce jděte doleva." }, "tags": ["directions"] },
+    { "id": "a1-06-020", "kind": "word", "t": "corner", "s": "roh", "pos": "noun", "n": "on the corner = na rohu (předložka on).", "ex": { "t": "The bank is on the corner.", "s": "Banka je na rohu." }, "tags": ["directions"] },
+    { "id": "a1-06-021", "kind": "word", "t": "bridge", "s": "most", "pos": "noun", "ex": { "t": "Go over the bridge.", "s": "Jděte přes most." }, "tags": ["directions"] },
+    { "id": "a1-06-022", "kind": "word", "t": "left", "s": "vlevo, doleva, levý", "pos": "adv", "n": "on the left = vlevo (kde), turn left = odbočit doleva (kam).", "ex": { "t": "The library is on the left.", "s": "Knihovna je vlevo." }, "tags": ["directions"] },
+    { "id": "a1-06-023", "kind": "word", "t": "right", "s": "vpravo, doprava, pravý", "pos": "adv", "n": "Right znamená také správně: That's right. = Správně.", "ex": { "t": "Turn right after the bridge.", "s": "Za mostem odbočte doprava." }, "tags": ["directions"] },
+    { "id": "a1-06-024", "kind": "word", "t": "straight on", "s": "rovně", "pos": "adv", "alt": ["straight ahead"], "ex": { "t": "Go straight on for two minutes.", "s": "Jděte dvě minuty rovně." }, "tags": ["directions"] },
+    { "id": "a1-06-025", "kind": "word", "t": "near", "s": "blízko, poblíž", "pos": "prep", "n": "Bez předložky: near the station = blízko nádraží (ne near to).", "ex": { "t": "Is there a chemist's near here?", "s": "Je tady blízko lékárna?" }, "tags": ["directions"] },
+    { "id": "a1-06-026", "kind": "word", "t": "far", "s": "daleko", "pos": "adv", "n": "Ve větách kladných se častěji říká a long way: It's a long way. V otázkách a záporu far: Is it far? It isn't far.", "ex": { "t": "The station isn't far.", "s": "Nádraží není daleko." }, "tags": ["directions"] },
+    { "id": "a1-06-027", "kind": "word", "t": "opposite", "s": "naproti", "pos": "prep", "n": "Bez of: opposite the church = naproti kostelu.", "ex": { "t": "The café is opposite the church.", "s": "Kavárna je naproti kostelu." }, "tags": ["directions"] },
+    { "id": "a1-06-028", "kind": "word", "t": "past", "s": "kolem, okolo (něčeho)", "pos": "prep", "ex": { "t": "Go past the church and turn left.", "s": "Jděte kolem kostela a odbočte doleva." }, "tags": ["directions"] },
+    { "id": "a1-06-029", "kind": "word", "t": "turn", "s": "odbočit, zahnout", "pos": "verb", "forms": "turn, turned, turned", "ex": { "t": "Turn left at the corner.", "s": "Na rohu zahněte doleva." }, "tags": ["directions"] },
+    { "id": "a1-06-030", "kind": "word", "t": "cross", "s": "přejít, přejet", "pos": "verb", "forms": "cross, crossed, crossed", "ex": { "t": "Cross the road at the lights.", "s": "Přejděte silnici na semaforu." }, "tags": ["directions"] },
+    { "id": "a1-06-031", "kind": "word", "t": "go", "s": "jít, jet", "pos": "verb", "forms": "go, went, gone", "n": "Na rozdíl od češtiny angličtina nerozlišuje jít a jet: go on foot = jít pěšky, go by bus = jet autobusem.", "ex": { "t": "I go to the town centre by bus.", "s": "Do centra jezdím autobusem." }, "tags": ["directions"] },
+    { "id": "a1-06-032", "kind": "word", "t": "find", "s": "najít", "pos": "verb", "forms": "find, found, found", "ex": { "t": "I can't find the post office.", "s": "Nemůžu najít poštu." }, "tags": ["directions"] },
+    { "id": "a1-06-033", "kind": "word", "t": "map", "s": "mapa, plán města", "pos": "noun", "ex": { "t": "Have you got a map of the town?", "s": "Máte plán města?" }, "tags": ["directions"] },
+    { "id": "a1-06-034", "kind": "word", "t": "ticket", "s": "jízdenka, lístek, vstupenka", "pos": "noun", "ex": { "t": "A ticket to York, please.", "s": "Jízdenku do Yorku, prosím." }, "tags": ["transport"] },
+    { "id": "a1-06-035", "kind": "phrase", "t": "Excuse me, where's the station?", "s": "Promiňte, kde je nádraží?", "pos": "phrase", "alt": ["Excuse me, where is the station?"], "n": "Excuse me = oslovení cizího člověka. Sorry = omluva, když něco uděláte špatně.", "tags": ["directions"] },
+    { "id": "a1-06-036", "kind": "phrase", "t": "How do I get to the station?", "s": "Jak se dostanu na nádraží?", "pos": "phrase", "tags": ["directions"] },
+    { "id": "a1-06-037", "kind": "phrase", "t": "Is it far?", "s": "Je to daleko?", "pos": "phrase", "tags": ["directions"] },
+    { "id": "a1-06-038", "kind": "phrase", "t": "It's about ten minutes on foot.", "s": "Je to asi deset minut pěšky.", "pos": "phrase", "alt": ["It's about ten minutes' walk."], "tags": ["directions"] },
+    { "id": "a1-06-039", "kind": "phrase", "t": "Take the second left.", "s": "Zahněte druhou ulicí doleva.", "pos": "phrase", "alt": ["Take the second turning on the left."], "tags": ["directions"] },
+    { "id": "a1-06-040", "kind": "phrase", "t": "Sorry, I'm not from round here.", "s": "Promiňte, nejsem odsud.", "pos": "phrase", "alt": ["Sorry, I'm not from around here."], "tags": ["directions"] },
+    { "id": "a1-06-041", "kind": "phrase", "t": "You can't miss it.", "s": "Nemůžete to minout.", "pos": "phrase", "tags": ["directions"] }
+  ],
+  "grammar": [
+    {
+      "id": "a1-06-g1",
+      "title": "Rozkazovací způsob (Turn left! Don't cross!)",
+      "body": [
+        { "p": "Anglický rozkazovací způsob je velmi jednoduchý: je to **základní tvar slovesa** bez zájmena. Na rozdíl od češtiny je **stejný pro ty i vy**: Go! = Jdi! i Jděte!" },
+        { "table": [["čeština", "angličtina"], ["Jdi / Jděte rovně.", "Go straight on."], ["Odboč / Odbočte doleva.", "Turn left."], ["Počkej / Počkejte!", "Wait!"], ["Nepřecházej / Nepřecházejte!", "Don't cross!"], ["Pojďme!", "Let's go!"]] },
+        { "p": "**Zápor**: Don't + základní tvar (Don't worry. Don't turn here.). **Pojďme** něco udělat: **Let's** + základní tvar (Let's take the bus.)." },
+        { "ex": [["Go past the church and turn right.", "Jděte kolem kostela a odbočte doprava."], ["Please wait here.", "Počkejte tady, prosím."], ["Don't worry, it isn't far.", "Nebojte se, není to daleko."], ["Let's ask that man.", "Zeptejme se toho pána."]] },
+        { "tip": "Rozkaz zní v angličtině příkře, proto se k němu často přidává **please**. Zdvořilá prosba je ještě častější s Can you …? nebo Could you …?" }
+      ],
+      "drills": [
+        { "id": "a1-06-g1-d1", "kind": "choice", "prompt": "___ left at the traffic lights.", "cs": "Na semaforu odbočte doleva.", "options": ["Turn", "Turns", "You turn to"], "answer": 0, "explain": "Rozkaz = základní tvar slovesa bez zájmena: Turn." },
+        { "id": "a1-06-g1-d2", "kind": "choice", "prompt": "___ cross the road here!", "cs": "Nepřecházej tady silnici!", "options": ["No", "Not", "Don't"], "answer": 2, "explain": "Zápor rozkazu: Don't + základní tvar." },
+        { "id": "a1-06-g1-d3", "kind": "fill", "prompt": "___ straight on, then turn right. (jít)", "cs": "Jděte rovně, potom odbočte doprava.", "answers": ["go", "Go"], "explain": "Go = jdi i jděte – angličtina tu nerozlišuje ty a vy." },
+        { "id": "a1-06-g1-d4", "kind": "fill", "prompt": "___ take the bus. It's quicker. (pojďme)", "cs": "Pojeďme autobusem. Je to rychlejší.", "answers": ["let's", "Let's", "let us"], "explain": "Pojďme / pojeďme = Let's + základní tvar." },
+        { "id": "a1-06-g1-d5", "kind": "fill", "prompt": "Don't ___, it isn't far. (bát se, mít starost)", "cs": "Neboj se, není to daleko.", "answers": ["worry"], "explain": "Don't worry = neboj se / nebojte se." },
+        { "id": "a1-06-g1-d6", "kind": "order", "words": ["the", "bridge", "over", "Go"], "answer": "Go over the bridge", "cs": "Jděte přes most." },
+        { "id": "a1-06-g1-d7", "kind": "order", "words": ["here", "Please", "wait"], "answer": "Please wait here", "cs": "Počkejte tady, prosím." }
+      ]
+    },
+    {
+      "id": "a1-06-g2",
+      "title": "Předmětová zájmena (me, him, her, us, them)",
+      "body": [
+        { "p": "Čeština má pro zájmena mnoho pádů (mě, mi, mnou …). Angličtina má jen **dva tvary**: podmětový (I, he …) a **předmětový** (me, him …). Předmětový tvar stojí **po slovese** a **po předložce**." },
+        { "table": [["podmět", "předmět", "česky"], ["I", "me", "mě, mi, mnou"], ["you", "you", "tě, ti, vás, vám"], ["he", "him", "ho, mu, ním"], ["she", "her", "ji, jí, ní"], ["it", "it", "ho, to, mu"], ["we", "us", "nás, nám"], ["they", "them", "je, jim, nimi"]] },
+        { "ex": [["Can you help me?", "Můžete mi pomoct?"], ["Ask him. He knows the way.", "Zeptej se jeho. On zná cestu."], ["The bank? I can see it.", "Banka? Vidím ji."], ["Come with us.", "Pojď s námi."]] },
+        { "tip": "Pozor na slovosled: zájmeno stojí vždy **za slovesem**, ne před ním jako v češtině. Česky Já ho znám. → I know **him**. Také věci jsou it, i když jsou česky ženského rodu: the bank → it." }
+      ],
+      "drills": [
+        { "id": "a1-06-g2-d1", "kind": "choice", "prompt": "Excuse me, can you help ___?", "cs": "Promiňte, můžete mi pomoct?", "options": ["I", "me", "my"], "answer": 1, "explain": "Po slovese předmětový tvar: me." },
+        { "id": "a1-06-g2-d2", "kind": "choice", "prompt": "Where's the map? I can't find ___.", "cs": "Kde je mapa? Nemůžu ji najít.", "options": ["her", "it", "them"], "answer": 1, "explain": "Věci jsou it, i když jsou česky ženského rodu." },
+        { "id": "a1-06-g2-d3", "kind": "choice", "prompt": "Anna and Petr are at the station. Let's meet ___ there.", "cs": "Anna a Petr jsou na nádraží. Sejděme se s nimi tam.", "options": ["they", "their", "them"], "answer": 2, "explain": "Předmětový tvar od they je them." },
+        { "id": "a1-06-g2-d4", "kind": "fill", "prompt": "Ask that man. Ask ___. (jeho)", "cs": "Zeptej se toho pána. Zeptej se jeho.", "answers": ["him"], "explain": "he → him." },
+        { "id": "a1-06-g2-d5", "kind": "fill", "prompt": "My sister is at the library. Let's visit ___. (ji)", "cs": "Moje sestra je v knihovně. Pojďme ji navštívit.", "answers": ["her"], "explain": "she → her." },
+        { "id": "a1-06-g2-d6", "kind": "fill", "prompt": "Come with ___! (nás)", "cs": "Pojď s námi!", "answers": ["us"], "explain": "Po předložce předmětový tvar: with us." },
+        { "id": "a1-06-g2-d7", "kind": "order", "words": ["him", "know", "I", "well"], "answer": "I know him well", "cs": "Znám ho dobře." },
+        { "id": "a1-06-g2-d8", "kind": "order", "words": ["me", "the", "Show", "way"], "answer": "Show me the way", "cs": "Ukaž mi cestu." }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a1-06-r1",
+      "title": "Where's the bus station?",
+      "text": "A: Excuse me, can you help me? Where's the bus station?\nB: The bus station? It isn't far. Go straight on to the traffic lights.\nA: To the traffic lights. OK.\nB: Then turn left and go over the bridge. Go past the church. The bus station is on the right, opposite the library.\nA: Is it far?\nB: No, it's about ten minutes on foot. You can't miss it.\nA: Thank you very much!\nB: You're welcome.",
+      "glossary": [
+        { "t": "bus station", "s": "autobusové nádraží" },
+        { "t": "go over", "s": "přejít (přes)" },
+        { "t": "on the right", "s": "vpravo" },
+        { "t": "You're welcome.", "s": "Není zač." }
+      ],
+      "questions": [
+        { "q": "Where does A want to go?", "options": ["The train station", "The bus station", "The library"], "answer": 1 },
+        { "q": "Where does A turn left?", "options": ["At the traffic lights", "At the church", "At the bridge"], "answer": 0 },
+        { "q": "What is opposite the bus station?", "options": ["The church", "The bridge", "The library"], "answer": 2 },
+        { "q": "How far is it?", "options": ["Two minutes by car", "About ten minutes on foot", "An hour on foot"], "answer": 1 }
+      ],
+      "translation": "A: Promiňte, můžete mi pomoct? Kde je autobusové nádraží?\nB: Autobusové nádraží? Není to daleko. Jděte rovně až k semaforu.\nA: K semaforu. Dobře.\nB: Pak odbočte doleva a přejděte most. Jděte kolem kostela. Autobusové nádraží je vpravo, naproti knihovně.\nA: Je to daleko?\nB: Ne, je to asi deset minut pěšky. Nemůžete to minout.\nA: Moc vám děkuju!\nB: Není zač."
+    },
+    {
+      "id": "a1-06-r2",
+      "title": "Klára's town",
+      "text": "Klára is from Olomouc, but now she lives in a small town in the north of England. She likes it. Her flat is in a quiet street near the river. Every morning she goes to work on foot. She goes over the bridge and past the church. Her office is in the main square, opposite the post office. There is a nice café on the corner. On Saturdays Klára meets her friend Emma there. After that they go to the library or to the shopping centre.",
+      "glossary": [
+        { "t": "the north of England", "s": "sever Anglie" },
+        { "t": "flat", "s": "byt" },
+        { "t": "river", "s": "řeka" },
+        { "t": "office", "s": "kancelář" },
+        { "t": "on Saturdays", "s": "v sobotu, o sobotách" }
+      ],
+      "questions": [
+        { "q": "Where is Klára from?", "options": ["From York", "From Olomouc", "From Brno"], "answer": 1 },
+        { "q": "How does she go to work?", "options": ["By bus", "By car", "On foot"], "answer": 2 },
+        { "q": "Where is her office?", "options": ["In the main square", "Near the river", "In the shopping centre"], "answer": 0 },
+        { "q": "When does she meet Emma?", "options": ["Every morning", "On Saturdays", "On Sundays"], "answer": 1 }
+      ],
+      "translation": "Klára je z Olomouce, ale teď bydlí v malém městě na severu Anglie. Líbí se jí tam. Její byt je v klidné ulici blízko řeky. Každé ráno chodí do práce pěšky. Přejde most a jde kolem kostela. Její kancelář je na hlavním náměstí, naproti poště. Na rohu je pěkná kavárna. V sobotu se tam Klára schází se svou kamarádkou Emmou. Potom jdou do knihovny nebo do nákupního centra."
+    }
+  ],
+  "speaking": [
+    { "id": "a1-06-s1", "task": "Jsi v cizím městě v Anglii. Zdvořile oslov kolemjdoucího, zeptej se, jak se dostaneš na nádraží, jestli je to daleko, a poděkuj. (4–5 vět)", "useful": ["Excuse me, …", "How do I get to …?", "Is it far?", "Thank you very much!"], "model": "Excuse me, can you help me? I'm looking for the station. How do I get to the station? Is it far? Thank you very much!" },
+    { "id": "a1-06-s2", "task": "Někdo se tě ptá na cestu od tvého domu do nejbližšího obchodu. Vysvětli mu ji v rozkazovacím způsobu. (4–5 vět)", "useful": ["Go straight on.", "Turn left / right at …", "Go past …", "It's on the left / right.", "It's opposite …"], "model": "Go straight on to the corner. Turn right and go past the bank. Then cross the road at the traffic lights. The shop is on the left, opposite the church. It's about five minutes on foot." },
+    { "id": "a1-06-s3", "task": "Popiš své město nebo čtvrť: co tam je, co je blízko a co daleko. (4–5 vět)", "useful": ["There's a … near my house.", "The … is opposite …", "… isn't far.", "I like it because …"], "model": "I live in a small town. There's a supermarket and a chemist's near my house. The station is in the town centre, opposite the post office. The hospital is a long way from my house. I like my town because it's quiet." }
+  ]
+}

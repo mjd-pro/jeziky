@@ -1,4 +1,5 @@
 import type { Course, Doc, Ev, Person } from './types';
+import type { Tool } from './tools';
 import { uid } from './util';
 
 /**
@@ -34,6 +35,10 @@ export interface Meta {
   theme?: 'auto' | 'light' | 'dark';
   lastPerson?: string;
   lastCourse?: string;
+  /** chosen Look-up tool per language (device setting) */
+  lookup?: Record<string, string>;
+  /** tool hosts the person has already been told about (first-use notice) */
+  toolsOk?: string[];
 }
 
 export interface Backend {
@@ -160,6 +165,13 @@ export class Store {
         if (!personId || c.person === personId) out.push(c);
       }
     return out.sort((a, b) => a.created - b.created);
+  }
+  /** A person's own reference tools (docs tool:<id>). */
+  tools(personId: string): Tool[] {
+    const out: Tool[] = [];
+    for (const { doc } of this.docs.values())
+      if (doc.key.startsWith('tool:') && !doc.del && (doc.v as Tool).person === personId) out.push(doc.v as Tool);
+    return out.sort((a, b) => a.name.localeCompare(b.name));
   }
   courseEvents(courseId: string): Ev[] {
     const out: Ev[] = [];
