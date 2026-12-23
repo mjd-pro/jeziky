@@ -5,6 +5,7 @@ import { canExportFile, downloadText, speak, voiceNames } from '../platform';
 import { getPack } from '../packs';
 import { LANG_NAMES } from '../i18n';
 import { SCHEMES, SCHEME_SWATCH, schemeOf } from '../core/schemes';
+import { APP_VERSION } from '../core/report';
 import type { UiLang } from '../core/types';
 
 export function Settings() {
@@ -122,7 +123,7 @@ export function Settings() {
         <h2>{t('backup')}</h2>
         {canExportFile ? (
           <div className="row wrap">
-            <button className="btn" onClick={() => downloadText(`jezik-backup-${new Date().toISOString().slice(0, 10)}.json`, JSON.stringify(store.exportAll()))}>
+            <button className="btn" onClick={() => downloadText(`jeziky-backup-${new Date().toISOString().slice(0, 10)}.json`, JSON.stringify(store.exportAll()))}>
               {t('exportBackup')}
             </button>
             <button className="btn" onClick={() => file.current?.click()}>
@@ -177,7 +178,7 @@ export function Settings() {
       <div className="card">
         <h2>{t('about')}</h2>
         <p className="small">{t('aboutText')}</p>
-        <p className="muted small">Jezik 0.1.0 · {store.meta.deviceId}</p>
+        <p className="muted small">Jeziky {APP_VERSION} · {store.meta.deviceId}</p>
       </div>
     </>
   );

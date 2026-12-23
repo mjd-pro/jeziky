@@ -1,6 +1,6 @@
-# Builds Jezik for Android (APK), Windows (installer + portable) and macOS (Intel + Apple Silicon DMG).
-# Push to GitHub (private repo is fine) → Actions → "Build Jezik" → Run workflow → download the artifacts.
-name: Build Jezik
+# Builds Jeziky for Android (APK), Windows (installer + portable) and macOS (Intel + Apple Silicon DMG).
+# Push to GitHub (private repo is fine) → Actions → "Build Jeziky" → Run workflow → download the artifacts.
+name: Build Jeziky
 on:
   workflow_dispatch:
   push:
@@ -21,7 +21,7 @@ jobs:
       - run: npm run android:sync
       - run: cd android && chmod +x gradlew && ./gradlew assembleDebug
       - uses: actions/upload-artifact@v4
-        with: { name: Jezik-android, path: android/app/build/outputs/apk/debug/app-debug.apk }
+        with: { name: Jeziky-android, path: android/app/build/outputs/apk/debug/app-debug.apk }
 
   windows:
     runs-on: windows-latest
@@ -33,7 +33,7 @@ jobs:
       - run: npm run dist:win
         env: { CSC_IDENTITY_AUTO_DISCOVERY: 'false' }
       - uses: actions/upload-artifact@v4
-        with: { name: Jezik-windows, path: 'release/*.exe' }
+        with: { name: Jeziky-windows, path: 'release/*.exe' }
 
   macos:
     runs-on: macos-latest
@@ -45,4 +45,4 @@ jobs:
       - run: npm run dist:mac
         env: { CSC_IDENTITY_AUTO_DISCOVERY: 'false' }
       - uses: actions/upload-artifact@v4
-        with: { name: Jezik-macos, path: 'release/*.dmg' }
+        with: { name: Jeziky-macos, path: 'release/*.dmg' }

@@ -1,4 +1,4 @@
-// Headless Jezik hub — e.g. for an always-on PC, a NAS or a Raspberry Pi.
+// Headless Jeziky hub — e.g. for an always-on PC, a NAS or a Raspberry Pi.
 //   node dist-electron/hub-cli.cjs [--data <dir>] [--name <name>] [--port 47821]
 import os from 'node:os';
 import path from 'node:path';
@@ -19,7 +19,7 @@ function arg(name: string) {
     log: (s) => console.log(new Date().toISOString(), s),
   });
   const p = hub.pairInfo();
-  console.log(`\nJezik hub "${p.name}" (id ${p.hubId})`);
+  console.log(`\nJeziky hub "${p.name}" (id ${p.hubId})`);
   console.log(`Addresses: ${p.addrs.join(', ') || '(no LAN address found)'}`);
   console.log(`Pairing code: ${formatCode(p.token)}\n`);
   console.log(await QRCode.toString(pairUri(p), { type: 'terminal', small: true }));

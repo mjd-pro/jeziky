@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">Jezik</string>
-    <string name="title_activity_main">Jezik</string>
-    <string name="package_name">si.lutrik.jezik</string>
-    <string name="custom_url_scheme">si.lutrik.jezik</string>
+    <string name="app_name">Jeziky</string>
+    <string name="title_activity_main">Jeziky</string>
+    <string name="package_name">si.lutrik.jeziky</string>
+    <string name="custom_url_scheme">si.lutrik.jeziky</string>
 </resources>

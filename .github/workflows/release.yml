@@ -1,5 +1,5 @@
 # Push an annotated tag "jeziky-v0.1.1" (its message = release notes) → installers in mjd-pro/lutrik-releases + App Centre catalogue.
-# Jeziky is not on @lutrik/sdk yet (no heartbeat/recents); the App Centre finds it through the OS (uninstall entry "Jezik").
+# Jeziky is not on @lutrik/sdk yet (no heartbeat/recents); the App Centre finds it through the OS (uninstall entry "Jeziky").
 # Needs the secrets LUTRIK_SIGNING_KEY and LUTRIK_RELEASES_TOKEN (LutrikAppCentre/docs/RELEASING.md).
 name: Release
 on:
@@ -10,6 +10,6 @@ jobs:
     uses: mjd-pro/lutrikappcentre/.github/workflows/release-app.yml@main
     with:
       app-id: jeziky
-      product-name: Jezik
+      product-name: Jeziky
       app-dir: Jezik/Source
     secrets: inherit

@@ -1,4 +1,4 @@
-/* Jezik — built on the Lutrik design tokens (LutrikAppCentre/packages/sdk/brand/tokens.css). */
+/* Jeziky — built on the Lutrik design tokens (LutrikAppCentre/packages/sdk/brand/tokens.css). */
 :root {
   --lutrik-blue: #3b7dc2;
   --lutrik-teal: #66b3be;
@@ -91,7 +91,11 @@ a { color: var(--accent); }
 .top { display: flex; align-items: center; gap: 10px; min-height: 52px; margin-bottom: 8px; }
 .top h1 { font-size: 20px; margin: 0; flex: 1; font-weight: 650; letter-spacing: -.01em; }
 .top .logo { width: 34px; height: 34px; }
-.brand { display: flex; align-items: center; gap: 10px; flex: 1; }
+.brand { display: flex; align-items: center; gap: 10px; flex: 1; min-width: 0; }
+.wordmark { display: inline-flex; max-width: 100%; }
+.wordmark img { height: auto; max-width: 100%; }
+.wordmark .for-dark, :root[data-theme="dark"] .wordmark .for-light { display: none; }
+:root[data-theme="dark"] .wordmark .for-dark { display: block; }
 .brand b { font-size: 21px; letter-spacing: -.02em; }
 .brand small { color: var(--muted); display: block; font-size: 12px; line-height: 1.1; }
 

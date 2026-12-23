@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Jezik "lite" Android shell: plain framework WebView, no Google/AndroidX libraries,
+<!-- Jeziky "lite" Android shell: plain framework WebView, no Google/AndroidX libraries,
      so it can be built with the Debian/Ubuntu SDK packages (see scripts/build-apk-lite.sh). -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="si.lutrik.jezik"
-    android:versionCode="1"
-    android:versionName="0.1.0">
+    package="si.lutrik.jeziky"
+    android:versionCode="2"
+    android:versionName="0.2.0">
 
     <uses-sdk android:minSdkVersion="24" android:targetSdkVersion="34" />
 
@@ -26,7 +26,7 @@
     </queries>
 
     <application
-        android:label="Jezik"
+        android:label="Jeziky"
         android:icon="@mipmap/ic_launcher"
         android:allowBackup="true"
         android:usesCleartextTraffic="true"

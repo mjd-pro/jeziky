@@ -93,5 +93,16 @@ export const IconExternal = () => (
 );
 
 export function Logo({ size = 34 }: { size?: number }) {
-  return <img src="./icon.svg" width={size} height={size} alt="" className="logo" />;
+  return <img src="./icon-256.png" width={size} height={size} alt="" className="logo" />;
+}
+
+/** The Jeziky logo from Logo.pdf (scripts/make-logo.py), light or dark to match the theme. */
+export function Wordmark({ height = 44 }: { height?: number }) {
+  const width = Math.round((height * 595) / 176);
+  return (
+    <span className="wordmark" role="img" aria-label="Jeziky – a Lutrik software by MJD">
+      <img src="./logo-light.png" width={width} height={height} alt="" className="for-light" />
+      <img src="./logo-dark.png" width={width} height={height} alt="" className="for-dark" />
+    </span>
+  );
 }

@@ -2,15 +2,16 @@
 # Builds the lightweight Android APK (android-lite/) without Gradle or Google's Maven:
 # only needs a JDK and the Debian/Ubuntu packages
 #   sudo apt install aapt apksigner zipalign dalvik-exchange android-sdk-platform-23
-# Output: release/Jezik-<version>.apk
+# Output: release/Jeziky-<version>.apk
 set -euo pipefail
 cd "$(dirname "$0")/.."
 VERSION=$(node -p "require('./package.json').version")
 SDK_JAR=${ANDROID_JAR:-/usr/lib/android-sdk/platforms/android-23/android.jar}
 [ -f "$SDK_JAR" ] || SDK_JAR=$(ls /usr/lib/android-sdk/platforms/*/android.jar | tail -1)
 DX=$(command -v dalvik-exchange || command -v dx)
-KS=android-lite/jezik.keystore
-KS_PASS=${JEZIK_KS_PASS:-jezik-lite}
+# Jeziky signs with its own key (never changes after the first release; never committed).
+KS=android-lite/jeziky.keystore
+KS_PASS=${JEZIKY_KS_PASS:?set JEZIKY_KS_PASS to the Jeziky keystore password}
 OUT=build/apk
 
 npx vite build >/dev/null
@@ -31,9 +32,9 @@ aapt package -f -M android-lite/AndroidManifest.xml -S "$OUT/res" -A "$OUT/asset
 zipalign -f -p 4 "$OUT/unsigned.apk" "$OUT/aligned.apk"
 
 if [ ! -f "$KS" ]; then
-  keytool -genkeypair -keystore "$KS" -storepass "$KS_PASS" -keypass "$KS_PASS" -alias jezik \
-    -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Jezik, O=Lutrik, C=SI" >/dev/null 2>&1
+  keytool -genkeypair -keystore "$KS" -storepass "$KS_PASS" -keypass "$KS_PASS" -alias jeziky \
+    -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Jeziky, O=Lutrik, C=SI" >/dev/null 2>&1
 fi
-apksigner sign --ks "$KS" --ks-pass "pass:$KS_PASS" --ks-key-alias jezik --out "release/Jezik-$VERSION.apk" "$OUT/aligned.apk"
-apksigner verify "release/Jezik-$VERSION.apk"
-echo "APK: release/Jezik-$VERSION.apk ($(du -h "release/Jezik-$VERSION.apk" | cut -f1))"
+apksigner sign --ks "$KS" --ks-pass "pass:$KS_PASS" --ks-key-alias jeziky --out "release/Jeziky-$VERSION.apk" "$OUT/aligned.apk"
+apksigner verify "release/Jeziky-$VERSION.apk"
+echo "APK: release/Jeziky-$VERSION.apk ($(du -h "release/Jeziky-$VERSION.apk" | cut -f1))"

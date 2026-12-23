@@ -1,4 +1,4 @@
-package si.lutrik.jezik;
+package si.lutrik.jeziky;
 
 import android.Manifest;
 import android.app.Activity;
@@ -37,7 +37,7 @@ import java.util.Map;
 import java.util.Set;
 
 /**
- * Jezik Android shell. The web app (Vite build in assets/public) is served from the
+ * Jeziky Android shell. The web app (Vite build in assets/public) is served from the
  * virtual origin https://jezik.local/ so it gets a stable, secure origin for IndexedDB,
  * camera and microphone. Native features are exposed to JS as window.JezikAndroid:
  *   http()  – LAN sync requests (no CORS / mixed-content limits), async with a JS callback
@@ -68,7 +68,7 @@ public class MainActivity extends Activity {
         s.setAllowFileAccess(false);
         s.setAllowContentAccess(false);
         s.setSupportMultipleWindows(false);
-        s.setUserAgentString(s.getUserAgentString() + " JezikAndroid/0.1");
+        s.setUserAgentString(s.getUserAgentString() + " JezikAndroid/0.2");
 
         web.setWebViewClient(new WebViewClient() {
             @Override
