@@ -14,5 +14,5 @@
 
 ## 4. Check
 - [x] 4.1 typecheck, tests, check:openspec
-- [ ] 4.2 npm run dev, desktop, dist:win and the APK build checked; CLAUDE.md updated (dev + desktop OK; dist:win blocked by Defender lock, APK by Java 25 — see CLAUDE.md)
+- [x] 4.2 npm run dev and desktop checked here; installer, APK and Linux built on GitHub Actions (dist:win and the APK fail locally: Defender lock, Java 25 — see CLAUDE.md); CLAUDE.md updated
 - [x] 4.3 M0 report, BUGS.md
