@@ -1,4 +1,5 @@
-# Builds Jeziky for Android (APK), Windows (installer + portable) and macOS (Intel + Apple Silicon DMG).
+# Builds Jeziky for Android (APK), Windows (installer + portable), macOS (Intel + Apple Silicon DMG) and
+# Linux (Fedora .rpm + AppImage).
 # Push to GitHub (private repo is fine) → Actions → "Build Jeziky" → Run workflow → download the artifacts.
 name: Build Jeziky
 on:
@@ -46,3 +47,19 @@ jobs:
         env: { CSC_IDENTITY_AUTO_DISCOVERY: 'false' }
       - uses: actions/upload-artifact@v4
         with: { name: Jeziky-macos, path: 'release/*.dmg' }
+
+  linux:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: sudo apt-get update && sudo apt-get install -y rpm
+      - run: npm ci
+      - run: npm run dist:linux
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Jeziky-linux
+          path: |
+            release/*.rpm
+            release/*.AppImage
