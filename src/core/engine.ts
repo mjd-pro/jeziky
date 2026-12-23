@@ -5,6 +5,7 @@ import type {
 } from './types';
 import { LEVELS } from './types';
 import { addDays, dayKey, endOfDay, hash, seededShuffle, weekday } from './util';
+import { pickListening, type ListenTask } from './listening';
 
 // Deterministic scheduler (no fuzz) → every device that replays the same review log gets the same state.
 export const scheduler = fsrs({
@@ -105,6 +106,20 @@ export function computeView(course: Course, pack: Pack, events: Ev[]): CourseVie
 export function actDone(v: CourseView, a: ActKind, ref: string) {
   return v.acts.some((x) => x.a === a && x.ref === ref);
 }
+/** The most recent record of a task, e.g. to show a speaking task's saved answer. */
+export function lastAct(v: CourseView, a: ActKind, ref: string): ActEv | undefined {
+  let best: ActEv | undefined;
+  for (const x of v.acts) if (x.a === a && x.ref === ref && (!best || x.ts >= best.ts)) best = x;
+  return best;
+}
+/** Grammar topics, readings and speaking tasks of a unit, and how many are done (Library, B-002). */
+export function unitTasks(v: CourseView, u: Unit) {
+  const done =
+    u.grammar.filter((g) => actDone(v, 'grammar', g.id)).length +
+    u.reading.filter((r) => actDone(v, 'reading', r.id)).length +
+    u.speaking.filter((s) => actDone(v, 'speaking', s.id)).length;
+  return { total: u.grammar.length + u.reading.length + u.speaking.length, done };
+}
 export function actToday(v: CourseView, a: ActKind, now: number) {
   const today = dayKey(now);
   return v.acts.some((x) => x.a === a && dayKey(x.ts) === today);
@@ -192,6 +207,8 @@ export interface SessionPlan {
   grammar?: { unit: Unit; grammar: Grammar; mode: 'learn' | 'review'; drills: Drill[] };
   reading?: { unit: Unit; reading: Reading };
   speaking?: { unit: Unit; speaking: Speaking };
+  /** F-001: four sentences to hear; ref of the recorded act = their item ids */
+  listening?: ListenTask[];
   resource?: Resource;
   estMinutes: number;
 }
@@ -242,6 +259,7 @@ export function buildSession(v: CourseView, now: number, opts: PlanOptions = {})
   const plan: SessionPlan = { cards, due: due.length, fresh: fresh.length, estMinutes: 0 };
   if (includeExtras) {
     if (!actToday(v, 'grammar', now)) plan.grammar = pickGrammar(v, now);
+    if (!actToday(v, 'listening', now)) plan.listening = pickListening(v, now);
     if (!actToday(v, 'reading', now)) plan.reading = pickReading(v);
     if (!actToday(v, 'speaking', now)) plan.speaking = pickSpeaking(v, now);
     plan.resource = pickResource(v, now);
@@ -249,7 +267,7 @@ export function buildSession(v: CourseView, now: number, opts: PlanOptions = {})
   plan.estMinutes = Math.max(
     1,
     Math.round(
-      (due.length * 8 + fresh.length * 30 + (plan.grammar ? 180 : 0) + (plan.reading ? 240 : 0) + (plan.speaking ? 150 : 0)) / 60,
+      (due.length * 8 + fresh.length * 30 + (plan.grammar ? 180 : 0) + (plan.listening ? 120 : 0) + (plan.reading ? 240 : 0) + (plan.speaking ? 150 : 0)) / 60,
     ),
   );
   return plan;

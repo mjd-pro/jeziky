@@ -7,13 +7,14 @@ import { CardRunner } from './Cards';
 import { DrillRunner, GrammarBody } from './Drills';
 import { ReadingView } from './Reading';
 import { SpeakingView } from './Speaking';
+import { ListeningView } from './Listening';
 import { ResourceCard } from './ResourceCard';
 import { daysLabel, type TKey } from '../i18n';
 import { dayKey } from '../core/util';
 import { setReportContext } from '../core/report';
 
-type Step = 'cards' | 'grammar' | 'reading' | 'speaking' | 'tip';
-const STEP_LABEL: Record<Step, TKey> = { cards: 'stepCards', grammar: 'stepGrammar', reading: 'stepReading', speaking: 'stepSpeaking', tip: 'stepTip' };
+type Step = 'cards' | 'grammar' | 'listening' | 'reading' | 'speaking' | 'tip';
+const STEP_LABEL: Record<Step, TKey> = { cards: 'stepCards', grammar: 'stepGrammar', listening: 'stepListening', reading: 'stepReading', speaking: 'stepSpeaking', tip: 'stepTip' };
 
 export function Session({ extra }: { extra?: boolean }) {
   const { nav, store, course, syncer } = useApp();
@@ -31,6 +32,7 @@ export function Session({ extra }: { extra?: boolean }) {
     ? ([
         plan.cards.length ? 'cards' : null,
         plan.grammar ? 'grammar' : null,
+        plan.listening ? 'listening' : null,
         plan.reading ? 'reading' : null,
         plan.speaking ? 'speaking' : null,
         plan.resource && !extra ? 'tip' : null,
@@ -147,6 +149,18 @@ export function Session({ extra }: { extra?: boolean }) {
         </div>
       )}
 
+      {step === 'listening' && plan.listening && (
+        <ListeningView
+          tasks={plan.listening}
+          tts={tts}
+          langName={view.pack.meta.targetName[lang]}
+          onFinish={async (score, ids) => {
+            await store.record({ k: 'act', course: course.id, a: 'listening', ref: ids.join(','), score });
+            next();
+          }}
+        />
+      )}
+
       {step === 'reading' && plan.reading && (
         <div className="card">
           <div className="muted small">{plan.reading.unit.title.t}</div>
@@ -167,8 +181,8 @@ export function Session({ extra }: { extra?: boolean }) {
           <SpeakingView
             s={plan.speaking.speaking}
             tts={tts}
-            onFinish={async (score) => {
-              await store.record({ k: 'act', course: course.id, a: 'speaking', ref: plan.speaking!.speaking.id, score });
+            onFinish={async (score, text) => {
+              await store.record({ k: 'act', course: course.id, a: 'speaking', ref: plan.speaking!.speaking.id, score, ...(text ? { text } : {}) });
               next();
             }}
           />

@@ -8,6 +8,9 @@ import android.net.Uri;
 import android.os.Bundle;
 import android.os.Handler;
 import android.os.Looper;
+import android.speech.RecognitionListener;
+import android.speech.RecognizerIntent;
+import android.speech.SpeechRecognizer;
 import android.speech.tts.TextToSpeech;
 import android.view.View;
 import android.view.Window;
@@ -42,15 +45,19 @@ import java.util.Set;
  * camera and microphone. Native features are exposed to JS as window.JezikAndroid:
  *   http()  – LAN sync requests (no CORS / mixed-content limits), async with a JS callback
  *   tts*()  – Android's built-in text-to-speech
+ *   stt*()  – Android's speech recogniser (B-001); the web app asks the user before the first use
  */
 public class MainActivity extends Activity {
     static final String ORIGIN = "https://jezik.local/";
     static final int REQ_PERMS = 7;
+    static final int REQ_STT = 8;
 
     WebView web;
     TextToSpeech tts;
     volatile boolean ttsReady = false;
     PermissionRequest pendingPermission;
+    SpeechRecognizer stt;
+    String pendingSttLang;
     final Handler main = new Handler(Looper.getMainLooper());
 
     @Override
@@ -151,12 +158,67 @@ public class MainActivity extends Activity {
 
     @Override
     public void onRequestPermissionsResult(int code, String[] perms, int[] results) {
+        if (code == REQ_STT) {
+            boolean granted = results.length > 0 && results[0] == PackageManager.PERMISSION_GRANTED;
+            String lang = pendingSttLang;
+            pendingSttLang = null;
+            if (granted && lang != null) startStt(lang);
+            else sttCallback("error", "permission");
+            return;
+        }
         if (code != REQ_PERMS || pendingPermission == null) return;
         boolean ok = true;
         for (int r : results) ok &= r == PackageManager.PERMISSION_GRANTED;
         if (ok) pendingPermission.grant(pendingPermission.getResources());
         else pendingPermission.deny();
         pendingPermission = null;
+    }
+
+    // ---------- speech to text ----------
+    void sttCallback(String kind, String text) {
+        callback("window.__jezikSttCb && window.__jezikSttCb(" + JSONObject.quote(kind) + "," + JSONObject.quote(text) + ")");
+    }
+
+    static String first(Bundle b) {
+        ArrayList<String> m = b == null ? null : b.getStringArrayList(SpeechRecognizer.RESULTS_RECOGNITION);
+        return m == null || m.isEmpty() ? "" : m.get(0);
+    }
+
+    void startStt(String lang) {
+        if (checkSelfPermission(Manifest.permission.RECORD_AUDIO) != PackageManager.PERMISSION_GRANTED) {
+            pendingSttLang = lang;
+            requestPermissions(new String[] { Manifest.permission.RECORD_AUDIO }, REQ_STT);
+            return;
+        }
+        if (stt != null) stt.destroy();
+        stt = SpeechRecognizer.createSpeechRecognizer(this);
+        stt.setRecognitionListener(new RecognitionListener() {
+            String last = "";
+            public void onReadyForSpeech(Bundle p) {}
+            public void onBeginningOfSpeech() {}
+            public void onRmsChanged(float v) {}
+            public void onBufferReceived(byte[] b) {}
+            public void onEndOfSpeech() {}
+            public void onEvent(int t, Bundle p) {}
+            public void onPartialResults(Bundle b) {
+                String t = first(b);
+                if (!t.isEmpty()) { last = t; sttCallback("partial", t); }
+            }
+            public void onResults(Bundle b) {
+                String t = first(b);
+                sttCallback("final", t.isEmpty() ? last : t);
+            }
+            public void onError(int error) {
+                if (error == SpeechRecognizer.ERROR_NO_MATCH || error == SpeechRecognizer.ERROR_SPEECH_TIMEOUT) sttCallback("final", last);
+                else sttCallback("error", "speech error " + error);
+            }
+        });
+        Intent i = new Intent(RecognizerIntent.ACTION_RECOGNIZE_SPEECH);
+        i.putExtra(RecognizerIntent.EXTRA_LANGUAGE_MODEL, RecognizerIntent.LANGUAGE_MODEL_FREE_FORM);
+        i.putExtra(RecognizerIntent.EXTRA_LANGUAGE, lang);
+        i.putExtra(RecognizerIntent.EXTRA_PARTIAL_RESULTS, true);
+        i.putExtra(RecognizerIntent.EXTRA_MAX_RESULTS, 1);
+        stt.startListening(i);
     }
 
     // ---------- lifecycle ----------
@@ -190,6 +252,7 @@ public class MainActivity extends Activity {
     @Override
     protected void onDestroy() {
         if (tts != null) tts.shutdown();
+        if (stt != null) stt.destroy();
         web.destroy();
         super.onDestroy();
     }
@@ -267,6 +330,22 @@ public class MainActivity extends Activity {
         @JavascriptInterface
         public void ttsStop() {
             if (ttsReady) tts.stop();
+        }
+
+        @JavascriptInterface
+        public boolean sttAvailable() {
+            return SpeechRecognizer.isRecognitionAvailable(MainActivity.this);
+        }
+
+        /** Results go to window.__jezikSttCb(kind, text), kind = partial | final | error. */
+        @JavascriptInterface
+        public void sttStart(final String lang) {
+            main.post(new Runnable() { public void run() { startStt(lang); } });
+        }
+
+        @JavascriptInterface
+        public void sttStop() {
+            main.post(new Runnable() { public void run() { if (stt != null) stt.stopListening(); } });
         }
 
         @JavascriptInterface

@@ -20,6 +20,19 @@ export function TopBar({ title, onBack, right }: { title: ReactNode; onBack?: ()
   );
 }
 
+/** null while the voice check is still running */
+export function useTtsState(lang: string) {
+  const [ok, setOk] = useState<boolean | null>(null);
+  useEffect(() => {
+    let alive = true;
+    void ttsAvailable(lang).then((v) => alive && setOk(v));
+    return () => {
+      alive = false;
+    };
+  }, [lang]);
+  return ok;
+}
+
 export function useTts(lang: string) {
   const [ok, setOk] = useState(false);
   useEffect(() => {

@@ -41,6 +41,8 @@ export interface Meta {
   lookup?: Record<string, string>;
   /** tool hosts the person has already been told about (first-use notice) */
   toolsOk?: string[];
+  /** speech to text (B-001): undefined = not asked yet on this device, then the person's answer */
+  speechOk?: boolean;
 }
 
 export interface Backend {

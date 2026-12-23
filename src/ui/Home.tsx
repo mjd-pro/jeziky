@@ -1,7 +1,7 @@
 import { useMemo } from 'react';
 import { useApp, useCourseView, useStoreVersion, useT } from './ctx';
 import { Avatar, Bar, SyncBadge } from './common';
-import { IconBook, IconChart, IconGear, IconSync, IconUsers } from './icons';
+import { IconUsers } from './icons';
 import { buildSession, levelProgress, streak, weekProgress } from '../core/engine';
 import { ResourceCard } from './ResourceCard';
 import { daysLabel } from '../i18n';
@@ -139,24 +139,6 @@ export function Home() {
         </div>
       </div>
 
-      <div className="navgrid">
-        <button className="btn" onClick={() => nav({ name: 'library' })}>
-          <IconBook />
-          {t('library')}
-        </button>
-        <button className="btn" onClick={() => nav({ name: 'stats' })}>
-          <IconChart />
-          {t('stats')}
-        </button>
-        <button className="btn" onClick={() => nav({ name: 'sync' })}>
-          <IconSync />
-          {t('sync')}
-        </button>
-        <button className="btn" onClick={() => nav({ name: 'settings' })}>
-          <IconGear />
-          {t('settings')}
-        </button>
-      </div>
       <div className="center" style={{ marginTop: 14 }}>
         <button className="btn ghost small" onClick={() => nav({ name: 'people' })}>
           <IconUsers /> {t('switchPerson')}

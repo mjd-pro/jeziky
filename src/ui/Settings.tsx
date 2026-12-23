@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { useApp, useCourseView, useT } from './ctx';
 import { TopBar } from './common';
-import { canExportFile, downloadText, speak, voiceNames } from '../platform';
+import { canExportFile, downloadText, platform, speak, voiceNames } from '../platform';
 import { getPack } from '../packs';
 import { LANG_NAMES } from '../i18n';
 import { SCHEMES, SCHEME_SWATCH, schemeOf } from '../core/schemes';
@@ -83,6 +83,15 @@ export function Settings() {
         <button className="btn small" onClick={() => void speak(pack?.meta.sample ?? '', tts)}>
           🔊 {t('test')}
         </button>
+        {platform === 'android' && (
+          <>
+            <label className="check" style={{ marginTop: 14 }}>
+              <input type="checkbox" checked={!!store.meta.speechOk} onChange={(e) => void store.saveMeta({ speechOk: e.target.checked })} />{' '}
+              {t('speechSetting')}
+            </label>
+            <p className="muted small">{t('speechNotice', { lang: targetName })}</p>
+          </>
+        )}
       </div>
 
       {course && (
