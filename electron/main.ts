@@ -2,10 +2,19 @@ import { app, BrowserWindow, ipcMain, Menu, session, shell } from 'electron';
 import os from 'node:os';
 import path from 'node:path';
 import { startHubServer, type HubServer } from './hubServer';
+import { migrateUserData } from './migrate';
 import type { SyncRequest } from '../src/sync/protocol';
 
 let win: BrowserWindow | null = null;
 let hub: HubServer | null = null;
+
+// Jezik → Jeziky: bring over the 0.1 data folder before anything opens storage (keeps the old folder).
+try {
+  const result = migrateUserData(path.join(app.getPath('appData'), 'Jezik'), app.getPath('userData'));
+  if (result === 'copied') console.log('Copied data from the old Jezik folder');
+} catch (e) {
+  console.error('Could not copy data from the old Jezik folder', e);
+}
 
 if (!app.requestSingleInstanceLock()) app.quit();
 app.on('second-instance', () => {
@@ -17,7 +26,7 @@ app.on('second-instance', () => {
 
 function prettyHostName() {
   const h = os.hostname().replace(/\.local$/, '');
-  return h || 'Jezik';
+  return h || 'Jeziky';
 }
 
 async function createWindow() {
@@ -26,7 +35,7 @@ async function createWindow() {
     height: 820,
     minWidth: 380,
     minHeight: 560,
-    title: 'Jezik',
+    title: 'Jeziky',
     backgroundColor: '#eef1f5',
     icon: path.join(__dirname, '..', 'dist', 'icon-256.png'),
     webPreferences: {

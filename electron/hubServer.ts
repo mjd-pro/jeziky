@@ -129,7 +129,7 @@ export async function startHubServer(opts: { dataDir: string; name: string; port
     };
     tryListen();
   });
-  log(`Jezik hub listening on port ${port}`);
+  log(`Jeziky hub listening on port ${port}`);
 
   return {
     core,

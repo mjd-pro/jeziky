@@ -68,7 +68,7 @@ export function parsePairUri(s: string): PairInfo | null {
     const q = new URLSearchParams(m[1]);
     const hubId = q.get('h'), token = q.get('t'), a = q.get('a');
     if (!hubId || !token || !a) return null;
-    return { hubId, token, name: q.get('n') ?? 'Jezik', addrs: a.split(',').filter(Boolean) };
+    return { hubId, token, name: q.get('n') ?? 'Jeziky', addrs: a.split(',').filter(Boolean) };
   } catch {
     return null;
   }

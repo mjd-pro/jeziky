@@ -1,7 +1,7 @@
 import { useMemo } from 'react';
 import { useApp, useStoreVersion, useT } from './ctx';
 import { Avatar, SyncBadge } from './common';
-import { IconGear, IconSync, Logo } from './icons';
+import { IconGear, IconSync, Wordmark } from './icons';
 import { computeView, streak } from '../core/engine';
 import { getPack, PACK_METAS } from '../packs';
 
@@ -28,12 +28,8 @@ export function People() {
   return (
     <>
       <div className="top">
-        <div className="brand">
-          <Logo size={40} />
-          <div>
-            <b>Jezik</b>
-            <small>{t('appTagline')}</small>
-          </div>
+        <div className="brand" title={t('appTagline')}>
+          <Wordmark />
         </div>
         <SyncBadge />
         <button className="btn ghost iconbtn" onClick={() => nav({ name: 'sync' })} aria-label={t('sync')}>
@@ -80,10 +76,10 @@ export function People() {
       {!persons.length && store.meta.remotes.length === 0 && (
         <p className="muted small" style={{ marginTop: 24 }}>
           {lang === 'cs'
-            ? 'Tip: Pokud už Jezik používáš na jiném zařízení, nejdřív otevři Synchronizaci – osoby a pokrok se přenesou.'
+            ? 'Tip: Pokud už Jeziky používáš na jiném zařízení, nejdřív otevři Synchronizaci – osoby a pokrok se přenesou.'
             : lang === 'sl'
-              ? 'Namig: Če Jezik že uporabljaš na drugi napravi, najprej odpri Sinhronizacijo – osebe in napredek se prenesejo.'
-              : 'Tip: If you already use Jezik on another device, open Sync first – people and progress will come over.'}
+              ? 'Namig: Če Jeziky že uporabljaš na drugi napravi, najprej odpri Sinhronizacijo – osebe in napredek se prenesejo.'
+              : 'Tip: If you already use Jeziky on another device, open Sync first – people and progress will come over.'}
         </p>
       )}
     </>

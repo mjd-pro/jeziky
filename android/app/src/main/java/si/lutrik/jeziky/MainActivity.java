@@ -1,4 +1,4 @@
-package si.lutrik.jezik;
+package si.lutrik.jeziky;
 
 import com.getcapacitor.BridgeActivity;
 

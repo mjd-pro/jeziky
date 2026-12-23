@@ -1,9 +1,9 @@
 {
-  "name": "jezik",
-  "productName": "Jezik",
-  "version": "0.1.0",
+  "name": "jeziky",
+  "productName": "Jeziky",
+  "version": "0.2.0",
   "description": "Daily language practice — Czech → Slovenian first, more pairs later. Wi-Fi sync between Android and desktop.",
-  "author": "Lutrik",
+  "author": { "name": "Lutrik (MJD)", "email": "matic@mjd.si" },
   "license": "UNLICENSED",
   "private": true,
   "type": "module",
@@ -20,9 +20,9 @@
     "icons": "node scripts/make-icons.mjs",
     "android:sync": "npm run build:web && npx cap sync android",
     "android:open": "npx cap open android",
-    "dist:win": "npm run build && electron-builder --win --x64",
-    "dist:mac": "npm run build && electron-builder --mac --x64 --arm64",
-    "dist:linux": "npm run build && electron-builder --linux AppImage",
+    "dist:win": "npm run build && electron-builder --win --x64 --publish never",
+    "dist:mac": "npm run build && electron-builder --mac --x64 --arm64 --publish never",
+    "dist:linux": "npm run build && electron-builder --linux AppImage rpm --publish never",
     "android:apk": "npm run android:sync && node scripts/android-apk.mjs",
     "check:openspec": "openspec validate --all --strict"
   },
@@ -53,8 +53,8 @@
     "vitest": "^5.0.3"
   },
   "build": {
-    "appId": "si.lutrik.jezik",
-    "productName": "Jezik",
+    "appId": "si.lutrik.jeziky",
+    "productName": "Jeziky",
     "directories": {
       "output": "release",
       "buildResources": "build"
@@ -75,10 +75,10 @@
     "nsis": {
       "oneClick": false,
       "allowToChangeInstallationDirectory": true,
-      "artifactName": "Jezik-Setup-${version}.${ext}"
+      "artifactName": "Jeziky-Setup-${version}.${ext}"
     },
     "portable": {
-      "artifactName": "Jezik-${version}-portable.${ext}"
+      "artifactName": "Jeziky-${version}-portable.${ext}"
     },
     "mac": {
       "target": [
@@ -86,15 +86,19 @@
       ],
       "icon": "build/icon.icns",
       "category": "public.app-category.education",
-      "artifactName": "Jezik-${version}-${arch}.${ext}",
+      "artifactName": "Jeziky-${version}-${arch}.${ext}",
       "extendInfo": {
-        "NSMicrophoneUsageDescription": "Jezik records your voice for speaking practice so you can compare it with the model.",
-        "NSLocalNetworkUsageDescription": "Jezik syncs your progress with your phone over the local Wi-Fi network."
+        "NSMicrophoneUsageDescription": "Jeziky records your voice for speaking practice so you can compare it with the model.",
+        "NSLocalNetworkUsageDescription": "Jeziky syncs your progress with your phone over the local Wi-Fi network."
       }
     },
     "linux": {
       "icon": "build/icons",
-      "category": "Education"
+      "category": "Education",
+      "artifactName": "Jeziky-${version}-${arch}.${ext}"
+    },
+    "rpm": {
+      "packageName": "jeziky"
     },
     "asar": true
   }
