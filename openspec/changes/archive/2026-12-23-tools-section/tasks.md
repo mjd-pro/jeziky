@@ -6,4 +6,4 @@
 - [x] 1.5 Own tools as synced person docs (add, edit, remove)
 - [x] 1.6 i18n cs, sl, en
 ## 2. Later
-- [ ] 2.1 Licence check for offline data (Sloleks, Czech and English open lexicons) — separate change
+- 2.1 Later, as its own change: licence check for offline data (Sloleks, Czech and English open lexicons) — separate change

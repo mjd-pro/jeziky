@@ -10,7 +10,7 @@
 - [x] 2.2 False-friend line works for any pair (cs, sl, en)
 - [x] 2.3 App language in Settings, independent of courses
 - [x] 2.4 Test: every pack validates
-- [ ] 2.5 Colour schemes (with the redesign milestone)
+- 2.5 Colour schemes: moved to change colour-schemes (built with the redesign)
 
 ## 3. Check
 - [x] 3.1 npm run typecheck, npm test, npm run check:openspec
