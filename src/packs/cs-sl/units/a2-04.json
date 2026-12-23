@@ -1,0 +1,1153 @@
+{
+  "id": "a2-04",
+  "level": "A2",
+  "order": 14,
+  "title": {
+    "t": "Delo in šola",
+    "s": "Práce a škola"
+  },
+  "intro": "V této lekci se naučíš mluvit o své práci, kanceláři, kolezích, škole a kurzech. Z gramatiky: genitiv jednotného a množného čísla (veliko dela, pet let) a názvy povolání v mužském i ženském rodě.",
+  "items": [
+    {
+      "id": "a2-04-001",
+      "kind": "word",
+      "t": "delo",
+      "s": "práce",
+      "pos": "noun",
+      "g": "n",
+      "forms": "delo, dela",
+      "n": "„Delo“ je běžné slovo pro práci (česky „dílo“ má užší význam; i to se ale slovinsky řekne „delo“: umetniško delo = umělecké dílo).",
+      "ex": {
+        "t": "Po delu grem še v trgovino.",
+        "s": "Po práci jdu ještě do obchodu."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-002",
+      "kind": "word",
+      "t": "služba",
+      "s": "zaměstnání, práce (místo)",
+      "pos": "noun",
+      "g": "f",
+      "forms": "služba, službe",
+      "n": "Ve slovinštině „služba“ běžně znamená pracovní místo: iti v službo = jít do práce, iskati službo = hledat práci. České „služba“ (servis) je spíš „storitev“.",
+      "ex": {
+        "t": "Iščem novo službo.",
+        "s": "Hledám novou práci."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-003",
+      "kind": "word",
+      "t": "zaposlitev",
+      "s": "zaměstnání",
+      "pos": "noun",
+      "g": "f",
+      "forms": "zaposlitev, zaposlitve",
+      "ex": {
+        "t": "Zaposlitev sem našla na spletu.",
+        "s": "Zaměstnání jsem našla na internetu."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-005",
+      "kind": "word",
+      "t": "zaposlen",
+      "s": "zaměstnaný",
+      "pos": "adj",
+      "forms": "zaposlen, zaposlena, zaposleno",
+      "ex": {
+        "t": "Zaposlena sem v hotelu na Bledu.",
+        "s": "Jsem zaměstnaná v hotelu na Bledu."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-006",
+      "kind": "word",
+      "t": "brezposeln",
+      "s": "nezaměstnaný",
+      "pos": "adj",
+      "forms": "brezposeln, brezposelna, brezposelno",
+      "ex": {
+        "t": "Moj brat je že pol leta brezposeln.",
+        "s": "Můj bratr je už půl roku nezaměstnaný."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-007",
+      "kind": "word",
+      "t": "poklic",
+      "s": "povolání",
+      "pos": "noun",
+      "g": "m",
+      "forms": "poklic, poklica",
+      "ex": {
+        "t": "Moj poklic je zelo zanimiv.",
+        "s": "Moje povolání je velmi zajímavé."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-008",
+      "kind": "word",
+      "t": "sodelavec",
+      "s": "kolega (v práci)",
+      "pos": "noun",
+      "g": "m",
+      "forms": "sodelavec, sodelavca",
+      "ex": {
+        "t": "Sodelavec mi je pomagal z računalnikom.",
+        "s": "Kolega mi pomohl s počítačem."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-009",
+      "kind": "word",
+      "t": "sodelavka",
+      "s": "kolegyně (v práci)",
+      "pos": "noun",
+      "g": "f",
+      "forms": "sodelavka, sodelavke",
+      "ex": {
+        "t": "S sodelavko greva na kosilo.",
+        "s": "S kolegyní jdeme na oběd."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-010",
+      "kind": "word",
+      "t": "vodja",
+      "s": "vedoucí",
+      "pos": "noun",
+      "g": "m",
+      "forms": "vodja, vodje",
+      "n": "Mužský rod s koncovkou -a; může označovat i ženu: moja vodja.",
+      "ex": {
+        "t": "Vodja oddelka je danes na sestanku.",
+        "s": "Vedoucí oddělení je dnes na poradě."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-011",
+      "kind": "word",
+      "t": "podjetje",
+      "s": "firma, podnik",
+      "pos": "noun",
+      "g": "n",
+      "forms": "podjetje, podjetja",
+      "ex": {
+        "t": "Delam v majhnem podjetju.",
+        "s": "Pracuji v malé firmě."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-012",
+      "kind": "word",
+      "t": "pisarna",
+      "s": "kancelář",
+      "pos": "noun",
+      "g": "f",
+      "forms": "pisarna, pisarne",
+      "ex": {
+        "t": "Pisarna je v drugem nadstropju.",
+        "s": "Kancelář je ve druhém patře."
+      },
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "id": "a2-04-013",
+      "kind": "word",
+      "t": "računalnik",
+      "s": "počítač",
+      "pos": "noun",
+      "g": "m",
+      "forms": "računalnik, računalnika",
+      "ex": {
+        "t": "Moj računalnik je spet počasen.",
+        "s": "Můj počítač je zase pomalý."
+      },
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "id": "a2-04-014",
+      "kind": "word",
+      "t": "tiskalnik",
+      "s": "tiskárna (přístroj)",
+      "pos": "noun",
+      "g": "m",
+      "forms": "tiskalnik, tiskalnika",
+      "ex": {
+        "t": "Tiskalnik spet ne deluje.",
+        "s": "Tiskárna zase nefunguje."
+      },
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "id": "a2-04-015",
+      "kind": "word",
+      "t": "sestanek",
+      "s": "porada, schůzka",
+      "pos": "noun",
+      "g": "m",
+      "forms": "sestanek, sestanka",
+      "ex": {
+        "t": "Sestanek se začne ob devetih.",
+        "s": "Porada začíná v devět."
+      },
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "id": "a2-04-016",
+      "kind": "word",
+      "t": "stranka",
+      "s": "zákazník, klient; (politická) strana",
+      "pos": "noun",
+      "g": "f",
+      "forms": "stranka, stranke",
+      "n": "Na úřadě nebo v práci „stranka“ = klient, zákazník.",
+      "ex": {
+        "t": "Danes imam sestanek s stranko iz Avstrije.",
+        "s": "Dnes mám schůzku s klientem z Rakouska."
+      },
+      "ff": {
+        "cs": "stránka",
+        "cs_means": "stran"
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-017",
+      "kind": "word",
+      "t": "plača",
+      "s": "plat, mzda",
+      "pos": "noun",
+      "g": "f",
+      "forms": "plača, plače",
+      "ex": {
+        "t": "Plačo dobim vsak mesec.",
+        "s": "Výplatu dostávám každý měsíc."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-018",
+      "kind": "word",
+      "t": "zaslužiti",
+      "s": "vydělat",
+      "pos": "verb",
+      "forms": "zaslužiti, zaslužim",
+      "ex": {
+        "t": "Koliko zasluži natakar na Bledu?",
+        "s": "Kolik vydělá číšník na Bledu?"
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-019",
+      "kind": "word",
+      "t": "delovni čas",
+      "s": "pracovní doba",
+      "pos": "noun",
+      "g": "m",
+      "forms": "delovni čas, delovnega časa",
+      "ex": {
+        "t": "Moj delovni čas je od osmih do štirih.",
+        "s": "Moje pracovní doba je od osmi do čtyř."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-021",
+      "kind": "word",
+      "t": "upokojen",
+      "s": "v důchodu",
+      "pos": "adj",
+      "forms": "upokojen, upokojena, upokojeno",
+      "ex": {
+        "t": "Moj oče je že upokojen.",
+        "s": "Můj táta je už v důchodu."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-022",
+      "kind": "word",
+      "t": "življenjepis",
+      "s": "životopis",
+      "pos": "noun",
+      "g": "m",
+      "forms": "življenjepis, življenjepisa",
+      "ex": {
+        "t": "Življenjepis pošljite po e-pošti.",
+        "s": "Životopis pošlete e-mailem."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-023",
+      "kind": "word",
+      "t": "šola",
+      "s": "škola",
+      "pos": "noun",
+      "g": "f",
+      "forms": "šola, šole",
+      "ex": {
+        "t": "Otroci gredo v šolo ob pol osmih.",
+        "s": "Děti jdou do školy v půl osmé."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "a2-04-024",
+      "kind": "word",
+      "t": "učenec",
+      "s": "žák",
+      "pos": "noun",
+      "g": "m",
+      "forms": "učenec, učenca",
+      "ex": {
+        "t": "V razredu je dvajset učencev.",
+        "s": "Ve třídě je dvacet žáků."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "a2-04-025",
+      "kind": "word",
+      "t": "študirati",
+      "s": "studovat (na VŠ)",
+      "pos": "verb",
+      "forms": "študirati, študiram",
+      "ex": {
+        "t": "Hči študira medicino v Ljubljani.",
+        "s": "Dcera studuje medicínu v Lublani."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "a2-04-026",
+      "kind": "word",
+      "t": "tečaj",
+      "s": "kurz",
+      "pos": "noun",
+      "g": "m",
+      "forms": "tečaj, tečaja",
+      "n": "„Tečaj“ znamená také směnný kurz (tečaj evra).",
+      "ex": {
+        "t": "Hodim na tečaj slovenščine.",
+        "s": "Chodím na kurz slovinštiny."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "a2-04-027",
+      "kind": "word",
+      "t": "učiti se",
+      "s": "učit se",
+      "pos": "verb",
+      "forms": "učiti se, učim se",
+      "ex": {
+        "t": "Vsak večer se učim nove besede.",
+        "s": "Každý večer se učím nová slovíčka."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "a2-04-028",
+      "kind": "word",
+      "t": "izpit",
+      "s": "zkouška",
+      "pos": "noun",
+      "g": "m",
+      "forms": "izpit, izpita",
+      "ex": {
+        "t": "Jutri imam izpit iz slovenščine.",
+        "s": "Zítra mám zkoušku ze slovinštiny."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "a2-04-029",
+      "kind": "word",
+      "t": "spričevalo",
+      "s": "vysvědčení",
+      "pos": "noun",
+      "g": "n",
+      "forms": "spričevalo, spričevala",
+      "ex": {
+        "t": "Sin je dobil dobro spričevalo.",
+        "s": "Syn dostal dobré vysvědčení."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "a2-04-030",
+      "kind": "word",
+      "t": "odmor",
+      "s": "přestávka",
+      "pos": "noun",
+      "g": "m",
+      "forms": "odmor, odmora",
+      "ex": {
+        "t": "Ob desetih imamo kratek odmor.",
+        "s": "V deset máme krátkou přestávku."
+      },
+      "tags": [
+        "school",
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-031",
+      "kind": "word",
+      "t": "malica",
+      "s": "svačina; jídlo o pracovní přestávce",
+      "pos": "noun",
+      "g": "f",
+      "forms": "malica, malice",
+      "n": "Ve Slovinsku má zaměstnanec nárok na půlhodinovou přestávku na „malico“ – často teplé jídlo.",
+      "ex": {
+        "t": "V službi imamo malico ob desetih.",
+        "s": "V práci máme svačinu v deset."
+      },
+      "tags": [
+        "work",
+        "school"
+      ]
+    },
+    {
+      "id": "a2-04-032",
+      "kind": "word",
+      "t": "urnik",
+      "s": "rozvrh",
+      "pos": "noun",
+      "g": "m",
+      "forms": "urnik, urnika",
+      "ex": {
+        "t": "Urnik je na vratih učilnice.",
+        "s": "Rozvrh je na dveřích učebny."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "a2-04-033",
+      "kind": "word",
+      "t": "domača naloga",
+      "s": "domácí úkol",
+      "pos": "noun",
+      "g": "f",
+      "forms": "domača naloga, domače naloge",
+      "ex": {
+        "t": "Ali si že naredil domačo nalogo?",
+        "s": "Už jsi udělal domácí úkol?"
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "a2-04-035",
+      "kind": "phrase",
+      "t": "Kje delaš?",
+      "s": "Kde pracuješ?",
+      "pos": "phrase",
+      "tags": [
+        "work",
+        "question"
+      ]
+    },
+    {
+      "id": "a2-04-036",
+      "kind": "phrase",
+      "t": "Delam od doma.",
+      "s": "Pracuji z domova.",
+      "pos": "phrase",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-037",
+      "kind": "phrase",
+      "t": "Imam veliko dela.",
+      "s": "Mám hodně práce.",
+      "pos": "phrase",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-038",
+      "kind": "phrase",
+      "t": "Sem na dopustu.",
+      "s": "Jsem na dovolené.",
+      "pos": "phrase",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-039",
+      "kind": "phrase",
+      "t": "Grem v službo.",
+      "s": "Jdu do práce.",
+      "pos": "phrase",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-040",
+      "kind": "phrase",
+      "t": "opraviti izpit",
+      "s": "složit (udělat) zkoušku",
+      "pos": "phrase",
+      "ex": {
+        "t": "Opravila sem izpit za vozniško dovoljenje.",
+        "s": "Udělala jsem řidičák (zkoušku v autoškole)."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "a2-04-041",
+      "kind": "phrase",
+      "t": "razgovor za službo",
+      "s": "pracovní pohovor",
+      "pos": "phrase",
+      "ex": {
+        "t": "Jutri imam razgovor za službo.",
+        "s": "Zítra mám pracovní pohovor."
+      },
+      "tags": [
+        "work"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a2-04-g1",
+      "title": "Genitiv jednotného a množného čísla",
+      "body": [
+        {
+          "p": "Genitiv potřebuješ po výrazech množství (**veliko, malo, dosti, preveč, koliko**), po číslovkách **od 5 výš**, po záporu (**nimam časa**) a po předložkách jako **brez, do, od, iz**."
+        },
+        {
+          "table": [
+            [
+              "rod",
+              "gen. j. č.",
+              "gen. mn. č."
+            ],
+            [
+              "mužský",
+              "-a: sestanka, časa",
+              "-ov / -ev: sestankov, sodelavcev"
+            ],
+            [
+              "ženský",
+              "-e: službe, ure",
+              "bez koncovky: služb, ur, šol"
+            ],
+            [
+              "střední",
+              "-a: dela, leta",
+              "bez koncovky: del, let, mest"
+            ],
+            [
+              "nepravidelné",
+              "človek → človeka",
+              "ljudje → ljudi; dan → dni"
+            ]
+          ]
+        },
+        {
+          "table": [
+            [
+              "číslo",
+              "mužský",
+              "ženský",
+              "střední"
+            ],
+            [
+              "1",
+              "en sestanek",
+              "ena ura",
+              "eno leto"
+            ],
+            [
+              "2 (duál)",
+              "dva sestanka",
+              "dve uri",
+              "dve leti"
+            ],
+            [
+              "3–4 (nom. mn.)",
+              "trije sestanki",
+              "tri ure",
+              "tri leta"
+            ],
+            [
+              "5+ (gen. mn.)",
+              "pet sestankov",
+              "pet ur",
+              "pet let"
+            ]
+          ]
+        },
+        {
+          "ex": [
+            [
+              "Danes imam veliko dela.",
+              "Dnes mám hodně práce."
+            ],
+            [
+              "V Sloveniji živim že pet let.",
+              "Ve Slovinsku žiju už pět let."
+            ],
+            [
+              "Na sestanku je bilo veliko ljudi.",
+              "Na poradě bylo hodně lidí."
+            ],
+            [
+              "Nimam časa.",
+              "Nemám čas."
+            ],
+            [
+              "Že dva meseca sem brez službe.",
+              "Už dva měsíce jsem bez práce."
+            ]
+          ]
+        },
+        {
+          "tip": "Podobně jako v češtině: pět let, hodně lidí. Rozdíly: u 2 je duál (dve uri, ne „dvě hodiny“ v mn. č.) a po záporu slovinština vždy používá genitiv – česky „nemám čas“, slovinsky **nimam časa**."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-04-g1-d1",
+          "kind": "choice",
+          "prompt": "Danes imam veliko ___.",
+          "cs": "Dnes mám hodně práce.",
+          "options": [
+            "dela",
+            "delo",
+            "delu"
+          ],
+          "answer": 0,
+          "explain": "Po „veliko“ následuje genitiv: delo → dela."
+        },
+        {
+          "id": "a2-04-g1-d2",
+          "kind": "fill",
+          "prompt": "V pisarni dela pet ___. (sodelavec)",
+          "cs": "V kanceláři pracuje pět kolegů.",
+          "answers": [
+            "sodelavcev"
+          ],
+          "explain": "Od 5 výš genitiv množného čísla; po -c koncovka -ev: sodelavcev."
+        },
+        {
+          "id": "a2-04-g1-d3",
+          "kind": "choice",
+          "prompt": "Na sestanku je bilo veliko ___.",
+          "cs": "Na poradě bylo hodně lidí.",
+          "options": [
+            "ljudi",
+            "ljudje",
+            "človeka"
+          ],
+          "answer": 0,
+          "explain": "Množné číslo od „človek“ je „ljudje“, genitiv „ljudi“."
+        },
+        {
+          "id": "a2-04-g1-d4",
+          "kind": "fill",
+          "prompt": "Že tri mesece sem brez ___. (služba)",
+          "cs": "Už tři měsíce jsem bez práce.",
+          "answers": [
+            "službe"
+          ],
+          "explain": "Brez + genitiv; ženský rod: služba → službe."
+        },
+        {
+          "id": "a2-04-g1-d5",
+          "kind": "choice",
+          "prompt": "V Radovljici živim že šest ___.",
+          "cs": "V Radovljici žiju už šest let.",
+          "options": [
+            "let",
+            "leta",
+            "leti"
+          ],
+          "answer": 0,
+          "explain": "Šest + genitiv množného čísla: leto → let."
+        },
+        {
+          "id": "a2-04-g1-d6",
+          "kind": "fill",
+          "prompt": "Danes imamo dva ___. (sestanek)",
+          "cs": "Dnes máme dvě porady.",
+          "answers": [
+            "sestanka"
+          ],
+          "explain": "Pozor, u čísla 2 je duál, ne genitiv: dva sestanka (mužský duál má koncovku -a)."
+        },
+        {
+          "id": "a2-04-g1-d7",
+          "kind": "order",
+          "words": [
+            "časa",
+            "Nimam",
+            "za",
+            "kavo"
+          ],
+          "answer": "Nimam časa za kavo",
+          "cs": "Nemám čas na kávu."
+        },
+        {
+          "id": "a2-04-g1-d8",
+          "kind": "choice",
+          "prompt": "Koliko ___ imaš na teden?",
+          "cs": "Kolik hodin máš týdně?",
+          "options": [
+            "ur",
+            "ure",
+            "uri"
+          ],
+          "answer": 0,
+          "explain": "Po „koliko“ genitiv množného čísla; ženský rod bez koncovky: ura → ur."
+        }
+      ]
+    },
+    {
+      "id": "a2-04-g2",
+      "title": "Názvy povolání a ženské tvary",
+      "body": [
+        {
+          "p": "Většina povolání má ve slovinštině mužský i ženský tvar. Ženský tvar se tvoří podle zakončení mužského tvaru:"
+        },
+        {
+          "table": [
+            [
+              "zakončení",
+              "mužský",
+              "ženský",
+              "česky"
+            ],
+            [
+              "-elj → -eljica",
+              "učitelj",
+              "učiteljica",
+              "učitel / učitelka"
+            ],
+            [
+              "-ec → -ka",
+              "prodajalec",
+              "prodajalka",
+              "prodavač / prodavačka"
+            ],
+            [
+              "-nik → -nica",
+              "zdravnik",
+              "zdravnica",
+              "lékař / lékařka"
+            ],
+            [
+              "-ar → -arica",
+              "natakar",
+              "natakarica",
+              "číšník / číšnice"
+            ],
+            [
+              "-ar → -arica",
+              "kuhar",
+              "kuharica",
+              "kuchař / kuchařka"
+            ],
+            [
+              "-ir → -irka",
+              "inženir",
+              "inženirka",
+              "inženýr / inženýrka"
+            ],
+            [
+              "-or → -orica",
+              "direktor",
+              "direktorica",
+              "ředitel / ředitelka"
+            ]
+          ]
+        },
+        {
+          "ex": [
+            [
+              "Kaj si po poklicu? – Učiteljica sem.",
+              "Čím jsi? – Jsem učitelka."
+            ],
+            [
+              "Moj mož je zdravnik.",
+              "Můj muž je lékař."
+            ],
+            [
+              "Petra dela kot natakarica na Bledu.",
+              "Petra pracuje jako servírka na Bledu."
+            ]
+          ]
+        },
+        {
+          "tip": "Na rozdíl od češtiny se po „biti“ nepoužívá instrumentál: česky „je učitelkou“, slovinsky jen **je učiteljica**. Pozor: české „zdravotník“ ≠ slovinské „zdravnik“ (= lékař)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-04-g2-d1",
+          "kind": "choice",
+          "prompt": "Moja sestra je ___ v osnovni šoli.",
+          "cs": "Moje sestra je učitelka na základní škole.",
+          "options": [
+            "učitelj",
+            "učiteljica",
+            "učiteljka"
+          ],
+          "answer": 1,
+          "explain": "-elj → -eljica: učiteljica."
+        },
+        {
+          "id": "a2-04-g2-d2",
+          "kind": "fill",
+          "prompt": "Ana dela v trgovini, je ___. (prodajalec – ž. r.)",
+          "cs": "Ana pracuje v obchodě, je prodavačka.",
+          "answers": [
+            "prodajalka"
+          ],
+          "explain": "-ec → -ka: prodajalka."
+        },
+        {
+          "id": "a2-04-g2-d3",
+          "kind": "choice",
+          "prompt": "Petra dela v bolnišnici, je ___.",
+          "cs": "Petra pracuje v nemocnici, je lékařka.",
+          "options": [
+            "zdravnica",
+            "zdravnika",
+            "zdravnička"
+          ],
+          "answer": 0,
+          "explain": "-nik → -nica: zdravnica."
+        },
+        {
+          "id": "a2-04-g2-d4",
+          "kind": "fill",
+          "prompt": "Marko dela v restavraciji, je ___. (číšník)",
+          "cs": "Marko pracuje v restauraci, je číšník.",
+          "answers": [
+            "natakar"
+          ],
+          "explain": "Číšník = natakar (ženský tvar natakarica)."
+        },
+        {
+          "id": "a2-04-g2-d5",
+          "kind": "choice",
+          "prompt": "Jana je ___ in dela v velikem podjetju.",
+          "cs": "Jana je inženýrka a pracuje ve velké firmě.",
+          "options": [
+            "inženirka",
+            "inženirica",
+            "inženirkinja"
+          ],
+          "answer": 0,
+          "explain": "inženir → inženirka."
+        },
+        {
+          "id": "a2-04-g2-d6",
+          "kind": "order",
+          "words": [
+            "sem",
+            "Po",
+            "natakarica",
+            "poklicu"
+          ],
+          "answer": "Po poklicu sem natakarica",
+          "cs": "Povoláním jsem servírka."
+        },
+        {
+          "id": "a2-04-g2-d7",
+          "kind": "fill",
+          "prompt": "Kaj ste ___ poklicu?",
+          "cs": "Jaké máte povolání?",
+          "answers": [
+            "po"
+          ],
+          "explain": "Ustálené spojení: Kaj ste po poklicu?"
+        },
+        {
+          "id": "a2-04-g2-d8",
+          "kind": "choice",
+          "prompt": "Moja mama je ___.",
+          "cs": "Moje máma je kuchařka.",
+          "options": [
+            "kuharica",
+            "kuharka",
+            "kuhinja"
+          ],
+          "answer": 0,
+          "explain": "kuhar → kuharica; „kuhinja“ = kuchyně."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a2-04-r1",
+      "title": "Prvi dan v novi službi",
+      "text": "Lucie je iz Olomouca, v Sloveniji pa živi že pet let. Prej je delala kot natakarica v kavarni na Bledu, prejšnji mesec pa je dobila novo službo v Kranju. Zdaj je zaposlena v majhnem podjetju, ki prodaja kolesa. Prvi dan je bila malo nervozna. Ob osmih je prišla v pisarno, kjer jo je čakala vodja, gospa Kovač. Predstavila ji je sodelavce: v pisarni jih dela šest. Lucie je dobila nov računalnik in svojo mizo zraven okna. Ob desetih so imeli sestanek, potem pa skupaj malico. Popoldne je pisala e-pošto strankam na Češkem in na Slovaškem, ker dobro govori češko. Delovni čas je od osmih do štirih, kar ji je zelo všeč. Zvečer je rekla možu: »Dela je veliko, ampak sodelavci so prijazni.«",
+      "glossary": [
+        {
+          "t": "prej",
+          "s": "předtím"
+        },
+        {
+          "t": "dobiti",
+          "s": "dostat"
+        },
+        {
+          "t": "čakati",
+          "s": "čekat"
+        },
+        {
+          "t": "predstaviti",
+          "s": "představit"
+        },
+        {
+          "t": "miza",
+          "s": "stůl"
+        },
+        {
+          "t": "okno",
+          "s": "okno"
+        },
+        {
+          "t": "kar ji je všeč",
+          "s": "což se jí líbí"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kje je Lucie delala prej?",
+          "options": [
+            "V kavarni na Bledu",
+            "V šoli v Kranju",
+            "V banki v Ljubljani"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Koliko ljudi dela v pisarni?",
+          "options": [
+            "Pet",
+            "Šest",
+            "Osem"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Zakaj Lucie piše strankam na Češkem in na Slovaškem?",
+          "options": [
+            "Ker dobro govori češko",
+            "Ker nima drugega dela",
+            "Ker je bila tam na dopustu"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Do kdaj traja njen delovni čas?",
+          "options": [
+            "Do dveh",
+            "Do štirih",
+            "Do šestih"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Lucie je z Olomouce, ve Slovinsku ale žije už pět let. Předtím pracovala jako servírka v kavárně na Bledu, minulý měsíc ale dostala novou práci v Kranji. Teď je zaměstnaná v malé firmě, která prodává kola. První den byla trochu nervózní. V osm přišla do kanceláře, kde na ni čekala vedoucí, paní Kovačová. Představila jí kolegy: v kanceláři jich pracuje šest. Lucie dostala nový počítač a vlastní stůl vedle okna. V deset měli poradu a potom společně svačinu. Odpoledne psala e-maily zákazníkům v Česku a na Slovensku, protože dobře mluví česky. Pracovní doba je od osmi do čtyř, což se jí moc líbí. Večer řekla manželovi: „Práce je hodně, ale kolegové jsou milí.“"
+    },
+    {
+      "id": "a2-04-r2",
+      "title": "Tečaj jezika",
+      "text": "A: Živjo, Mojca! Kam greš?\nB: Živjo, Tomaž! Na tečaj angleščine. Hodim dvakrat na teden, ob torkih in četrtkih.\nA: Koliko ur traja tečaj?\nB: Dve uri, od šestih do osmih zvečer. V skupini nas je deset.\nA: Je težko?\nB: Malo. Imamo veliko domačih nalog, ampak učiteljica je odlična. Prej je bila profesorica na gimnaziji v Kranju.\nA: Jaz bi se rad naučil nemščine. V službi imam veliko strank iz Avstrije.\nB: Zakaj se ne bi prijavil? Novi tečaj se začne septembra.\nA: Res? Ampak nimam veliko časa. Delam do petih, včasih tudi do šestih.\nB: Obstaja tudi tečaj ob sobotah zjutraj.\nA: To je dobra ideja. Jutri bom poklical in vprašal za ceno.",
+      "glossary": [
+        {
+          "t": "dvakrat na teden",
+          "s": "dvakrát týdně"
+        },
+        {
+          "t": "skupina",
+          "s": "skupina"
+        },
+        {
+          "t": "težko",
+          "s": "těžké, obtížné"
+        },
+        {
+          "t": "naučiti se",
+          "s": "naučit se"
+        },
+        {
+          "t": "prijaviti se",
+          "s": "přihlásit se"
+        },
+        {
+          "t": "včasih",
+          "s": "někdy"
+        },
+        {
+          "t": "obstajati",
+          "s": "existovat"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kolikokrat na teden ima Mojca tečaj?",
+          "options": [
+            "Enkrat",
+            "Dvakrat",
+            "Trikrat"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kaj je prej delala Mojčina učiteljica?",
+          "options": [
+            "Bila je profesorica na gimnaziji",
+            "Bila je zdravnica",
+            "Delala je v Avstriji"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Zakaj se Tomaž želi naučiti nemščine?",
+          "options": [
+            "Ker ima v službi stranke iz Avstrije",
+            "Ker gre na dopust v Nemčijo",
+            "Ker ima ob sobotah čas"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kaj bo Tomaž naredil jutri?",
+          "options": [
+            "Šel bo na tečaj",
+            "Poklical bo in vprašal za ceno",
+            "Pisal bo domačo nalogo"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "A: Ahoj, Mojco! Kam jdeš?\nB: Ahoj, Tomaži! Na kurz angličtiny. Chodím dvakrát týdně, v úterý a ve čtvrtek.\nA: Kolik hodin trvá kurz?\nB: Dvě hodiny, od šesti do osmi večer. Ve skupině nás je deset.\nA: Je to těžké?\nB: Trochu. Máme hodně domácích úkolů, ale učitelka je výborná. Předtím byla profesorkou na gymnáziu v Kranji.\nA: Já bych se rád naučil německy. V práci mám hodně klientů z Rakouska.\nB: Proč by ses nepřihlásil? Nový kurz začíná v září.\nA: Opravdu? Ale nemám moc času. Pracuju do pěti, někdy i do šesti.\nB: Je i kurz v sobotu ráno.\nA: To je dobrý nápad. Zítra zavolám a zeptám se na cenu."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a2-04-s1",
+      "task": "Popiš svou práci: čím jsi, kde pracuješ, jakou máš pracovní dobu, kolik máš kolegů a co se ti na práci líbí. (5–6 vět)",
+      "useful": [
+        "Po poklicu sem …",
+        "Delam v …",
+        "Moj delovni čas je od … do …",
+        "V pisarni nas je …",
+        "Rada imam svoje delo, ker …"
+      ],
+      "model": "Po poklicu sem računovodkinja. Delam v majhnem podjetju v Kranju. Moj delovni čas je od osmih do štirih. V pisarni nas je pet. Imam veliko dela, ampak sodelavci so prijazni. Ob petkih delam od doma."
+    },
+    {
+      "id": "a2-04-s2",
+      "task": "Jsi na pracovním pohovoru. Představ se: odkud jsi, co jsi vystudovala, kde jsi pracovala dřív a proč chceš tuto práci. (5–6 vět)",
+      "useful": [
+        "Sem iz …",
+        "Študirala sem …",
+        "Prej sem delala kot …",
+        "Govorim češko, slovensko in …",
+        "To službo želim, ker …"
+      ],
+      "model": "Dober dan, ime mi je Lucie Dvořáková. Sem iz Češke, v Sloveniji živim že pet let. Študirala sem ekonomijo v Brnu. Prej sem tri leta delala kot prodajalka v Ljubljani. Govorim češko, slovensko in angleško. To službo želim, ker rada delam s strankami."
+    },
+    {
+      "id": "a2-04-s3",
+      "task": "Napiš krátký e-mail vedoucí: zítra nepřijdeš na poradu, vysvětli proč a navrhni jiný termín. (4–5 vět)",
+      "useful": [
+        "Spoštovana gospa …",
+        "Žal jutri ne morem priti na sestanek, ker …",
+        "Ali bi se lahko dobili …?",
+        "Lep pozdrav"
+      ],
+      "model": "Spoštovana gospa Kovač, žal jutri ne morem priti na sestanek, ker imam ob devetih izpit iz slovenščine. Ali bi se lahko dobili v četrtek ob desetih? Do takrat vam pošljem vse dokumente. Lep pozdrav, Lucie Dvořáková"
+    }
+  ]
+}

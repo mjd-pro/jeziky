@@ -1,0 +1,1144 @@
+{
+  "id": "a2-08",
+  "level": "A2",
+  "order": 18,
+  "title": {
+    "t": "Narava in Slovenija",
+    "s": "Příroda a Slovinsko"
+  },
+  "intro": "Hory, jezera, řeky a slovinské kraje – slovíčka, která potřebuješ na výletě i v rozhovoru o Slovinsku. Z gramatiky procvičíš množné číslo podstatných jmen a duál (dve jezeri, midva sva šla).",
+  "items": [
+    {
+      "id": "a2-08-001",
+      "kind": "word",
+      "t": "narava",
+      "s": "příroda",
+      "pos": "noun",
+      "g": "f",
+      "ex": {
+        "t": "V Sloveniji je narava zelo blizu mest.",
+        "s": "Ve Slovinsku je příroda velmi blízko měst."
+      },
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "a2-08-003",
+      "kind": "word",
+      "t": "hrib",
+      "s": "kopec, vrch",
+      "pos": "noun",
+      "g": "m",
+      "forms": "hrib, hriba",
+      "n": "Hovorově se „hribi“ říká i horám: iti v hribe = jít na hory.",
+      "ex": {
+        "t": "Šmarjetna gora nad Kranjem je priljubljen hrib.",
+        "s": "Šmarjetna gora nad Kranjem je oblíbený kopec."
+      },
+      "tags": [
+        "nature",
+        "mountains"
+      ]
+    },
+    {
+      "id": "a2-08-004",
+      "kind": "word",
+      "t": "vrh",
+      "s": "vrchol",
+      "pos": "noun",
+      "g": "m",
+      "forms": "vrh, vrha",
+      "ex": {
+        "t": "Na vrhu Triglava stoji Aljažev stolp.",
+        "s": "Na vrcholu Triglavu stojí Aljažova věž."
+      },
+      "tags": [
+        "nature",
+        "mountains"
+      ]
+    },
+    {
+      "id": "a2-08-005",
+      "kind": "word",
+      "t": "dolina",
+      "s": "údolí",
+      "pos": "noun",
+      "g": "f",
+      "ex": {
+        "t": "Vas leži v ozki dolini.",
+        "s": "Vesnice leží v úzkém údolí."
+      },
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "a2-08-007",
+      "kind": "word",
+      "t": "reka",
+      "s": "řeka",
+      "pos": "noun",
+      "g": "f",
+      "ex": {
+        "t": "Ljubljanica teče skozi Ljubljano.",
+        "s": "Lublaňka protéká Lublaní."
+      },
+      "tags": [
+        "nature",
+        "water"
+      ]
+    },
+    {
+      "id": "a2-08-008",
+      "kind": "word",
+      "t": "potok",
+      "s": "potok",
+      "pos": "noun",
+      "g": "m",
+      "forms": "potok, potoka",
+      "ex": {
+        "t": "Za našo hišo teče majhen potok.",
+        "s": "Za naším domem teče malý potok."
+      },
+      "tags": [
+        "nature",
+        "water"
+      ]
+    },
+    {
+      "id": "a2-08-009",
+      "kind": "word",
+      "t": "slap",
+      "s": "vodopád",
+      "pos": "noun",
+      "g": "m",
+      "forms": "slap, slapa",
+      "ex": {
+        "t": "Slap Savica je nad Bohinjskim jezerom.",
+        "s": "Vodopád Savica je nad Bohinjským jezerem."
+      },
+      "tags": [
+        "nature",
+        "water"
+      ]
+    },
+    {
+      "id": "a2-08-013",
+      "kind": "word",
+      "t": "travnik",
+      "s": "louka",
+      "pos": "noun",
+      "g": "m",
+      "forms": "travnik, travnika",
+      "ex": {
+        "t": "Krave se pasejo na travniku.",
+        "s": "Krávy se pasou na louce."
+      },
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "a2-08-014",
+      "kind": "word",
+      "t": "jama",
+      "s": "jeskyně; jáma",
+      "pos": "noun",
+      "g": "f",
+      "n": "Ve slovinštině znamená hlavně jeskyni.",
+      "ex": {
+        "t": "Postojnska jama je ena najbolj znanih jam na svetu.",
+        "s": "Postojenská jeskyně je jedna z nejznámějších jeskyní na světě."
+      },
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "a2-08-015",
+      "kind": "word",
+      "t": "morje",
+      "s": "moře",
+      "pos": "noun",
+      "g": "n",
+      "forms": "morje, morja",
+      "ex": {
+        "t": "Iz Ljubljane je do morja dobro uro z avtom.",
+        "s": "Z Lublaně je to k moři autem něco přes hodinu."
+      },
+      "tags": [
+        "nature",
+        "water"
+      ]
+    },
+    {
+      "id": "a2-08-016",
+      "kind": "word",
+      "t": "obala",
+      "s": "pobřeží",
+      "pos": "noun",
+      "g": "f",
+      "ex": {
+        "t": "Slovenska obala je kratka, vendar lepa.",
+        "s": "Slovinské pobřeží je krátké, ale hezké."
+      },
+      "tags": [
+        "nature",
+        "water"
+      ]
+    },
+    {
+      "id": "a2-08-017",
+      "kind": "phrase",
+      "t": "narodni park",
+      "s": "národní park",
+      "pos": "noun",
+      "g": "m",
+      "forms": "narodni park, narodnega parka",
+      "ex": {
+        "t": "Triglavski narodni park je edini narodni park v Sloveniji.",
+        "s": "Triglavský národní park je jediný národní park ve Slovinsku."
+      },
+      "tags": [
+        "nature",
+        "slovenia"
+      ]
+    },
+    {
+      "id": "a2-08-018",
+      "kind": "word",
+      "t": "planina",
+      "s": "horská pastvina (alpská louka s pastýřskými chatami)",
+      "pos": "noun",
+      "g": "f",
+      "n": "Od toho: planinec = horal, turista na horách; planinska koča = horská chata.",
+      "ex": {
+        "t": "Poleti so krave na Veliki planini.",
+        "s": "V létě jsou krávy na Velké planině (na horské pastvině)."
+      },
+      "ff": {
+        "cs": "planina",
+        "cs_means": "ravnina"
+      },
+      "tags": [
+        "nature",
+        "mountains",
+        "false-friend"
+      ]
+    },
+    {
+      "id": "a2-08-020",
+      "kind": "word",
+      "t": "pohod",
+      "s": "pěší túra, výšlap",
+      "pos": "noun",
+      "g": "m",
+      "forms": "pohod, pohoda",
+      "ex": {
+        "t": "V soboto gremo na pohod na Stol.",
+        "s": "V sobotu jdeme na túru na Stol."
+      },
+      "tags": [
+        "nature",
+        "hiking"
+      ]
+    },
+    {
+      "id": "a2-08-021",
+      "kind": "word",
+      "t": "pot",
+      "s": "cesta, stezka",
+      "pos": "noun",
+      "g": "f",
+      "forms": "pot, poti",
+      "n": "Ženský rod! ta pot, dolga pot, na poti.",
+      "ex": {
+        "t": "Pot na vrh je dolga in strma.",
+        "s": "Cesta na vrchol je dlouhá a příkrá."
+      },
+      "tags": [
+        "nature",
+        "hiking"
+      ]
+    },
+    {
+      "id": "a2-08-022",
+      "kind": "word",
+      "t": "strm",
+      "s": "příkrý, strmý",
+      "pos": "adj",
+      "forms": "strm, strma, strmo",
+      "ex": {
+        "t": "Zadnji del poti je zelo strm.",
+        "s": "Poslední část cesty je velmi příkrá."
+      },
+      "tags": [
+        "nature",
+        "hiking"
+      ]
+    },
+    {
+      "id": "a2-08-023",
+      "kind": "word",
+      "t": "razgled",
+      "s": "výhled",
+      "pos": "noun",
+      "g": "m",
+      "forms": "razgled, razgleda",
+      "ex": {
+        "t": "S Stola je lep razgled na vso Gorenjsko.",
+        "s": "Ze Stolu je krásný výhled na celé Gorenjsko."
+      },
+      "tags": [
+        "nature",
+        "hiking"
+      ]
+    },
+    {
+      "id": "a2-08-024",
+      "kind": "word",
+      "t": "žival",
+      "s": "zvíře",
+      "pos": "noun",
+      "g": "f",
+      "forms": "žival, živali",
+      "n": "Ženský rod! ta žival, divje živali = divoká zvířata.",
+      "ex": {
+        "t": "V gozdu živi veliko živali.",
+        "s": "V lese žije hodně zvířat."
+      },
+      "tags": [
+        "nature",
+        "animals"
+      ]
+    },
+    {
+      "id": "a2-08-025",
+      "kind": "word",
+      "t": "medved",
+      "s": "medvěd",
+      "pos": "noun",
+      "g": "m",
+      "forms": "medved, medveda",
+      "ex": {
+        "t": "V kočevskih gozdovih živi veliko medvedov.",
+        "s": "V kočevských lesích žije hodně medvědů."
+      },
+      "tags": [
+        "nature",
+        "animals"
+      ]
+    },
+    {
+      "id": "a2-08-026",
+      "kind": "word",
+      "t": "kozorog",
+      "s": "kozorožec",
+      "pos": "noun",
+      "g": "m",
+      "forms": "kozorog, kozoroga",
+      "ex": {
+        "t": "V Julijskih Alpah lahko vidiš kozoroge.",
+        "s": "V Julských Alpách můžeš vidět kozorožce."
+      },
+      "tags": [
+        "nature",
+        "animals"
+      ]
+    },
+    {
+      "id": "a2-08-027",
+      "kind": "word",
+      "t": "gams",
+      "s": "kamzík",
+      "pos": "noun",
+      "g": "m",
+      "forms": "gams, gamsa",
+      "ex": {
+        "t": "Na poti na Triglav sva videla gamse.",
+        "s": "Cestou na Triglav jsme (my dva) viděli kamzíky."
+      },
+      "tags": [
+        "nature",
+        "animals"
+      ]
+    },
+    {
+      "id": "a2-08-028",
+      "kind": "word",
+      "t": "ptica",
+      "s": "pták",
+      "pos": "noun",
+      "g": "f",
+      "n": "Ženský rod: ta ptica.",
+      "ex": {
+        "t": "Zjutraj v gozdu pojejo ptice.",
+        "s": "Ráno v lese zpívají ptáci."
+      },
+      "tags": [
+        "nature",
+        "animals"
+      ]
+    },
+    {
+      "id": "a2-08-029",
+      "kind": "word",
+      "t": "pokrajina",
+      "s": "kraj, region; krajina",
+      "pos": "noun",
+      "g": "f",
+      "ex": {
+        "t": "Najbolj mi je všeč pokrajina okoli Bohinja.",
+        "s": "Nejvíc se mi líbí krajina kolem Bohinje."
+      },
+      "tags": [
+        "nature",
+        "slovenia"
+      ]
+    },
+    {
+      "id": "a2-08-030",
+      "kind": "word",
+      "t": "kraj",
+      "s": "místo, obec, městečko",
+      "pos": "noun",
+      "g": "m",
+      "forms": "kraj, kraja",
+      "n": "rojstni kraj = rodiště. Český „kraj“ (region) je slovinsky pokrajina.",
+      "ex": {
+        "t": "Kropa je majhen kraj blizu Radovljice.",
+        "s": "Kropa je malá obec nedaleko Radovljice."
+      },
+      "ff": {
+        "cs": "kraj",
+        "cs_means": "pokrajina"
+      },
+      "tags": [
+        "slovenia",
+        "false-friend"
+      ]
+    },
+    {
+      "id": "a2-08-031",
+      "kind": "phrase",
+      "t": "na Gorenjskem",
+      "s": "na Gorenjsku (v Horní Kraňsku)",
+      "pos": "phrase",
+      "n": "Názvy krajů jsou přídavná jména: Gorenjska → na Gorenjskem, Štajerska → na Štajerskem, Primorska → na Primorskem, Dolenjska → na Dolenjskem. Ale: Prekmurje → v Prekmurju.",
+      "ex": {
+        "t": "Živim na Gorenjskem, sestra pa na Štajerskem.",
+        "s": "Bydlím na Gorenjsku a sestra ve Štýrsku."
+      },
+      "tags": [
+        "slovenia",
+        "regions"
+      ]
+    },
+    {
+      "id": "a2-08-032",
+      "kind": "word",
+      "t": "Alpe",
+      "s": "Alpy",
+      "pos": "noun",
+      "g": "pl",
+      "forms": "Alpe, Alp",
+      "ex": {
+        "t": "Julijske Alpe so na severozahodu Slovenije.",
+        "s": "Julské Alpy jsou na severozápadě Slovinska."
+      },
+      "tags": [
+        "slovenia",
+        "mountains"
+      ]
+    },
+    {
+      "id": "a2-08-036",
+      "kind": "word",
+      "t": "kopati se",
+      "s": "koupat se",
+      "pos": "verb",
+      "forms": "kopati se, kopam se",
+      "ex": {
+        "t": "Poleti se kopamo v Bohinjskem jezeru.",
+        "s": "V létě se koupeme v Bohinjském jezeře."
+      },
+      "tags": [
+        "nature",
+        "leisure"
+      ]
+    },
+    {
+      "id": "a2-08-037",
+      "kind": "word",
+      "t": "plezati",
+      "s": "lézt, šplhat (horolezecky)",
+      "pos": "verb",
+      "forms": "plezati, plezam",
+      "ex": {
+        "t": "Ob koncu tedna plezamo v Mišji dolini.",
+        "s": "O víkendu lezeme v Mišji dolině."
+      },
+      "tags": [
+        "nature",
+        "leisure"
+      ]
+    },
+    {
+      "id": "a2-08-038",
+      "kind": "phrase",
+      "t": "iti v hribe",
+      "s": "jít na hory, na túru",
+      "pos": "phrase",
+      "ex": {
+        "t": "Vsako nedeljo gremo v hribe.",
+        "s": "Každou neděli chodíme na hory."
+      },
+      "tags": [
+        "nature",
+        "hiking"
+      ]
+    },
+    {
+      "id": "a2-08-043",
+      "kind": "word",
+      "t": "otok",
+      "s": "ostrov",
+      "pos": "noun",
+      "g": "m",
+      "forms": "otok, otoka",
+      "n": "České „otok“ (zduření) je slovinsky oteklina.",
+      "ff": {
+        "cs": "otok",
+        "cs_means": "oteklina"
+      },
+      "tags": [
+        "nature",
+        "water",
+        "false-friend"
+      ],
+      "ex": {
+        "t": "Na otoku sredi Blejskega jezera stoji cerkev.",
+        "s": "Na ostrově uprostřed Bledského jezera stojí kostel."
+      }
+    },
+    {
+      "id": "a2-08-044",
+      "kind": "word",
+      "t": "soteska",
+      "s": "soutěska, rokle",
+      "pos": "noun",
+      "g": "f",
+      "forms": "soteska, soteske",
+      "tags": [
+        "nature"
+      ],
+      "ex": {
+        "t": "Soteska Vintgar je blizu Bleda.",
+        "s": "Soutěska Vintgar je blízko Bledu."
+      }
+    },
+    {
+      "id": "a2-08-045",
+      "kind": "word",
+      "t": "vas",
+      "s": "vesnice",
+      "pos": "noun",
+      "g": "f",
+      "forms": "vas, vasi",
+      "n": "Ženský rod: ta vas, v vasi.",
+      "tags": [
+        "nature",
+        "slovenia"
+      ],
+      "ex": {
+        "t": "Živimo v majhni vasi blizu Radovljice.",
+        "s": "Bydlíme v malé vesnici nedaleko Radovljice."
+      }
+    },
+    {
+      "id": "a2-08-046",
+      "kind": "word",
+      "t": "roža",
+      "s": "květina",
+      "pos": "noun",
+      "g": "f",
+      "forms": "roža, rože",
+      "n": "České „růže“ je slovinsky vrtnica.",
+      "ff": {
+        "cs": "růže",
+        "cs_means": "vrtnica"
+      },
+      "tags": [
+        "nature",
+        "false-friend"
+      ],
+      "ex": {
+        "t": "Na travniku raste veliko rož.",
+        "s": "Na louce roste hodně květin."
+      }
+    },
+    {
+      "id": "a2-08-039",
+      "kind": "phrase",
+      "t": "Kako dolgo traja pot?",
+      "s": "Jak dlouho trvá cesta?",
+      "pos": "phrase",
+      "tags": [
+        "hiking"
+      ]
+    },
+    {
+      "id": "a2-08-040",
+      "kind": "phrase",
+      "t": "Kako daleč je do koče?",
+      "s": "Jak daleko je to k chatě?",
+      "pos": "phrase",
+      "tags": [
+        "hiking"
+      ]
+    },
+    {
+      "id": "a2-08-041",
+      "kind": "phrase",
+      "t": "Pazi, pot je spolzka!",
+      "s": "Pozor, cesta klouže!",
+      "pos": "phrase",
+      "tags": [
+        "hiking"
+      ]
+    },
+    {
+      "id": "a2-08-042",
+      "kind": "phrase",
+      "t": "Gremo na izlet!",
+      "s": "Pojďme na výlet!",
+      "pos": "phrase",
+      "tags": [
+        "leisure"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a2-08-g1",
+      "title": "Množné číslo podstatných jmen v hlavních pádech",
+      "body": [
+        {
+          "p": "Koncovky množného čísla jsou češtině hodně podobné. Krátká mužská jména často vkládají **-ov-**: gozd → gozd**ov**i, vrh → vrh**ov**i, grad → grad**ov**i (ale hrib → hribi)."
+        },
+        {
+          "table": [
+            [
+              "pád",
+              "m. (gozd)",
+              "ž. (gora)",
+              "s. (jezero)"
+            ],
+            [
+              "1. (kdo, kaj)",
+              "gozdovi",
+              "gore",
+              "jezera"
+            ],
+            [
+              "2. (koga, česa)",
+              "gozdov",
+              "gor",
+              "jezer"
+            ],
+            [
+              "3. (komu, čemu)",
+              "gozdovom",
+              "goram",
+              "jezerom"
+            ],
+            [
+              "4. (koga, kaj)",
+              "gozdove",
+              "gore",
+              "jezera"
+            ],
+            [
+              "6. (o kom, o čem)",
+              "v gozdovih",
+              "v gorah",
+              "ob jezerih"
+            ],
+            [
+              "7. (s kom, s čim)",
+              "z gozdovi",
+              "z gorami",
+              "z jezeri"
+            ]
+          ]
+        },
+        {
+          "ex": [
+            [
+              "V gorah je že sneg.",
+              "Na horách už je sníh."
+            ],
+            [
+              "Sprehajali smo se ob jezerih.",
+              "Procházeli jsme se kolem jezer."
+            ],
+            [
+              "Slovenija ima veliko rek.",
+              "Slovinsko má hodně řek."
+            ],
+            [
+              "Vidim visoke gore.",
+              "Vidím vysoké hory."
+            ]
+          ]
+        },
+        {
+          "tip": "Na rozdíl od češtiny: 6. pád má vždy jednoduché -ih / -ah (v gozdovih – v lesích, v gorah – v horách). Mužský 4. pád končí na -e (vidim gozdove, slape), střední rod v 7. pádě na -i (z jezeri – s jezery). Po číslovkách 5 a více a po veliko/malo stojí 2. pád: pet jezer, veliko gor."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-08-g1-d1",
+          "kind": "choice",
+          "prompt": "Poleti radi hodimo po ___.",
+          "cs": "V létě rádi chodíme po horách.",
+          "options": [
+            "gorah",
+            "gorih",
+            "gore"
+          ],
+          "answer": 0,
+          "explain": "6. pád množného čísla ženského rodu: -ah (po gorah)."
+        },
+        {
+          "id": "a2-08-g1-d2",
+          "kind": "fill",
+          "prompt": "V Julijskih Alpah je veliko ___ (jezero).",
+          "cs": "V Julských Alpách je mnoho jezer.",
+          "answers": [
+            "jezer"
+          ],
+          "explain": "Po „veliko“ stojí 2. pád množného čísla: jezer."
+        },
+        {
+          "id": "a2-08-g1-d3",
+          "kind": "choice",
+          "prompt": "V ___ živijo medvedi.",
+          "cs": "V lesích žijí medvědi.",
+          "options": [
+            "gozdovih",
+            "gozdih",
+            "gozdah"
+          ],
+          "answer": 0,
+          "explain": "gozd má v množném čísle -ov-: v gozdovih."
+        },
+        {
+          "id": "a2-08-g1-d4",
+          "kind": "fill",
+          "prompt": "Slovenija ima veliko lepih ___ (reka).",
+          "cs": "Slovinsko má mnoho krásných řek.",
+          "answers": [
+            "rek"
+          ],
+          "explain": "2. pád množného čísla: rek (jako české řek)."
+        },
+        {
+          "id": "a2-08-g1-d5",
+          "kind": "order",
+          "words": [
+            "ob",
+            "Sprehajali",
+            "smo",
+            "se",
+            "jezerih"
+          ],
+          "answer": "Sprehajali smo se ob jezerih",
+          "cs": "Procházeli jsme se kolem jezer."
+        },
+        {
+          "id": "a2-08-g1-d6",
+          "kind": "choice",
+          "prompt": "Z vrha vidimo visoke ___.",
+          "cs": "Z vrcholu vidíme vysoké hory.",
+          "options": [
+            "gore",
+            "gor",
+            "gorah"
+          ],
+          "answer": 0,
+          "explain": "4. pád množného čísla ženského rodu: gore."
+        },
+        {
+          "id": "a2-08-g1-d7",
+          "kind": "fill",
+          "prompt": "Na izletu smo videli tri ___ (slap).",
+          "cs": "Na výletě jsme viděli tři vodopády.",
+          "answers": [
+            "slape"
+          ],
+          "explain": "Po číslovce tri stojí 4. pád množného čísla; mužský rod končí na -e: slape."
+        },
+        {
+          "id": "a2-08-g1-d8",
+          "kind": "choice",
+          "prompt": "Med ___ je majhna vas.",
+          "cs": "Mezi kopci je malá vesnice.",
+          "options": [
+            "hribi",
+            "hribih",
+            "hribov"
+          ],
+          "answer": 0,
+          "explain": "Po „med“ (kde?) stojí 7. pád: med hribi."
+        }
+      ]
+    },
+    {
+      "id": "a2-08-g2",
+      "title": "Duál podstatných jmen a sloves – rozšíření",
+      "body": [
+        {
+          "p": "Když jde o **dvě** věci nebo **dva** lidi, slovinština používá duál (dvojino). Prakticky ho nejčastěji potřebuješ po číslovce **dva / dve**, se zájmeny **midva, vidva, onadva** a u sloves."
+        },
+        {
+          "table": [
+            [
+              "pád",
+              "m. (gozd)",
+              "ž. (gora)",
+              "s. (jezero)"
+            ],
+            [
+              "1./4.",
+              "dva gozdova",
+              "dve gori",
+              "dve jezeri"
+            ],
+            [
+              "2.",
+              "dveh gozdov",
+              "dveh gor",
+              "dveh jezer"
+            ],
+            [
+              "3./7.",
+              "(z) dvema gozdovoma",
+              "(z) dvema gorama",
+              "(z) dvema jezeroma"
+            ],
+            [
+              "6.",
+              "v dveh gozdovih",
+              "v dveh gorah",
+              "ob dveh jezerih"
+            ]
+          ]
+        },
+        {
+          "p": "Slovesa: **midva sva**, **vidva sta**, **onadva sta**. V minulém čase má příčestí v mužském rodě koncovku **-a**, v ženském **-i**: midva sva šl**a** (muži nebo smíšená dvojice), midve sva šl**i** (dvě ženy), onidve sta bil**i**."
+        },
+        {
+          "ex": [
+            [
+              "Z možem sva šla na Triglav.",
+              "S manželem jsme šli na Triglav."
+            ],
+            [
+              "Na Gorenjskem sta dve znani jezeri.",
+              "Na Gorenjsku jsou dvě známá jezera."
+            ],
+            [
+              "V dveh dneh sva prišla na vrh.",
+              "Za dva dny jsme došli na vrchol."
+            ],
+            [
+              "Pred dvema letoma sva bila na Bledu.",
+              "Před dvěma lety jsme byli na Bledu."
+            ]
+          ]
+        },
+        {
+          "tip": "Typicky slovinské: „Z možem sva …“ = „Já a manžel jsme …“ – sloveso je v duálu, protože jde o dva lidi. Česky by bylo množné číslo."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-08-g2-d1",
+          "kind": "choice",
+          "prompt": "Iz koče sva videla dve ___.",
+          "cs": "Z chaty jsme viděli dvě hory.",
+          "options": [
+            "gori",
+            "gore",
+            "gora"
+          ],
+          "answer": 0,
+          "explain": "Duál ženského rodu: dve gori."
+        },
+        {
+          "id": "a2-08-g2-d2",
+          "kind": "fill",
+          "prompt": "Na izletu smo videli dve ___ (jezero).",
+          "cs": "Na výletě jsme viděli dvě jezera.",
+          "answers": [
+            "jezeri"
+          ],
+          "explain": "Duál středního rodu: dve jezeri."
+        },
+        {
+          "id": "a2-08-g2-d3",
+          "kind": "choice",
+          "prompt": "Z ženo ___ šla na Triglav.",
+          "cs": "S ženou jsme šli na Triglav.",
+          "options": [
+            "sva",
+            "smo",
+            "sta"
+          ],
+          "answer": 0,
+          "explain": "Jde o dva lidi (já + žena), proto duál: sva."
+        },
+        {
+          "id": "a2-08-g2-d4",
+          "kind": "fill",
+          "prompt": "Onidve sta ___ (iti) v gore.",
+          "cs": "Ony dvě šly na hory.",
+          "answers": [
+            "šli"
+          ],
+          "explain": "Duál ženského rodu v minulém čase: -i (šli)."
+        },
+        {
+          "id": "a2-08-g2-d5",
+          "kind": "choice",
+          "prompt": "V ___ dneh sva prišla na vrh.",
+          "cs": "Za dva dny jsme došli na vrchol.",
+          "options": [
+            "dveh",
+            "dva",
+            "dvema"
+          ],
+          "answer": 0,
+          "explain": "6. pád duálu: v dveh dneh."
+        },
+        {
+          "id": "a2-08-g2-d6",
+          "kind": "order",
+          "words": [
+            "Pred",
+            "dvema",
+            "letoma",
+            "sva",
+            "bila",
+            "na",
+            "Bledu"
+          ],
+          "answer": "Pred dvema letoma sva bila na Bledu",
+          "cs": "Před dvěma lety jsme (my dva) byli na Bledu."
+        },
+        {
+          "id": "a2-08-g2-d7",
+          "kind": "choice",
+          "prompt": "Okoli vasi sta dva ___.",
+          "cs": "Kolem vesnice jsou dva lesy.",
+          "options": [
+            "gozdova",
+            "gozdovi",
+            "gozda"
+          ],
+          "answer": 0,
+          "explain": "Duál mužského rodu: dva gozdova (s -ov-)."
+        },
+        {
+          "id": "a2-08-g2-d8",
+          "kind": "fill",
+          "prompt": "Ali ___ vidva že bila na Triglavu?",
+          "cs": "Byli jste (vy dva) už na Triglavu?",
+          "answers": [
+            "sta"
+          ],
+          "explain": "Vidva sta – 2. osoba duálu."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a2-08-r1",
+      "title": "Slovenija v malem",
+      "text": "Slovenija je majhna država, vendar ima zelo raznoliko naravo. Na severozahodu so Julijske Alpe z najvišjo goro Triglavom (2864 m). Triglav je tudi na slovenskem grbu in zastavi. Okoli njega je Triglavski narodni park, edini narodni park v državi. Na Gorenjskem sta dve znani jezeri, Blejsko in Bohinjsko. Na jugozahodu sta Notranjska in Kras, kjer je pod zemljo veliko jam. Najbolj znana je Postojnska jama. Na Primorskem ima Slovenija kratko obalo ob Jadranskem morju z mesti Koper, Izola in Piran. Na vzhodu leži Štajerska z vinogradi in Mariborom, na severovzhodu pa ravno Prekmurje. Najdaljša reka je Sava, ki teče od Alp do Hrvaške. Več kot polovico Slovenije pokrivajo gozdovi. V njih živijo tudi medvedi, volkovi in risi.",
+      "glossary": [
+        {
+          "t": "raznolik",
+          "s": "rozmanitý"
+        },
+        {
+          "t": "grb",
+          "s": "znak (státní)"
+        },
+        {
+          "t": "zastava",
+          "s": "vlajka"
+        },
+        {
+          "t": "vinograd",
+          "s": "vinice"
+        },
+        {
+          "t": "raven",
+          "s": "rovný, plochý"
+        },
+        {
+          "t": "ris",
+          "s": "rys"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kako visok je Triglav?",
+          "options": [
+            "1864 m",
+            "2864 m",
+            "3864 m"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Katera jama je najbolj znana?",
+          "options": [
+            "Blejska jama",
+            "Postojnska jama",
+            "Triglavska jama"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Katera reka je najdaljša?",
+          "options": [
+            "Sava",
+            "Drava",
+            "Ljubljanica"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Koliko Slovenije pokrivajo gozdovi?",
+          "options": [
+            "Manj kot četrtino",
+            "Več kot polovico",
+            "Skoraj vso"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Slovinsko je malý stát, ale má velmi rozmanitou přírodu. Na severozápadě jsou Julské Alpy s nejvyšší horou Triglavem (2864 m). Triglav je také na slovinském státním znaku a vlajce. Kolem něj je Triglavský národní park, jediný národní park v zemi. Na Gorenjsku jsou dvě známá jezera, Bledské a Bohinjské. Na jihozápadě jsou Notranjsko a Kras, kde je pod zemí mnoho jeskyní. Nejznámější je Postojenská jeskyně. V Přímoří má Slovinsko krátké pobřeží u Jaderského moře s městy Koper, Izola a Piran. Na východě leží Štýrsko s vinicemi a Mariborem, na severovýchodě pak rovinaté Zámuří (Prekmurje). Nejdelší řekou je Sáva, která teče od Alp až do Chorvatska. Více než polovinu Slovinska pokrývají lesy. Žijí v nich i medvědi, vlci a rysové."
+    },
+    {
+      "id": "a2-08-r2",
+      "title": "Na Triglav",
+      "text": "Marko in Jana živita v Radovljici. Lani avgusta sta se končno odločila, da gresta na Triglav. Zgodaj zjutraj sta se z avtom odpeljala na Pokljuko, na Rudno polje. Od tam sta hodila skoraj šest ur do Triglavskega doma na Kredarici. Pot ni bila težka, bila pa je dolga. Na poti sta videla gamse in veliko planinskih rož. V koči je bilo veliko ljudi, zato sta spala v skupni sobi. Naslednje jutro sta vstala ob petih in v dveh urah prišla na vrh. Zadnji del poti je zelo strm, zato sta imela čelado in samovarovalni komplet. Na vrhu sta stala pri Aljaževem stolpu in gledala gore, doline in oblake pod seboj. Jana je rekla: »Zdaj sva prava Slovenca!« Pravijo namreč, da mora vsak Slovenec vsaj enkrat v življenju na Triglav. Domov sta prišla utrujena, a zelo srečna.",
+      "glossary": [
+        {
+          "t": "odločiti se",
+          "s": "rozhodnout se"
+        },
+        {
+          "t": "odpeljati se",
+          "s": "odjet"
+        },
+        {
+          "t": "skupna soba",
+          "s": "společná noclehárna"
+        },
+        {
+          "t": "čelada",
+          "s": "helma, přilba"
+        },
+        {
+          "t": "samovarovalni komplet",
+          "s": "ferratový set"
+        },
+        {
+          "t": "namreč",
+          "s": "totiž"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Od kod sta Marko in Jana začela hoditi?",
+          "options": [
+            "Z Rudnega polja",
+            "Iz Bohinja",
+            "Iz Radovljice"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Katere živali sta videla na poti?",
+          "options": [
+            "Medvede",
+            "Gamse",
+            "Volkove"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kje sta spala?",
+          "options": [
+            "V hotelu na Bledu",
+            "V Triglavskem domu na Kredarici",
+            "V šotoru"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kaj pravijo o Slovencih in Triglavu?",
+          "options": [
+            "Da mora vsak Slovenec vsaj enkrat na Triglav",
+            "Da Slovenci ne hodijo v gore",
+            "Da je Triglav prenevaren"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "Marko a Jana bydlí v Radovljici. Loni v srpnu se konečně rozhodli, že půjdou na Triglav. Brzy ráno odjeli autem na Pokljuku, na Rudno polje. Odtamtud šli skoro šest hodin k Triglavské chatě na Kredarici. Cesta nebyla těžká, ale byla dlouhá. Cestou viděli kamzíky a spoustu horských květin. Na chatě bylo hodně lidí, a tak spali ve společné noclehárně. Druhý den ráno vstali v pět a za dvě hodiny došli na vrchol. Poslední úsek cesty je velmi příkrý, proto měli helmu a ferratový set. Na vrcholu stáli u Aljažovy věže a dívali se na hory, údolí a mraky pod sebou. Jana řekla: „Teď jsme opravdoví Slovinci!“ Říká se totiž, že každý Slovinec musí aspoň jednou v životě na Triglav. Domů se vrátili unavení, ale velmi šťastní."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a2-08-s1",
+      "task": "Popiš svůj oblíbený výlet ve Slovinsku: kam jsi šla, s kým, co jste viděli. Pokud jste byli dva, použij duál. (5–6 vět)",
+      "useful": [
+        "Lani sva šla …",
+        "Z možem / s prijateljico sva …",
+        "Videla sva …",
+        "Z vrha je bil lep razgled na …"
+      ],
+      "model": "Lani poleti sva šla z možem na Stol. Pot je bila dolga in strma, hodila sva skoraj štiri ure. Na poti sva videla gamse. Z vrha je bil lep razgled na vso Gorenjsko. Domov sva prišla utrujena, a vesela."
+    },
+    {
+      "id": "a2-08-s2",
+      "task": "Představ kraj, kde bydlíš (např. Gorenjsko): hory, jezera, řeky, města a co tam lidé dělají. (5 vět)",
+      "useful": [
+        "Živim na Gorenjskem.",
+        "Tu so …",
+        "Najbolj znano jezero je …",
+        "Ljudje radi …"
+      ],
+      "model": "Živim na Gorenjskem, v Radovljici. Na severu so Karavanke, na zahodu pa Julijske Alpe. Blizu sta dve znani jezeri, Blejsko in Bohinjsko. Pod Radovljico teče Sava. Ljudje tu radi hodijo v hribe, poleti se kopajo, pozimi pa smučajo."
+    },
+    {
+      "id": "a2-08-s3",
+      "task": "Domlouváš se s kamarádkou na túře: navrhni cíl, den, jak dlouho trvá cesta a co si vzít s sebou.",
+      "useful": [
+        "Gremo v soboto na …?",
+        "Kako dolgo traja pot?",
+        "Kaj naj vzamem s seboj?",
+        "Če bo lepo vreme, …"
+      ],
+      "model": "Ali greva v soboto na Šmarjetno goro? Pot iz Kranja traja približno eno uro. Vzemi s seboj vodo, malico in jakno, ker je na vrhu lahko mrzlo. Če bo deževalo, greva raje v nedeljo."
+    }
+  ]
+}

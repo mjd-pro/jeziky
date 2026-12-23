@@ -1,0 +1,1123 @@
+{
+  "id": "a1-10",
+  "level": "A1",
+  "order": 10,
+  "title": {
+    "t": "Telo in počutje",
+    "s": "Tělo a jak se cítíš"
+  },
+  "intro": "Části těla, jak se cítíš a základní slova k nemoci – co říct u lékaře nebo v lékárně. Naučíš se krátká zájmena (Boli me glava, Slabo mi je) a vazbu rad + sloveso, která je skoro stejná jako v češtině.",
+  "items": [
+    {
+      "id": "a1-10-001",
+      "kind": "word",
+      "t": "telo",
+      "s": "tělo",
+      "pos": "noun",
+      "g": "n",
+      "forms": "telo, telesa",
+      "ex": {
+        "t": "Po plavanju me boli vse telo.",
+        "s": "Po plavání mě bolí celé tělo."
+      },
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "a1-10-002",
+      "kind": "word",
+      "t": "glava",
+      "s": "hlava",
+      "pos": "noun",
+      "g": "f",
+      "forms": "glava, glave",
+      "n": "České h = slovinské g: hlava – glava.",
+      "ex": {
+        "t": "Pozimi nosim kapo na glavi.",
+        "s": "V zimě nosím na hlavě čepici."
+      },
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "a1-10-003",
+      "kind": "word",
+      "t": "obraz",
+      "s": "obličej",
+      "pos": "noun",
+      "g": "m",
+      "forms": "obraz, obraza",
+      "ex": {
+        "t": "Zjutraj si umijem obraz z mrzlo vodo.",
+        "s": "Ráno si umyju obličej studenou vodou."
+      },
+      "ff": {
+        "cs": "obraz",
+        "cs_means": "slika"
+      },
+      "tags": [
+        "body",
+        "false-friend"
+      ]
+    },
+    {
+      "id": "a1-10-004",
+      "kind": "word",
+      "t": "oko",
+      "s": "oko",
+      "pos": "noun",
+      "g": "n",
+      "forms": "oko, očesa",
+      "n": "Množné číslo: oči (ženský rod) – lepe oči.",
+      "ex": {
+        "t": "Hčerka ima modre oči.",
+        "s": "Dcera má modré oči."
+      },
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "a1-10-005",
+      "kind": "word",
+      "t": "uho",
+      "s": "ucho",
+      "pos": "noun",
+      "g": "n",
+      "forms": "uho, ušesa",
+      "n": "Množné číslo: ušesa.",
+      "ex": {
+        "t": "Otroka boli uho.",
+        "s": "Dítě bolí ucho."
+      },
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "a1-10-006",
+      "kind": "word",
+      "t": "nos",
+      "s": "nos",
+      "pos": "noun",
+      "g": "m",
+      "forms": "nos, nosu",
+      "ex": {
+        "t": "Imam zamašen nos.",
+        "s": "Mám ucpaný nos."
+      },
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "a1-10-007",
+      "kind": "word",
+      "t": "usta",
+      "s": "ústa",
+      "pos": "noun",
+      "g": "pl",
+      "forms": "usta, ust",
+      "ex": {
+        "t": "Odprite usta, prosim.",
+        "s": "Otevřete ústa, prosím."
+      },
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "a1-10-008",
+      "kind": "word",
+      "t": "zob",
+      "s": "zub",
+      "pos": "noun",
+      "g": "m",
+      "forms": "zob, zoba",
+      "n": "Množné číslo: zobje (1. p.), zobe (4. p.).",
+      "ex": {
+        "t": "Zobe si umivam dvakrat na dan.",
+        "s": "Zuby si čistím dvakrát denně."
+      },
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "a1-10-009",
+      "kind": "word",
+      "t": "vrat",
+      "s": "krk (zvenku), šíje",
+      "pos": "noun",
+      "g": "m",
+      "forms": "vrat, vratu",
+      "n": "Bolest v krku uvnitř (při nachlazení) = boli me grlo.",
+      "ex": {
+        "t": "Ko dolgo sedim pri računalniku, me boli vrat.",
+        "s": "Když dlouho sedím u počítače, bolí mě za krkem."
+      },
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "a1-10-010",
+      "kind": "word",
+      "t": "grlo",
+      "s": "hrdlo, krk (uvnitř)",
+      "pos": "noun",
+      "g": "n",
+      "forms": "grlo, grla",
+      "ex": {
+        "t": "Pij topel čaj, če te boli grlo.",
+        "s": "Pij teplý čaj, jestli tě bolí v krku."
+      },
+      "tags": [
+        "body",
+        "health"
+      ]
+    },
+    {
+      "id": "a1-10-011",
+      "kind": "word",
+      "t": "roka",
+      "s": "ruka, paže",
+      "pos": "noun",
+      "g": "f",
+      "forms": "roka, roke",
+      "ex": {
+        "t": "Daj mi roko.",
+        "s": "Podej mi ruku."
+      },
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "a1-10-012",
+      "kind": "word",
+      "t": "prst",
+      "s": "prst",
+      "pos": "noun",
+      "g": "m",
+      "forms": "prst, prsta",
+      "n": "Pozor: prst v ženském rodě (prst, prsti) znamená hlína, zemina.",
+      "ex": {
+        "t": "Pri kuhanju se pogosto urežem v prst.",
+        "s": "Při vaření se často říznu do prstu."
+      },
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "a1-10-013",
+      "kind": "word",
+      "t": "noga",
+      "s": "noha",
+      "pos": "noun",
+      "g": "f",
+      "forms": "noga, noge",
+      "ex": {
+        "t": "Po teku me bolijo noge.",
+        "s": "Po běhu mě bolí nohy."
+      },
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "a1-10-014",
+      "kind": "word",
+      "t": "koleno",
+      "s": "koleno",
+      "pos": "noun",
+      "g": "n",
+      "forms": "koleno, kolena",
+      "ex": {
+        "t": "Koleno me boli, ko hodim po stopnicah.",
+        "s": "Koleno mě bolí, když chodím po schodech."
+      },
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "a1-10-015",
+      "kind": "word",
+      "t": "hrbet",
+      "s": "záda, hřbet",
+      "pos": "noun",
+      "g": "m",
+      "forms": "hrbet, hrbta",
+      "n": "Na rozdíl od češtiny je to jednotné číslo: boli me hrbet = bolí mě záda.",
+      "ex": {
+        "t": "Imam težave s hrbtom.",
+        "s": "Mám problémy se zády."
+      },
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "a1-10-016",
+      "kind": "word",
+      "t": "trebuh",
+      "s": "břicho",
+      "pos": "noun",
+      "g": "m",
+      "forms": "trebuh, trebuha",
+      "n": "Neutrální slovo, ne hrubé jako české „břich“.",
+      "ex": {
+        "t": "Po kosilu me boli trebuh.",
+        "s": "Po obědě mě bolí břicho."
+      },
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "a1-10-017",
+      "kind": "word",
+      "t": "srce",
+      "s": "srdce",
+      "pos": "noun",
+      "g": "n",
+      "forms": "srce, srca",
+      "ex": {
+        "t": "Srce mi hitro bije.",
+        "s": "Srdce mi rychle bije."
+      },
+      "tags": [
+        "body"
+      ]
+    },
+    {
+      "id": "a1-10-019",
+      "kind": "word",
+      "t": "zdravilo",
+      "s": "lék",
+      "pos": "noun",
+      "g": "n",
+      "forms": "zdravilo, zdravila",
+      "ex": {
+        "t": "To zdravilo jemljite trikrat na dan.",
+        "s": "Tento lék berte třikrát denně."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a1-10-021",
+      "kind": "word",
+      "t": "bolan",
+      "s": "nemocný",
+      "pos": "adj",
+      "forms": "bolan, bolna, bolno",
+      "ex": {
+        "t": "Danes sem bolan, ne grem v službo.",
+        "s": "Dnes jsem nemocný, nejdu do práce."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a1-10-022",
+      "kind": "word",
+      "t": "zdrav",
+      "s": "zdravý",
+      "pos": "adj",
+      "forms": "zdrav, zdrava, zdravo",
+      "ex": {
+        "t": "Moj sin je spet zdrav.",
+        "s": "Můj syn je zase zdravý."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a1-10-023",
+      "kind": "word",
+      "t": "utrujen",
+      "s": "unavený",
+      "pos": "adj",
+      "forms": "utrujen, utrujena, utrujeno",
+      "ex": {
+        "t": "Zvečer sem zelo utrujena.",
+        "s": "Večer jsem velmi unavená."
+      },
+      "tags": [
+        "feeling"
+      ]
+    },
+    {
+      "id": "a1-10-024",
+      "kind": "word",
+      "t": "prehlad",
+      "s": "nachlazení",
+      "pos": "noun",
+      "g": "m",
+      "forms": "prehlad, prehlada",
+      "ex": {
+        "t": "Imam prehlad, zato ostanem doma.",
+        "s": "Jsem nachlazená, tak zůstanu doma."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a1-10-025",
+      "kind": "word",
+      "t": "gripa",
+      "s": "chřipka",
+      "pos": "noun",
+      "g": "f",
+      "forms": "gripa, gripe",
+      "ex": {
+        "t": "Pozimi ima veliko ljudi gripo.",
+        "s": "V zimě má hodně lidí chřipku."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a1-10-026",
+      "kind": "word",
+      "t": "vročina",
+      "s": "horečka; horko, vedro",
+      "pos": "noun",
+      "g": "f",
+      "forms": "vročina, vročine",
+      "n": "U nemoci = horečka (imam vročino), o počasí = vedro.",
+      "ex": {
+        "t": "Otrok ima vročino.",
+        "s": "Dítě má horečku."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a1-10-027",
+      "kind": "word",
+      "t": "bolečina",
+      "s": "bolest",
+      "pos": "noun",
+      "g": "f",
+      "forms": "bolečina, bolečine",
+      "ex": {
+        "t": "Imam hude bolečine v hrbtu.",
+        "s": "Mám silné bolesti zad."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a1-10-028",
+      "kind": "word",
+      "t": "kašljati",
+      "s": "kašlat",
+      "pos": "verb",
+      "forms": "kašljati, kašljam",
+      "ex": {
+        "t": "Ponoči veliko kašljam.",
+        "s": "V noci hodně kašlu."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a1-10-029",
+      "kind": "word",
+      "t": "kihati",
+      "s": "kýchat",
+      "pos": "verb",
+      "forms": "kihati, kiham",
+      "ex": {
+        "t": "Spomladi veliko kiham.",
+        "s": "Na jaře hodně kýchám."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a1-10-030",
+      "kind": "word",
+      "t": "boleti",
+      "s": "bolet",
+      "pos": "verb",
+      "forms": "boleti, boli",
+      "n": "Používá se hlavně ve 3. osobě: boli me glava, bolijo me noge.",
+      "ex": {
+        "t": "Bolijo me zobje.",
+        "s": "Bolí mě zuby."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a1-10-031",
+      "kind": "word",
+      "t": "počutiti se",
+      "s": "cítit se",
+      "pos": "verb",
+      "forms": "počutiti se, počutim se",
+      "ex": {
+        "t": "Danes se počutim dobro.",
+        "s": "Dnes se cítím dobře."
+      },
+      "tags": [
+        "feeling"
+      ]
+    },
+    {
+      "id": "a1-10-032",
+      "kind": "word",
+      "t": "rad",
+      "s": "rád",
+      "pos": "adj",
+      "forms": "rad, rada, rado",
+      "n": "Rad + sloveso = dělat něco rád: rad berem = rád čtu.",
+      "ex": {
+        "t": "Rada plavam v jezeru.",
+        "s": "Ráda plavu v jezeře."
+      },
+      "tags": [
+        "feeling"
+      ]
+    },
+    {
+      "id": "a1-10-033",
+      "kind": "word",
+      "t": "marati",
+      "s": "mít rád (hlavně v záporu: ne maram = nemám rád)",
+      "pos": "verb",
+      "forms": "marati, maram",
+      "n": "Po záporu 2. pád: ne maram mleka.",
+      "ex": {
+        "t": "Ne maram mleka.",
+        "s": "Nemám rád mléko."
+      },
+      "tags": [
+        "feeling"
+      ]
+    },
+    {
+      "id": "a1-10-034",
+      "kind": "word",
+      "t": "slabo",
+      "s": "špatně",
+      "pos": "adv",
+      "ex": {
+        "t": "Ponoči slabo spim.",
+        "s": "V noci špatně spím."
+      },
+      "tags": [
+        "feeling"
+      ]
+    },
+    {
+      "id": "a1-10-035",
+      "kind": "phrase",
+      "t": "Kako se počutiš?",
+      "s": "Jak se cítíš?",
+      "pos": "phrase",
+      "n": "Vykání: Kako se počutite?",
+      "tags": [
+        "feeling"
+      ]
+    },
+    {
+      "id": "a1-10-036",
+      "kind": "phrase",
+      "t": "Ne počutim se dobro.",
+      "s": "Necítím se dobře.",
+      "pos": "phrase",
+      "alt": [
+        "Ne počutim se najbolje."
+      ],
+      "tags": [
+        "feeling",
+        "health"
+      ]
+    },
+    {
+      "id": "a1-10-037",
+      "kind": "phrase",
+      "t": "Boli me glava.",
+      "s": "Bolí mě hlava.",
+      "pos": "phrase",
+      "alt": [
+        "Glava me boli."
+      ],
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a1-10-038",
+      "kind": "phrase",
+      "t": "Slabo mi je.",
+      "s": "Je mi špatně (nevolno).",
+      "pos": "phrase",
+      "tags": [
+        "health",
+        "feeling"
+      ]
+    },
+    {
+      "id": "a1-10-039",
+      "kind": "phrase",
+      "t": "Imam vročino.",
+      "s": "Mám horečku.",
+      "pos": "phrase",
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a1-10-040",
+      "kind": "phrase",
+      "t": "Kaj vas boli?",
+      "s": "Co vás bolí?",
+      "pos": "phrase",
+      "n": "Typická otázka lékaře.",
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a1-10-041",
+      "kind": "phrase",
+      "t": "Hitro ozdravi!",
+      "s": "Brzy se uzdrav!",
+      "pos": "phrase",
+      "n": "Vykání: Hitro ozdravite!",
+      "tags": [
+        "health"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a1-10-g1",
+      "title": "Krátká zájmena v 3. a 4. pádě (Boli me glava, Slabo mi je)",
+      "body": [
+        {
+          "p": "Jako v češtině má slovinština krátké tvary osobních zájmen. Používají se, když zájmeno není zdůrazněné. **Boli me glava** = Bolí mě hlava (4. pád), **Slabo mi je** = Je mi špatně (3. pád)."
+        },
+        {
+          "table": [
+            [
+              "",
+              "4. pád (koho?)",
+              "3. pád (komu?)"
+            ],
+            [
+              "jaz",
+              "me",
+              "mi"
+            ],
+            [
+              "ti",
+              "te",
+              "ti"
+            ],
+            [
+              "on / ono",
+              "ga",
+              "mu"
+            ],
+            [
+              "ona",
+              "jo",
+              "ji"
+            ],
+            [
+              "mi",
+              "nas",
+              "nam"
+            ],
+            [
+              "vi",
+              "vas",
+              "vam"
+            ],
+            [
+              "oni / one",
+              "jih",
+              "jim"
+            ]
+          ]
+        },
+        {
+          "p": "**4. pád** (akuzativ): boli me, zebe me, skrbi me (dělám si starosti). **3. pád** (dativ): slabo mi je, mrzlo mi je, vroče mi je, ni mi všeč."
+        },
+        {
+          "ex": [
+            [
+              "Kje te boli?",
+              "Kde tě to bolí?"
+            ],
+            [
+              "Ano boli grlo.",
+              "Anu bolí v krku."
+            ],
+            [
+              "Marka boli zob. Boli ga že dva dni.",
+              "Marka bolí zub. Bolí ho už dva dny."
+            ],
+            [
+              "Kaj ti je?",
+              "Co ti je?"
+            ],
+            [
+              "Slabo ji je.",
+              "Je jí špatně."
+            ]
+          ]
+        },
+        {
+          "tip": "Krátké zájmeno nestojí na začátku věty (stejně jako v češtině): Boli me glava / Glava me boli, ne *Me boli glava. Pozor na 4. pád ženských jmen: Ana → Ano boli glava."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-10-g1-d1",
+          "kind": "choice",
+          "prompt": "Boli ___ glava.",
+          "cs": "Bolí mě hlava.",
+          "options": [
+            "me",
+            "mi",
+            "jaz"
+          ],
+          "answer": 0,
+          "explain": "Boleti + 4. pád: me."
+        },
+        {
+          "id": "a1-10-g1-d2",
+          "kind": "choice",
+          "prompt": "Slabo ___ je.",
+          "cs": "Je mi špatně.",
+          "options": [
+            "mi",
+            "me",
+            "moj"
+          ],
+          "answer": 0,
+          "explain": "Slabo je + 3. pád: mi."
+        },
+        {
+          "id": "a1-10-g1-d3",
+          "kind": "fill",
+          "prompt": "Kje ___ boli?",
+          "cs": "Kde tě to bolí?",
+          "answers": [
+            "te"
+          ],
+          "explain": "4. pád od ti: te."
+        },
+        {
+          "id": "a1-10-g1-d4",
+          "kind": "choice",
+          "prompt": "Ana je bolna. Boli ___ grlo.",
+          "cs": "Ana je nemocná. Bolí ji v krku.",
+          "options": [
+            "jo",
+            "ji",
+            "ga"
+          ],
+          "answer": 0,
+          "explain": "4. pád od ona: jo. (Ji je 3. pád.)"
+        },
+        {
+          "id": "a1-10-g1-d5",
+          "kind": "fill",
+          "prompt": "Marko ima vročino. Vroče ___ je.",
+          "cs": "Marek má horečku. Je mu horko.",
+          "answers": [
+            "mu"
+          ],
+          "explain": "3. pád od on: mu."
+        },
+        {
+          "id": "a1-10-g1-d6",
+          "kind": "order",
+          "words": [
+            "ti",
+            "Kaj",
+            "je"
+          ],
+          "answer": "Kaj ti je",
+          "cs": "Co ti je?"
+        },
+        {
+          "id": "a1-10-g1-d7",
+          "kind": "order",
+          "words": [
+            "jih",
+            "Ali",
+            "glava",
+            "boli"
+          ],
+          "answer": "Ali jih boli glava",
+          "cs": "Bolí je hlava?"
+        },
+        {
+          "id": "a1-10-g1-d8",
+          "kind": "choice",
+          "prompt": "Babica se slabo počuti. Mrzlo ___ je.",
+          "cs": "Babička se necítí dobře. Je jí zima.",
+          "options": [
+            "ji",
+            "jo",
+            "mu"
+          ],
+          "answer": 0,
+          "explain": "3. pád od ona: ji."
+        }
+      ]
+    },
+    {
+      "id": "a1-10-g2",
+      "title": "Rad + sloveso (rad berem, ne maram)",
+      "body": [
+        {
+          "p": "Slovinské **rad** funguje skoro stejně jako české **rád**: rad berem = rád čtu, rada plavam = ráda plavu. Rad se shoduje s podmětem v rodě a čísle – a slovinština má i **duál**."
+        },
+        {
+          "table": [
+            [
+              "",
+              "mužský rod",
+              "ženský rod"
+            ],
+            [
+              "jednotné č.",
+              "rad",
+              "rada"
+            ],
+            [
+              "dvojné č.",
+              "rada",
+              "radi"
+            ],
+            [
+              "množné č.",
+              "radi",
+              "rade"
+            ]
+          ]
+        },
+        {
+          "p": "**Rad imam** + 4. pád = mám rád (věc, člověka): Rad imam kavo. Rada te imam = Mám tě ráda / Miluju tě. **Raje** = raději, **najraje** = nejraději."
+        },
+        {
+          "p": "Zápor: **nerad** (Nerad vstajam zgodaj) nebo **ne maram** + 2. pád: Ne maram mleka. Ne maram hribov."
+        },
+        {
+          "ex": [
+            [
+              "Rad berem.",
+              "Rád čtu."
+            ],
+            [
+              "Peter in Marko rada kolesarita.",
+              "Petr a Marek rádi jezdí na kole."
+            ],
+            [
+              "Raje pijem čaj.",
+              "Raději piju čaj."
+            ],
+            [
+              "Ne maram zime.",
+              "Nemám rád zimu."
+            ]
+          ]
+        },
+        {
+          "tip": "Na rozdíl od češtiny se slovinské rad nepoužívá ve významu „mít radost“: české „Jsem rád, že jsi přišel“ = Vesel sem, da si prišel. Slovosled: obvykle rad imam (Rad imam kavo.), běžné je ale i Imam te rad."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-10-g2-d1",
+          "kind": "choice",
+          "prompt": "Ana ___ plava.",
+          "cs": "Ana ráda plave.",
+          "options": [
+            "rada",
+            "rad",
+            "radi"
+          ],
+          "answer": 0,
+          "explain": "Ženský rod, jednotné číslo: rada."
+        },
+        {
+          "id": "a1-10-g2-d2",
+          "kind": "fill",
+          "prompt": "Peter in Marko ___ hodita v hribe.",
+          "cs": "Petr a Marek rádi chodí na hory.",
+          "answers": [
+            "rada"
+          ],
+          "explain": "Dva muži = duál mužského rodu: rada."
+        },
+        {
+          "id": "a1-10-g2-d3",
+          "kind": "choice",
+          "prompt": "Otroci ___ jedo sladoled.",
+          "cs": "Děti rády jedí zmrzlinu.",
+          "options": [
+            "radi",
+            "rade",
+            "rad"
+          ],
+          "answer": 0,
+          "explain": "Otroci je mužský rod, množné číslo: radi."
+        },
+        {
+          "id": "a1-10-g2-d4",
+          "kind": "order",
+          "words": [
+            "imam",
+            "Rad",
+            "čaj"
+          ],
+          "answer": "Rad imam čaj",
+          "cs": "Mám rád čaj."
+        },
+        {
+          "id": "a1-10-g2-d5",
+          "kind": "fill",
+          "prompt": "Ne ___ mleka.",
+          "cs": "Nemám rád mléko.",
+          "answers": [
+            "maram"
+          ],
+          "explain": "Ne maram + 2. pád (mleka)."
+        },
+        {
+          "id": "a1-10-g2-d6",
+          "kind": "choice",
+          "prompt": "Jaz rad berem, moja žena pa ___ gleda filme.",
+          "cs": "Já rád čtu, ale moje žena raději kouká na filmy.",
+          "options": [
+            "raje",
+            "radi",
+            "rad"
+          ],
+          "answer": 0,
+          "explain": "Raději = raje. (Tvar rada by tu byl také možný, ale znamenal by „ráda“, ne „raději“.)"
+        },
+        {
+          "id": "a1-10-g2-d7",
+          "kind": "order",
+          "words": [
+            "te",
+            "Rada",
+            "imam"
+          ],
+          "answer": "Rada te imam",
+          "cs": "Mám tě ráda."
+        },
+        {
+          "id": "a1-10-g2-d8",
+          "kind": "choice",
+          "prompt": "Moja sestra in jaz ___ kuhava.",
+          "cs": "Moje sestra a já rády vaříme.",
+          "options": [
+            "radi",
+            "rada",
+            "rade"
+          ],
+          "answer": 0,
+          "explain": "Dvě ženy = duál ženského rodu: radi."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a1-10-r1",
+      "title": "Pri zdravniku v Kranju",
+      "text": "A: Dober dan. Izvolite, sedite. Kaj vas boli?\nB: Dober dan. Že tri dni me boli grlo in glava.\nA: Imate vročino?\nB: Da, zjutraj imam 38 stopinj. Ponoči veliko kašljam in slabo spim.\nA: Odprite usta, prosim. … Grlo je rdeče. To je prehlad, ni gripa.\nB: Kaj moram narediti?\nA: Pijte veliko čaja in počivajte. To zdravilo vzemite trikrat na dan. Lekarna je v pritličju.\nB: Hvala lepa. Nasvidenje.\nA: Nasvidenje in hitro ozdravite!",
+      "glossary": [
+        {
+          "t": "izvolite, sedite",
+          "s": "prosím, posaďte se"
+        },
+        {
+          "t": "rdeč",
+          "s": "červený"
+        },
+        {
+          "t": "moram",
+          "s": "musím"
+        },
+        {
+          "t": "počivajte",
+          "s": "odpočívejte"
+        },
+        {
+          "t": "pritličje",
+          "s": "přízemí"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kaj boli pacienta?",
+          "options": [
+            "Noga in hrbet",
+            "Grlo in glava",
+            "Trebuh"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Koliko časa je že bolan?",
+          "options": [
+            "Tri dni",
+            "En teden",
+            "En dan"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kaj ima pacient?",
+          "options": [
+            "Gripo",
+            "Prehlad",
+            "Nič"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kolikokrat na dan mora vzeti zdravilo?",
+          "options": [
+            "Enkrat",
+            "Dvakrat",
+            "Trikrat"
+          ],
+          "answer": 2
+        }
+      ],
+      "translation": "A: Dobrý den. Prosím, posaďte se. Co vás bolí?\nB: Dobrý den. Už tři dny mě bolí v krku a hlava.\nA: Máte horečku?\nB: Ano, ráno mám 38 stupňů. V noci hodně kašlu a špatně spím.\nA: Otevřete ústa, prosím. … Krk je červený. Je to nachlazení, ne chřipka.\nB: Co mám dělat?\nA: Pijte hodně čaje a odpočívejte. Tento lék berte třikrát denně. Lékárna je v přízemí.\nB: Děkuju pěkně. Na shledanou.\nA: Na shledanou a brzy se uzdravte!"
+    },
+    {
+      "id": "a1-10-r2",
+      "title": "Kaj rada počne Maja",
+      "text": "Maja živi v Radovljici in dela v Ljubljani. Vsak dan se vozi z vlakom, zato je zvečer pogosto utrujena. Ob vikendih pa se počuti odlično. Rada hodi v hribe in rada plava v Blejskem jezeru. Njen mož Tomaž ne mara hribov, raje kolesari. Oba rada kuhata. V nedeljo zvečer Maja in Tomaž skupaj gledata film. Danes Maja ne gre v hribe, ker jo boli koleno. Ni ji všeč, ampak počiva doma in bere knjigo.",
+      "glossary": [
+        {
+          "t": "se vozi z vlakom",
+          "s": "jezdí vlakem"
+        },
+        {
+          "t": "odlično",
+          "s": "výborně"
+        },
+        {
+          "t": "kolesariti",
+          "s": "jezdit na kole"
+        },
+        {
+          "t": "oba",
+          "s": "oba"
+        },
+        {
+          "t": "ni ji všeč",
+          "s": "nelíbí se jí to"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kje dela Maja?",
+          "options": [
+            "V Radovljici",
+            "V Ljubljani",
+            "Na Bledu"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Česa Tomaž ne mara?",
+          "options": [
+            "Hribov",
+            "Kolesarjenja",
+            "Kuhanja"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Zakaj Maja danes ne gre v hribe?",
+          "options": [
+            "Ker dežuje",
+            "Ker jo boli koleno",
+            "Ker dela"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kaj rada delata oba?",
+          "options": [
+            "Kuhata",
+            "Plavata",
+            "Smučata"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "Maja bydlí v Radovljici a pracuje v Lublani. Každý den jezdí vlakem, a proto je večer často unavená. O víkendech se ale cítí výborně. Ráda chodí na hory a ráda plave v Bledském jezeře. Její muž Tomaž nemá rád hory, raději jezdí na kole. Oba rádi vaří. V neděli večer se Maja a Tomaž spolu dívají na film. Dnes Maja nejde na hory, protože ji bolí koleno. Nelíbí se jí to, ale odpočívá doma a čte knihu."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a1-10-s1",
+      "task": "Jsi u lékaře. Popiš, co tě bolí, jak dlouho a jak se cítíš. (4–5 vět)",
+      "useful": [
+        "Boli me …",
+        "Že … dni …",
+        "Imam vročino / prehlad.",
+        "Ne počutim se dobro.",
+        "Ponoči slabo spim."
+      ],
+      "model": "Dober dan. Ne počutim se dobro. Že dva dni me boli glava in grlo. Imam vročino in veliko kašljam. Ponoči slabo spim."
+    },
+    {
+      "id": "a1-10-s2",
+      "task": "Voláš do práce, že jsi nemocná a nepřijdeš. Řekni, co ti je. (3–4 věty)",
+      "useful": [
+        "Danes sem bolna.",
+        "Ne morem priti v službo.",
+        "Imam gripo / prehlad.",
+        "Grem k zdravniku."
+      ],
+      "model": "Dobro jutro, tukaj Petra. Danes sem bolna, imam vročino in boli me glava. Ne morem priti v službo. Popoldne grem k zdravniku."
+    },
+    {
+      "id": "a1-10-s3",
+      "task": "Co děláš ráda a co nemáš ráda? Řekni aspoň tři věci, které děláš ráda, a dvě, které nemáš ráda. (5 vět)",
+      "useful": [
+        "Rada …",
+        "Najraje …",
+        "Rada imam …",
+        "Ne maram …",
+        "Nerada …"
+      ],
+      "model": "Rada berem in rada hodim v hribe. Najraje plavam v Blejskem jezeru. Rada imam tudi kavo. Ne maram mraza. Nerada vstajam zgodaj."
+    }
+  ]
+}

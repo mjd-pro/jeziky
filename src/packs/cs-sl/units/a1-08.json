@@ -1,0 +1,1109 @@
+{
+  "id": "a1-08",
+  "level": "A1",
+  "order": 8,
+  "title": {
+    "t": "Oblačila in barve",
+    "s": "Oblečení a barvy"
+  },
+  "intro": "Naučíš se pojmenovat oblečení a barvy, nakupovat v obchodě s oblečením a popsat, jak kdo vypadá. V gramatice procvičíš shodu přídavných jmen (nov plašč, nova jakna, novo krilo, nove hlače) a ukazovací zájmena ta, to, tisti.",
+  "items": [
+    {
+      "id": "a1-08-001",
+      "kind": "word",
+      "t": "oblačilo",
+      "s": "oblečení, kus oblečení",
+      "pos": "noun",
+      "g": "n",
+      "forms": "oblačilo, oblačila",
+      "n": "Obvykle v množném čísle: oblačila = oblečení.",
+      "ex": {
+        "t": "Oblačila so v omari.",
+        "s": "Oblečení je ve skříni."
+      },
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "a1-08-002",
+      "kind": "word",
+      "t": "majica",
+      "s": "tričko",
+      "pos": "noun",
+      "g": "f",
+      "forms": "majica, majice",
+      "ex": {
+        "t": "Poleti nosim majico.",
+        "s": "V létě nosím tričko."
+      },
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "a1-08-003",
+      "kind": "word",
+      "t": "srajca",
+      "s": "košile",
+      "pos": "noun",
+      "g": "f",
+      "forms": "srajca, srajce",
+      "ex": {
+        "t": "Luka nosi modro srajco.",
+        "s": "Luka nosí modrou košili."
+      },
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "a1-08-004",
+      "kind": "word",
+      "t": "hlače",
+      "s": "kalhoty",
+      "pos": "noun",
+      "g": "pl",
+      "forms": "hlače, hlač",
+      "n": "Pomnožné podstatné jméno ženského rodu (jako CZ kalhoty): nove hlače, ene hlače.",
+      "ex": {
+        "t": "Te hlače so nove.",
+        "s": "Tyhle kalhoty jsou nové."
+      },
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "a1-08-005",
+      "kind": "word",
+      "t": "krilo",
+      "s": "sukně",
+      "pos": "noun",
+      "g": "n",
+      "forms": "krilo, krila",
+      "n": "Pozor na rod: krilo je středního rodu (to krilo), česká sukně ženského.",
+      "ex": {
+        "t": "Krilo je kratko.",
+        "s": "Sukně je krátká."
+      },
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "a1-08-006",
+      "kind": "word",
+      "t": "obleka",
+      "s": "šaty; oblek",
+      "pos": "noun",
+      "g": "f",
+      "forms": "obleka, obleke",
+      "n": "Obleka jsou dámské šaty i pánský oblek.",
+      "ex": {
+        "t": "Za poroko kupim novo obleko.",
+        "s": "Na svatbu si koupím nové šaty."
+      },
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "a1-08-007",
+      "kind": "word",
+      "t": "jakna",
+      "s": "bunda",
+      "pos": "noun",
+      "g": "f",
+      "forms": "jakna, jakne",
+      "ex": {
+        "t": "Jakna je topla.",
+        "s": "Bunda je teplá."
+      },
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "a1-08-008",
+      "kind": "word",
+      "t": "plašč",
+      "s": "kabát",
+      "pos": "noun",
+      "g": "m",
+      "forms": "plašč, plašča",
+      "ex": {
+        "t": "Plašč visi na hodniku.",
+        "s": "Kabát visí na chodbě."
+      },
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "a1-08-009",
+      "kind": "word",
+      "t": "pulover",
+      "s": "svetr",
+      "pos": "noun",
+      "g": "m",
+      "forms": "pulover, pulovra",
+      "ex": {
+        "t": "Pulover je iz volne.",
+        "s": "Svetr je z vlny."
+      },
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "a1-08-010",
+      "kind": "word",
+      "t": "čevelj",
+      "s": "bota",
+      "pos": "noun",
+      "g": "m",
+      "forms": "čevelj, čevlja",
+      "n": "Množné číslo: čevlji (boty).",
+      "ex": {
+        "t": "Novi čevlji so udobni.",
+        "s": "Nové boty jsou pohodlné."
+      },
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "a1-08-011",
+      "kind": "word",
+      "t": "superga",
+      "s": "teniska",
+      "pos": "noun",
+      "g": "f",
+      "forms": "superga, superge",
+      "n": "Obvykle v množném čísle: superge.",
+      "ex": {
+        "t": "Za sprehod nosim superge.",
+        "s": "Na procházku nosím tenisky."
+      },
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "a1-08-012",
+      "kind": "word",
+      "t": "kapa",
+      "s": "čepice",
+      "pos": "noun",
+      "g": "f",
+      "forms": "kapa, kape",
+      "ex": {
+        "t": "Pozimi nosim kapo.",
+        "s": "V zimě nosím čepici."
+      },
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "a1-08-013",
+      "kind": "word",
+      "t": "šal",
+      "s": "šála",
+      "pos": "noun",
+      "g": "m",
+      "forms": "šal, šala",
+      "ex": {
+        "t": "Šal je mehak.",
+        "s": "Šála je měkká."
+      },
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "a1-08-014",
+      "kind": "word",
+      "t": "torba",
+      "s": "taška, kabelka",
+      "pos": "noun",
+      "g": "f",
+      "forms": "torba, torbe",
+      "ex": {
+        "t": "Torba je zelo draga.",
+        "s": "Kabelka je velmi drahá."
+      },
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "a1-08-015",
+      "kind": "word",
+      "t": "velikost",
+      "s": "velikost",
+      "pos": "noun",
+      "g": "f",
+      "forms": "velikost, velikosti",
+      "n": "U bot se říká spíš številka (číslo).",
+      "ex": {
+        "t": "Velikost M je premajhna.",
+        "s": "Velikost M je moc malá."
+      },
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "a1-08-016",
+      "kind": "word",
+      "t": "nositi",
+      "s": "nosit",
+      "pos": "verb",
+      "forms": "nositi, nosim",
+      "ex": {
+        "t": "Rada nosim krila.",
+        "s": "Ráda nosím sukně."
+      },
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "a1-08-017",
+      "kind": "word",
+      "t": "obleči",
+      "s": "obléct (si)",
+      "pos": "verb",
+      "forms": "obleči, oblečem",
+      "n": "obleči se = obléct se; obleči kaj = obléct si něco.",
+      "ex": {
+        "t": "Kaj naj oblečem?",
+        "s": "Co si mám vzít na sebe?"
+      },
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "a1-08-018",
+      "kind": "word",
+      "t": "pomeriti",
+      "s": "zkusit si (oblečení)",
+      "pos": "verb",
+      "forms": "pomeriti, pomerim",
+      "ex": {
+        "t": "V kabini pomerim tri majice.",
+        "s": "V kabince si zkusím tři trička."
+      },
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "a1-08-019",
+      "kind": "word",
+      "t": "kupiti",
+      "s": "koupit",
+      "pos": "verb",
+      "forms": "kupiti, kupim",
+      "ex": {
+        "t": "Kupim novo jakno.",
+        "s": "Koupím si novou bundu."
+      },
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "a1-08-020",
+      "kind": "word",
+      "t": "stati",
+      "s": "stát (o ceně)",
+      "pos": "verb",
+      "forms": "stati, stanem",
+      "n": "O ceně: stane (stojí). Stát na nohou je stati, stojim.",
+      "ex": {
+        "t": "Koliko stane ta majica?",
+        "s": "Kolik stojí to tričko?"
+      },
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "a1-08-021",
+      "kind": "word",
+      "t": "bel",
+      "s": "bílý",
+      "pos": "adj",
+      "forms": "bel, bela, belo",
+      "ex": {
+        "t": "Sneg je bel.",
+        "s": "Sníh je bílý."
+      },
+      "tags": [
+        "colours"
+      ]
+    },
+    {
+      "id": "a1-08-022",
+      "kind": "word",
+      "t": "črn",
+      "s": "černý",
+      "pos": "adj",
+      "forms": "črn, črna, črno",
+      "ex": {
+        "t": "Imam črn plašč.",
+        "s": "Mám černý kabát."
+      },
+      "tags": [
+        "colours"
+      ]
+    },
+    {
+      "id": "a1-08-023",
+      "kind": "word",
+      "t": "rdeč",
+      "s": "červený",
+      "pos": "adj",
+      "forms": "rdeč, rdeča, rdeče",
+      "ex": {
+        "t": "Rdeča jakna je na hodniku.",
+        "s": "Červená bunda je na chodbě."
+      },
+      "tags": [
+        "colours"
+      ]
+    },
+    {
+      "id": "a1-08-024",
+      "kind": "word",
+      "t": "moder",
+      "s": "modrý",
+      "pos": "adj",
+      "forms": "moder, modra, modro",
+      "ex": {
+        "t": "Nebo je modro.",
+        "s": "Nebe je modré."
+      },
+      "tags": [
+        "colours"
+      ]
+    },
+    {
+      "id": "a1-08-025",
+      "kind": "word",
+      "t": "zelen",
+      "s": "zelený",
+      "pos": "adj",
+      "forms": "zelen, zelena, zeleno",
+      "ex": {
+        "t": "Trava je zelena.",
+        "s": "Tráva je zelená."
+      },
+      "tags": [
+        "colours"
+      ]
+    },
+    {
+      "id": "a1-08-026",
+      "kind": "word",
+      "t": "rumen",
+      "s": "žlutý",
+      "pos": "adj",
+      "forms": "rumen, rumena, rumeno",
+      "ex": {
+        "t": "Moje superge so rumene.",
+        "s": "Moje tenisky jsou žluté."
+      },
+      "tags": [
+        "colours"
+      ]
+    },
+    {
+      "id": "a1-08-027",
+      "kind": "word",
+      "t": "rjav",
+      "s": "hnědý",
+      "pos": "adj",
+      "forms": "rjav, rjava, rjavo",
+      "ex": {
+        "t": "Eva ima rjave oči.",
+        "s": "Eva má hnědé oči."
+      },
+      "tags": [
+        "colours",
+        "appearance"
+      ]
+    },
+    {
+      "id": "a1-08-028",
+      "kind": "word",
+      "t": "nov",
+      "s": "nový",
+      "pos": "adj",
+      "forms": "nov, nova, novo",
+      "ex": {
+        "t": "Pulover je nov.",
+        "s": "Svetr je nový."
+      },
+      "tags": [
+        "adj"
+      ]
+    },
+    {
+      "id": "a1-08-029",
+      "kind": "word",
+      "t": "drag",
+      "s": "drahý",
+      "pos": "adj",
+      "forms": "drag, draga, drago",
+      "ex": {
+        "t": "Ta plašč je drag.",
+        "s": "Ten kabát je drahý."
+      },
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "a1-08-030",
+      "kind": "word",
+      "t": "poceni",
+      "s": "levný, levně",
+      "pos": "adj",
+      "n": "Nesklonné: plašč je poceni, majice so poceni.",
+      "ex": {
+        "t": "Majice so danes poceni.",
+        "s": "Trička jsou dnes levná."
+      },
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "a1-08-033",
+      "kind": "word",
+      "t": "kratek",
+      "s": "krátký",
+      "pos": "adj",
+      "forms": "kratek, kratka, kratko",
+      "ex": {
+        "t": "Hlače so prekratke.",
+        "s": "Kalhoty jsou moc krátké."
+      },
+      "tags": [
+        "adj"
+      ]
+    },
+    {
+      "id": "a1-08-034",
+      "kind": "word",
+      "t": "dolg",
+      "s": "dlouhý",
+      "pos": "adj",
+      "forms": "dolg, dolga, dolgo",
+      "ex": {
+        "t": "Pozimi nosim dolg plašč.",
+        "s": "V zimě nosím dlouhý kabát."
+      },
+      "tags": [
+        "adj"
+      ]
+    },
+    {
+      "id": "a1-08-035",
+      "kind": "phrase",
+      "t": "Katero velikost imate?",
+      "s": "Jakou máte velikost?",
+      "pos": "phrase",
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "a1-08-036",
+      "kind": "phrase",
+      "t": "Ali lahko pomerim?",
+      "s": "Můžu si to zkusit?",
+      "pos": "phrase",
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "a1-08-037",
+      "kind": "phrase",
+      "t": "Kje je kabina?",
+      "s": "Kde je zkušební kabinka?",
+      "pos": "phrase",
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "a1-08-038",
+      "kind": "phrase",
+      "t": "Imate večjo številko?",
+      "s": "Máte větší číslo?",
+      "pos": "phrase",
+      "n": "Hlavně u bot.",
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "a1-08-039",
+      "kind": "phrase",
+      "t": "To mi je všeč.",
+      "s": "To se mi líbí.",
+      "pos": "phrase",
+      "n": "Pořadí příklonek: mi → je.",
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "a1-08-040",
+      "kind": "phrase",
+      "t": "Ali mi pristaja?",
+      "s": "Sluší mi to?",
+      "pos": "phrase",
+      "tags": [
+        "shopping",
+        "appearance"
+      ]
+    },
+    {
+      "id": "a1-08-041",
+      "kind": "phrase",
+      "t": "Plačam s kartico.",
+      "s": "Zaplatím kartou.",
+      "pos": "phrase",
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "a1-08-042",
+      "kind": "phrase",
+      "t": "Samo gledam, hvala.",
+      "s": "Jen se dívám, děkuju.",
+      "pos": "phrase",
+      "tags": [
+        "shopping"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a1-08-g1",
+      "title": "Přídavná jména – shoda v rodě a čísle",
+      "body": [
+        {
+          "p": "Přídavné jméno se shoduje s podstatným jménem v rodě, čísle a pádu. V 1. pádě jednotného čísla: **m bez koncovky**, **f -a**, **n -o** (po č, š, ž, c, j **-e**)."
+        },
+        {
+          "table": [
+            [
+              "",
+              "m",
+              "f",
+              "n"
+            ],
+            [
+              "ednina",
+              "nov plašč",
+              "nova jakna",
+              "novo krilo"
+            ],
+            [
+              "dvojina",
+              "nova plašča",
+              "novi jakni",
+              "novi krili"
+            ],
+            [
+              "množina",
+              "novi plašči",
+              "nove jakne",
+              "nova krila"
+            ]
+          ]
+        },
+        {
+          "p": "**Hlače** jsou pomnožné jméno ženského rodu: **nove hlače**, **črne hlače** (jako CZ nové kalhoty). Pohyblivé e mizí: kratek → kratka, moder → modra."
+        },
+        {
+          "ex": [
+            [
+              "Plašč je črn, jakna je rdeča, krilo je rdeče.",
+              "Kabát je černý, bunda je červená, sukně je červená."
+            ],
+            [
+              "Imam dve novi majici.",
+              "Mám dvě nová trička."
+            ],
+            [
+              "Hlače so predolge.",
+              "Kalhoty jsou moc dlouhé."
+            ]
+          ]
+        },
+        {
+          "tip": "Na rozdíl od češtiny nemá mužský rod v 1. pádě koncovku -ý: CZ nový, modrý → SL nov, moder. Existuje i „určitý“ tvar na -i (novi plašč = ten nový kabát), zatím ti ale stačí tvar bez koncovky."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-08-g1-d1",
+          "kind": "choice",
+          "prompt": "To je ___ jakna.",
+          "cs": "To je nová bunda.",
+          "options": [
+            "nov",
+            "nova",
+            "novo"
+          ],
+          "answer": 1,
+          "explain": "Jakna je ženského rodu → nova."
+        },
+        {
+          "id": "a1-08-g1-d2",
+          "kind": "choice",
+          "prompt": "Krilo je ___.",
+          "cs": "Sukně je krátká.",
+          "options": [
+            "kratek",
+            "kratka",
+            "kratko"
+          ],
+          "answer": 2,
+          "explain": "Krilo je středního rodu (na rozdíl od CZ sukně) → kratko."
+        },
+        {
+          "id": "a1-08-g1-d3",
+          "kind": "fill",
+          "prompt": "Hlače so ___ (črn).",
+          "cs": "Kalhoty jsou černé.",
+          "answers": [
+            "črne",
+            "crne"
+          ],
+          "explain": "Hlače = ženský rod, množné číslo → črne."
+        },
+        {
+          "id": "a1-08-g1-d4",
+          "kind": "fill",
+          "prompt": "Krilo je ___ (moder).",
+          "cs": "Sukně je modrá.",
+          "answers": [
+            "modro"
+          ],
+          "explain": "Střední rod → -o; pohyblivé e mizí: moder → modro."
+        },
+        {
+          "id": "a1-08-g1-d5",
+          "kind": "fill",
+          "prompt": "Kupim ___ srajco. (bel)",
+          "cs": "Koupím bílou košili.",
+          "answers": [
+            "belo"
+          ],
+          "explain": "Akuzativ ženského rodu: bela srajca → belo srajco."
+        },
+        {
+          "id": "a1-08-g1-d6",
+          "kind": "choice",
+          "prompt": "Čevlji so ___.",
+          "cs": "Boty jsou drahé.",
+          "options": [
+            "drag",
+            "dragi",
+            "drage"
+          ],
+          "answer": 1,
+          "explain": "Čevlji = mužský rod, množné číslo → dragi."
+        },
+        {
+          "id": "a1-08-g1-d7",
+          "kind": "order",
+          "words": [
+            "je",
+            "rdeča",
+            "Majica"
+          ],
+          "answer": "Majica je rdeča",
+          "cs": "Tričko je červené."
+        },
+        {
+          "id": "a1-08-g1-d8",
+          "kind": "choice",
+          "prompt": "Imam dve ___ majici.",
+          "cs": "Mám dvě nová trička.",
+          "options": [
+            "nove",
+            "novi",
+            "nova"
+          ],
+          "answer": 1,
+          "explain": "Dvojina ženského rodu: dve novi majici."
+        }
+      ]
+    },
+    {
+      "id": "a1-08-g2",
+      "title": "Ukazovací zájmena ta, to, tisti",
+      "body": [
+        {
+          "p": "**ta / to** = ten, ta, to (blízko). **tisti / tista / tisto** = tamten, onen (dál)."
+        },
+        {
+          "table": [
+            [
+              "",
+              "ednina",
+              "množina"
+            ],
+            [
+              "m",
+              "ta plašč / tisti plašč",
+              "ti čevlji / tisti čevlji"
+            ],
+            [
+              "f",
+              "ta jakna / tista jakna",
+              "te hlače / tiste hlače"
+            ],
+            [
+              "n",
+              "to krilo / tisto krilo",
+              "ta krila / tista krila"
+            ]
+          ]
+        },
+        {
+          "ex": [
+            [
+              "Ta majica je lepa.",
+              "To tričko je hezké."
+            ],
+            [
+              "Tisti čevlji so dragi.",
+              "Tamty boty jsou drahé."
+            ],
+            [
+              "To krilo mi je všeč.",
+              "Ta sukně se mi líbí."
+            ],
+            [
+              "Vzamem to majico.",
+              "Vezmu si tohle tričko."
+            ]
+          ]
+        },
+        {
+          "p": "V akuzativu ženského rodu: ta → **to**, tista → **tisto** (Vzamem to majico. Pomerim tisto jakno.)."
+        },
+        {
+          "tip": "Pozor: mužský rod je **ta**, ne „ten“: CZ ten kabát → SL **ta plašč**. Tvar **ta** je tedy mužský i ženský rod (ta plašč, ta jakna) a také množné číslo středního rodu (ta krila)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-08-g2-d1",
+          "kind": "choice",
+          "prompt": "___ plašč je topel.",
+          "cs": "Ten kabát je teplý.",
+          "options": [
+            "Ta",
+            "To",
+            "Ti"
+          ],
+          "answer": 0,
+          "explain": "Mužský rod jednotného čísla: ta plašč."
+        },
+        {
+          "id": "a1-08-g2-d2",
+          "kind": "choice",
+          "prompt": "___ krilo je predrago.",
+          "cs": "Ta sukně je moc drahá.",
+          "options": [
+            "Ta",
+            "To",
+            "Te"
+          ],
+          "answer": 1,
+          "explain": "Krilo je středního rodu → to krilo."
+        },
+        {
+          "id": "a1-08-g2-d3",
+          "kind": "fill",
+          "prompt": "___ hlače so mi všeč. (tyhle)",
+          "cs": "Tyhle kalhoty se mi líbí.",
+          "answers": [
+            "te"
+          ],
+          "explain": "Hlače = ženský rod množné číslo → te hlače."
+        },
+        {
+          "id": "a1-08-g2-d4",
+          "kind": "fill",
+          "prompt": "___ čevlji so dragi. (tamty)",
+          "cs": "Tamty boty jsou drahé.",
+          "answers": [
+            "tisti"
+          ],
+          "explain": "Mužský rod množné číslo, daleko → tisti čevlji."
+        },
+        {
+          "id": "a1-08-g2-d5",
+          "kind": "choice",
+          "prompt": "Koliko stane ___ jakna tam?",
+          "cs": "Kolik stojí tamta bunda?",
+          "options": [
+            "tisti",
+            "tista",
+            "tisto"
+          ],
+          "answer": 1,
+          "explain": "Ženský rod, daleko → tista jakna."
+        },
+        {
+          "id": "a1-08-g2-d6",
+          "kind": "order",
+          "words": [
+            "majica",
+            "Ta",
+            "lepa",
+            "je"
+          ],
+          "answer": "Ta majica je lepa",
+          "cs": "To tričko je hezké."
+        },
+        {
+          "id": "a1-08-g2-d7",
+          "kind": "fill",
+          "prompt": "Vzamem ___ majico. (tohle)",
+          "cs": "Vezmu si tohle tričko.",
+          "answers": [
+            "to"
+          ],
+          "explain": "Akuzativ ženského rodu: ta majica → to majico."
+        },
+        {
+          "id": "a1-08-g2-d8",
+          "kind": "order",
+          "words": [
+            "so",
+            "Tisti",
+            "čevlji",
+            "dragi"
+          ],
+          "answer": "Tisti čevlji so dragi",
+          "cs": "Tamty boty jsou drahé."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a1-08-r1",
+      "title": "V trgovini v Kranju",
+      "text": "A: Dober dan! Ali vam lahko pomagam?\nB: Dober dan. Iščem toplo jakno za zimo.\nA: Katero velikost imate?\nB: Mislim, da M.\nA: Tukaj so jakne. Ta črna je zelo topla, tista zelena pa je lažja.\nB: Ali lahko pomerim črno?\nA: Seveda. Kabina je tam, levo.\nB: Hm, prevelika je. Imate manjšo velikost?\nA: Da, izvolite, S.\nB: Ta je super. Koliko stane?\nA: 89 evrov.\nB: Vzamem jo. Ali lahko plačam s kartico?\nA: Seveda.",
+      "glossary": [
+        {
+          "t": "topel, topla",
+          "s": "teplý, teplá"
+        },
+        {
+          "t": "za zimo",
+          "s": "na zimu"
+        },
+        {
+          "t": "Mislim, da …",
+          "s": "Myslím, že …"
+        },
+        {
+          "t": "lažji, lažja",
+          "s": "lehčí"
+        },
+        {
+          "t": "prevelik, prevelika",
+          "s": "moc velký, moc velká"
+        },
+        {
+          "t": "manjši, manjša",
+          "s": "menší"
+        },
+        {
+          "t": "Vzamem jo.",
+          "s": "Vezmu si ji."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kaj išče B?",
+          "options": [
+            "Plašč",
+            "Jakno",
+            "Pulover"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Katero jakno B pomeri?",
+          "options": [
+            "Zeleno",
+            "Črno",
+            "Modro"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Katero velikost na koncu vzame?",
+          "options": [
+            "S",
+            "M",
+            "L"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Koliko stane jakna?",
+          "options": [
+            "69 evrov",
+            "89 evrov",
+            "99 evrov"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "A: Dobrý den! Můžu vám pomoct?\nB: Dobrý den. Hledám teplou bundu na zimu.\nA: Jakou máte velikost?\nB: Myslím, že M.\nA: Tady jsou bundy. Tahle černá je hodně teplá, tamta zelená je zase lehčí.\nB: Můžu si zkusit tu černou?\nA: Samozřejmě. Kabinka je tamhle vlevo.\nB: Hm, je moc velká. Máte menší velikost?\nA: Ano, prosím, S.\nB: Tahle je super. Kolik stojí?\nA: 89 eur.\nB: Vezmu si ji. Můžu platit kartou?\nA: Samozřejmě."
+    },
+    {
+      "id": "a1-08-r2",
+      "title": "Poroka na Bledu",
+      "text": "V soboto je poroka na Bledu. Nevesta Maja ima dolgo belo obleko in rdeče čevlje. Ženin Luka nosi temno modro obleko, belo srajco in sivo kravato. Majina sestra Eva ima kratko zeleno krilo in rumeno bluzo. Eva je visoka in ima dolge rjave lase. Lukov brat ima črne hlače in svetel pulover, ker mu je obleka premajhna. Vsi so zelo lepi in veseli.",
+      "glossary": [
+        {
+          "t": "poroka",
+          "s": "svatba"
+        },
+        {
+          "t": "nevesta",
+          "s": "nevěsta"
+        },
+        {
+          "t": "ženin",
+          "s": "ženich"
+        },
+        {
+          "t": "temno moder",
+          "s": "tmavě modrý"
+        },
+        {
+          "t": "siv",
+          "s": "šedý"
+        },
+        {
+          "t": "kravata",
+          "s": "kravata"
+        },
+        {
+          "t": "bluza",
+          "s": "halenka"
+        },
+        {
+          "t": "visok",
+          "s": "vysoký"
+        },
+        {
+          "t": "lasje (mn. č.), lase (4. p.)",
+          "s": "vlasy"
+        },
+        {
+          "t": "premajhen",
+          "s": "moc malý"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kje je poroka?",
+          "options": [
+            "V Ljubljani",
+            "Na Bledu",
+            "V Kranju"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kakšne barve so Majini čevlji?",
+          "options": [
+            "Beli",
+            "Rdeči",
+            "Črni"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kaj nosi Eva?",
+          "options": [
+            "Zeleno krilo",
+            "Belo obleko",
+            "Modre hlače"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kakšne lase ima Eva?",
+          "options": [
+            "Kratke črne",
+            "Dolge rjave",
+            "Dolge plave"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "V sobotu je svatba na Bledu. Nevěsta Maja má dlouhé bílé šaty a červené boty. Ženich Luka má tmavě modrý oblek, bílou košili a šedou kravatu. Majina sestra Eva má krátkou zelenou sukni a žlutou halenku. Eva je vysoká a má dlouhé hnědé vlasy. Lukův bratr má černé kalhoty a světlý svetr, protože je mu oblek malý. Všichni jsou moc hezcí a veselí."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a1-08-s1",
+      "task": "Popiš, co máš dnes na sobě – oblečení a barvy. (4–5 vět)",
+      "useful": [
+        "Danes nosim …",
+        "Imam …",
+        "Moje hlače so …",
+        "Ta pulover je …"
+      ],
+      "model": "Danes nosim modre hlače in belo majico. Imam tudi siv pulover. Moje superge so rumene. Jakna je rdeča in topla. To mi je všeč."
+    },
+    {
+      "id": "a1-08-s2",
+      "task": "Jsi v obchodě s oblečením. Řekni, co hledáš, zeptej se, jestli si to můžeš zkusit, popros o jinou velikost a zeptej se na cenu. (5 vět)",
+      "useful": [
+        "Iščem …",
+        "Ali lahko pomerim …?",
+        "Imate večjo/manjšo velikost?",
+        "Koliko stane …?",
+        "Vzamem …"
+      ],
+      "model": "Dober dan. Iščem črne hlače. Ali lahko pomerim te hlače? Prevelike so. Imate manjšo velikost? Koliko stanejo? Vzamem jih."
+    },
+    {
+      "id": "a1-08-s3",
+      "task": "Popiš kamarádku nebo kolegu: jak vypadá a co obvykle nosí. (4–5 vět)",
+      "useful": [
+        "Je visoka/visok …",
+        "Ima dolge/kratke … lase.",
+        "Ima rjave/modre oči.",
+        "Rada nosi …"
+      ],
+      "model": "Moja prijateljica Petra je visoka. Ima kratke črne lase in modre oči. Rada nosi dolga krila in bele srajce. Pozimi nosi rdeč plašč in zeleno kapo."
+    }
+  ]
+}

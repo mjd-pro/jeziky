@@ -1,0 +1,1153 @@
+{
+  "id": "a1-06",
+  "level": "A1",
+  "order": 6,
+  "title": {
+    "t": "Mesto in smeri",
+    "s": "Město a směry"
+  },
+  "intro": "Naučíš se pojmenovat místa ve městě, zeptat se na cestu a cestu vysvětlit. V gramatice rozlišíš Kje? a Kam? (v trgovini × v trgovino) a naučíš se základy rozkazovacího způsobu (pojdite, zavijte).",
+  "items": [
+    {
+      "id": "a1-06-001",
+      "kind": "word",
+      "t": "mesto",
+      "s": "město",
+      "pos": "noun",
+      "g": "n",
+      "forms": "mesto, mesta",
+      "ex": {
+        "t": "Radovljica je majhno mesto.",
+        "s": "Radovljice je malé město."
+      },
+      "tags": [
+        "town"
+      ]
+    },
+    {
+      "id": "a1-06-003",
+      "kind": "word",
+      "t": "pošta",
+      "s": "pošta",
+      "pos": "noun",
+      "g": "f",
+      "forms": "pošta, pošte",
+      "n": "Kje? na pošti, Kam? na pošto – stejně jako v češtině.",
+      "ex": {
+        "t": "Danes grem na pošto.",
+        "s": "Dnes jdu na poštu."
+      },
+      "tags": [
+        "town"
+      ]
+    },
+    {
+      "id": "a1-06-004",
+      "kind": "word",
+      "t": "banka",
+      "s": "banka",
+      "pos": "noun",
+      "g": "f",
+      "forms": "banka, banke",
+      "ex": {
+        "t": "Banka je zraven pošte.",
+        "s": "Banka je vedle pošty."
+      },
+      "tags": [
+        "town"
+      ]
+    },
+    {
+      "id": "a1-06-005",
+      "kind": "word",
+      "t": "lekarna",
+      "s": "lékárna",
+      "pos": "noun",
+      "g": "f",
+      "forms": "lekarna, lekarne",
+      "ex": {
+        "t": "Lekarna je odprta tudi v soboto.",
+        "s": "Lékárna je otevřená i v sobotu."
+      },
+      "tags": [
+        "town"
+      ]
+    },
+    {
+      "id": "a1-06-006",
+      "kind": "word",
+      "t": "postaja",
+      "s": "zastávka, nádraží",
+      "pos": "noun",
+      "g": "f",
+      "forms": "postaja, postaje",
+      "n": "avtobusna postaja = autobusové nádraží / zastávka, železniška postaja = vlakové nádraží.",
+      "ex": {
+        "t": "Avtobusna postaja je blizu.",
+        "s": "Autobusová zastávka je blízko."
+      },
+      "tags": [
+        "town",
+        "transport"
+      ]
+    },
+    {
+      "id": "a1-06-007",
+      "kind": "word",
+      "t": "trg",
+      "s": "náměstí",
+      "pos": "noun",
+      "g": "m",
+      "forms": "trg, trga",
+      "n": "Trg je hlavně náměstí (Prešernov trg, Linhartov trg). Tržiště se zeleninou je tržnica.",
+      "ex": {
+        "t": "Na trgu je kavarna.",
+        "s": "Na náměstí je kavárna."
+      },
+      "tags": [
+        "town"
+      ]
+    },
+    {
+      "id": "a1-06-008",
+      "kind": "word",
+      "t": "ulica",
+      "s": "ulice",
+      "pos": "noun",
+      "g": "f",
+      "forms": "ulica, ulice",
+      "ex": {
+        "t": "Ulica je danes zaprta.",
+        "s": "Ulice je dnes uzavřená."
+      },
+      "tags": [
+        "town"
+      ]
+    },
+    {
+      "id": "a1-06-009",
+      "kind": "word",
+      "t": "cesta",
+      "s": "silnice, ulice, cesta",
+      "pos": "noun",
+      "g": "f",
+      "forms": "cesta, ceste",
+      "n": "Cesta je ve slovinštině hlavně silnice nebo větší ulice (Gorenjska cesta). Cesta jako výlet = pot, potovanje.",
+      "ex": {
+        "t": "Cesta na Bled je lepa.",
+        "s": "Silnice na Bled je hezká."
+      },
+      "tags": [
+        "town"
+      ]
+    },
+    {
+      "id": "a1-06-010",
+      "kind": "word",
+      "t": "cerkev",
+      "s": "kostel",
+      "pos": "noun",
+      "g": "f",
+      "forms": "cerkev, cerkve",
+      "ex": {
+        "t": "Cerkev je na koncu ulice.",
+        "s": "Kostel je na konci ulice."
+      },
+      "tags": [
+        "town"
+      ]
+    },
+    {
+      "id": "a1-06-011",
+      "kind": "word",
+      "t": "občina",
+      "s": "obec, obecní úřad",
+      "pos": "noun",
+      "g": "f",
+      "forms": "občina, občine",
+      "ex": {
+        "t": "Jutri grem na občino.",
+        "s": "Zítra jdu na obecní úřad."
+      },
+      "tags": [
+        "town"
+      ]
+    },
+    {
+      "id": "a1-06-012",
+      "kind": "word",
+      "t": "bolnišnica",
+      "s": "nemocnice",
+      "pos": "noun",
+      "g": "f",
+      "forms": "bolnišnica, bolnišnice",
+      "ex": {
+        "t": "Bolnišnica je na Jesenicah.",
+        "s": "Nemocnice je na Jesenicích."
+      },
+      "tags": [
+        "town"
+      ]
+    },
+    {
+      "id": "a1-06-013",
+      "kind": "word",
+      "t": "zdravstveni dom",
+      "s": "zdravotní středisko, poliklinika",
+      "pos": "noun",
+      "g": "m",
+      "forms": "zdravstveni dom, zdravstvenega doma",
+      "ex": {
+        "t": "Zdravstveni dom je zraven postaje.",
+        "s": "Zdravotní středisko je vedle nádraží."
+      },
+      "tags": [
+        "town"
+      ]
+    },
+    {
+      "id": "a1-06-014",
+      "kind": "word",
+      "t": "kavarna",
+      "s": "kavárna",
+      "pos": "noun",
+      "g": "f",
+      "forms": "kavarna, kavarne",
+      "ex": {
+        "t": "Dobimo se v kavarni na trgu.",
+        "s": "Sejdeme se v kavárně na náměstí."
+      },
+      "tags": [
+        "town"
+      ]
+    },
+    {
+      "id": "a1-06-015",
+      "kind": "word",
+      "t": "parkirišče",
+      "s": "parkoviště",
+      "pos": "noun",
+      "g": "n",
+      "forms": "parkirišče, parkirišča",
+      "ex": {
+        "t": "Parkirišče je za trgovino.",
+        "s": "Parkoviště je za obchodem."
+      },
+      "tags": [
+        "town",
+        "transport"
+      ]
+    },
+    {
+      "id": "a1-06-016",
+      "kind": "word",
+      "t": "levo",
+      "s": "vlevo, doleva",
+      "pos": "adv",
+      "ex": {
+        "t": "Na semaforju zavijte levo.",
+        "s": "Na semaforu odbočte doleva."
+      },
+      "tags": [
+        "directions"
+      ]
+    },
+    {
+      "id": "a1-06-017",
+      "kind": "word",
+      "t": "desno",
+      "s": "vpravo, doprava",
+      "pos": "adv",
+      "ex": {
+        "t": "Banka je desno.",
+        "s": "Banka je vpravo."
+      },
+      "tags": [
+        "directions"
+      ]
+    },
+    {
+      "id": "a1-06-018",
+      "kind": "word",
+      "t": "naravnost",
+      "s": "rovně",
+      "pos": "adv",
+      "ex": {
+        "t": "Pot gre naravnost do jezera.",
+        "s": "Cesta vede rovně až k jezeru."
+      },
+      "tags": [
+        "directions"
+      ]
+    },
+    {
+      "id": "a1-06-019",
+      "kind": "word",
+      "t": "zahod",
+      "s": "západ",
+      "pos": "noun",
+      "g": "m",
+      "forms": "zahod, zahoda",
+      "n": "Zrádné slovo! Zahod je západ (světová strana). Český záchod je stranišče.",
+      "ex": {
+        "t": "Sonce zahaja na zahodu.",
+        "s": "Slunce zapadá na západě."
+      },
+      "ff": {
+        "cs": "záchod",
+        "cs_means": "stranišče"
+      },
+      "tags": [
+        "directions",
+        "false-friend"
+      ]
+    },
+    {
+      "id": "a1-06-020",
+      "kind": "word",
+      "t": "vzhod",
+      "s": "východ",
+      "pos": "noun",
+      "g": "m",
+      "forms": "vzhod, vzhoda",
+      "n": "Světové strany: sever, jug, vzhod, zahod.",
+      "ex": {
+        "t": "Sonce vzhaja na vzhodu.",
+        "s": "Slunce vychází na východě."
+      },
+      "tags": [
+        "directions"
+      ]
+    },
+    {
+      "id": "a1-06-021",
+      "kind": "word",
+      "t": "blizu",
+      "s": "blízko",
+      "pos": "adv",
+      "ex": {
+        "t": "Lekarna je blizu.",
+        "s": "Lékárna je blízko."
+      },
+      "tags": [
+        "directions"
+      ]
+    },
+    {
+      "id": "a1-06-022",
+      "kind": "word",
+      "t": "daleč",
+      "s": "daleko",
+      "pos": "adv",
+      "ex": {
+        "t": "Postaja ni daleč.",
+        "s": "Nádraží není daleko."
+      },
+      "tags": [
+        "directions"
+      ]
+    },
+    {
+      "id": "a1-06-023",
+      "kind": "word",
+      "t": "zraven",
+      "s": "vedle",
+      "pos": "prep",
+      "n": "Zraven + genitiv: zraven banke, zraven pošte.",
+      "ex": {
+        "t": "Pošta je zraven banke.",
+        "s": "Pošta je vedle banky."
+      },
+      "tags": [
+        "directions"
+      ]
+    },
+    {
+      "id": "a1-06-024",
+      "kind": "word",
+      "t": "nasproti",
+      "s": "naproti",
+      "pos": "prep",
+      "n": "Nasproti + genitiv: nasproti cerkve.",
+      "ex": {
+        "t": "Kavarna je nasproti cerkve.",
+        "s": "Kavárna je naproti kostelu."
+      },
+      "tags": [
+        "directions"
+      ]
+    },
+    {
+      "id": "a1-06-025",
+      "kind": "word",
+      "t": "križišče",
+      "s": "křižovatka",
+      "pos": "noun",
+      "g": "n",
+      "forms": "križišče, križišča",
+      "ex": {
+        "t": "Na križišču zavijte desno.",
+        "s": "Na křižovatce odbočte doprava."
+      },
+      "tags": [
+        "directions"
+      ]
+    },
+    {
+      "id": "a1-06-026",
+      "kind": "word",
+      "t": "avtobus",
+      "s": "autobus",
+      "pos": "noun",
+      "g": "m",
+      "forms": "avtobus, avtobusa",
+      "ex": {
+        "t": "Avtobus na Bled pelje vsako uro.",
+        "s": "Autobus na Bled jezdí každou hodinu."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a1-06-027",
+      "kind": "word",
+      "t": "vlak",
+      "s": "vlak",
+      "pos": "noun",
+      "g": "m",
+      "forms": "vlak, vlaka",
+      "ex": {
+        "t": "Z vlakom grem v Ljubljano.",
+        "s": "Jedu vlakem do Lublaně."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a1-06-028",
+      "kind": "word",
+      "t": "vozovnica",
+      "s": "jízdenka",
+      "pos": "noun",
+      "g": "f",
+      "forms": "vozovnica, vozovnice",
+      "ex": {
+        "t": "Vozovnico kupim na avtobusu.",
+        "s": "Jízdenku si koupím v autobuse."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a1-06-029",
+      "kind": "word",
+      "t": "iti",
+      "s": "jít, jet",
+      "pos": "verb",
+      "forms": "iti, grem",
+      "n": "grem, greš, gre, greva, gresta, gremo, greste, gredo. Iti se používá i pro jízdu dopravním prostředkem.",
+      "ex": {
+        "t": "Grem v mesto.",
+        "s": "Jdu do města."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a1-06-030",
+      "kind": "word",
+      "t": "zaviti",
+      "s": "zahnout, odbočit",
+      "pos": "verb",
+      "forms": "zaviti, zavijem",
+      "ex": {
+        "t": "Tukaj zavijem levo.",
+        "s": "Tady zahnu doleva."
+      },
+      "tags": [
+        "directions"
+      ]
+    },
+    {
+      "id": "a1-06-031",
+      "kind": "word",
+      "t": "iskati",
+      "s": "hledat",
+      "pos": "verb",
+      "forms": "iskati, iščem",
+      "ex": {
+        "t": "Iščem lekarno.",
+        "s": "Hledám lékárnu."
+      },
+      "tags": [
+        "directions"
+      ]
+    },
+    {
+      "id": "a1-06-032",
+      "kind": "word",
+      "t": "peš",
+      "s": "pěšky",
+      "pos": "adv",
+      "ex": {
+        "t": "Na postajo grem peš.",
+        "s": "Na nádraží jdu pěšky."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a1-06-033",
+      "kind": "phrase",
+      "t": "Oprostite, kje je pošta?",
+      "s": "Promiňte, kde je pošta?",
+      "pos": "phrase",
+      "n": "Oprostite = promiňte. České „oprostit“ znamená osvobodit (SL osvoboditi).",
+      "ff": {
+        "cs": "oprostit",
+        "cs_means": "osvoboditi"
+      },
+      "tags": [
+        "directions",
+        "false-friend"
+      ]
+    },
+    {
+      "id": "a1-06-034",
+      "kind": "phrase",
+      "t": "Kako pridem do postaje?",
+      "s": "Jak se dostanu na nádraží?",
+      "pos": "phrase",
+      "n": "Do + genitiv = až k / na (cíl cesty).",
+      "tags": [
+        "directions"
+      ]
+    },
+    {
+      "id": "a1-06-035",
+      "kind": "phrase",
+      "t": "Ali je daleč?",
+      "s": "Je to daleko?",
+      "pos": "phrase",
+      "tags": [
+        "directions"
+      ]
+    },
+    {
+      "id": "a1-06-036",
+      "kind": "phrase",
+      "t": "Pet minut peš.",
+      "s": "Pět minut pěšky.",
+      "pos": "phrase",
+      "tags": [
+        "directions"
+      ]
+    },
+    {
+      "id": "a1-06-037",
+      "kind": "phrase",
+      "t": "na koncu ulice",
+      "s": "na konci ulice",
+      "pos": "phrase",
+      "tags": [
+        "directions"
+      ]
+    },
+    {
+      "id": "a1-06-038",
+      "kind": "phrase",
+      "t": "Na drugem križišču zavijte desno.",
+      "s": "Na druhé křižovatce odbočte doprava.",
+      "pos": "phrase",
+      "tags": [
+        "directions"
+      ]
+    },
+    {
+      "id": "a1-06-039",
+      "kind": "phrase",
+      "t": "Ne vem, kje sem.",
+      "s": "Nevím, kde jsem.",
+      "pos": "phrase",
+      "tags": [
+        "directions"
+      ]
+    },
+    {
+      "id": "a1-06-040",
+      "kind": "phrase",
+      "t": "Kdaj pelje avtobus na Bled?",
+      "s": "Kdy jede autobus na Bled?",
+      "pos": "phrase",
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a1-06-041",
+      "kind": "phrase",
+      "t": "Eno vozovnico za Ljubljano, prosim.",
+      "s": "Jednu jízdenku do Lublaně, prosím.",
+      "pos": "phrase",
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a1-06-042",
+      "kind": "phrase",
+      "t": "Pojdite naravnost.",
+      "s": "Jděte rovně.",
+      "pos": "phrase",
+      "tags": [
+        "directions"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a1-06-g1",
+      "title": "Kje? × Kam? – lokál a akuzativ",
+      "body": [
+        {
+          "p": "**Kje?** (Kde?) = místo, kde jsme → **v/na + lokál**. **Kam?** (Kam?) = směr pohybu → **v/na + akuzativ**."
+        },
+        {
+          "table": [
+            [
+              "",
+              "Kje? (lokál)",
+              "Kam? (akuzativ)"
+            ],
+            [
+              "f trgovina",
+              "v trgovini",
+              "v trgovino"
+            ],
+            [
+              "f pošta",
+              "na pošti",
+              "na pošto"
+            ],
+            [
+              "f banka",
+              "v banki",
+              "v banko"
+            ],
+            [
+              "f postaja",
+              "na postaji",
+              "na postajo"
+            ],
+            [
+              "m trg",
+              "na trgu",
+              "na trg"
+            ],
+            [
+              "n mesto",
+              "v mestu",
+              "v mesto"
+            ],
+            [
+              "—",
+              "doma",
+              "domov"
+            ]
+          ]
+        },
+        {
+          "p": "V akuzativu jednotného čísla: ženský rod **-a → -o**, mužský rod (neživotný) a střední rod se **nemění** (na trg, v mesto)."
+        },
+        {
+          "ex": [
+            [
+              "Sem v trgovini. Grem v trgovino.",
+              "Jsem v obchodě. Jdu do obchodu."
+            ],
+            [
+              "Mama je na pošti. Mama gre na pošto.",
+              "Máma je na poště. Máma jde na poštu."
+            ],
+            [
+              "Jutri gremo v Ljubljano, v nedeljo pa na Bled.",
+              "Zítra jedeme do Lublaně a v neděli na Bled."
+            ]
+          ]
+        },
+        {
+          "tip": "Na rozdíl od češtiny se na otázku Kam? u budov a měst **nepoužívá „do“**, ale **v + akuzativ**: CZ do obchodu, do banky, do Lublaně → SL v trgovino, v banko, v Ljubljano. Předložka do znamená ve slovinštině „až k“: Kako pridem do postaje?"
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-06-g1-d1",
+          "kind": "choice",
+          "prompt": "Grem v ___.",
+          "cs": "Jdu do obchodu.",
+          "options": [
+            "trgovini",
+            "trgovino",
+            "trgovine"
+          ],
+          "answer": 1,
+          "explain": "Kam? → v + akuzativ: trgovina → v trgovino."
+        },
+        {
+          "id": "a1-06-g1-d2",
+          "kind": "choice",
+          "prompt": "Sem na ___.",
+          "cs": "Jsem na poště.",
+          "options": [
+            "pošti",
+            "pošto",
+            "pošta"
+          ],
+          "answer": 0,
+          "explain": "Kje? → na + lokál: na pošti."
+        },
+        {
+          "id": "a1-06-g1-d3",
+          "kind": "fill",
+          "prompt": "Jutri gremo ___ Ljubljano.",
+          "cs": "Zítra jedeme do Lublaně.",
+          "answers": [
+            "v"
+          ],
+          "explain": "Do města se jde ve slovinštině s předložkou v + akuzativ: v Ljubljano."
+        },
+        {
+          "id": "a1-06-g1-d4",
+          "kind": "fill",
+          "prompt": "Mama je v ___ (banka).",
+          "cs": "Máma je v bance.",
+          "answers": [
+            "banki"
+          ],
+          "explain": "Kje? → v + lokál, ženský rod: v banki."
+        },
+        {
+          "id": "a1-06-g1-d5",
+          "kind": "fill",
+          "prompt": "Popoldne grem na ___ (postaja).",
+          "cs": "Odpoledne jdu na nádraží.",
+          "answers": [
+            "postajo"
+          ],
+          "explain": "Kam? → na + akuzativ: postaja → na postajo."
+        },
+        {
+          "id": "a1-06-g1-d6",
+          "kind": "choice",
+          "prompt": "Peter je ___.",
+          "cs": "Petr je doma.",
+          "options": [
+            "domov",
+            "doma",
+            "dom"
+          ],
+          "answer": 1,
+          "explain": "Kje? → doma, Kam? → domov (jako v češtině doma / domů)."
+        },
+        {
+          "id": "a1-06-g1-d7",
+          "kind": "order",
+          "words": [
+            "grem",
+            "Zdaj",
+            "v",
+            "lekarno"
+          ],
+          "answer": "Zdaj grem v lekarno",
+          "cs": "Teď jdu do lékárny."
+        },
+        {
+          "id": "a1-06-g1-d8",
+          "kind": "choice",
+          "prompt": "Ana gre ___ Bled.",
+          "cs": "Ana jede na Bled.",
+          "options": [
+            "v",
+            "na",
+            "do"
+          ],
+          "answer": 1,
+          "explain": "Kam? → na Bled (Kje? → na Bledu)."
+        }
+      ]
+    },
+    {
+      "id": "a1-06-g2",
+      "title": "Rozkazovací způsob – základ",
+      "body": [
+        {
+          "p": "Rozkazovací způsob tvoříme od kmene přítomného času. Tvar pro **ti** nemá koncovku, tvar pro **vi** (vykání i množné číslo) má **-te** – podobně jako v češtině."
+        },
+        {
+          "table": [
+            [
+              "infinitiv",
+              "přítomný čas",
+              "ti",
+              "vi"
+            ],
+            [
+              "počakati",
+              "počakam",
+              "počakaj",
+              "počakajte"
+            ],
+            [
+              "vprašati",
+              "vprašam",
+              "vprašaj",
+              "vprašajte"
+            ],
+            [
+              "prečkati",
+              "prečkam",
+              "prečkaj",
+              "prečkajte"
+            ],
+            [
+              "zaviti",
+              "zavijem",
+              "zavij",
+              "zavijte"
+            ],
+            [
+              "govoriti",
+              "govorim",
+              "govori",
+              "govorite"
+            ],
+            [
+              "pogledati",
+              "pogledam",
+              "poglej",
+              "poglejte"
+            ],
+            [
+              "iti",
+              "grem",
+              "pojdi",
+              "pojdite"
+            ]
+          ]
+        },
+        {
+          "p": "Pravidlo: slovesa na **-am → -aj, -ajte**; na **-jem → -j, -jte**; na **-im → -i, -ite**. Nepravidelné: **iti → pojdi, pojdite**; **pogledati → poglej, poglejte**."
+        },
+        {
+          "ex": [
+            [
+              "Pojdite naravnost do trga.",
+              "Jděte rovně až na náměstí."
+            ],
+            [
+              "Na križišču zavijte levo.",
+              "Na křižovatce odbočte doleva."
+            ],
+            [
+              "Počakaj, prosim!",
+              "Počkej, prosím!"
+            ],
+            [
+              "Poglejte, tam je pošta.",
+              "Podívejte se, tamhle je pošta."
+            ]
+          ]
+        },
+        {
+          "tip": "Pozor na rozdíl od češtiny: CZ „jdi/jděte“ → SL **pojdi/pojdite**; CZ „podívej se“ → SL **poglej** (bez se). Pro dva lidi existuje i dvojina: pojdita (jděte, vy dva), pojdiva (pojďme, my dva)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-06-g2-d1",
+          "kind": "choice",
+          "prompt": "___ naravnost do trga.",
+          "cs": "Jděte rovně až na náměstí.",
+          "options": [
+            "Pojdite",
+            "Pojdi",
+            "Gremo"
+          ],
+          "answer": 0,
+          "explain": "Vykání → tvar pro vi: pojdite."
+        },
+        {
+          "id": "a1-06-g2-d2",
+          "kind": "choice",
+          "prompt": "Na križišču ___ levo.",
+          "cs": "Na křižovatce odboč doleva.",
+          "options": [
+            "zavijte",
+            "zavij",
+            "zavijem"
+          ],
+          "answer": 1,
+          "explain": "Tykání → tvar pro ti: zavij (zavijem → zavij)."
+        },
+        {
+          "id": "a1-06-g2-d3",
+          "kind": "fill",
+          "prompt": "___ trenutek, prosim! (počakati, vi)",
+          "cs": "Počkejte chvilku, prosím!",
+          "answers": [
+            "počakajte",
+            "pocakajte"
+          ],
+          "explain": "počakam → počakaj → počakajte."
+        },
+        {
+          "id": "a1-06-g2-d4",
+          "kind": "fill",
+          "prompt": "___, tam je pošta! (pogledati, ti)",
+          "cs": "Podívej se, tamhle je pošta!",
+          "answers": [
+            "poglej"
+          ],
+          "explain": "Nepravidelný tvar: poglej (bez se)."
+        },
+        {
+          "id": "a1-06-g2-d5",
+          "kind": "fill",
+          "prompt": "___ gospoda, kje je postaja. (vprašati, vi)",
+          "cs": "Zeptejte se toho pána, kde je nádraží.",
+          "answers": [
+            "vprašajte",
+            "vprasajte"
+          ],
+          "explain": "vprašam → vprašaj → vprašajte."
+        },
+        {
+          "id": "a1-06-g2-d6",
+          "kind": "order",
+          "words": [
+            "desno",
+            "zavijte",
+            "semaforju",
+            "Na"
+          ],
+          "answer": "Na semaforju zavijte desno",
+          "cs": "Na semaforu odbočte doprava."
+        },
+        {
+          "id": "a1-06-g2-d7",
+          "kind": "choice",
+          "prompt": "Ne ___, ni daleč.",
+          "cs": "Nebojte se, není to daleko.",
+          "options": [
+            "skrbite",
+            "skrbim",
+            "skrbijo"
+          ],
+          "answer": 0,
+          "explain": "skrbeti, skrbim → skrbi, skrbite. Ne skrbite! = Nemějte starost!"
+        },
+        {
+          "id": "a1-06-g2-d8",
+          "kind": "order",
+          "words": [
+            "Pojdi",
+            "z",
+            "mano"
+          ],
+          "answer": "Pojdi z mano",
+          "cs": "Pojď se mnou."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a1-06-r1",
+      "title": "Kje je lekarna?",
+      "text": "A: Oprostite, ali mi lahko pomagate? Prvič sem v Radovljici. Iščem lekarno.\nB: Seveda. Pojdite naravnost do križišča.\nA: Do križišča, v redu.\nB: Na križišču zavijte desno. Lekarna je zraven banke, nasproti pošte.\nA: Ali je daleč?\nB: Ne, samo pet minut peš.\nA: Najlepša hvala!\nB: Ni za kaj.",
+      "glossary": [
+        {
+          "t": "Ali mi lahko pomagate?",
+          "s": "Můžete mi pomoct?"
+        },
+        {
+          "t": "prvič",
+          "s": "poprvé"
+        },
+        {
+          "t": "seveda",
+          "s": "samozřejmě"
+        },
+        {
+          "t": "v redu",
+          "s": "dobře, v pořádku"
+        },
+        {
+          "t": "Najlepša hvala!",
+          "s": "Mockrát děkuju!"
+        },
+        {
+          "t": "Ni za kaj.",
+          "s": "Není zač."
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kaj išče A?",
+          "options": [
+            "Banko",
+            "Lekarno",
+            "Pošto"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kam zavije na križišču?",
+          "options": [
+            "Levo",
+            "Desno",
+            "Naravnost"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kje je lekarna?",
+          "options": [
+            "Zraven banke",
+            "Zraven cerkve",
+            "Na postaji"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Koliko minut je lekarna peš?",
+          "options": [
+            "Pet",
+            "Deset",
+            "Petnajst"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "A: Promiňte, můžete mi pomoct? Jsem v Radovljici poprvé. Hledám lékárnu.\nB: Samozřejmě. Jděte rovně až ke křižovatce.\nA: Ke křižovatce, dobře.\nB: Na křižovatce odbočte doprava. Lékárna je vedle banky, naproti poště.\nA: Je to daleko?\nB: Ne, jen pět minut pěšky.\nA: Mockrát děkuju!\nB: Není zač."
+    },
+    {
+      "id": "a1-06-r2",
+      "title": "Z vlakom v Ljubljano",
+      "text": "Jana živi v Radovljici, dela pa v Ljubljani. Vsak dan gre peš na železniško postajo. Postaja ni daleč, samo deset minut. Na postaji kupi vozovnico. Vožnja do Ljubljane traja približno eno uro. V Ljubljani gre Jana od postaje naravnost do Prešernovega trga, potem zavije levo. Njena pisarna je v stari hiši zraven kavarne. Ob petkih gre Jana po službi v to kavarno. Tam se dobi s prijateljico.",
+      "glossary": [
+        {
+          "t": "železniška postaja",
+          "s": "vlakové nádraží"
+        },
+        {
+          "t": "vožnja",
+          "s": "jízda"
+        },
+        {
+          "t": "trajati, traja",
+          "s": "trvat"
+        },
+        {
+          "t": "približno",
+          "s": "přibližně, asi"
+        },
+        {
+          "t": "pisarna",
+          "s": "kancelář"
+        },
+        {
+          "t": "ob petkih",
+          "s": "v pátky"
+        },
+        {
+          "t": "po službi",
+          "s": "po práci"
+        },
+        {
+          "t": "dobiti se s/z",
+          "s": "sejít se s"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kje dela Jana?",
+          "options": [
+            "V Radovljici",
+            "V Ljubljani",
+            "V Kranju"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kako gre Jana na postajo?",
+          "options": [
+            "Z avtobusom",
+            "Peš",
+            "Z avtom"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Koliko traja vožnja do Ljubljane?",
+          "options": [
+            "Približno eno uro",
+            "Deset minut",
+            "Dve uri"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kje je njena pisarna?",
+          "options": [
+            "Zraven kavarne",
+            "Na postaji",
+            "Nasproti cerkve"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "Jana bydlí v Radovljici, ale pracuje v Lublani. Každý den chodí pěšky na vlakové nádraží. Nádraží není daleko, jen deset minut. Na nádraží si koupí jízdenku. Jízda do Lublaně trvá asi hodinu. V Lublani jde Jana z nádraží rovně až na Prešernovo náměstí, potom zahne doleva. Její kancelář je ve starém domě vedle kavárny. V pátek chodí Jana po práci do té kavárny. Tam se schází s kamarádkou."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a1-06-s1",
+      "task": "Jsi v cizím městě. Oslov zdvořile kolemjdoucího, zeptej se, jak se dostaneš na nádraží, jestli je to daleko, a poděkuj. (4–5 vět)",
+      "useful": [
+        "Oprostite, …",
+        "Kako pridem do …?",
+        "Ali je daleč?",
+        "Najlepša hvala!"
+      ],
+      "model": "Oprostite, ali mi lahko pomagate? Iščem železniško postajo. Kako pridem do postaje? Ali je daleč? Najlepša hvala!"
+    },
+    {
+      "id": "a1-06-s2",
+      "task": "Vysvětli návštěvě (vykej) cestu od tvého domu do nejbližšího obchodu. Použij rozkazovací způsob. (4–5 vět)",
+      "useful": [
+        "Pojdite naravnost …",
+        "Na križišču zavijte …",
+        "Trgovina je zraven …",
+        "Ni daleč, …"
+      ],
+      "model": "Pojdite naravnost do konca ulice. Na križišču zavijte levo. Potem pojdite naravnost do trga. Trgovina je zraven pošte, nasproti cerkve. Ni daleč, samo pet minut peš."
+    },
+    {
+      "id": "a1-06-s3",
+      "task": "Řekni, kam dnes ve městě jdeš a kde právě jsi. Střídej Kje? a Kam? (4–5 vět)",
+      "useful": [
+        "Zdaj sem v/na …",
+        "Potem grem v/na …",
+        "Dopoldne …",
+        "Popoldne …"
+      ],
+      "model": "Zdaj sem doma. Dopoldne grem na pošto, potem v banko. Popoldne sem v službi. Zvečer grem v trgovino in potem domov."
+    }
+  ]
+}

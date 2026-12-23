@@ -1,0 +1,1118 @@
+{
+  "id": "a2-07",
+  "level": "A2",
+  "order": 17,
+  "title": {
+    "t": "Pri zdravniku",
+    "s": "U lékaře"
+  },
+  "intro": "Naučíš se popsat příznaky, objednat se k lékaři a domluvit se v lékárně. Z gramatiky si osvojíš zdvořilý podmiňovací způsob s „bi“ a částici „naj“, která odpovídá českému „ať“ nebo „mám…?“.",
+  "items": [
+    {
+      "id": "a2-07-002",
+      "kind": "word",
+      "t": "zdravnica",
+      "s": "lékařka, doktorka",
+      "pos": "noun",
+      "g": "f",
+      "ex": {
+        "t": "Zdravnica me je natančno pregledala.",
+        "s": "Lékařka mě důkladně vyšetřila."
+      },
+      "tags": [
+        "health",
+        "people",
+        "false-friend"
+      ],
+      "forms": "zdravnica, zdravnice",
+      "n": "Mužský tvar: zdravnik (= lékař). Pozor: české „zdravotnice“ je slovinsky medicinska sestra.",
+      "ff": {
+        "cs": "zdravotnice",
+        "cs_means": "medicinska sestra"
+      }
+    },
+    {
+      "id": "a2-07-006",
+      "kind": "word",
+      "t": "čakalnica",
+      "s": "čekárna",
+      "pos": "noun",
+      "g": "f",
+      "ex": {
+        "t": "V čakalnici je bilo veliko ljudi.",
+        "s": "V čekárně bylo hodně lidí."
+      },
+      "tags": [
+        "health",
+        "places"
+      ]
+    },
+    {
+      "id": "a2-07-009",
+      "kind": "word",
+      "t": "recept",
+      "s": "lékařský předpis, recept",
+      "pos": "noun",
+      "g": "m",
+      "forms": "recept, recepta",
+      "n": "Stejně jako v češtině: předpis od lékaře i kuchařský recept.",
+      "ex": {
+        "t": "Zdravnik mi je napisal recept za antibiotik.",
+        "s": "Lékař mi předepsal antibiotikum (napsal recept)."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a2-07-010",
+      "kind": "word",
+      "t": "tableta",
+      "s": "tableta, prášek",
+      "pos": "noun",
+      "g": "f",
+      "ex": {
+        "t": "Vzemite eno tableto zjutraj in eno zvečer.",
+        "s": "Vezměte si jednu tabletu ráno a jednu večer."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a2-07-011",
+      "kind": "word",
+      "t": "predpisati",
+      "s": "předepsat",
+      "pos": "verb",
+      "forms": "predpisati, predpišem",
+      "ex": {
+        "t": "Zdravnica mi je predpisala sirup za kašelj.",
+        "s": "Lékařka mi předepsala sirup na kašel."
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a2-07-012",
+      "kind": "word",
+      "t": "jemati",
+      "s": "brát (užívat)",
+      "pos": "verb",
+      "forms": "jemati, jemljem",
+      "n": "Zdravila jemati = brát léky.",
+      "ex": {
+        "t": "Ali redno jemljete kakšna zdravila?",
+        "s": "Berete pravidelně nějaké léky?"
+      },
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a2-07-021",
+      "kind": "word",
+      "t": "zobozdravnik",
+      "s": "zubař",
+      "pos": "noun",
+      "g": "m",
+      "forms": "zobozdravnik, zobozdravnika",
+      "ex": {
+        "t": "Pri zobozdravniku sem bila pred pol leta.",
+        "s": "U zubaře jsem byla před půl rokem."
+      },
+      "tags": [
+        "health",
+        "people"
+      ]
+    },
+    {
+      "id": "a2-07-023",
+      "kind": "word",
+      "t": "kašelj",
+      "s": "kašel",
+      "pos": "noun",
+      "g": "m",
+      "forms": "kašelj, kašlja",
+      "ex": {
+        "t": "Imam suh kašelj, posebno ponoči.",
+        "s": "Mám suchý kašel, hlavně v noci."
+      },
+      "tags": [
+        "health",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "a2-07-030",
+      "kind": "word",
+      "t": "naročiti se",
+      "s": "objednat se",
+      "pos": "verb",
+      "forms": "naročiti se, naročim se",
+      "n": "Naročiti se na pregled / pri zdravniku = objednat se k lékaři.",
+      "ex": {
+        "t": "Po telefonu sem se naročila na pregled.",
+        "s": "Po telefonu jsem se objednala na prohlídku."
+      },
+      "tags": [
+        "health",
+        "appointments"
+      ]
+    },
+    {
+      "id": "a2-07-031",
+      "kind": "word",
+      "t": "pregled",
+      "s": "prohlídka, vyšetření",
+      "pos": "noun",
+      "g": "m",
+      "forms": "pregled, pregleda",
+      "ex": {
+        "t": "Pregled bo trajal približno deset minut.",
+        "s": "Vyšetření bude trvat asi deset minut."
+      },
+      "tags": [
+        "health",
+        "appointments"
+      ]
+    },
+    {
+      "id": "a2-07-044",
+      "kind": "word",
+      "t": "ordinacija",
+      "s": "ordinace",
+      "pos": "noun",
+      "g": "f",
+      "forms": "ordinacija, ordinacije",
+      "tags": [
+        "health",
+        "places"
+      ],
+      "ex": {
+        "t": "Ordinacija je odprta od sedmih do enih.",
+        "s": "Ordinace je otevřená od sedmi do jedné."
+      }
+    },
+    {
+      "id": "a2-07-045",
+      "kind": "word",
+      "t": "pacient",
+      "s": "pacient",
+      "pos": "noun",
+      "g": "m",
+      "forms": "pacient, pacienta",
+      "n": "Ženský tvar: pacientka.",
+      "tags": [
+        "health",
+        "people"
+      ],
+      "ex": {
+        "t": "V čakalnici so bili trije pacienti.",
+        "s": "V čekárně byli tři pacienti."
+      }
+    },
+    {
+      "id": "a2-07-046",
+      "kind": "word",
+      "t": "pediater",
+      "s": "pediatr, dětský lékař",
+      "pos": "noun",
+      "g": "m",
+      "forms": "pediater, pediatra",
+      "tags": [
+        "health",
+        "people"
+      ],
+      "ex": {
+        "t": "S hčerko grem k pediatru.",
+        "s": "S dcerou jdu k pediatrovi."
+      }
+    },
+    {
+      "id": "a2-07-047",
+      "kind": "word",
+      "t": "glavobol",
+      "s": "bolest hlavy",
+      "pos": "noun",
+      "g": "m",
+      "forms": "glavobol, glavobola",
+      "tags": [
+        "health",
+        "symptoms"
+      ],
+      "ex": {
+        "t": "Imam hud glavobol.",
+        "s": "Mám silnou bolest hlavy."
+      }
+    },
+    {
+      "id": "a2-07-048",
+      "kind": "word",
+      "t": "nahod",
+      "s": "rýma",
+      "pos": "noun",
+      "g": "m",
+      "forms": "nahod, nahoda",
+      "tags": [
+        "health",
+        "symptoms"
+      ],
+      "ex": {
+        "t": "Imam nahod in ne morem dihati skozi nos.",
+        "s": "Mám rýmu a nemůžu dýchat nosem."
+      }
+    },
+    {
+      "id": "a2-07-049",
+      "kind": "word",
+      "t": "dihati",
+      "s": "dýchat",
+      "pos": "verb",
+      "forms": "dihati, diham",
+      "tags": [
+        "health"
+      ],
+      "ex": {
+        "t": "Globoko dihajte, prosim.",
+        "s": "Zhluboka dýchejte, prosím."
+      }
+    },
+    {
+      "id": "a2-07-050",
+      "kind": "word",
+      "t": "bruhati",
+      "s": "zvracet",
+      "pos": "verb",
+      "forms": "bruhati, bruham",
+      "tags": [
+        "health",
+        "symptoms"
+      ],
+      "ex": {
+        "t": "Ponoči je otrok dvakrat bruhal.",
+        "s": "V noci dítě dvakrát zvracelo."
+      }
+    },
+    {
+      "id": "a2-07-051",
+      "kind": "word",
+      "t": "alergija",
+      "s": "alergie",
+      "pos": "noun",
+      "g": "f",
+      "forms": "alergija, alergije",
+      "tags": [
+        "health"
+      ],
+      "ex": {
+        "t": "Spomladi imam alergijo na cvetni prah.",
+        "s": "Na jaře mám alergii na pyl."
+      }
+    },
+    {
+      "id": "a2-07-052",
+      "kind": "word",
+      "t": "pritisk",
+      "s": "tlak (krevní)",
+      "pos": "noun",
+      "g": "m",
+      "forms": "pritisk, pritiska",
+      "tags": [
+        "health"
+      ],
+      "ex": {
+        "t": "Sestra mi je izmerila krvni pritisk.",
+        "s": "Sestra mi změřila krevní tlak."
+      }
+    },
+    {
+      "id": "a2-07-053",
+      "kind": "word",
+      "t": "poškodba",
+      "s": "zranění, úraz",
+      "pos": "noun",
+      "g": "f",
+      "forms": "poškodba, poškodbe",
+      "tags": [
+        "health"
+      ],
+      "ex": {
+        "t": "Poškodba kolena ni huda.",
+        "s": "Zranění kolena není vážné."
+      }
+    },
+    {
+      "id": "a2-07-054",
+      "kind": "word",
+      "t": "poškodovati",
+      "s": "poranit, poškodit",
+      "pos": "verb",
+      "forms": "poškodovati, poškodujem",
+      "tags": [
+        "health"
+      ],
+      "ex": {
+        "t": "Pri smučanju sem si poškodovala koleno.",
+        "s": "Při lyžování jsem si poranila koleno."
+      }
+    },
+    {
+      "id": "a2-07-055",
+      "kind": "word",
+      "t": "zlomiti",
+      "s": "zlomit",
+      "pos": "verb",
+      "forms": "zlomiti, zlomim",
+      "tags": [
+        "health"
+      ],
+      "ex": {
+        "t": "Lani si je sin zlomil roko.",
+        "s": "Loni si syn zlomil ruku."
+      }
+    },
+    {
+      "id": "a2-07-056",
+      "kind": "word",
+      "t": "sirup",
+      "s": "sirup",
+      "pos": "noun",
+      "g": "m",
+      "forms": "sirup, sirupa",
+      "tags": [
+        "health",
+        "pharmacy"
+      ],
+      "ex": {
+        "t": "Sirup za kašelj jemljite trikrat na dan.",
+        "s": "Sirup na kašel berte třikrát denně."
+      }
+    },
+    {
+      "id": "a2-07-057",
+      "kind": "word",
+      "t": "kapljica",
+      "s": "kapka; kapky (lék)",
+      "pos": "noun",
+      "g": "f",
+      "forms": "kapljica, kapljice",
+      "tags": [
+        "health",
+        "pharmacy"
+      ],
+      "ex": {
+        "t": "V lekarni sem kupila kapljice za nos.",
+        "s": "V lékárně jsem koupila kapky do nosu."
+      }
+    },
+    {
+      "id": "a2-07-058",
+      "kind": "word",
+      "t": "mazilo",
+      "s": "mast (lék na kůži)",
+      "pos": "noun",
+      "g": "n",
+      "forms": "mazilo, mazila",
+      "tags": [
+        "health",
+        "pharmacy"
+      ],
+      "ex": {
+        "t": "Mazilo namažite na kožo dvakrat na dan.",
+        "s": "Mast si namažte na kůži dvakrát denně."
+      }
+    },
+    {
+      "id": "a2-07-059",
+      "kind": "word",
+      "t": "obliž",
+      "s": "náplast",
+      "pos": "noun",
+      "g": "m",
+      "forms": "obliž, obliža",
+      "tags": [
+        "health",
+        "pharmacy"
+      ],
+      "ex": {
+        "t": "Na prst sem si dala obliž.",
+        "s": "Dala jsem si na prst náplast."
+      }
+    },
+    {
+      "id": "a2-07-060",
+      "kind": "word",
+      "t": "cepiti se",
+      "s": "nechat se očkovat",
+      "pos": "verb",
+      "forms": "cepiti se, cepim se",
+      "tags": [
+        "health"
+      ],
+      "ex": {
+        "t": "Jeseni se bom cepila proti gripi.",
+        "s": "Na podzim se nechám očkovat proti chřipce."
+      }
+    },
+    {
+      "id": "a2-07-032",
+      "kind": "phrase",
+      "t": "Ali imate kakšen prost termin?",
+      "s": "Máte nějaký volný termín?",
+      "pos": "phrase",
+      "tags": [
+        "health",
+        "appointments"
+      ]
+    },
+    {
+      "id": "a2-07-033",
+      "kind": "word",
+      "t": "napotnica",
+      "s": "doporučení, poukaz (ke specialistovi)",
+      "pos": "noun",
+      "g": "f",
+      "ex": {
+        "t": "Za pregled pri ortopedu potrebujete napotnico.",
+        "s": "Na vyšetření u ortopeda potřebujete doporučení."
+      },
+      "tags": [
+        "health",
+        "appointments"
+      ]
+    },
+    {
+      "id": "a2-07-034",
+      "kind": "phrase",
+      "t": "kartica zdravstvenega zavarovanja",
+      "s": "kartička zdravotního pojištění",
+      "pos": "noun",
+      "g": "f",
+      "n": "Ukazuje se v ordinaci i v lékárně.",
+      "ex": {
+        "t": "Prosim, dajte mi kartico zdravstvenega zavarovanja.",
+        "s": "Prosím, dejte mi kartičku zdravotního pojištění."
+      },
+      "tags": [
+        "health",
+        "documents"
+      ]
+    },
+    {
+      "id": "a2-07-035",
+      "kind": "word",
+      "t": "urgenca",
+      "s": "pohotovost, urgentní příjem",
+      "pos": "noun",
+      "g": "f",
+      "ex": {
+        "t": "Ponoči smo morali z otrokom na urgenco.",
+        "s": "V noci jsme museli s dítětem na pohotovost."
+      },
+      "tags": [
+        "health",
+        "places"
+      ]
+    },
+    {
+      "id": "a2-07-036",
+      "kind": "word",
+      "t": "rešilec",
+      "s": "sanitka",
+      "pos": "noun",
+      "g": "m",
+      "forms": "rešilec, rešilca",
+      "n": "Tísňové číslo ve Slovinsku je 112.",
+      "ex": {
+        "t": "Rešilec je prišel v desetih minutah.",
+        "s": "Sanitka přijela za deset minut."
+      },
+      "tags": [
+        "health",
+        "emergency"
+      ]
+    },
+    {
+      "id": "a2-07-039",
+      "kind": "phrase",
+      "t": "Kako dolgo že imate te težave?",
+      "s": "Jak dlouho už máte tyto potíže?",
+      "pos": "phrase",
+      "n": "težava = potíž, problém.",
+      "tags": [
+        "health",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "a2-07-040",
+      "kind": "phrase",
+      "t": "trikrat na dan po jedi",
+      "s": "třikrát denně po jídle",
+      "pos": "phrase",
+      "tags": [
+        "health",
+        "pharmacy"
+      ]
+    },
+    {
+      "id": "a2-07-041",
+      "kind": "phrase",
+      "t": "Alergična sem na penicilin.",
+      "s": "Jsem alergická na penicilin.",
+      "pos": "phrase",
+      "alt": [
+        "Alergičen sem na penicilin."
+      ],
+      "n": "Muž: Alergičen sem na …",
+      "tags": [
+        "health"
+      ]
+    },
+    {
+      "id": "a2-07-042",
+      "kind": "phrase",
+      "t": "Rad bi se naročil na pregled.",
+      "s": "Rád bych se objednal na vyšetření.",
+      "pos": "phrase",
+      "alt": [
+        "Rada bi se naročila na pregled."
+      ],
+      "n": "Žena: Rada bi se naročila …",
+      "tags": [
+        "health",
+        "appointments"
+      ]
+    },
+    {
+      "id": "a2-07-043",
+      "kind": "phrase",
+      "t": "bolniški stalež",
+      "s": "pracovní neschopnost, neschopenka",
+      "pos": "noun",
+      "g": "m",
+      "n": "Biti v bolniškem staležu = být na neschopence. Hovorově jen „bolniška“.",
+      "ex": {
+        "t": "Ta teden sem v bolniškem staležu.",
+        "s": "Tento týden jsem na neschopence."
+      },
+      "tags": [
+        "health",
+        "work"
+      ]
+    },
+    {
+      "id": "a2-07-061",
+      "kind": "phrase",
+      "t": "Vrti se mi.",
+      "s": "Točí se mi hlava.",
+      "pos": "phrase",
+      "tags": [
+        "health",
+        "symptoms"
+      ]
+    },
+    {
+      "id": "a2-07-062",
+      "kind": "phrase",
+      "t": "Pokličite rešilca!",
+      "s": "Zavolejte sanitku!",
+      "pos": "phrase",
+      "tags": [
+        "health",
+        "emergency"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a2-07-g1",
+      "title": "Podmiňovací způsob: bi + příčestí na -l",
+      "body": [
+        {
+          "p": "Podmiňovací způsob (pogojnik) se tvoří stejně jako v češtině z **příčestí na -l**. Rozdíl je v pomocném slově: slovinština má pro všechny osoby jen **bi**. Žádné „bych, bys, bychom, byste“."
+        },
+        {
+          "table": [
+            [
+              "",
+              "slovinsky",
+              "česky"
+            ],
+            [
+              "jaz",
+              "bi delal / delala",
+              "dělal(a) bych"
+            ],
+            [
+              "ti",
+              "bi delal / delala",
+              "dělal(a) bys"
+            ],
+            [
+              "on / ona",
+              "bi delal / delala",
+              "dělal(a) by"
+            ],
+            [
+              "midva / midve",
+              "bi delala / delali",
+              "my dva bychom dělali"
+            ],
+            [
+              "mi",
+              "bi delali",
+              "dělali bychom"
+            ],
+            [
+              "vi",
+              "bi delali",
+              "dělali byste"
+            ],
+            [
+              "oni",
+              "bi delali",
+              "dělali by"
+            ]
+          ]
+        },
+        {
+          "p": "Nejčastěji ho použiješ ve **zdvořilých prosbách a přáních**: Rad(a) bi … (chtěl(a) bych), Ali bi lahko …? (mohl(a) byste …?), Kaj bi priporočili? (co byste doporučil(a)?)."
+        },
+        {
+          "ex": [
+            [
+              "Rad bi se naročil na pregled.",
+              "Rád bych se objednal na vyšetření."
+            ],
+            [
+              "Ali bi mi lahko pomagali?",
+              "Mohl(a) byste mi pomoct?"
+            ],
+            [
+              "Kaj bi mi priporočili proti kašlju?",
+              "Co byste mi doporučil(a) na kašel?"
+            ],
+            [
+              "Mi bi radi prišli jutri.",
+              "Rádi bychom přišli zítra."
+            ]
+          ]
+        },
+        {
+          "tip": "Slovo **bi** stojí ve větě před ostatními příklonkami: Rad **bi se** naročil. Ali **bi mi** lahko pomagali? Při vykání má příčestí tvar množného čísla: Kaj bi priporočil**i**?"
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-07-g1-d1",
+          "kind": "choice",
+          "prompt": "Rada ___ se naročila na pregled.",
+          "cs": "Ráda bych se objednala na prohlídku.",
+          "options": [
+            "bi",
+            "sem",
+            "bom"
+          ],
+          "answer": 0,
+          "explain": "Podmiňovací způsob: bi + příčestí na -l. „Bi“ je pro všechny osoby stejné."
+        },
+        {
+          "id": "a2-07-g1-d2",
+          "kind": "choice",
+          "prompt": "Mi ___ radi prišli jutri.",
+          "cs": "Rádi bychom přišli zítra.",
+          "options": [
+            "bi",
+            "bimo",
+            "bomo"
+          ],
+          "answer": 0,
+          "explain": "Tvar „bimo“ neexistuje – i v 1. osobě množného čísla je jen „bi“ (CZ „bychom“)."
+        },
+        {
+          "id": "a2-07-g1-d3",
+          "kind": "fill",
+          "prompt": "Ali ___ mi lahko pomagali?",
+          "cs": "Mohl(a) byste mi pomoct?",
+          "answers": [
+            "bi"
+          ],
+          "explain": "Zdvořilá prosba: Ali bi lahko …? „Bi“ stojí před příklonkou „mi“."
+        },
+        {
+          "id": "a2-07-g1-d4",
+          "kind": "fill",
+          "prompt": "Kaj bi nam ___ (priporočiti)?",
+          "cs": "Co byste nám doporučil(a)?",
+          "answers": [
+            "priporočili"
+          ],
+          "explain": "Vykání: příčestí v množném čísle – priporočili."
+        },
+        {
+          "id": "a2-07-g1-d5",
+          "kind": "order",
+          "words": [
+            "bi",
+            "Rad",
+            "se",
+            "naročil"
+          ],
+          "answer": "Rad bi se naročil",
+          "cs": "Rád bych se objednal."
+        },
+        {
+          "id": "a2-07-g1-d6",
+          "kind": "choice",
+          "prompt": "Mama bi ___ čaj z medom.",
+          "cs": "Maminka by si dala (pila) čaj s medem.",
+          "options": [
+            "pila",
+            "pil",
+            "pili"
+          ],
+          "answer": 0,
+          "explain": "Ženský rod jednotného čísla: pila."
+        },
+        {
+          "id": "a2-07-g1-d7",
+          "kind": "order",
+          "words": [
+            "mi",
+            "Ali",
+            "bi",
+            "lahko",
+            "pomagali"
+          ],
+          "answer": "Ali bi mi lahko pomagali",
+          "cs": "Mohl(a) byste mi pomoct?"
+        },
+        {
+          "id": "a2-07-g1-d8",
+          "kind": "fill",
+          "prompt": "Jaz ___ šel k zdravniku, ampak nimam časa.",
+          "cs": "Šel bych k lékaři, ale nemám čas.",
+          "answers": [
+            "bi"
+          ],
+          "explain": "Jaz bi šel = šel bych."
+        }
+      ]
+    },
+    {
+      "id": "a2-07-g2",
+      "title": "Částice „naj“ (ať, mám…?)",
+      "body": [
+        {
+          "p": "**Naj** + přítomný čas vyjadřuje přání, radu nebo pokyn. Odpovídá českému **ať** nebo otázce **mám …?**."
+        },
+        {
+          "table": [
+            [
+              "použití",
+              "slovinsky",
+              "česky"
+            ],
+            [
+              "pokyn pro 3. osobu",
+              "Naj pride jutri.",
+              "Ať přijde zítra."
+            ],
+            [
+              "otázka „mám…?“",
+              "Naj pijem več vode?",
+              "Mám pít víc vody?"
+            ],
+            [
+              "nabídka",
+              "Naj vam pomagam?",
+              "Mám vám pomoct?"
+            ],
+            [
+              "nepřímý rozkaz",
+              "Rekel je, naj počakam.",
+              "Řekl, ať počkám / abych počkal."
+            ]
+          ]
+        },
+        {
+          "ex": [
+            [
+              "Zdravnica pravi, naj počivam.",
+              "Lékařka říká, ať odpočívám."
+            ],
+            [
+              "Naj pridem še enkrat na kontrolo?",
+              "Mám přijít ještě jednou na kontrolu?"
+            ],
+            [
+              "Sestra je rekla, naj prinesem kartico.",
+              "Sestra řekla, ať přinesu kartičku."
+            ]
+          ]
+        },
+        {
+          "tip": "Po „naj“ vždy následuje **přítomný čas** (naj pride, naj počakam), ne příčestí na -l. Pro pokyn po slovesech říkání je nutné **naj**: Rekel je, naj počakam (= ať počkám). Věta s da jen oznamuje fakt: Rekel je, da čakam = Řekl, že čekám."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-07-g2-d1",
+          "kind": "choice",
+          "prompt": "Zdravnik je rekel, ___ počivam.",
+          "cs": "Lékař řekl, ať odpočívám.",
+          "options": [
+            "naj",
+            "da",
+            "ker"
+          ],
+          "answer": 0,
+          "explain": "Nepřímý rozkaz nebo rada: naj. „Da“ by jen oznamovalo fakt (že odpočívám)."
+        },
+        {
+          "id": "a2-07-g2-d2",
+          "kind": "fill",
+          "prompt": "___ pijem več vode?",
+          "cs": "Mám pít víc vody?",
+          "answers": [
+            "naj",
+            "Naj"
+          ],
+          "explain": "Otázka „mám…?“ = Naj + přítomný čas."
+        },
+        {
+          "id": "a2-07-g2-d3",
+          "kind": "choice",
+          "prompt": "Naj ___ jutri ob osmih.",
+          "cs": "Ať přijde zítra v osm.",
+          "options": [
+            "pride",
+            "pridem",
+            "prišel"
+          ],
+          "answer": 0,
+          "explain": "3. osoba přítomného času: pride. Po „naj“ nikdy příčestí na -l."
+        },
+        {
+          "id": "a2-07-g2-d4",
+          "kind": "order",
+          "words": [
+            "je,",
+            "Rekla",
+            "naj",
+            "počakam"
+          ],
+          "answer": "Rekla je, naj počakam",
+          "cs": "Řekla, ať počkám."
+        },
+        {
+          "id": "a2-07-g2-d5",
+          "kind": "fill",
+          "prompt": "Farmacevtka pravi, naj ___ (vzeti) tableto po jedi.",
+          "cs": "Lékárnice říká, ať si vezmu tabletu po jídle.",
+          "answers": [
+            "vzamem"
+          ],
+          "explain": "vzeti – vzamem (1. osoba přítomného času)."
+        },
+        {
+          "id": "a2-07-g2-d6",
+          "kind": "choice",
+          "prompt": "Učiteljica pravi, naj bolni otroci ___ doma.",
+          "cs": "Učitelka říká, ať nemocné děti zůstanou doma.",
+          "options": [
+            "ostanejo",
+            "ostanemo",
+            "ostali"
+          ],
+          "answer": 0,
+          "explain": "3. osoba množného čísla: ostanejo."
+        },
+        {
+          "id": "a2-07-g2-d7",
+          "kind": "order",
+          "words": [
+            "vam",
+            "Naj",
+            "pomagam"
+          ],
+          "answer": "Naj vam pomagam",
+          "cs": "Mám vám pomoct?"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a2-07-r1",
+      "title": "Pri zdravnici v Radovljici",
+      "text": "A: Dober dan. Prosim, sedite. Kaj vas boli?\nB: Dober dan. Že tri dni me boli grlo in imam vročino.\nA: Koliko stopinj ste imeli včeraj?\nB: Zvečer sem imela 38,5.\nA: Ali tudi kašljate?\nB: Da, malo. Ponoči zelo slabo spim.\nA: Poglejmo grlo. Odprite usta, prosim … Grlo je rdeče, pljuča pa so čista. Mislim, da je to virusna okužba, zato antibiotika ne potrebujete. Predpisala vam bom sirup za kašelj. Pijte veliko čaja in vode in počivajte.\nB: Ali bi lahko do petka ostala doma? V službi delam z ljudmi.\nA: Seveda. Potrdilo za službo boste dobili pri sestri.\nB: Hvala. Naj pridem še enkrat na kontrolo?\nA: Če vam do ponedeljka ne bo bolje, se ponovno naročite.\nB: Prav. Hvala in nasvidenje.",
+      "glossary": [
+        {
+          "t": "stopinja",
+          "s": "stupeň"
+        },
+        {
+          "t": "pljuča",
+          "s": "plíce"
+        },
+        {
+          "t": "okužba",
+          "s": "infekce"
+        },
+        {
+          "t": "potrdilo",
+          "s": "potvrzení"
+        },
+        {
+          "t": "ponovno",
+          "s": "znovu"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kaj boli pacientko?",
+          "options": [
+            "Grlo",
+            "Trebuh",
+            "Hrbet"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Koliko časa je že bolna?",
+          "options": [
+            "En dan",
+            "Tri dni",
+            "En teden"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kaj ji predpiše zdravnica?",
+          "options": [
+            "Antibiotik",
+            "Sirup za kašelj",
+            "Tablete za glavo"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kdaj naj se ponovno naroči?",
+          "options": [
+            "Jutri zjutraj",
+            "Če ji do ponedeljka ne bo bolje",
+            "Čez en mesec"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "A: Dobrý den. Posaďte se, prosím. Co vás bolí?\nB: Dobrý den. Už tři dny mě bolí v krku a mám horečku.\nA: Kolik stupňů jste měla včera?\nB: Večer jsem měla 38,5.\nA: Kašlete také?\nB: Ano, trochu. V noci spím velmi špatně.\nA: Podíváme se do krku. Otevřete ústa, prosím … Krk je červený, ale plíce jsou čisté. Myslím, že je to virová infekce, takže antibiotika nepotřebujete. Předepíšu vám sirup na kašel. Pijte hodně čaje a vody a odpočívejte.\nB: Mohla bych do pátku zůstat doma? V práci pracuji s lidmi.\nA: Samozřejmě. Potvrzení pro zaměstnavatele dostanete u sestry.\nB: Děkuji. Mám přijít ještě jednou na kontrolu?\nA: Jestli vám do pondělí nebude lépe, objednejte se znovu.\nB: Dobře. Děkuji a na shledanou."
+    },
+    {
+      "id": "a2-07-r2",
+      "title": "Tomaž ima gripo",
+      "text": "Tomaž živi na Bledu. Prejšnjo soboto je bil z prijatelji na izletu na Pokljuki. Zvečer ga je začela boleti glava, ponoči pa je dobil vročino. Zjutraj je poklical v zdravstveni dom in se naročil pri svojem zdravniku. Sestra mu je rekla, naj pride ob desetih in naj prinese kartico zdravstvenega zavarovanja. V čakalnici je čakal skoraj eno uro. Zdravnik ga je pregledal in rekel, da ima gripo. Predpisal mu je zdravilo in mu svetoval, naj veliko pije in spi. Tomaž je nato šel v lekarno. Farmacevtka mu je dala zdravilo in razložila: »Tablete jemljite trikrat na dan po jedi.« Kupil je še čaj in vitamin C. Doma je takoj legel v posteljo. Čez pet dni se je spet počutil dobro in je lahko šel v službo.",
+      "glossary": [
+        {
+          "t": "prejšnji",
+          "s": "minulý, předchozí"
+        },
+        {
+          "t": "svetovati",
+          "s": "radit"
+        },
+        {
+          "t": "farmacevtka",
+          "s": "lékárnice"
+        },
+        {
+          "t": "razložiti",
+          "s": "vysvětlit"
+        },
+        {
+          "t": "leči v posteljo",
+          "s": "lehnout si do postele"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kdaj je Tomaža začela boleti glava?",
+          "options": [
+            "Zjutraj",
+            "Zvečer po izletu",
+            "V čakalnici"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kaj mora prinesti k zdravniku?",
+          "options": [
+            "Kartico zdravstvenega zavarovanja",
+            "Potni list",
+            "Recept"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kaj ima Tomaž?",
+          "options": [
+            "Prehlad",
+            "Gripo",
+            "Alergijo"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kako naj jemlje tablete?",
+          "options": [
+            "Enkrat na dan",
+            "Trikrat na dan po jedi",
+            "Samo zvečer"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Tomaž bydlí na Bledu. Minulou sobotu byl s přáteli na výletě na Pokljuce. Večer ho začala bolet hlava a v noci dostal horečku. Ráno zavolal do zdravotního střediska a objednal se ke svému lékaři. Sestra mu řekla, ať přijde v deset a ať přinese kartičku zdravotního pojištění. V čekárně čekal skoro hodinu. Lékař ho vyšetřil a řekl, že má chřipku. Předepsal mu lék a poradil mu, ať hodně pije a spí. Tomaž pak šel do lékárny. Lékárnice mu dala lék a vysvětlila: „Tablety berte třikrát denně po jídle.“ Koupil si ještě čaj a vitamín C. Doma si hned lehl do postele. Za pět dní se zase cítil dobře a mohl jít do práce."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a2-07-s1",
+      "task": "Zavolej do zdravotního střediska a objednej se: řekni, kdo jsi, co tě bolí a kdy můžeš přijít. (4–6 vět)",
+      "useful": [
+        "Rad(a) bi se naročil(a) na pregled.",
+        "Že … dni me boli …",
+        "Ali imate kakšen prost termin …?",
+        "Lahko pridem …"
+      ],
+      "model": "Dober dan, tukaj Petra Novak. Rada bi se naročila na pregled pri zdravnici Kos. Že tri dni me boli grlo in imam vročino. Ali imate kakšen prost termin jutri dopoldne? Lahko pridem kadarkoli. Hvala lepa."
+    },
+    {
+      "id": "a2-07-s2",
+      "task": "Jsi u lékaře. Popiš 3–4 příznaky a zeptej se, co máš dělat. Použij „naj“ a „bi“.",
+      "useful": [
+        "Boli me …",
+        "Imam vročino / kašelj.",
+        "Slabo mi je.",
+        "Naj …?",
+        "Ali bi lahko …?"
+      ],
+      "model": "Od nedelje me boli glava in trebuh. Ponoči sem imela vročino, danes zjutraj mi je bilo slabo. Ne morem jesti. Naj pijem samo čaj? Ali bi lahko ostala doma do konca tedna?"
+    },
+    {
+      "id": "a2-07-s3",
+      "task": "V lékárně: požádej o něco proti bolesti hlavy nebo kašli a zeptej se, jak lék užívat. (4–5 vět)",
+      "useful": [
+        "Ali imate kaj proti …?",
+        "Kaj bi mi priporočili?",
+        "Kolikokrat na dan …?",
+        "Ali potrebujem recept?"
+      ],
+      "model": "Dober dan. Ali imate kaj proti kašlju? Kaj bi mi priporočili? Ali potrebujem recept? Kolikokrat na dan naj jemljem sirup? Hvala, lep dan še naprej."
+    }
+  ]
+}

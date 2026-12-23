@@ -1,0 +1,1177 @@
+{
+  "id": "a1-09",
+  "level": "A1",
+  "order": 9,
+  "title": {
+    "t": "Vreme in letni časi",
+    "s": "Počasí a roční období"
+  },
+  "intro": "Na Gorenjsku se o počasí mluví pořád – u autobusu, v obchodě, se sousedy. Naučíš se slovíčka pro počasí, roční období a přírodu, neosobní věty typu Mrzlo je a časové výrazy jako pozimi nebo ob petih. Pozor na zrádná slova leto, les, drevo a počasi!",
+  "items": [
+    {
+      "id": "a1-09-001",
+      "kind": "word",
+      "t": "vreme",
+      "s": "počasí",
+      "pos": "noun",
+      "g": "n",
+      "forms": "vreme, vremena",
+      "n": "Pozor: slovinské počasi znamená pomalu!",
+      "ex": {
+        "t": "Kakšno je vreme danes?",
+        "s": "Jaké je dnes počasí?"
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-002",
+      "kind": "word",
+      "t": "sonce",
+      "s": "slunce",
+      "pos": "noun",
+      "g": "n",
+      "forms": "sonce, sonca",
+      "ex": {
+        "t": "Danes sije sonce.",
+        "s": "Dnes svítí slunce."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-003",
+      "kind": "word",
+      "t": "dež",
+      "s": "déšť",
+      "pos": "noun",
+      "g": "m",
+      "forms": "dež, dežja",
+      "ex": {
+        "t": "Dež pada že ves dan.",
+        "s": "Prší už celý den."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-004",
+      "kind": "word",
+      "t": "sneg",
+      "s": "sníh",
+      "pos": "noun",
+      "g": "m",
+      "forms": "sneg, snega",
+      "ex": {
+        "t": "Na Triglavu je še sneg.",
+        "s": "Na Triglavu je ještě sníh."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-005",
+      "kind": "word",
+      "t": "veter",
+      "s": "vítr",
+      "pos": "noun",
+      "g": "m",
+      "forms": "veter, vetra",
+      "ex": {
+        "t": "Veter je danes zelo močan.",
+        "s": "Vítr je dnes velmi silný."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-006",
+      "kind": "word",
+      "t": "oblak",
+      "s": "mrak, oblak",
+      "pos": "noun",
+      "g": "m",
+      "forms": "oblak, oblaka",
+      "ex": {
+        "t": "Na nebu ni niti enega oblaka.",
+        "s": "Na nebi není ani jeden mrak."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-007",
+      "kind": "word",
+      "t": "megla",
+      "s": "mlha",
+      "pos": "noun",
+      "g": "f",
+      "forms": "megla, megle",
+      "ex": {
+        "t": "Zjutraj je v Radovljici pogosto megla.",
+        "s": "Ráno je v Radovljici často mlha."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-008",
+      "kind": "word",
+      "t": "nevihta",
+      "s": "bouřka",
+      "pos": "noun",
+      "g": "f",
+      "forms": "nevihta, nevihte",
+      "ex": {
+        "t": "Poleti so na Gorenjskem pogoste nevihte.",
+        "s": "V létě jsou na Gorenjsku časté bouřky."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-009",
+      "kind": "word",
+      "t": "led",
+      "s": "led",
+      "pos": "noun",
+      "g": "m",
+      "forms": "led, ledu",
+      "ex": {
+        "t": "Pozor, na cesti je led!",
+        "s": "Pozor, na silnici je led!"
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-010",
+      "kind": "word",
+      "t": "nebo",
+      "s": "nebe, obloha",
+      "pos": "noun",
+      "g": "n",
+      "forms": "nebo, neba",
+      "ex": {
+        "t": "Nebo je danes jasno.",
+        "s": "Obloha je dnes jasná."
+      },
+      "tags": [
+        "weather",
+        "nature"
+      ]
+    },
+    {
+      "id": "a1-09-011",
+      "kind": "word",
+      "t": "dežnik",
+      "s": "deštník",
+      "pos": "noun",
+      "g": "m",
+      "forms": "dežnik, dežnika",
+      "ex": {
+        "t": "Vzemi dežnik, dežuje!",
+        "s": "Vezmi si deštník, prší!"
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-012",
+      "kind": "word",
+      "t": "temperatura",
+      "s": "teplota",
+      "pos": "noun",
+      "g": "f",
+      "forms": "temperatura, temperature",
+      "ex": {
+        "t": "Kakšna je temperatura zunaj?",
+        "s": "Jaká je venku teplota?"
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-013",
+      "kind": "word",
+      "t": "stopinja",
+      "s": "stupeň",
+      "pos": "noun",
+      "g": "f",
+      "forms": "stopinja, stopinje",
+      "n": "Pět a více: pet stopinj (2. pád množného čísla).",
+      "ex": {
+        "t": "Zunaj je minus deset stopinj.",
+        "s": "Venku je minus deset stupňů."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-014",
+      "kind": "phrase",
+      "t": "vremenska napoved",
+      "s": "předpověď počasí",
+      "pos": "phrase",
+      "ex": {
+        "t": "Kaj pravi vremenska napoved?",
+        "s": "Co říká předpověď počasí?"
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-015",
+      "kind": "word",
+      "t": "toplo",
+      "s": "teplo",
+      "pos": "adv",
+      "ex": {
+        "t": "Danes je zelo toplo.",
+        "s": "Dnes je velmi teplo."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-016",
+      "kind": "word",
+      "t": "mrzlo",
+      "s": "zima, chladno (je zima)",
+      "pos": "adv",
+      "n": "České „je zima“ = slovinsky mrzlo je.",
+      "ex": {
+        "t": "Zjutraj je zelo mrzlo.",
+        "s": "Ráno je velká zima."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-017",
+      "kind": "word",
+      "t": "vroče",
+      "s": "horko, vedro",
+      "pos": "adv",
+      "ex": {
+        "t": "Poleti je v Ljubljani zelo vroče.",
+        "s": "V létě je v Lublani velké horko."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-018",
+      "kind": "word",
+      "t": "hladno",
+      "s": "chladno",
+      "pos": "adv",
+      "ex": {
+        "t": "Zvečer je hladno, vzemi jopico.",
+        "s": "Večer je chladno, vezmi si svetr."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-019",
+      "kind": "word",
+      "t": "sončen",
+      "s": "slunečný",
+      "pos": "adj",
+      "forms": "sončen, sončna, sončno",
+      "ex": {
+        "t": "Danes je lep sončen dan.",
+        "s": "Dnes je krásný slunečný den."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-020",
+      "kind": "word",
+      "t": "oblačno",
+      "s": "zataženo, oblačno",
+      "pos": "adv",
+      "ex": {
+        "t": "Danes je oblačno, ampak ne dežuje.",
+        "s": "Dnes je zataženo, ale neprší."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-021",
+      "kind": "word",
+      "t": "jasen",
+      "s": "jasný",
+      "pos": "adj",
+      "forms": "jasen, jasna, jasno",
+      "ex": {
+        "t": "Danes je nebo jasno in modro.",
+        "s": "Dnes je obloha jasná a modrá."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-022",
+      "kind": "word",
+      "t": "deževati",
+      "s": "pršet",
+      "pos": "verb",
+      "forms": "deževati, dežuje",
+      "n": "Neosobní sloveso, používá se jen ve 3. osobě: dežuje = prší.",
+      "ex": {
+        "t": "V Ljubljani danes dežuje.",
+        "s": "V Lublani dnes prší."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-023",
+      "kind": "word",
+      "t": "snežiti",
+      "s": "sněžit",
+      "pos": "verb",
+      "forms": "snežiti, sneži",
+      "n": "Neosobní sloveso, jen 3. osoba: sneži = sněží.",
+      "ex": {
+        "t": "Pozimi v Kranjski Gori pogosto sneži.",
+        "s": "V zimě v Kranjské Goře často sněží."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-024",
+      "kind": "word",
+      "t": "pihati",
+      "s": "foukat, vát",
+      "pos": "verb",
+      "forms": "pihati, piham",
+      "ex": {
+        "t": "Na Krvavcu piha močan veter.",
+        "s": "Na Krvavci fouká silný vítr."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-025",
+      "kind": "phrase",
+      "t": "letni čas",
+      "s": "roční období",
+      "pos": "phrase",
+      "ex": {
+        "t": "Kateri letni čas imaš najraje?",
+        "s": "Které roční období máš nejraději?"
+      },
+      "tags": [
+        "seasons"
+      ]
+    },
+    {
+      "id": "a1-09-026",
+      "kind": "word",
+      "t": "pomlad",
+      "s": "jaro",
+      "pos": "noun",
+      "g": "f",
+      "forms": "pomlad, pomladi",
+      "ex": {
+        "t": "Pomlad je moj najljubši letni čas.",
+        "s": "Jaro je moje nejoblíbenější roční období."
+      },
+      "tags": [
+        "seasons"
+      ]
+    },
+    {
+      "id": "a1-09-027",
+      "kind": "word",
+      "t": "poletje",
+      "s": "léto",
+      "pos": "noun",
+      "g": "n",
+      "forms": "poletje, poletja",
+      "n": "České léto = poletje. Slovinské leto znamená rok!",
+      "ex": {
+        "t": "Poletje v Ljubljani je vroče.",
+        "s": "Léto v Lublani je horké."
+      },
+      "tags": [
+        "seasons"
+      ]
+    },
+    {
+      "id": "a1-09-028",
+      "kind": "word",
+      "t": "jesen",
+      "s": "podzim",
+      "pos": "noun",
+      "g": "f",
+      "forms": "jesen, jeseni",
+      "ex": {
+        "t": "Jesen je v gozdu čudovita.",
+        "s": "Podzim je v lese nádherný."
+      },
+      "tags": [
+        "seasons"
+      ]
+    },
+    {
+      "id": "a1-09-029",
+      "kind": "word",
+      "t": "zima",
+      "s": "zima (roční období)",
+      "pos": "noun",
+      "g": "f",
+      "forms": "zima, zime",
+      "n": "Zima je hlavně roční období. Říká se sice i zima je / zima mi je, ale o chladném počasí je běžnější mrzlo je.",
+      "ex": {
+        "t": "Zima na Gorenjskem je dolga in mrzla.",
+        "s": "Zima na Gorenjsku je dlouhá a studená."
+      },
+      "tags": [
+        "seasons"
+      ]
+    },
+    {
+      "id": "a1-09-031",
+      "kind": "word",
+      "t": "gozd",
+      "s": "les",
+      "pos": "noun",
+      "g": "m",
+      "forms": "gozd, gozda",
+      "n": "České les = gozd. Slovinské les znamená dřevo!",
+      "ex": {
+        "t": "Za hišo je velik gozd.",
+        "s": "Za domem je velký les."
+      },
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "a1-09-032",
+      "kind": "word",
+      "t": "les",
+      "s": "dřevo (materiál)",
+      "pos": "noun",
+      "g": "m",
+      "forms": "les, lesa",
+      "ex": {
+        "t": "Ta miza je iz lesa.",
+        "s": "Tenhle stůl je ze dřeva."
+      },
+      "ff": {
+        "cs": "les",
+        "cs_means": "gozd"
+      },
+      "tags": [
+        "nature",
+        "false-friend"
+      ]
+    },
+    {
+      "id": "a1-09-033",
+      "kind": "word",
+      "t": "drevo",
+      "s": "strom",
+      "pos": "noun",
+      "g": "n",
+      "forms": "drevo, drevesa",
+      "ex": {
+        "t": "Pred hišo raste staro drevo.",
+        "s": "Před domem roste starý strom."
+      },
+      "ff": {
+        "cs": "dřevo",
+        "cs_means": "les"
+      },
+      "tags": [
+        "nature",
+        "false-friend"
+      ]
+    },
+    {
+      "id": "a1-09-034",
+      "kind": "word",
+      "t": "gora",
+      "s": "hora",
+      "pos": "noun",
+      "g": "f",
+      "forms": "gora, gore",
+      "n": "Pravidelná změna: české h = slovinské g (hora – gora, hlava – glava).",
+      "ex": {
+        "t": "Iz Radovljice se lepo vidijo gore.",
+        "s": "Z Radovljice jsou krásně vidět hory."
+      },
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "a1-09-035",
+      "kind": "word",
+      "t": "jezero",
+      "s": "jezero",
+      "pos": "noun",
+      "g": "n",
+      "forms": "jezero, jezera",
+      "ex": {
+        "t": "Pozimi je Blejsko jezero včasih zamrznjeno.",
+        "s": "V zimě je Bledské jezero někdy zamrzlé."
+      },
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "a1-09-036",
+      "kind": "word",
+      "t": "pozimi",
+      "s": "v zimě",
+      "pos": "adv",
+      "n": "Bez předložky, na rozdíl od češtiny.",
+      "ex": {
+        "t": "Pozimi rad smučam.",
+        "s": "V zimě rád lyžuju."
+      },
+      "tags": [
+        "seasons",
+        "time"
+      ]
+    },
+    {
+      "id": "a1-09-037",
+      "kind": "word",
+      "t": "poleti",
+      "s": "v létě",
+      "pos": "adv",
+      "ex": {
+        "t": "Poleti se kopamo v Savi.",
+        "s": "V létě se koupeme v Sávě."
+      },
+      "tags": [
+        "seasons",
+        "time"
+      ]
+    },
+    {
+      "id": "a1-09-039",
+      "kind": "phrase",
+      "t": "Kakšno je vreme?",
+      "s": "Jaké je počasí?",
+      "pos": "phrase",
+      "tags": [
+        "weather",
+        "smalltalk"
+      ]
+    },
+    {
+      "id": "a1-09-040",
+      "kind": "phrase",
+      "t": "Mrzlo mi je.",
+      "s": "Je mi zima.",
+      "pos": "phrase",
+      "alt": [
+        "Zima mi je."
+      ],
+      "n": "Doslova „chladno mi je“ – osoba je v 3. pádě (mi), stejně jako v češtině.",
+      "tags": [
+        "weather",
+        "feeling"
+      ]
+    },
+    {
+      "id": "a1-09-041",
+      "kind": "phrase",
+      "t": "Zebe me.",
+      "s": "Je mi zima, mrznu.",
+      "pos": "phrase",
+      "n": "Velmi běžné; osoba je ve 4. pádě (me).",
+      "tags": [
+        "weather",
+        "feeling"
+      ]
+    },
+    {
+      "id": "a1-09-042",
+      "kind": "phrase",
+      "t": "Lep dan je, kajne?",
+      "s": "Hezký den, že?",
+      "pos": "phrase",
+      "n": "Kajne? = že? / viď? Typická otázka pro small talk.",
+      "tags": [
+        "smalltalk"
+      ]
+    },
+    {
+      "id": "a1-09-043",
+      "kind": "phrase",
+      "t": "Lije kot iz škafa.",
+      "s": "Leje jako z konve.",
+      "pos": "phrase",
+      "n": "Škaf = necky, vědro.",
+      "tags": [
+        "weather",
+        "idiom"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a1-09-g1",
+      "title": "Neosobní věty (Mrzlo je. Dežuje.)",
+      "body": [
+        {
+          "p": "Věty o počasí nemají podmět – stejně jako v češtině. Používá se **příslovce na -o + je** (toplo je, mrzlo je, oblačno je) nebo **neosobní sloveso** ve 3. osobě (dežuje, sneži, grmi)."
+        },
+        {
+          "table": [
+            [
+              "slovinsky",
+              "česky"
+            ],
+            [
+              "Toplo je.",
+              "Je teplo."
+            ],
+            [
+              "Mrzlo je.",
+              "Je zima."
+            ],
+            [
+              "Vroče je.",
+              "Je horko."
+            ],
+            [
+              "Oblačno je.",
+              "Je zataženo."
+            ],
+            [
+              "Dežuje.",
+              "Prší."
+            ],
+            [
+              "Sneži.",
+              "Sněží."
+            ],
+            [
+              "Grmi.",
+              "Hřmí."
+            ]
+          ]
+        },
+        {
+          "p": "Když mluvíš o tom, jak je **tobě**, přidej krátké zájmeno ve 3. pádě: **mi, ti, mu, ji**. Krátké zájmeno stojí před **je**."
+        },
+        {
+          "ex": [
+            [
+              "Mrzlo mi je.",
+              "Je mi zima."
+            ],
+            [
+              "Ali ti je toplo?",
+              "Je ti teplo?"
+            ],
+            [
+              "Vroče mu je.",
+              "Je mu horko."
+            ],
+            [
+              "Danes ni mrzlo.",
+              "Dnes není zima."
+            ]
+          ]
+        },
+        {
+          "tip": "Na rozdíl od češtiny se pro „je zima“ nejčastěji říká mrzlo je; zima je znamená hlavně „je zima (roční období)“. O pocitu chladu se říká Mrzlo mi je (hovorově i Zima mi je) nebo Zebe me."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-09-g1-d1",
+          "kind": "choice",
+          "prompt": "Danes ___ zelo mrzlo.",
+          "cs": "Dnes je velká zima.",
+          "options": [
+            "je",
+            "so",
+            "sem"
+          ],
+          "answer": 0,
+          "explain": "Neosobní věta: příslovce + je (3. osoba j. č.)."
+        },
+        {
+          "id": "a1-09-g1-d2",
+          "kind": "fill",
+          "prompt": "Pozimi pogosto ___.",
+          "cs": "V zimě často sněží.",
+          "answers": [
+            "sneži"
+          ],
+          "explain": "Sloveso snežiti ve 3. osobě: sneži."
+        },
+        {
+          "id": "a1-09-g1-d3",
+          "kind": "choice",
+          "prompt": "___ mi je.",
+          "cs": "Je mi teplo.",
+          "options": [
+            "Toplo",
+            "Topel",
+            "Topla"
+          ],
+          "answer": 0,
+          "explain": "V neosobní větě se používá příslovce na -o: toplo."
+        },
+        {
+          "id": "a1-09-g1-d4",
+          "kind": "order",
+          "words": [
+            "mi",
+            "Mrzlo",
+            "je"
+          ],
+          "answer": "Mrzlo mi je",
+          "cs": "Je mi zima."
+        },
+        {
+          "id": "a1-09-g1-d5",
+          "kind": "fill",
+          "prompt": "Zunaj ___, vzemi dežnik.",
+          "cs": "Venku prší, vezmi si deštník.",
+          "answers": [
+            "dežuje",
+            "lije"
+          ],
+          "explain": "Sloveso deževati: dežuje = prší."
+        },
+        {
+          "id": "a1-09-g1-d6",
+          "kind": "choice",
+          "prompt": "Ali ___ je vroče?",
+          "cs": "Je ti horko?",
+          "options": [
+            "ti",
+            "te",
+            "tebe"
+          ],
+          "answer": 0,
+          "explain": "Osoba, které je horko, je ve 3. pádě: ti (tobě)."
+        },
+        {
+          "id": "a1-09-g1-d7",
+          "kind": "order",
+          "words": [
+            "ni",
+            "Danes",
+            "mrzlo"
+          ],
+          "answer": "Danes ni mrzlo",
+          "cs": "Dnes není zima."
+        },
+        {
+          "id": "a1-09-g1-d8",
+          "kind": "choice",
+          "prompt": "Kakšno je vreme? — ___ je.",
+          "cs": "Jaké je počasí? — Je zataženo.",
+          "options": [
+            "Oblačno",
+            "Oblak",
+            "Oblačen"
+          ],
+          "answer": 0,
+          "explain": "Příslovce na -o: oblačno je."
+        }
+      ]
+    },
+    {
+      "id": "a1-09-g2",
+      "title": "Časové výrazy (pozimi, ob petih, v ponedeljek)",
+      "body": [
+        {
+          "p": "**Roční období:** slovinština používá příslovce **bez předložky**: pozimi (v zimě), spomladi (na jaře), poleti (v létě), jeseni (na podzim)."
+        },
+        {
+          "p": "**Dny:** v + 4. pád jako v češtině: **v ponedeljek, v sredo, v soboto**. Pravidelně: **ob ponedeljkih** (v pondělí, každé pondělí), **ob vikendih** (o víkendech)."
+        },
+        {
+          "p": "**Hodiny:** ob + 6. pád: **ob enih, ob dveh, ob treh, ob štirih, ob petih, ob šestih**; ob pol osmih = v půl osmé."
+        },
+        {
+          "table": [
+            [
+              "česky",
+              "slovinsky"
+            ],
+            [
+              "ráno",
+              "zjutraj"
+            ],
+            [
+              "dopoledne",
+              "dopoldne"
+            ],
+            [
+              "odpoledne",
+              "popoldne"
+            ],
+            [
+              "večer",
+              "zvečer"
+            ],
+            [
+              "v noci",
+              "ponoči"
+            ],
+            [
+              "dnes",
+              "danes"
+            ],
+            [
+              "zítra",
+              "jutri"
+            ],
+            [
+              "pozítří",
+              "pojutrišnjem"
+            ]
+          ]
+        },
+        {
+          "ex": [
+            [
+              "Pozimi je mrzlo.",
+              "V zimě je zima."
+            ],
+            [
+              "V ponedeljek imam tečaj.",
+              "V pondělí mám kurz."
+            ],
+            [
+              "Pridem ob petih.",
+              "Přijdu v pět."
+            ],
+            [
+              "Ob vikendih hodimo v hribe.",
+              "O víkendech chodíme na hory."
+            ]
+          ]
+        },
+        {
+          "tip": "Pozor na zrádná slova: jutri = zítra, ale jutro = ráno. A počasi znamená pomalu – české počasí je slovinsky vreme."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-09-g2-d1",
+          "kind": "choice",
+          "prompt": "___ je v Radovljici veliko snega.",
+          "cs": "V zimě je v Radovljici hodně sněhu.",
+          "options": [
+            "Pozimi",
+            "Zima",
+            "Zimski"
+          ],
+          "answer": 0,
+          "explain": "V zimě = pozimi (příslovce bez předložky)."
+        },
+        {
+          "id": "a1-09-g2-d2",
+          "kind": "fill",
+          "prompt": "Pridem ___ petih.",
+          "cs": "Přijdu v pět.",
+          "answers": [
+            "ob"
+          ],
+          "explain": "Hodiny: ob + 6. pád (ob petih)."
+        },
+        {
+          "id": "a1-09-g2-d3",
+          "kind": "choice",
+          "prompt": "___ ponedeljek imam tečaj slovenščine.",
+          "cs": "V pondělí mám kurz slovinštiny.",
+          "options": [
+            "V",
+            "Ob",
+            "Na"
+          ],
+          "answer": 0,
+          "explain": "Den v týdnu: v + 4. pád, jako v češtině."
+        },
+        {
+          "id": "a1-09-g2-d4",
+          "kind": "order",
+          "words": [
+            "hodimo",
+            "Ob",
+            "vikendih",
+            "v",
+            "hribe"
+          ],
+          "answer": "Ob vikendih hodimo v hribe",
+          "cs": "O víkendech chodíme na hory."
+        },
+        {
+          "id": "a1-09-g2-d5",
+          "kind": "fill",
+          "prompt": "___ pijem kavo, zvečer pa čaj.",
+          "cs": "Ráno piju kávu a večer čaj.",
+          "answers": [
+            "zjutraj"
+          ],
+          "explain": "Ráno = zjutraj. (Jutri = zítra!)"
+        },
+        {
+          "id": "a1-09-g2-d6",
+          "kind": "choice",
+          "prompt": "V jezeru se kopam samo ___.",
+          "cs": "V jezeře se koupu jen v létě.",
+          "options": [
+            "poleti",
+            "poletje",
+            "v poletje"
+          ],
+          "answer": 0,
+          "explain": "V létě = poleti (příslovce)."
+        },
+        {
+          "id": "a1-09-g2-d7",
+          "kind": "choice",
+          "prompt": "Vozi ___, cesta je mokra.",
+          "cs": "Jeď pomalu, silnice je mokrá.",
+          "options": [
+            "počasi",
+            "vreme",
+            "pozimi"
+          ],
+          "answer": 0,
+          "explain": "Počasi = pomalu. České počasí je slovinsky vreme."
+        },
+        {
+          "id": "a1-09-g2-d8",
+          "kind": "order",
+          "words": [
+            "jutri",
+            "Ali",
+            "doma",
+            "si"
+          ],
+          "answer": "Ali si jutri doma",
+          "cs": "Jsi zítra doma?"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a1-09-r1",
+      "title": "Jutro v Radovljici",
+      "text": "Ana živi v Radovljici. Zjutraj odpre okno in pogleda proti goram. Danes je nebo jasno in sije sonce, ampak je mrzlo: samo dve stopinji. Pozimi je v Radovljici pogosto megla, danes pa megle ni. Ana vzame topel plašč in kapo. Na avtobusni postaji sreča soseda. »Lep dan je, kajne?« reče sosed. »Res je lep, ampak zebe me,« odgovori Ana. Sosed se nasmehne: »Na Gorenjskem je tako. Zjutraj je mrzlo, popoldne pa je toplo.«",
+      "glossary": [
+        {
+          "t": "odpreti okno",
+          "s": "otevřít okno"
+        },
+        {
+          "t": "proti",
+          "s": "směrem k"
+        },
+        {
+          "t": "plašč",
+          "s": "kabát"
+        },
+        {
+          "t": "kapa",
+          "s": "čepice"
+        },
+        {
+          "t": "avtobusna postaja",
+          "s": "autobusová zastávka"
+        },
+        {
+          "t": "sreča",
+          "s": "potká"
+        },
+        {
+          "t": "se nasmehne",
+          "s": "usměje se"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kje živi Ana?",
+          "options": [
+            "V Kranju",
+            "V Radovljici",
+            "Na Bledu"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Koliko stopinj je zjutraj?",
+          "options": [
+            "Dve",
+            "Deset",
+            "Dvajset"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kaj vzame Ana?",
+          "options": [
+            "Dežnik",
+            "Topel plašč in kapo",
+            "Kopalke"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kakšno je vreme popoldne?",
+          "options": [
+            "Toplo je",
+            "Sneži",
+            "Megla je"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "Ana bydlí v Radovljici. Ráno otevře okno a podívá se směrem k horám. Dnes je obloha jasná a svítí slunce, ale je zima: jen dva stupně. V zimě je v Radovljici často mlha, dnes ale mlha není. Ana si vezme teplý kabát a čepici. Na autobusové zastávce potká souseda. „Hezký den, že?“ říká soused. „Opravdu hezký, ale je mi zima,“ odpoví Ana. Soused se usměje: „Na Gorenjsku to tak je. Ráno je zima, ale odpoledne je teplo.“"
+    },
+    {
+      "id": "a1-09-r2",
+      "title": "Vroč dan na Bledu",
+      "text": "A: Živijo, Marko! Kako si?\nB: Dobro, hvala. Ampak danes je zelo vroče, trideset stopinj!\nA: Res je. Greva na jezero? Voda je topla.\nB: Dobra ideja. Ampak poglej nebo, tam so črni oblaki.\nA: Poleti so na Gorenjskem popoldne pogosto nevihte.\nB: Potem greva zdaj, dopoldne. Ob dveh sva že doma.\nA: Prav. Vzamem kopalke in dežnik.\nB: Dežnik? Na kopanje?\nA: Seveda. Na Gorenjskem nikoli ne veš!",
+      "glossary": [
+        {
+          "t": "greva",
+          "s": "půjdeme (my dva)"
+        },
+        {
+          "t": "poglej",
+          "s": "podívej se"
+        },
+        {
+          "t": "črn",
+          "s": "černý"
+        },
+        {
+          "t": "kopalke",
+          "s": "plavky"
+        },
+        {
+          "t": "kopanje",
+          "s": "koupání"
+        },
+        {
+          "t": "nikoli ne veš",
+          "s": "nikdy nevíš"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Koliko stopinj je danes?",
+          "options": [
+            "Trideset",
+            "Deset",
+            "Pet"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kam gresta?",
+          "options": [
+            "V gozd",
+            "Na jezero",
+            "V Ljubljano"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kaj je na nebu?",
+          "options": [
+            "Samo sonce",
+            "Črni oblaki",
+            "Sneg"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kdaj sta že doma?",
+          "options": [
+            "Ob dveh",
+            "Ob petih",
+            "Zvečer"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "A: Ahoj, Marku! Jak se máš?\nB: Dobře, díky. Ale dnes je velké horko, třicet stupňů!\nA: To je pravda. Půjdeme k jezeru? Voda je teplá.\nB: Dobrý nápad. Ale podívej se na oblohu, tam jsou černé mraky.\nA: V létě jsou na Gorenjsku odpoledne často bouřky.\nB: Tak půjdeme teď, dopoledne. Ve dvě jsme už doma.\nA: Dobře. Vezmu si plavky a deštník.\nB: Deštník? Na koupání?\nA: Samozřejmě. Na Gorenjsku nikdy nevíš!"
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a1-09-s1",
+      "task": "Popiš dnešní počasí tam, kde bydlíš: jaká je teplota, svítí slunce, prší? Je ti zima, nebo teplo? (4–5 vět)",
+      "useful": [
+        "Danes je …",
+        "Zunaj je … stopinj.",
+        "Sije sonce. / Dežuje. / Sneži.",
+        "Mrzlo mi je. / Toplo mi je."
+      ],
+      "model": "Danes je v Radovljici oblačno. Zunaj je osem stopinj. Ne dežuje, ampak piha veter. Malo me zebe, zato imam topel pulover. Popoldne grem na sprehod v gozd."
+    },
+    {
+      "id": "a1-09-s2",
+      "task": "Které roční období máš nejraději a proč? Co v tom období děláš? (4–5 vět)",
+      "useful": [
+        "Najraje imam …",
+        "Pozimi / Poleti / Spomladi / Jeseni …",
+        "Rad(a) smučam / plavam / hodim v hribe.",
+        "Ne maram …"
+      ],
+      "model": "Najraje imam jesen. Jeseni ni vroče in ni mrzlo. Gozd je rumen in rdeč. Ob vikendih hodim v hribe. Poletja ne maram, ker je prevroče."
+    },
+    {
+      "id": "a1-09-s3",
+      "task": "Small talk na zastávce: soused říká „Lep dan je, kajne?“ Odpověz a pokračuj v rozhovoru o počasí (3–4 repliky).",
+      "useful": [
+        "Res je, ampak …",
+        "Kaj pravi vremenska napoved?",
+        "Zjutraj je mrzlo, popoldne pa …",
+        "Na Gorenjskem je tako."
+      ],
+      "model": "Res je, sonce sije. Ampak zjutraj je zelo mrzlo! Kaj pravi vremenska napoved za vikend? V soboto gremo na Bled."
+    }
+  ]
+}

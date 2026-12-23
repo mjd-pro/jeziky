@@ -1,0 +1,1076 @@
+{
+  "id": "a2-03",
+  "level": "A2",
+  "order": 13,
+  "title": {
+    "t": "Potovanje",
+    "s": "Cestování"
+  },
+  "intro": "V této lekci se naučíš koupit jízdenku, zeptat se na odjezd a přestup, ubytovat se v hotelu nebo apartmánu a mluvit o cestě po Slovinsku i do Česka. Z gramatiky: instrumentál s předložkou z/s a předložky s genitivem (iz, do, od, brez, zraven, blizu).",
+  "items": [
+    {
+      "id": "a2-03-004",
+      "kind": "phrase",
+      "t": "povratna vozovnica",
+      "s": "zpáteční jízdenka",
+      "pos": "phrase",
+      "ex": {
+        "t": "Prosim povratno vozovnico do Kranja.",
+        "s": "Prosím zpáteční jízdenku do Kranje."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-006",
+      "kind": "word",
+      "t": "peron",
+      "s": "nástupiště",
+      "pos": "noun",
+      "g": "m",
+      "forms": "peron, perona",
+      "ex": {
+        "t": "Vlak odpelje s tretjega perona.",
+        "s": "Vlak odjíždí ze třetího nástupiště."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-007",
+      "kind": "word",
+      "t": "zamuda",
+      "s": "zpoždění",
+      "pos": "noun",
+      "g": "f",
+      "forms": "zamuda, zamude",
+      "ex": {
+        "t": "Vlak ima dvajset minut zamude.",
+        "s": "Vlak má dvacet minut zpoždění."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-008",
+      "kind": "word",
+      "t": "zamuditi",
+      "s": "zmeškat",
+      "pos": "verb",
+      "forms": "zamuditi, zamudim",
+      "ex": {
+        "t": "Včeraj sem zamudila zadnji avtobus.",
+        "s": "Včera jsem zmeškala poslední autobus."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-009",
+      "kind": "word",
+      "t": "prestopiti",
+      "s": "přestoupit",
+      "pos": "verb",
+      "forms": "prestopiti, prestopim",
+      "ex": {
+        "t": "V Ljubljani moramo prestopiti na drug vlak.",
+        "s": "V Lublani musíme přestoupit na jiný vlak."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-010",
+      "kind": "word",
+      "t": "odhod",
+      "s": "odjezd, odlet",
+      "pos": "noun",
+      "g": "m",
+      "forms": "odhod, odhoda",
+      "ex": {
+        "t": "Odhod avtobusa je ob 7.15.",
+        "s": "Odjezd autobusu je v 7.15."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-011",
+      "kind": "word",
+      "t": "prihod",
+      "s": "příjezd, přílet",
+      "pos": "noun",
+      "g": "m",
+      "forms": "prihod, prihoda",
+      "ex": {
+        "t": "Prihod vlaka v Prago je ob devetih zvečer.",
+        "s": "Příjezd vlaku do Prahy je v devět večer."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-012",
+      "kind": "word",
+      "t": "vozni red",
+      "s": "jízdní řád",
+      "pos": "noun",
+      "g": "m",
+      "forms": "vozni red, voznega reda",
+      "ex": {
+        "t": "Vozni red je na spletni strani.",
+        "s": "Jízdní řád je na webových stránkách."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-013",
+      "kind": "word",
+      "t": "sedež",
+      "s": "sedadlo, místo k sezení",
+      "pos": "noun",
+      "g": "m",
+      "forms": "sedež, sedeža",
+      "ex": {
+        "t": "Moj sedež je pri oknu.",
+        "s": "Moje sedadlo je u okna."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-014",
+      "kind": "word",
+      "t": "voznik",
+      "s": "řidič",
+      "pos": "noun",
+      "g": "m",
+      "forms": "voznik, voznika",
+      "ex": {
+        "t": "Voznik avtobusa je bil zelo prijazen.",
+        "s": "Řidič autobusu byl velmi milý."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-015",
+      "kind": "word",
+      "t": "potnik",
+      "s": "cestující",
+      "pos": "noun",
+      "g": "m",
+      "forms": "potnik, potnika",
+      "ex": {
+        "t": "V vlaku je bilo veliko potnikov.",
+        "s": "Ve vlaku bylo hodně cestujících."
+      },
+      "tags": [
+        "transport"
+      ]
+    },
+    {
+      "id": "a2-03-016",
+      "kind": "word",
+      "t": "letališče",
+      "s": "letiště",
+      "pos": "noun",
+      "g": "n",
+      "forms": "letališče, letališča",
+      "ex": {
+        "t": "Letališče Jožeta Pučnika je blizu Kranja.",
+        "s": "Letiště Jožeta Pučnika je blízko Kranje."
+      },
+      "tags": [
+        "airport"
+      ]
+    },
+    {
+      "id": "a2-03-017",
+      "kind": "word",
+      "t": "letalo",
+      "s": "letadlo",
+      "pos": "noun",
+      "g": "n",
+      "forms": "letalo, letala",
+      "ex": {
+        "t": "Letalo za Prago ima zamudo.",
+        "s": "Letadlo do Prahy má zpoždění."
+      },
+      "tags": [
+        "airport"
+      ]
+    },
+    {
+      "id": "a2-03-018",
+      "kind": "word",
+      "t": "let",
+      "s": "let (letadlem)",
+      "pos": "noun",
+      "g": "m",
+      "forms": "let, leta",
+      "n": "Nezaměňuj s genitivem množného čísla od „leto“ (rok): pet let = pět let.",
+      "ex": {
+        "t": "Moj let je ob šestih zjutraj.",
+        "s": "Můj let je v šest ráno."
+      },
+      "tags": [
+        "airport"
+      ]
+    },
+    {
+      "id": "a2-03-019",
+      "kind": "word",
+      "t": "prtljaga",
+      "s": "zavazadla",
+      "pos": "noun",
+      "g": "f",
+      "forms": "prtljaga, prtljage",
+      "n": "V slovinštině jednotné číslo (hromadné podstatné jméno), česky obvykle množné číslo.",
+      "ex": {
+        "t": "Koliko prtljage imate?",
+        "s": "Kolik máte zavazadel?"
+      },
+      "tags": [
+        "luggage"
+      ]
+    },
+    {
+      "id": "a2-03-020",
+      "kind": "word",
+      "t": "kovček",
+      "s": "kufr",
+      "pos": "noun",
+      "g": "m",
+      "forms": "kovček, kovčka",
+      "ex": {
+        "t": "Moj kovček je pretežak.",
+        "s": "Můj kufr je moc těžký."
+      },
+      "tags": [
+        "luggage"
+      ]
+    },
+    {
+      "id": "a2-03-021",
+      "kind": "word",
+      "t": "nahrbtnik",
+      "s": "batoh",
+      "pos": "noun",
+      "g": "m",
+      "forms": "nahrbtnik, nahrbtnika",
+      "ex": {
+        "t": "V nahrbtniku imam vodo in sendvič.",
+        "s": "V batohu mám vodu a sendvič."
+      },
+      "tags": [
+        "luggage"
+      ]
+    },
+    {
+      "id": "a2-03-022",
+      "kind": "word",
+      "t": "potni list",
+      "s": "cestovní pas",
+      "pos": "noun",
+      "g": "m",
+      "forms": "potni list, potnega lista",
+      "ex": {
+        "t": "Ne pozabi potnega lista!",
+        "s": "Nezapomeň cestovní pas!"
+      },
+      "tags": [
+        "documents"
+      ]
+    },
+    {
+      "id": "a2-03-023",
+      "kind": "word",
+      "t": "osebna izkaznica",
+      "s": "občanský průkaz",
+      "pos": "noun",
+      "g": "f",
+      "forms": "osebna izkaznica, osebne izkaznice",
+      "ex": {
+        "t": "Za potovanje na Češko zadostuje osebna izkaznica.",
+        "s": "Na cestu do Česka stačí občanský průkaz."
+      },
+      "tags": [
+        "documents"
+      ]
+    },
+    {
+      "id": "a2-03-024",
+      "kind": "word",
+      "t": "meja",
+      "s": "hranice",
+      "pos": "noun",
+      "g": "f",
+      "forms": "meja, meje",
+      "ex": {
+        "t": "Na meji ni bilo kontrole.",
+        "s": "Na hranici nebyla kontrola."
+      },
+      "tags": [
+        "documents"
+      ]
+    },
+    {
+      "id": "a2-03-026",
+      "kind": "word",
+      "t": "rezervacija",
+      "s": "rezervace",
+      "pos": "noun",
+      "g": "f",
+      "forms": "rezervacija, rezervacije",
+      "ex": {
+        "t": "Rezervacijo sem naredila po telefonu.",
+        "s": "Rezervaci jsem udělala po telefonu."
+      },
+      "tags": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "a2-03-027",
+      "kind": "word",
+      "t": "apartma",
+      "s": "apartmán",
+      "pos": "noun",
+      "g": "m",
+      "forms": "apartma, apartmaja",
+      "ex": {
+        "t": "Lani smo najeli apartma na Bledu.",
+        "s": "Loni jsme si pronajali apartmán na Bledu."
+      },
+      "tags": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "a2-03-029",
+      "kind": "phrase",
+      "t": "dvoposteljna soba",
+      "s": "dvoulůžkový pokoj",
+      "pos": "phrase",
+      "n": "enoposteljna soba = jednolůžkový pokoj.",
+      "ex": {
+        "t": "Ali imate prosto dvoposteljno sobo?",
+        "s": "Máte volný dvoulůžkový pokoj?"
+      },
+      "tags": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "a2-03-030",
+      "kind": "word",
+      "t": "prenočiti",
+      "s": "přenocovat",
+      "pos": "verb",
+      "forms": "prenočiti, prenočim",
+      "ex": {
+        "t": "Na poti v Prago bomo prenočili v Gradcu.",
+        "s": "Cestou do Prahy přenocujeme ve Štýrském Hradci."
+      },
+      "tags": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "a2-03-032",
+      "kind": "word",
+      "t": "potovati",
+      "s": "cestovat",
+      "pos": "verb",
+      "forms": "potovati, potujem",
+      "ex": {
+        "t": "Rada potujem z vlakom.",
+        "s": "Ráda cestuji vlakem."
+      },
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "id": "a2-03-034",
+      "kind": "word",
+      "t": "zemljevid",
+      "s": "mapa",
+      "pos": "noun",
+      "g": "m",
+      "forms": "zemljevid, zemljevida",
+      "ex": {
+        "t": "Na zemljevidu poišči Radovljico.",
+        "s": "Najdi na mapě Radovljici."
+      },
+      "tags": [
+        "travel"
+      ]
+    },
+    {
+      "id": "a2-03-042",
+      "kind": "word",
+      "t": "peljati se",
+      "s": "jet (dopravním prostředkem)",
+      "pos": "verb",
+      "forms": "peljati se, peljem se",
+      "tags": [
+        "transport"
+      ],
+      "ex": {
+        "t": "V službo se vsak dan peljem z vlakom.",
+        "s": "Do práce jezdím každý den vlakem."
+      }
+    },
+    {
+      "id": "a2-03-043",
+      "kind": "word",
+      "t": "prispeti",
+      "s": "dorazit, přijet",
+      "pos": "verb",
+      "forms": "prispeti, prispem",
+      "tags": [
+        "transport"
+      ],
+      "ex": {
+        "t": "Vlak je v Ljubljano prispel z zamudo.",
+        "s": "Vlak dorazil do Lublaně se zpožděním."
+      }
+    },
+    {
+      "id": "a2-03-044",
+      "kind": "word",
+      "t": "avtocesta",
+      "s": "dálnice",
+      "pos": "noun",
+      "g": "f",
+      "forms": "avtocesta, avtoceste",
+      "tags": [
+        "transport"
+      ],
+      "ex": {
+        "t": "Na avtocesti je bila gneča.",
+        "s": "Na dálnici byla zácpa."
+      }
+    },
+    {
+      "id": "a2-03-045",
+      "kind": "word",
+      "t": "vinjeta",
+      "s": "dálniční známka",
+      "pos": "noun",
+      "g": "f",
+      "forms": "vinjeta, vinjete",
+      "n": "Ve Slovinsku je dnes elektronická (e-vinjeta).",
+      "tags": [
+        "transport"
+      ],
+      "ex": {
+        "t": "Za slovenske avtoceste potrebujete vinjeto.",
+        "s": "Na slovinské dálnice potřebujete dálniční známku."
+      }
+    },
+    {
+      "id": "a2-03-046",
+      "kind": "word",
+      "t": "dvigalo",
+      "s": "výtah",
+      "pos": "noun",
+      "g": "n",
+      "forms": "dvigalo, dvigala",
+      "tags": [
+        "hotel"
+      ],
+      "ex": {
+        "t": "Dvigalo ne deluje, pojdite po stopnicah.",
+        "s": "Výtah nefunguje, jděte po schodech."
+      }
+    },
+    {
+      "id": "a2-03-035",
+      "kind": "phrase",
+      "t": "Koliko stane vozovnica do Ljubljane?",
+      "s": "Kolik stojí jízdenka do Lublaně?",
+      "pos": "phrase",
+      "tags": [
+        "transport",
+        "question"
+      ]
+    },
+    {
+      "id": "a2-03-036",
+      "kind": "phrase",
+      "t": "Kdaj odpelje naslednji vlak?",
+      "s": "Kdy jede další vlak?",
+      "pos": "phrase",
+      "tags": [
+        "transport",
+        "question"
+      ]
+    },
+    {
+      "id": "a2-03-037",
+      "kind": "phrase",
+      "t": "Kje moram prestopiti?",
+      "s": "Kde musím přestoupit?",
+      "pos": "phrase",
+      "tags": [
+        "transport",
+        "question"
+      ]
+    },
+    {
+      "id": "a2-03-038",
+      "kind": "phrase",
+      "t": "Ali je ta sedež prost?",
+      "s": "Je toto místo volné?",
+      "pos": "phrase",
+      "tags": [
+        "transport",
+        "question"
+      ]
+    },
+    {
+      "id": "a2-03-039",
+      "kind": "phrase",
+      "t": "Imam rezervacijo na ime …",
+      "s": "Mám rezervaci na jméno …",
+      "pos": "phrase",
+      "tags": [
+        "hotel"
+      ]
+    },
+    {
+      "id": "a2-03-040",
+      "kind": "phrase",
+      "t": "Ali je zajtrk vključen v ceno?",
+      "s": "Je snídaně v ceně?",
+      "pos": "phrase",
+      "tags": [
+        "hotel",
+        "question"
+      ]
+    },
+    {
+      "id": "a2-03-041",
+      "kind": "phrase",
+      "t": "Srečno pot!",
+      "s": "Šťastnou cestu!",
+      "pos": "phrase",
+      "alt": [
+        "Srečno pot"
+      ],
+      "n": "„Pot“ je ženského rodu, proto „srečno pot“ (akuzativ).",
+      "tags": [
+        "travel"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a2-03-g1",
+      "title": "Instrumentál s předložkou z / s",
+      "body": [
+        {
+          "p": "Když říkáš, **čím** cestuješ nebo **s kým / s čím** něco děláš, použiješ ve slovinštině předložku **z** nebo **s** + instrumentál. **Na rozdíl od češtiny** se dopravní prostředek pojí s předložkou: česky *jedu vlakem*, slovinsky **grem z vlakom**."
+        },
+        {
+          "p": "Volba z / s závisí na první hlásce následujícího slova: **s** před neznělými souhláskami **p, t, k, c, č, f, h, s, š**; **z** před vším ostatním (samohlásky, znělé souhlásky, l, m, n, r, v, j)."
+        },
+        {
+          "table": [
+            [
+              "rod",
+              "koncovka",
+              "příklad"
+            ],
+            [
+              "mužský",
+              "-om (po c, č, š, ž, j: -em)",
+              "z vlakom, z avtobusom, s prijateljem"
+            ],
+            [
+              "ženský",
+              "-o",
+              "z mamo, s kavo, s sestro"
+            ],
+            [
+              "střední",
+              "-om / -em",
+              "z letalom, s kolesom"
+            ],
+            [
+              "zájmena",
+              "",
+              "z mano, s tabo, z njim, z njo, z nami"
+            ]
+          ]
+        },
+        {
+          "ex": [
+            [
+              "Na Bled grem z avtobusom.",
+              "Na Bled jedu autobusem."
+            ],
+            [
+              "V Prago sem šla s prijateljem.",
+              "Do Prahy jsem jela s kamarádem."
+            ],
+            [
+              "Kavo pijem z mlekom.",
+              "Kávu piju s mlékem."
+            ],
+            [
+              "Čaj pijem s sladkorjem.",
+              "Čaj piju s cukrem."
+            ]
+          ]
+        },
+        {
+          "tip": "Česky máš vždy „s“ (s mámou, s kamarádem). Ve slovinštině poslouchej další hlásku: z mamo, z vlakom, ale s kavo, s Petrom. A pozor: česky „jedu autem“ bez předložky, slovinsky „grem z avtom“."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-03-g1-d1",
+          "kind": "choice",
+          "prompt": "Na Bled grem ___ avtobusom.",
+          "cs": "Na Bled jedu autobusem.",
+          "options": [
+            "z",
+            "s",
+            "ze"
+          ],
+          "answer": 0,
+          "explain": "Před samohláskou (a-) se píše z: z avtobusom."
+        },
+        {
+          "id": "a2-03-g1-d2",
+          "kind": "choice",
+          "prompt": "Čaj pijem ___ sladkorjem.",
+          "cs": "Čaj piju s cukrem.",
+          "options": [
+            "z",
+            "s"
+          ],
+          "answer": 1,
+          "explain": "Před neznělou souhláskou s- se píše s: s sladkorjem."
+        },
+        {
+          "id": "a2-03-g1-d3",
+          "kind": "fill",
+          "prompt": "V kino grem s ___. (prijatelj)",
+          "cs": "Do kina jdu s kamarádem.",
+          "answers": [
+            "prijateljem"
+          ],
+          "explain": "Mužský rod po -j má v instrumentálu koncovku -em: prijateljem."
+        },
+        {
+          "id": "a2-03-g1-d4",
+          "kind": "fill",
+          "prompt": "Na izlet gremo z ___. (avto)",
+          "cs": "Na výlet jedeme autem.",
+          "answers": [
+            "avtom"
+          ],
+          "explain": "Mužský rod, instrumentál -om: z avtom."
+        },
+        {
+          "id": "a2-03-g1-d5",
+          "kind": "fill",
+          "prompt": "Včeraj sem govorila ___ mamo.",
+          "cs": "Včera jsem mluvila s mámou.",
+          "answers": [
+            "z"
+          ],
+          "explain": "Před znělou souhláskou m- se píše z: z mamo."
+        },
+        {
+          "id": "a2-03-g1-d6",
+          "kind": "order",
+          "words": [
+            "z",
+            "Kavo",
+            "mlekom",
+            "pijem"
+          ],
+          "answer": "Kavo pijem z mlekom",
+          "cs": "Kávu piju s mlékem."
+        },
+        {
+          "id": "a2-03-g1-d7",
+          "kind": "choice",
+          "prompt": "Ali greš z ___ na postajo?",
+          "cs": "Půjdeš se mnou na nádraží?",
+          "options": [
+            "mano",
+            "mene",
+            "mi"
+          ],
+          "answer": 0,
+          "explain": "Instrumentál zájmena jaz: z mano (také z menoj)."
+        }
+      ]
+    },
+    {
+      "id": "a2-03-g2",
+      "title": "Předložky s genitivem: iz, do, od, brez, zraven, blizu",
+      "body": [
+        {
+          "p": "Tyto předložky se pojí s **genitivem**, stejně jako jejich české protějšky: **iz** (z – zevnitř, odkud), **do** (až k, až do), **od** (od), **brez** (bez), **zraven** (vedle), **blizu** (blízko)."
+        },
+        {
+          "table": [
+            [
+              "předložka",
+              "význam",
+              "příklad"
+            ],
+            [
+              "iz",
+              "z (odkud)",
+              "iz Prage, iz Ljubljane, iz trgovine"
+            ],
+            [
+              "do",
+              "až do, až k",
+              "do Kranja, do postaje, do petka"
+            ],
+            [
+              "od",
+              "od",
+              "od Bleda, od prijatelja, od doma"
+            ],
+            [
+              "brez",
+              "bez",
+              "brez prtljage, brez vozovnice"
+            ],
+            [
+              "zraven",
+              "vedle",
+              "zraven hotela, zraven postaje"
+            ],
+            [
+              "blizu",
+              "blízko",
+              "blizu letališča, blizu morja"
+            ]
+          ]
+        },
+        {
+          "ex": [
+            [
+              "Sem iz Prage.",
+              "Jsem z Prahy."
+            ],
+            [
+              "Avtobus vozi od Radovljice do Ljubljane.",
+              "Autobus jezdí z Radovljice do Lublaně."
+            ],
+            [
+              "Potujem brez prtljage.",
+              "Cestuji bez zavazadel."
+            ],
+            [
+              "Hotel je blizu letališča.",
+              "Hotel je blízko letiště."
+            ]
+          ]
+        },
+        {
+          "tip": "Na rozdíl od češtiny: „jedu do Prahy“ = **grem v Prago** (v + akuzativ). Slovinské „do“ znamená spíš „až do / až k“: vozovnica do Ljubljane, peš do postaje. A české „z Prahy“ = slovinsky **iz** Prage (z/s + genitiv znamená „z povrchu, shora“: s Triglava, z mize)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-03-g2-d1",
+          "kind": "choice",
+          "prompt": "Moja soseda je ___ Prage.",
+          "cs": "Moje sousedka je z Prahy.",
+          "options": [
+            "iz",
+            "od",
+            "do"
+          ],
+          "answer": 0,
+          "explain": "Původ (odkud) se vyjadřuje předložkou iz + genitiv."
+        },
+        {
+          "id": "a2-03-g2-d2",
+          "kind": "fill",
+          "prompt": "Hotel je blizu ___. (letališče)",
+          "cs": "Hotel je blízko letiště.",
+          "answers": [
+            "letališča"
+          ],
+          "explain": "Blizu + genitiv; střední rod: letališče → letališča."
+        },
+        {
+          "id": "a2-03-g2-d3",
+          "kind": "choice",
+          "prompt": "Rada potujem brez ___.",
+          "cs": "Ráda cestuji bez zavazadel.",
+          "options": [
+            "prtljage",
+            "prtljago",
+            "prtljaga"
+          ],
+          "answer": 0,
+          "explain": "Brez + genitiv; ženský rod: prtljaga → prtljage."
+        },
+        {
+          "id": "a2-03-g2-d4",
+          "kind": "fill",
+          "prompt": "Avtobus vozi od Kranja do ___. (Ljubljana)",
+          "cs": "Autobus jezdí z Kranje do Lublaně.",
+          "answers": [
+            "Ljubljane",
+            "ljubljane"
+          ],
+          "explain": "Do + genitiv; Ljubljana → Ljubljane."
+        },
+        {
+          "id": "a2-03-g2-d5",
+          "kind": "choice",
+          "prompt": "Jutri grem ___ Prago.",
+          "cs": "Zítra jedu do Prahy.",
+          "options": [
+            "v",
+            "do",
+            "na"
+          ],
+          "answer": 0,
+          "explain": "Směr do města: v + akuzativ (v Prago). České „do Prahy“ se nepřekládá jako „do“."
+        },
+        {
+          "id": "a2-03-g2-d6",
+          "kind": "order",
+          "words": [
+            "je",
+            "hotela",
+            "Postaja",
+            "zraven"
+          ],
+          "answer": "Postaja je zraven hotela",
+          "cs": "Zastávka je vedle hotelu."
+        },
+        {
+          "id": "a2-03-g2-d7",
+          "kind": "fill",
+          "prompt": "To darilo je od ___. (prijatelj)",
+          "cs": "Ten dárek je od kamaráda.",
+          "answers": [
+            "prijatelja"
+          ],
+          "explain": "Od + genitiv; mužský rod: prijatelj → prijatelja."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a2-03-r1",
+      "title": "Z vlakom in avtobusom domov",
+      "text": "Marta živi v Radovljici, ampak je doma iz Brna. Prejšnji mesec je šla na obisk k staršem. Najprej se je z vlakom peljala iz Radovljice do Ljubljane. Vozovnico je kupila že dan prej na spletu. V Ljubljani je morala prestopiti na avtobus za Prago. Avtobus je odpeljal z avtobusne postaje, ki je zraven železniške postaje. Na poti je imel avtobus eno uro zamude, ker je bila na avtocesti nesreča. Marta ni bila jezna: brala je knjigo in pila kavo z mlekom. Na meji ni bilo kontrole, vendar je imela s seboj osebno izkaznico. V Prago je prispela ob desetih zvečer in prenočila pri prijateljici. Naslednji dan se je z vlakom peljala do Brna. Pot je bila dolga, zato bo naslednjič potovala z letalom.",
+      "glossary": [
+        {
+          "t": "na obisk",
+          "s": "na návštěvu"
+        },
+        {
+          "t": "peljati se",
+          "s": "jet (dopravním prostředkem)"
+        },
+        {
+          "t": "avtocesta",
+          "s": "dálnice"
+        },
+        {
+          "t": "nesreča",
+          "s": "nehoda"
+        },
+        {
+          "t": "jezen",
+          "s": "naštvaný"
+        },
+        {
+          "t": "s seboj",
+          "s": "s sebou"
+        },
+        {
+          "t": "prispeti",
+          "s": "dorazit"
+        },
+        {
+          "t": "naslednjič",
+          "s": "příště"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Od kod je Marta?",
+          "options": [
+            "Iz Radovljice",
+            "Iz Brna",
+            "Iz Prage"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kje je Marta prestopila?",
+          "options": [
+            "V Ljubljani",
+            "V Kranju",
+            "Na meji"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Zakaj je imel avtobus zamudo?",
+          "options": [
+            "Ker je bila na avtocesti nesreča",
+            "Ker je bila na meji kontrola",
+            "Ker voznik ni prišel"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kako bo Marta potovala naslednjič?",
+          "options": [
+            "Z vlakom",
+            "Z avtom",
+            "Z letalom"
+          ],
+          "answer": 2
+        }
+      ],
+      "translation": "Marta žije v Radovljici, ale pochází z Brna. Minulý měsíc jela na návštěvu k rodičům. Nejdřív jela vlakem z Radovljice do Lublaně. Jízdenku si koupila už den předem na internetu. V Lublani musela přestoupit na autobus do Prahy. Autobus odjížděl z autobusového nádraží, které je vedle vlakového nádraží. Cestou měl autobus hodinu zpoždění, protože na dálnici byla nehoda. Marta nebyla naštvaná: četla knihu a pila kávu s mlékem. Na hranici nebyla kontrola, ale měla s sebou občanský průkaz. Do Prahy dorazila v deset večer a přenocovala u kamarádky. Další den jela vlakem do Brna. Cesta byla dlouhá, a tak příště poletí letadlem."
+    },
+    {
+      "id": "a2-03-r2",
+      "title": "Na recepciji na Bledu",
+      "text": "A: Dober večer. Imam rezervacijo na ime Horáková.\nB: Dober večer. Trenutek, prosim … Da, dvoposteljna soba za dve noči. Ali lahko vidim vaš potni list ali osebno izkaznico?\nA: Seveda, izvolite.\nB: Hvala. Soba je v drugem nadstropju, številka 204. Dvigalo je zraven recepcije.\nA: Ali je zajtrk vključen v ceno?\nB: Da, zajtrk je od sedmih do desetih v restavraciji.\nA: Odlično. Kako pridemo jutri do Vintgarja? Nimamo avta.\nB: Z avtobusom ali s kolesom. Avtobus odpelje s postaje blizu hotela ob devetih. Kolo si lahko izposodite pri nas.\nA: Do kdaj moramo zjutraj zapustiti sobo?\nB: Do enajstih. Prtljago lahko pustite na recepciji, če imate let šele zvečer.\nA: Hvala, zelo ste prijazni.\nB: Ni za kaj. Prijetno bivanje!",
+      "glossary": [
+        {
+          "t": "nadstropje",
+          "s": "patro"
+        },
+        {
+          "t": "dvigalo",
+          "s": "výtah"
+        },
+        {
+          "t": "izposoditi si",
+          "s": "půjčit si"
+        },
+        {
+          "t": "zapustiti",
+          "s": "opustit, uvolnit"
+        },
+        {
+          "t": "pustiti",
+          "s": "nechat"
+        },
+        {
+          "t": "šele",
+          "s": "až"
+        },
+        {
+          "t": "bivanje",
+          "s": "pobyt"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Za koliko noči je rezervacija?",
+          "options": [
+            "Za eno noč",
+            "Za dve noči",
+            "Za tri noči"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kje je dvigalo?",
+          "options": [
+            "Zraven recepcije",
+            "Zraven restavracije",
+            "V drugem nadstropju"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Do kdaj morajo gostje zapustiti sobo?",
+          "options": [
+            "Do devetih",
+            "Do desetih",
+            "Do enajstih"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Kako lahko gostje pridejo do Vintgarja?",
+          "options": [
+            "Z avtom ali z vlakom",
+            "Z avtobusom ali s kolesom",
+            "Samo peš"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "A: Dobrý večer. Mám rezervaci na jméno Horáková.\nB: Dobrý večer. Moment, prosím … Ano, dvoulůžkový pokoj na dvě noci. Mohu vidět váš pas nebo občanský průkaz?\nA: Samozřejmě, prosím.\nB: Děkuji. Pokoj je ve druhém patře, číslo 204. Výtah je vedle recepce.\nA: Je snídaně v ceně?\nB: Ano, snídaně je od sedmi do deseti v restauraci.\nA: Výborně. Jak se zítra dostaneme do Vintgaru? Nemáme auto.\nB: Autobusem nebo na kole. Autobus jede ze zastávky blízko hotelu v devět. Kolo si můžete půjčit u nás.\nA: Do kdy musíme ráno uvolnit pokoj?\nB: Do jedenácti. Zavazadla můžete nechat na recepci, pokud letíte až večer.\nA: Děkuji, jste velmi milí.\nB: Není zač. Příjemný pobyt!"
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a2-03-s1",
+      "task": "Jsi na nádraží v Radovljici. Kup si jízdenku: kam jedeš, jednosměrnou nebo zpáteční, zeptej se na cenu, odjezd, nástupiště a přestup. (5–6 vět)",
+      "useful": [
+        "Prosim povratno vozovnico do …",
+        "Koliko stane?",
+        "Kdaj odpelje naslednji vlak?",
+        "S katerega perona?",
+        "Ali moram prestopiti?"
+      ],
+      "model": "Dober dan. Prosim povratno vozovnico do Ljubljane. Koliko stane? Kdaj odpelje naslednji vlak? S katerega perona odpelje? Ali moram kje prestopiti? Hvala lepa."
+    },
+    {
+      "id": "a2-03-s2",
+      "task": "Vyprávěj o své poslední cestě: kam jsi jela, čím, s kým, kde jsi spala a jak dlouho cesta trvala. Použij minulý čas. (5–6 vět)",
+      "useful": [
+        "Lani sem šla na …",
+        "Peljala sem se z vlakom / z avtom.",
+        "Potovala sem s …",
+        "Prenočili smo v …",
+        "Pot je trajala …"
+      ],
+      "model": "Poleti sem šla na Češko. Z možem sva se peljala z avtom iz Radovljice do Brna. Pot je trajala osem ur, ker je bila na avtocesti gneča. V Brnu sva prenočila pri mojih starših. Potem sva šla še v Prago z vlakom. Domov sva se vrnila po desetih dneh."
+    },
+    {
+      "id": "a2-03-s3",
+      "task": "Zavolej do apartmánu na Bledu a rezervuj si ubytování: termín, počet osob, typ pokoje, snídaně, parkování. (5–6 vět)",
+      "useful": [
+        "Ali imate prosto sobo od … do …?",
+        "Za dve osebi.",
+        "Ali je zajtrk vključen v ceno?",
+        "Ali imate parkirišče?",
+        "Koliko stane na noč?"
+      ],
+      "model": "Dober dan, kliče Jana Nováková. Ali imate prosto dvoposteljno sobo od petka do nedelje? Za dve osebi. Ali je zajtrk vključen v ceno? Ali imate tudi parkirišče? Koliko stane soba na noč? Hvala, potem jo rezerviram."
+    }
+  ]
+}

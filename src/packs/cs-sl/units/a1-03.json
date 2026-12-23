@@ -1,0 +1,1191 @@
+{
+  "id": "a1-03",
+  "level": "A1",
+  "order": 3,
+  "title": {
+    "t": "Družina in ljudje",
+    "s": "Rodina a lidé"
+  },
+  "intro": "Naučíš se mluvit o rodině, věku, povolání a jednoduše popsat lidi. V gramatice tě čekají přivlastňovací zájmena a hlavně duál – dvojné číslo, které čeština nemá.",
+  "items": [
+    {
+      "id": "a1-03-001",
+      "kind": "word",
+      "t": "družina",
+      "s": "rodina",
+      "pos": "noun",
+      "g": "f",
+      "forms": "družina, družine",
+      "ex": {
+        "t": "Moja družina živi v Brnu.",
+        "s": "Moje rodina žije v Brně."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-002",
+      "kind": "word",
+      "t": "mama",
+      "s": "máma, maminka",
+      "pos": "noun",
+      "g": "f",
+      "forms": "mama, mame",
+      "n": "Spisovně také mati.",
+      "ex": {
+        "t": "Moja mama je učiteljica.",
+        "s": "Moje máma je učitelka."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-003",
+      "kind": "word",
+      "t": "oče",
+      "s": "otec",
+      "pos": "noun",
+      "g": "m",
+      "forms": "oče, očeta",
+      "n": "Hovorově ati (táta).",
+      "ex": {
+        "t": "Moj oče je upokojenec.",
+        "s": "Můj otec je důchodce."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-004",
+      "kind": "word",
+      "t": "starši",
+      "s": "rodiče",
+      "pos": "noun",
+      "g": "pl",
+      "forms": "starši, staršev",
+      "ex": {
+        "t": "Moji starši živijo v Pragi.",
+        "s": "Moji rodiče bydlí v Praze."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-005",
+      "kind": "word",
+      "t": "brat",
+      "s": "bratr",
+      "pos": "noun",
+      "g": "m",
+      "forms": "brat, brata",
+      "n": "Množné číslo: bratje.",
+      "ex": {
+        "t": "Moj brat živi v Kranju.",
+        "s": "Můj bratr bydlí v Kranji."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-006",
+      "kind": "word",
+      "t": "sestra",
+      "s": "sestra",
+      "pos": "noun",
+      "g": "f",
+      "forms": "sestra, sestre",
+      "ex": {
+        "t": "Imam eno sestro.",
+        "s": "Mám jednu sestru."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-007",
+      "kind": "word",
+      "t": "sin",
+      "s": "syn",
+      "pos": "noun",
+      "g": "m",
+      "forms": "sin, sina",
+      "ex": {
+        "t": "Najin sin hodi v šolo.",
+        "s": "Náš syn chodí do školy."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-008",
+      "kind": "word",
+      "t": "hči",
+      "s": "dcera",
+      "pos": "noun",
+      "g": "f",
+      "forms": "hči, hčere",
+      "n": "Hovorově také hčerka.",
+      "ex": {
+        "t": "Moja hči je stara pet let.",
+        "s": "Mojí dceři je pět let."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-009",
+      "kind": "word",
+      "t": "otrok",
+      "s": "dítě",
+      "pos": "noun",
+      "g": "m",
+      "forms": "otrok, otroka",
+      "n": "Mužský rod! Množné číslo: otroci.",
+      "ex": {
+        "t": "Imava dva otroka.",
+        "s": "Máme (my dva) dvě děti."
+      },
+      "ff": {
+        "cs": "otrok",
+        "cs_means": "suženj"
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-010",
+      "kind": "word",
+      "t": "mož",
+      "s": "manžel; muž",
+      "pos": "noun",
+      "g": "m",
+      "forms": "mož, moža",
+      "n": "Muž obecně se častěji řekne moški.",
+      "ex": {
+        "t": "Moj mož je Slovenec.",
+        "s": "Můj manžel je Slovinec."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-011",
+      "kind": "word",
+      "t": "žena",
+      "s": "manželka; žena",
+      "pos": "noun",
+      "g": "f",
+      "forms": "žena, žene",
+      "ex": {
+        "t": "Njegova žena je zdravnica.",
+        "s": "Jeho manželka je lékařka."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-012",
+      "kind": "word",
+      "t": "moški",
+      "s": "muž (obecně)",
+      "pos": "noun",
+      "g": "m",
+      "forms": "moški, moškega",
+      "n": "Skloňuje se jako přídavné jméno.",
+      "ex": {
+        "t": "Kdo je ta moški?",
+        "s": "Kdo je ten muž?"
+      },
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "a1-03-013",
+      "kind": "word",
+      "t": "ženska",
+      "s": "žena (obecně)",
+      "pos": "noun",
+      "g": "f",
+      "forms": "ženska, ženske",
+      "ex": {
+        "t": "Ta ženska je moja soseda.",
+        "s": "Ta žena je moje sousedka."
+      },
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "a1-03-014",
+      "kind": "word",
+      "t": "fant",
+      "s": "kluk, chlapec; přítel (partner)",
+      "pos": "noun",
+      "g": "m",
+      "forms": "fant, fanta",
+      "ex": {
+        "t": "Tim je prijazen fant.",
+        "s": "Tim je milý kluk."
+      },
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "a1-03-015",
+      "kind": "word",
+      "t": "dekle",
+      "s": "dívka, holka",
+      "pos": "noun",
+      "g": "n",
+      "forms": "dekle, dekleta",
+      "n": "Střední rod! Hovorově punca.",
+      "ex": {
+        "t": "To dekle je moja nečakinja.",
+        "s": "Ta holka je moje neteř."
+      },
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "a1-03-016",
+      "kind": "word",
+      "t": "dedek",
+      "s": "dědeček, děda",
+      "pos": "noun",
+      "g": "m",
+      "forms": "dedek, dedka",
+      "ex": {
+        "t": "Dedek živi na Bledu.",
+        "s": "Děda bydlí na Bledu."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-017",
+      "kind": "word",
+      "t": "babica",
+      "s": "babička",
+      "pos": "noun",
+      "g": "f",
+      "forms": "babica, babice",
+      "ex": {
+        "t": "Babica peče potico.",
+        "s": "Babička peče potici."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-018",
+      "kind": "word",
+      "t": "prijatelj",
+      "s": "přítel, kamarád",
+      "pos": "noun",
+      "g": "m",
+      "forms": "prijatelj, prijatelja",
+      "n": "Ženský rod: prijateljica.",
+      "ex": {
+        "t": "Moj prijatelj je iz Kranja.",
+        "s": "Můj kamarád je z Kranje."
+      },
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "a1-03-019",
+      "kind": "word",
+      "t": "sosed",
+      "s": "soused",
+      "pos": "noun",
+      "g": "m",
+      "forms": "sosed, soseda",
+      "n": "Ženský rod: soseda.",
+      "ex": {
+        "t": "Naš sosed je zelo prijazen.",
+        "s": "Náš soused je velmi milý."
+      },
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "a1-03-020",
+      "kind": "word",
+      "t": "človek",
+      "s": "člověk",
+      "pos": "noun",
+      "g": "m",
+      "forms": "človek, človeka",
+      "n": "Množné číslo: ljudje (lidé).",
+      "ex": {
+        "t": "V Radovljici so ljudje prijazni.",
+        "s": "V Radovljici jsou lidé milí."
+      },
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "a1-03-021",
+      "kind": "word",
+      "t": "starost",
+      "s": "věk",
+      "pos": "noun",
+      "g": "f",
+      "forms": "starost, starosti",
+      "n": "České starost = skrb.",
+      "ex": {
+        "t": "Starost ni pomembna.",
+        "s": "Na věku nezáleží."
+      },
+      "ff": {
+        "cs": "starost",
+        "cs_means": "skrb"
+      },
+      "tags": [
+        "age"
+      ]
+    },
+    {
+      "id": "a1-03-022",
+      "kind": "phrase",
+      "t": "Koliko si star?",
+      "s": "Kolik ti je let?",
+      "pos": "phrase",
+      "n": "Ženě: Koliko si stara? Vykání: Koliko ste stari?",
+      "tags": [
+        "age"
+      ]
+    },
+    {
+      "id": "a1-03-023",
+      "kind": "phrase",
+      "t": "Star sem trideset let.",
+      "s": "Je mi třicet let.",
+      "pos": "phrase",
+      "n": "Žena: Stara sem … Hovorově se říká i Imam trideset let.",
+      "tags": [
+        "age"
+      ]
+    },
+    {
+      "id": "a1-03-024",
+      "kind": "word",
+      "t": "star",
+      "s": "starý",
+      "pos": "adj",
+      "forms": "star, stara, staro",
+      "ex": {
+        "t": "Naša hiša je stara.",
+        "s": "Náš dům je starý."
+      },
+      "tags": [
+        "description"
+      ]
+    },
+    {
+      "id": "a1-03-025",
+      "kind": "word",
+      "t": "mlad",
+      "s": "mladý",
+      "pos": "adj",
+      "forms": "mlad, mlada, mlado",
+      "ex": {
+        "t": "Učiteljica je še mlada.",
+        "s": "Učitelka je ještě mladá."
+      },
+      "tags": [
+        "description"
+      ]
+    },
+    {
+      "id": "a1-03-026",
+      "kind": "word",
+      "t": "visok",
+      "s": "vysoký",
+      "pos": "adj",
+      "forms": "visok, visoka, visoko",
+      "ex": {
+        "t": "Moj brat je zelo visok.",
+        "s": "Můj bratr je velmi vysoký."
+      },
+      "tags": [
+        "description"
+      ]
+    },
+    {
+      "id": "a1-03-028",
+      "kind": "word",
+      "t": "lep",
+      "s": "hezký, krásný",
+      "pos": "adj",
+      "forms": "lep, lepa, lepo",
+      "ex": {
+        "t": "Tvoja sestra je zelo lepa.",
+        "s": "Tvoje sestra je moc hezká."
+      },
+      "tags": [
+        "description"
+      ]
+    },
+    {
+      "id": "a1-03-029",
+      "kind": "word",
+      "t": "grd",
+      "s": "ošklivý",
+      "pos": "adj",
+      "forms": "grd, grda, grdo",
+      "ex": {
+        "t": "Ta pes ni grd, je samo star.",
+        "s": "Ten pes není ošklivý, je jen starý."
+      },
+      "ff": {
+        "cs": "hrdý",
+        "cs_means": "ponosen"
+      },
+      "tags": [
+        "description"
+      ]
+    },
+    {
+      "id": "a1-03-030",
+      "kind": "word",
+      "t": "prijazen",
+      "s": "milý, vlídný, přátelský",
+      "pos": "adj",
+      "forms": "prijazen, prijazna, prijazno",
+      "ex": {
+        "t": "Naša soseda je zelo prijazna.",
+        "s": "Naše sousedka je velmi milá."
+      },
+      "tags": [
+        "description"
+      ]
+    },
+    {
+      "id": "a1-03-031",
+      "kind": "word",
+      "t": "poročen",
+      "s": "ženatý, vdaná",
+      "pos": "adj",
+      "forms": "poročen, poročena, poročeno",
+      "ex": {
+        "t": "Moja sestra je poročena.",
+        "s": "Moje sestra je vdaná."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-032",
+      "kind": "word",
+      "t": "imeti",
+      "s": "mít",
+      "pos": "verb",
+      "forms": "imeti, imam",
+      "ex": {
+        "t": "Imam enega brata in eno sestro.",
+        "s": "Mám jednoho bratra a jednu sestru."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-033",
+      "kind": "phrase",
+      "t": "Ali imaš otroke?",
+      "s": "Máš děti?",
+      "pos": "phrase",
+      "alt": [
+        "Imaš otroke?"
+      ],
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "a1-03-035",
+      "kind": "phrase",
+      "t": "Kaj si po poklicu?",
+      "s": "Čím jsi (povoláním)?",
+      "pos": "phrase",
+      "n": "Vykání: Kaj ste po poklicu?",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a1-03-036",
+      "kind": "word",
+      "t": "učitelj",
+      "s": "učitel",
+      "pos": "noun",
+      "g": "m",
+      "forms": "učitelj, učitelja",
+      "n": "Ženský rod: učiteljica.",
+      "ex": {
+        "t": "Matej je učitelj v Radovljici.",
+        "s": "Matej je učitel v Radovljici."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a1-03-037",
+      "kind": "word",
+      "t": "zdravnik",
+      "s": "lékař",
+      "pos": "noun",
+      "g": "m",
+      "forms": "zdravnik, zdravnika",
+      "n": "Ženský rod: zdravnica.",
+      "ex": {
+        "t": "Moj brat je zdravnik.",
+        "s": "Můj bratr je lékař."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a1-03-038",
+      "kind": "phrase",
+      "t": "medicinska sestra",
+      "s": "zdravotní sestra",
+      "pos": "phrase",
+      "ex": {
+        "t": "Petra je medicinska sestra v bolnišnici.",
+        "s": "Petra je zdravotní sestra v nemocnici."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a1-03-039",
+      "kind": "word",
+      "t": "prodajalec",
+      "s": "prodavač",
+      "pos": "noun",
+      "g": "m",
+      "forms": "prodajalec, prodajalca",
+      "n": "Ženský rod: prodajalka.",
+      "ex": {
+        "t": "Prodajalka v trgovini je prijazna.",
+        "s": "Prodavačka v obchodě je milá."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a1-03-040",
+      "kind": "word",
+      "t": "natakar",
+      "s": "číšník",
+      "pos": "noun",
+      "g": "m",
+      "forms": "natakar, natakarja",
+      "n": "Ženský rod: natakarica.",
+      "ex": {
+        "t": "Natakar dela na Bledu že deset let.",
+        "s": "Číšník pracuje na Bledu už deset let."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a1-03-041",
+      "kind": "word",
+      "t": "upokojenec",
+      "s": "důchodce",
+      "pos": "noun",
+      "g": "m",
+      "forms": "upokojenec, upokojenca",
+      "n": "Ženský rod: upokojenka.",
+      "ex": {
+        "t": "Dedek je upokojenec.",
+        "s": "Děda je důchodce."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a1-03-042",
+      "kind": "word",
+      "t": "študent",
+      "s": "student",
+      "pos": "noun",
+      "g": "m",
+      "forms": "študent, študenta",
+      "n": "Ženský rod: študentka.",
+      "ex": {
+        "t": "Moja hči je študentka v Ljubljani.",
+        "s": "Moje dcera je studentka v Lublani."
+      },
+      "tags": [
+        "work"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a1-03-g1",
+      "title": "Rod podstatných jmen a přivlastňovací zájmena",
+      "body": [
+        {
+          "p": "Rod se většinou pozná jako v češtině: **mužský** končí obvykle na souhlásku (brat, sin), **ženský** na -a (sestra, mama), **střední** na -o nebo -e (mesto, morje). Výjimky: **oče** je mužský, **dekle** je střední, **otrok** je mužský."
+        },
+        {
+          "p": "Přivlastňovací zájmena se shodují v rodě s tím, **co** se vlastní:"
+        },
+        {
+          "table": [
+            [
+              "česky",
+              "m (brat)",
+              "ž (sestra)",
+              "s (mesto)"
+            ],
+            [
+              "můj",
+              "moj",
+              "moja",
+              "moje"
+            ],
+            [
+              "tvůj",
+              "tvoj",
+              "tvoja",
+              "tvoje"
+            ],
+            [
+              "jeho",
+              "njegov",
+              "njegova",
+              "njegovo"
+            ],
+            [
+              "její",
+              "njen",
+              "njena",
+              "njeno"
+            ],
+            [
+              "náš",
+              "naš",
+              "naša",
+              "naše"
+            ],
+            [
+              "váš",
+              "vaš",
+              "vaša",
+              "vaše"
+            ],
+            [
+              "jejich",
+              "njihov",
+              "njihova",
+              "njihovo"
+            ]
+          ]
+        },
+        {
+          "p": "Množné číslo mužského rodu: **moji** starši, **naši** sosedje; ženského: **moje** sestre."
+        },
+        {
+          "ex": [
+            [
+              "To je moja sestra.",
+              "To je moje sestra."
+            ],
+            [
+              "Njegova žena je zdravnica.",
+              "Jeho žena je lékařka."
+            ],
+            [
+              "Njen mož je Slovenec.",
+              "Její manžel je Slovinec."
+            ],
+            [
+              "Kje živijo tvoji starši?",
+              "Kde bydlí tvoji rodiče?"
+            ]
+          ]
+        },
+        {
+          "tip": "Na rozdíl od češtiny, kde jsou „jeho, její, jejich“ neměnné, se slovinské njegov, njen, njihov ohýbají podle rodu: njegov brat, njegova sestra, njegovo mesto."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-03-g1-d1",
+          "kind": "choice",
+          "prompt": "To je ___ sestra.",
+          "cs": "To je moje sestra.",
+          "options": [
+            "moj",
+            "moja",
+            "moje"
+          ],
+          "answer": 1,
+          "explain": "Sestra je ženského rodu → moja."
+        },
+        {
+          "id": "a1-03-g1-d2",
+          "kind": "fill",
+          "prompt": "To je ___ brat.",
+          "cs": "To je můj bratr.",
+          "answers": [
+            "moj"
+          ],
+          "explain": "Brat je mužského rodu → moj."
+        },
+        {
+          "id": "a1-03-g1-d3",
+          "kind": "choice",
+          "prompt": "Peter je ___ mož.",
+          "cs": "Petr je její manžel.",
+          "options": [
+            "njegov",
+            "njen",
+            "njena"
+          ],
+          "answer": 1,
+          "explain": "Její → njen; mož je mužského rodu, proto njen (ne njena)."
+        },
+        {
+          "id": "a1-03-g1-d4",
+          "kind": "choice",
+          "prompt": "Ana je ___ žena.",
+          "cs": "Ana je jeho žena.",
+          "options": [
+            "njegov",
+            "njegova",
+            "njena"
+          ],
+          "answer": 1,
+          "explain": "Jeho → njegov-; žena je ženského rodu → njegova."
+        },
+        {
+          "id": "a1-03-g1-d5",
+          "kind": "fill",
+          "prompt": "___ hiša je v Radovljici.",
+          "cs": "Náš dům je v Radovljici.",
+          "answers": [
+            "naša"
+          ],
+          "explain": "Hiša je ženského rodu → naša."
+        },
+        {
+          "id": "a1-03-g1-d6",
+          "kind": "fill",
+          "prompt": "Kje živijo ___ starši?",
+          "cs": "Kde bydlí tvoji rodiče?",
+          "answers": [
+            "tvoji"
+          ],
+          "explain": "Starši jsou mužského rodu v množném čísle → tvoji."
+        },
+        {
+          "id": "a1-03-g1-d7",
+          "kind": "order",
+          "words": [
+            "je",
+            "To",
+            "družina",
+            "naša"
+          ],
+          "answer": "To je naša družina",
+          "cs": "To je naše rodina."
+        },
+        {
+          "id": "a1-03-g1-d8",
+          "kind": "order",
+          "words": [
+            "tvoj",
+            "Kje",
+            "brat",
+            "je"
+          ],
+          "answer": "Kje je tvoj brat",
+          "cs": "Kde je tvůj bratr?"
+        }
+      ]
+    },
+    {
+      "id": "a1-03-g2",
+      "title": "Duál (dvojina) – úvod",
+      "body": [
+        {
+          "p": "Slovinština má tři čísla: **jednotné (ednina), dvojné (dvojina) a množné (množina)**. Dvojné číslo se používá vždy, když jde přesně o **dvě** osoby nebo věci. V češtině duál prakticky zmizel – zůstaly jen zbytky jako oči, uši, ruce nebo dvěma."
+        },
+        {
+          "table": [
+            [
+              "",
+              "ednina",
+              "dvojina",
+              "množina"
+            ],
+            [
+              "m",
+              "en prijatelj",
+              "dva prijatelja",
+              "trije prijatelji"
+            ],
+            [
+              "ž",
+              "ena sestra",
+              "dve sestri",
+              "tri sestre"
+            ],
+            [
+              "s",
+              "eno mesto",
+              "dve mesti",
+              "tri mesta"
+            ]
+          ]
+        },
+        {
+          "p": "Duál má i zájmena a slovesa. Pro ženy se používá tvar na **-e**, pro muže a smíšené dvojice tvar na **-a**:"
+        },
+        {
+          "table": [
+            [
+              "",
+              "muži / smíšené",
+              "ženy",
+              "sloveso biti"
+            ],
+            [
+              "my dva",
+              "midva",
+              "midve",
+              "sva"
+            ],
+            [
+              "vy dva",
+              "vidva",
+              "vidve",
+              "sta"
+            ],
+            [
+              "oni dva",
+              "onadva",
+              "onidve",
+              "sta"
+            ]
+          ]
+        },
+        {
+          "ex": [
+            [
+              "Midva sva brata.",
+              "Jsme (my dva) bratři."
+            ],
+            [
+              "Imam dve sestri.",
+              "Mám dvě sestry."
+            ],
+            [
+              "Peter in Ana sta poročena.",
+              "Petr a Ana jsou manželé."
+            ],
+            [
+              "Imava dva otroka.",
+              "Máme (my dva) dvě děti."
+            ]
+          ]
+        },
+        {
+          "p": "I přídavná jména mají duál: dva visoka fanta, dve lepi hiši. Existují také přivlastňovací zájmena pro dva vlastníky: **najin** (náš – nás dvou), **vajin**, **njun**: najin sin = náš syn (můj a manželův)."
+        },
+        {
+          "tip": "Na rozdíl od češtiny nestačí říct „my jsme“ – když jste dva, řekni midva sva. Pozor také: dva brata (duál), ale trije bratje (množné číslo)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-03-g2-d1",
+          "kind": "choice",
+          "prompt": "Imam dve ___.",
+          "cs": "Mám dvě sestry.",
+          "options": [
+            "sestra",
+            "sestri",
+            "sestre"
+          ],
+          "answer": 1,
+          "explain": "Duál ženského rodu: dve sestri."
+        },
+        {
+          "id": "a1-03-g2-d2",
+          "kind": "fill",
+          "prompt": "Midva ___ brata.",
+          "cs": "Jsme (my dva) bratři.",
+          "answers": [
+            "sva"
+          ],
+          "explain": "Midva → sva."
+        },
+        {
+          "id": "a1-03-g2-d3",
+          "kind": "choice",
+          "prompt": "Peter in Ana ___ poročena.",
+          "cs": "Petr a Ana jsou manželé.",
+          "options": [
+            "so",
+            "sta",
+            "ste"
+          ],
+          "answer": 1,
+          "explain": "Dvě osoby → duál: sta."
+        },
+        {
+          "id": "a1-03-g2-d4",
+          "kind": "fill",
+          "prompt": "Imam ___ brata.",
+          "cs": "Mám dva bratry.",
+          "answers": [
+            "dva"
+          ],
+          "explain": "Brat je mužského rodu → dva brata."
+        },
+        {
+          "id": "a1-03-g2-d5",
+          "kind": "choice",
+          "prompt": "Ali ___ vidve sestri?",
+          "cs": "Jste (vy dvě) sestry?",
+          "options": [
+            "ste",
+            "sta",
+            "sva"
+          ],
+          "answer": 1,
+          "explain": "Vidve → duál, 2. osoba: sta."
+        },
+        {
+          "id": "a1-03-g2-d6",
+          "kind": "choice",
+          "prompt": "___ sva zdravnici.",
+          "cs": "My dvě jsme lékařky.",
+          "options": [
+            "Midva",
+            "Midve",
+            "Mi"
+          ],
+          "answer": 1,
+          "explain": "Dvě ženy → midve."
+        },
+        {
+          "id": "a1-03-g2-d7",
+          "kind": "order",
+          "words": [
+            "otroka",
+            "Imava",
+            "dva"
+          ],
+          "answer": "Imava dva otroka",
+          "cs": "Máme (my dva) dvě děti."
+        },
+        {
+          "id": "a1-03-g2-d8",
+          "kind": "order",
+          "words": [
+            "iz",
+            "Onadva",
+            "Bleda",
+            "sta"
+          ],
+          "answer": "Onadva sta iz Bleda",
+          "cs": "Oni dva jsou z Bledu."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a1-03-r1",
+      "title": "Moja družina",
+      "text": "Ime mi je Jana. Stara sem štiriintrideset let. Sem iz Brna, zdaj pa živim v Radovljici. Moj mož je Slovenec. Ime mu je Matej in je učitelj. Imava dva otroka: sina Tima in hčer Nežo. Tim je star osem let, Neža pa pet. Moji starši živijo v Brnu. Imam tudi brata. Moj brat je zdravnik v Pragi. Matejevi starši živijo na Bledu. Njegova mama je upokojenka, njegov oče pa še dela.",
+      "glossary": [
+        {
+          "t": "ime mu je",
+          "s": "jmenuje se (on)"
+        },
+        {
+          "t": "hčer",
+          "s": "dceru"
+        },
+        {
+          "t": "Matejevi starši",
+          "s": "Matejovi rodiče"
+        },
+        {
+          "t": "še",
+          "s": "ještě"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Koliko je stara Jana?",
+          "options": [
+            "34 let",
+            "30 let",
+            "43 let"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kaj je Matej po poklicu?",
+          "options": [
+            "Zdravnik",
+            "Učitelj",
+            "Natakar"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Koliko otrok imata Jana in Matej?",
+          "options": [
+            "Enega",
+            "Dva",
+            "Tri"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kje živijo Matejevi starši?",
+          "options": [
+            "V Brnu",
+            "Na Bledu",
+            "V Pragi"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Jmenuji se Jana. Je mi třicet čtyři let. Jsem z Brna, ale teď bydlím v Radovljici. Můj manžel je Slovinec. Jmenuje se Matej a je učitel. Máme dvě děti: syna Tima a dceru Nežu. Timovi je osm let a Neže pět. Moji rodiče bydlí v Brně. Mám také bratra. Můj bratr je lékař v Praze. Matejovi rodiče bydlí na Bledu. Jeho máma je v důchodu, jeho táta ještě pracuje."
+    },
+    {
+      "id": "a1-03-r2",
+      "title": "V vrtcu",
+      "text": "A: Dober dan! Ali ste vi Nežina mama?\nB: Da, jaz sem Jana. Vi ste vzgojiteljica?\nA: Da, ime mi je Mojca. Neža je zelo prijazna punčka.\nB: Hvala. Doma je včasih glasna.\nA: To je normalno. Ali ima Neža brata ali sestro?\nB: Ima brata. Tim je star osem let in hodi v šolo.\nA: Ali je Nežin oče tudi Čeh?\nB: Ne, moj mož je Slovenec, iz Ljubljane.\nA: Aha, zato Neža tako lepo govori slovensko!",
+      "glossary": [
+        {
+          "t": "vrtec",
+          "s": "školka"
+        },
+        {
+          "t": "vzgojiteljica",
+          "s": "učitelka ve školce"
+        },
+        {
+          "t": "punčka",
+          "s": "holčička"
+        },
+        {
+          "t": "včasih",
+          "s": "někdy (ne „včas“!)"
+        },
+        {
+          "t": "glasna",
+          "s": "hlučná, hlasitá"
+        },
+        {
+          "t": "hodi v šolo",
+          "s": "chodí do školy"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kdo je Mojca?",
+          "options": [
+            "Vzgojiteljica",
+            "Janina sestra",
+            "Zdravnica"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Koliko je star Tim?",
+          "options": [
+            "Pet let",
+            "Osem let",
+            "Deset let"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Od kod je Janin mož?",
+          "options": [
+            "Iz Brna",
+            "Iz Ljubljane",
+            "Iz Kranja"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "A: Dobrý den! Vy jste Nežina maminka?\nB: Ano, já jsem Jana. Vy jste paní učitelka?\nA: Ano, jmenuji se Mojca. Neža je moc milá holčička.\nB: Děkuji. Doma je někdy hlučná.\nA: To je normální. Má Neža bratra, nebo sestru?\nB: Má bratra. Timovi je osm let a chodí do školy.\nA: Je Nežin táta taky Čech?\nB: Ne, můj manžel je Slovinec, z Lublaně.\nA: Aha, proto Neža tak hezky mluví slovinsky!"
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a1-03-s1",
+      "task": "Představ svou rodinu: kdo do ní patří, kde žijí, kolik je jim let a čím jsou. (5–6 vět)",
+      "useful": [
+        "Moja družina je …",
+        "Imam …",
+        "Star/stara je … let.",
+        "Po poklicu je …"
+      ],
+      "model": "Moja družina ni velika. Imam moža in enega sina. Moj mož je Slovenec in dela v Kranju. Najin sin je star šest let. Moji starši živijo v Brnu. Moja mama je upokojenka."
+    },
+    {
+      "id": "a1-03-s2",
+      "task": "Popiš kamaráda nebo kolegu: jak se jmenuje, kolik mu je let, čím je a jaký je.",
+      "useful": [
+        "Ime mu/ji je …",
+        "Star/stara je …",
+        "Je visok/visoka, prijazen/prijazna …"
+      ],
+      "model": "Moja prijateljica je Maja. Stara je dvaintrideset let. Je medicinska sestra v Kranju. Je visoka in zelo prijazna. Ima dva otroka."
+    },
+    {
+      "id": "a1-03-s3",
+      "task": "Na dětském hřišti v Kranji se seznámíš s maminkou. Polož jí 3–4 otázky o rodině.",
+      "useful": [
+        "Ali imate …?",
+        "Koliko je star/stara …?",
+        "Kaj ste po poklicu?",
+        "Kje živite?"
+      ],
+      "model": "Dober dan! Ali je to vaš sin? Koliko je star? Ali imate še kakšnega otroka? Kaj ste po poklicu? Ali živite tukaj v Kranju?"
+    }
+  ]
+}

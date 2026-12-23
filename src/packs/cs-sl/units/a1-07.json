@@ -1,0 +1,1097 @@
+{
+  "id": "a1-07",
+  "level": "A1",
+  "order": 7,
+  "title": {
+    "t": "Moj dan",
+    "s": "Můj den"
+  },
+  "intro": "Naučíš se popsat svůj běžný den: kdy vstáváš, co děláš ráno, v práci i večer a jak často. Pozor na zrádné slovo včasih! V gramatice uvidíš zvratná slovesa a pořadí příklonek (se, mi, je) a modální slovesa (moram, lahko, hočem, smem, znam).",
+  "items": [
+    {
+      "id": "a1-07-001",
+      "kind": "word",
+      "t": "vstati",
+      "s": "vstát",
+      "pos": "verb",
+      "forms": "vstati, vstanem",
+      "ex": {
+        "t": "Ob šestih vstanem.",
+        "s": "V šest vstanu."
+      },
+      "tags": [
+        "routine"
+      ]
+    },
+    {
+      "id": "a1-07-002",
+      "kind": "word",
+      "t": "zbuditi se",
+      "s": "probudit se",
+      "pos": "verb",
+      "forms": "zbuditi se, zbudim se",
+      "ex": {
+        "t": "Zbudim se ob pol šestih.",
+        "s": "Probudím se v půl šesté."
+      },
+      "tags": [
+        "routine",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "a1-07-003",
+      "kind": "word",
+      "t": "umiti se",
+      "s": "umýt se",
+      "pos": "verb",
+      "forms": "umiti se, umijem se",
+      "ex": {
+        "t": "Zjutraj se umijem in oblečem.",
+        "s": "Ráno se umyju a obléknu."
+      },
+      "tags": [
+        "routine",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "a1-07-004",
+      "kind": "word",
+      "t": "obleči se",
+      "s": "obléct se",
+      "pos": "verb",
+      "forms": "obleči se, oblečem se",
+      "ex": {
+        "t": "Hitro se oblečem.",
+        "s": "Rychle se obléknu."
+      },
+      "tags": [
+        "routine",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "a1-07-005",
+      "kind": "word",
+      "t": "tuširati se",
+      "s": "sprchovat se",
+      "pos": "verb",
+      "forms": "tuširati se, tuširam se",
+      "ex": {
+        "t": "Zvečer se tuširam.",
+        "s": "Večer se sprchuju."
+      },
+      "tags": [
+        "routine",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "a1-07-006",
+      "kind": "word",
+      "t": "zajtrkovati",
+      "s": "snídat",
+      "pos": "verb",
+      "forms": "zajtrkovati, zajtrkujem",
+      "ex": {
+        "t": "Zajtrkujem v kuhinji.",
+        "s": "Snídám v kuchyni."
+      },
+      "tags": [
+        "routine",
+        "food"
+      ]
+    },
+    {
+      "id": "a1-07-007",
+      "kind": "word",
+      "t": "zajtrk",
+      "s": "snídaně",
+      "pos": "noun",
+      "g": "m",
+      "forms": "zajtrk, zajtrka",
+      "ex": {
+        "t": "Za zajtrk jem kruh in jogurt.",
+        "s": "K snídani jím chleba a jogurt."
+      },
+      "tags": [
+        "routine",
+        "food"
+      ]
+    },
+    {
+      "id": "a1-07-008",
+      "kind": "word",
+      "t": "kosilo",
+      "s": "oběd",
+      "pos": "noun",
+      "g": "n",
+      "forms": "kosilo, kosila",
+      "ex": {
+        "t": "Ob enih imamo kosilo.",
+        "s": "V jednu máme oběd."
+      },
+      "tags": [
+        "routine",
+        "food"
+      ]
+    },
+    {
+      "id": "a1-07-009",
+      "kind": "word",
+      "t": "večerja",
+      "s": "večeře",
+      "pos": "noun",
+      "g": "f",
+      "forms": "večerja, večerje",
+      "ex": {
+        "t": "Večerja je ob sedmih.",
+        "s": "Večeře je v sedm."
+      },
+      "tags": [
+        "routine",
+        "food"
+      ]
+    },
+    {
+      "id": "a1-07-010",
+      "kind": "word",
+      "t": "iti v službo",
+      "s": "jít do práce",
+      "pos": "verb",
+      "forms": "iti, grem",
+      "n": "Služba = zaměstnání, práce. Kje? v službi, Kam? v službo.",
+      "ex": {
+        "t": "Ob sedmih grem v službo.",
+        "s": "V sedm jdu do práce."
+      },
+      "tags": [
+        "routine",
+        "work"
+      ]
+    },
+    {
+      "id": "a1-07-011",
+      "kind": "word",
+      "t": "delati",
+      "s": "pracovat, dělat",
+      "pos": "verb",
+      "forms": "delati, delam",
+      "ex": {
+        "t": "Delam v Kranju.",
+        "s": "Pracuju v Kranji."
+      },
+      "tags": [
+        "routine",
+        "work"
+      ]
+    },
+    {
+      "id": "a1-07-015",
+      "kind": "word",
+      "t": "spati",
+      "s": "spát",
+      "pos": "verb",
+      "forms": "spati, spim",
+      "ex": {
+        "t": "Ob koncu tedna dolgo spim.",
+        "s": "O víkendu dlouho spím."
+      },
+      "tags": [
+        "routine"
+      ]
+    },
+    {
+      "id": "a1-07-016",
+      "kind": "word",
+      "t": "iti spat",
+      "s": "jít spát",
+      "pos": "verb",
+      "forms": "iti, grem",
+      "ex": {
+        "t": "Ob enajstih grem spat.",
+        "s": "V jedenáct jdu spát."
+      },
+      "tags": [
+        "routine"
+      ]
+    },
+    {
+      "id": "a1-07-017",
+      "kind": "word",
+      "t": "počivati",
+      "s": "odpočívat",
+      "pos": "verb",
+      "forms": "počivati, počivam",
+      "ex": {
+        "t": "Po kosilu malo počivam.",
+        "s": "Po obědě trochu odpočívám."
+      },
+      "tags": [
+        "routine"
+      ]
+    },
+    {
+      "id": "a1-07-018",
+      "kind": "word",
+      "t": "brati",
+      "s": "číst",
+      "pos": "verb",
+      "forms": "brati, berem",
+      "n": "Zrádné slovo! Brati = číst. České brát je jemati.",
+      "ex": {
+        "t": "Zvečer berem knjigo.",
+        "s": "Večer čtu knihu."
+      },
+      "ff": {
+        "cs": "brát",
+        "cs_means": "jemati"
+      },
+      "tags": [
+        "routine",
+        "false-friend"
+      ]
+    },
+    {
+      "id": "a1-07-019",
+      "kind": "word",
+      "t": "gledati",
+      "s": "dívat se",
+      "pos": "verb",
+      "forms": "gledati, gledam",
+      "ex": {
+        "t": "Zvečer gledamo televizijo.",
+        "s": "Večer se díváme na televizi."
+      },
+      "tags": [
+        "routine"
+      ]
+    },
+    {
+      "id": "a1-07-020",
+      "kind": "word",
+      "t": "vrniti se",
+      "s": "vrátit se",
+      "pos": "verb",
+      "forms": "vrniti se, vrnem se",
+      "ex": {
+        "t": "Domov se vrnem ob petih.",
+        "s": "Domů se vrátím v pět."
+      },
+      "tags": [
+        "routine",
+        "reflexive"
+      ]
+    },
+    {
+      "id": "a1-07-021",
+      "kind": "word",
+      "t": "zjutraj",
+      "s": "ráno",
+      "pos": "adv",
+      "n": "jutro = ráno (podstatné jméno), zjutraj = ráno (kdy?), ale jutri = zítra!",
+      "ex": {
+        "t": "Zjutraj pijem kavo.",
+        "s": "Ráno piju kávu."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-07-022",
+      "kind": "word",
+      "t": "dopoldne",
+      "s": "dopoledne",
+      "pos": "adv",
+      "ex": {
+        "t": "Dopoldne sem v službi.",
+        "s": "Dopoledne jsem v práci."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-07-023",
+      "kind": "word",
+      "t": "popoldne",
+      "s": "odpoledne",
+      "pos": "adv",
+      "ex": {
+        "t": "Popoldne grem na sprehod.",
+        "s": "Odpoledne jdu na procházku."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-07-024",
+      "kind": "word",
+      "t": "zvečer",
+      "s": "večer",
+      "pos": "adv",
+      "ex": {
+        "t": "Zvečer gremo na sprehod ob jezeru.",
+        "s": "Večer jdeme na procházku kolem jezera."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-07-025",
+      "kind": "word",
+      "t": "ponoči",
+      "s": "v noci",
+      "pos": "adv",
+      "ex": {
+        "t": "Ponoči je mirno.",
+        "s": "V noci je klid."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-07-026",
+      "kind": "word",
+      "t": "vedno",
+      "s": "vždy",
+      "pos": "adv",
+      "ex": {
+        "t": "Vedno vstanem ob šestih.",
+        "s": "Vždycky vstávám v šest."
+      },
+      "tags": [
+        "frequency"
+      ]
+    },
+    {
+      "id": "a1-07-027",
+      "kind": "word",
+      "t": "pogosto",
+      "s": "často",
+      "pos": "adv",
+      "ex": {
+        "t": "Pogosto kuham doma.",
+        "s": "Často vařím doma."
+      },
+      "tags": [
+        "frequency"
+      ]
+    },
+    {
+      "id": "a1-07-028",
+      "kind": "word",
+      "t": "včasih",
+      "s": "někdy, občas",
+      "pos": "adv",
+      "n": "Zrádné slovo! Včasih = někdy. České včas je pravočasno.",
+      "ex": {
+        "t": "Včasih grem v službo peš.",
+        "s": "Někdy jdu do práce pěšky."
+      },
+      "ff": {
+        "cs": "včas",
+        "cs_means": "pravočasno"
+      },
+      "tags": [
+        "frequency",
+        "false-friend"
+      ]
+    },
+    {
+      "id": "a1-07-029",
+      "kind": "word",
+      "t": "redko",
+      "s": "zřídka, málokdy",
+      "pos": "adv",
+      "ex": {
+        "t": "Redko gledam televizijo.",
+        "s": "Na televizi se dívám málokdy."
+      },
+      "tags": [
+        "frequency"
+      ]
+    },
+    {
+      "id": "a1-07-030",
+      "kind": "word",
+      "t": "nikoli",
+      "s": "nikdy",
+      "pos": "adv",
+      "alt": [
+        "nikdar"
+      ],
+      "n": "Dvojí zápor jako v češtině: Nikoli ne … Synonymum: nikdar.",
+      "ex": {
+        "t": "Nikoli ne pijem kave.",
+        "s": "Nikdy nepiju kávu."
+      },
+      "tags": [
+        "frequency"
+      ]
+    },
+    {
+      "id": "a1-07-031",
+      "kind": "word",
+      "t": "zgodaj",
+      "s": "brzy (časně)",
+      "pos": "adv",
+      "ex": {
+        "t": "Zgodaj vstanem.",
+        "s": "Vstávám brzy."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-07-032",
+      "kind": "word",
+      "t": "pozno",
+      "s": "pozdě",
+      "pos": "adv",
+      "ex": {
+        "t": "Pozno grem spat.",
+        "s": "Chodím spát pozdě."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-07-034",
+      "kind": "phrase",
+      "t": "vsak dan",
+      "s": "každý den",
+      "pos": "phrase",
+      "ex": {
+        "t": "Vsak dan grem v službo z avtom.",
+        "s": "Každý den jezdím do práce autem."
+      },
+      "tags": [
+        "frequency"
+      ]
+    },
+    {
+      "id": "a1-07-036",
+      "kind": "phrase",
+      "t": "Ura je sedem.",
+      "s": "Je sedm hodin.",
+      "pos": "phrase",
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-07-037",
+      "kind": "phrase",
+      "t": "ob osmih",
+      "s": "v osm (hodin)",
+      "pos": "phrase",
+      "n": "Kdy? ob + lokál čísla: ob enih, ob dveh, ob treh, ob štirih, ob petih … ob osmih.",
+      "ex": {
+        "t": "Ob osmih sem v službi.",
+        "s": "V osm jsem v práci."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-07-038",
+      "kind": "phrase",
+      "t": "ob pol osmih",
+      "s": "v půl osmé",
+      "pos": "phrase",
+      "n": "Stejná logika jako v češtině: pol osmih = 7:30.",
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-07-039",
+      "kind": "phrase",
+      "t": "Kdaj vstaneš?",
+      "s": "Kdy vstáváš?",
+      "pos": "phrase",
+      "tags": [
+        "routine"
+      ]
+    },
+    {
+      "id": "a1-07-040",
+      "kind": "phrase",
+      "t": "Nimam časa.",
+      "s": "Nemám čas.",
+      "pos": "phrase",
+      "n": "Genitiv po záporu: čas → časa.",
+      "tags": [
+        "routine"
+      ]
+    },
+    {
+      "id": "a1-07-041",
+      "kind": "phrase",
+      "t": "Mudi se mi.",
+      "s": "Spěchám.",
+      "pos": "phrase",
+      "n": "Doslova „spěchá se mi“. Ali se ti mudi? = Spěcháš?",
+      "tags": [
+        "routine",
+        "clitics"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a1-07-g1",
+      "title": "Zvratná slovesa a pořadí příklonek",
+      "body": [
+        {
+          "p": "Zvratná slovesa mají **se** nebo **si** jako v češtině: umiti se (umýt se), obleči se, tuširati se; umiti si zobe (vyčistit si zuby)."
+        },
+        {
+          "table": [
+            [
+              "",
+              "ednina",
+              "dvojina",
+              "množina"
+            ],
+            [
+              "1.",
+              "se umijem",
+              "se umijeva",
+              "se umijemo"
+            ],
+            [
+              "2.",
+              "se umiješ",
+              "se umijeta",
+              "se umijete"
+            ],
+            [
+              "3.",
+              "se umije",
+              "se umijeta",
+              "se umijejo"
+            ]
+          ]
+        },
+        {
+          "p": "**Příklonky** (se, si, mi, ti, ga, je, sem …) stojí obvykle na **druhém místě** ve větě, hned za prvním slovem nebo větným členem – podobně jako v češtině."
+        },
+        {
+          "ex": [
+            [
+              "Zjutraj se umijem.",
+              "Ráno se umyju."
+            ],
+            [
+              "Ime mi je Jana.",
+              "Jmenuju se Jana."
+            ],
+            [
+              "Mudi se mi.",
+              "Spěchám."
+            ],
+            [
+              "Zelo sem ti hvaležna.",
+              "Jsem ti moc vděčná."
+            ],
+            [
+              "Žal mi je.",
+              "Je mi líto."
+            ]
+          ]
+        },
+        {
+          "p": "Když je příklonek víc, mají pevné pořadí: **sem/si/sva/smo/ste/so** → **se/si** → **mi, ti, mu, ji** (komu?) → **me, te, ga, jo** (koho?) → **je** na konci."
+        },
+        {
+          "tip": "Rozdíl oproti češtině: tvar **je** stojí ve slovinštině **až za** ostatními příklonkami. CZ „Je mi líto“ → SL „Žal **mi je**“; CZ „Jak se jmenuješ?“ → SL „Kako **ti je** ime?“."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-07-g1-d1",
+          "kind": "choice",
+          "prompt": "Zjutraj ___ umijem.",
+          "cs": "Ráno se umyju.",
+          "options": [
+            "se",
+            "si",
+            "sem"
+          ],
+          "answer": 0,
+          "explain": "Umiti se – zvratné se, na druhém místě ve větě."
+        },
+        {
+          "id": "a1-07-g1-d2",
+          "kind": "choice",
+          "prompt": "Ime ___ je Jana.",
+          "cs": "Jmenuji se Jana.",
+          "options": [
+            "mi",
+            "me",
+            "se"
+          ],
+          "answer": 0,
+          "explain": "Doslova „jméno mi je“ – dativ mi, potom je."
+        },
+        {
+          "id": "a1-07-g1-d3",
+          "kind": "order",
+          "words": [
+            "je",
+            "Kako",
+            "ime",
+            "ti"
+          ],
+          "answer": "Kako ti je ime",
+          "cs": "Jak se jmenuješ?"
+        },
+        {
+          "id": "a1-07-g1-d4",
+          "kind": "fill",
+          "prompt": "Zvečer ___ umijem zobe.",
+          "cs": "Večer si čistím zuby.",
+          "answers": [
+            "si"
+          ],
+          "explain": "Umiti si zobe – si jako v češtině (komu? sobě)."
+        },
+        {
+          "id": "a1-07-g1-d5",
+          "kind": "fill",
+          "prompt": "Mudi ___ mi.",
+          "cs": "Spěchám.",
+          "answers": [
+            "se"
+          ],
+          "explain": "Pořadí: se → mi. Mudi se mi."
+        },
+        {
+          "id": "a1-07-g1-d6",
+          "kind": "order",
+          "words": [
+            "se",
+            "Hitro",
+            "oblečem"
+          ],
+          "answer": "Hitro se oblečem",
+          "cs": "Rychle se obléknu."
+        },
+        {
+          "id": "a1-07-g1-d7",
+          "kind": "choice",
+          "prompt": "Zelo ___ ti hvaležna.",
+          "cs": "Jsem ti moc vděčná.",
+          "options": [
+            "sem",
+            "se",
+            "si"
+          ],
+          "answer": 0,
+          "explain": "Tvar biti (sem) stojí před dativem ti."
+        },
+        {
+          "id": "a1-07-g1-d8",
+          "kind": "order",
+          "words": [
+            "mi",
+            "Žal",
+            "je"
+          ],
+          "answer": "Žal mi je",
+          "cs": "Je mi líto."
+        }
+      ]
+    },
+    {
+      "id": "a1-07-g2",
+      "title": "Modální slovesa: moram, lahko, hočem/želim, smem, znam",
+      "body": [
+        {
+          "p": "Modální sloveso + **infinitiv** (Moram delati. Znam plavati.) – stejně jako v češtině."
+        },
+        {
+          "table": [
+            [
+              "",
+              "musím",
+              "chci",
+              "smím",
+              "umím"
+            ],
+            [
+              "jaz",
+              "moram",
+              "hočem",
+              "smem",
+              "znam"
+            ],
+            [
+              "ti",
+              "moraš",
+              "hočeš",
+              "smeš",
+              "znaš"
+            ],
+            [
+              "on/ona",
+              "mora",
+              "hoče",
+              "sme",
+              "zna"
+            ],
+            [
+              "midva",
+              "morava",
+              "hočeva",
+              "smeva",
+              "znava"
+            ],
+            [
+              "mi",
+              "moramo",
+              "hočemo",
+              "smemo",
+              "znamo"
+            ],
+            [
+              "vi",
+              "morate",
+              "hočete",
+              "smete",
+              "znate"
+            ],
+            [
+              "oni",
+              "morajo",
+              "hočejo",
+              "smejo",
+              "znajo"
+            ]
+          ]
+        },
+        {
+          "p": "**Můžu** se říká **lahko** + sloveso v přítomném čase: **Lahko pridem.** (Můžu přijít.) Zápor je **ne morem, ne moreš, ne more, ne moremo, ne morete, ne morejo** (nemůžu …)."
+        },
+        {
+          "p": "**Hočem** (chci) zní dost přímo, zdvořile se říká **želim** (přeji si): Želim kavo, prosim. Zápor od hočem je jedno slovo: **nočem, nočeš, noče …** (nechci)."
+        },
+        {
+          "ex": [
+            [
+              "Jutri moram vstati zgodaj.",
+              "Zítra musím vstát brzy."
+            ],
+            [
+              "Danes ne morem priti.",
+              "Dnes nemůžu přijít."
+            ],
+            [
+              "Tukaj ne smete kaditi.",
+              "Tady nesmíte kouřit."
+            ],
+            [
+              "Ali znaš plavati?",
+              "Umíš plavat?"
+            ]
+          ]
+        },
+        {
+          "tip": "Pozor: **znati** = umět (Znam kuhati. = Umím vařit.), ne „znát“ osobu – to je **poznati** (Poznam Petra.). A „nemusím“ se často řekne **ni mi treba** (Ni mi treba vstati zgodaj.)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-07-g2-d1",
+          "kind": "choice",
+          "prompt": "Jutri ___ vstati zgodaj.",
+          "cs": "Zítra musím vstát brzy.",
+          "options": [
+            "moram",
+            "smem",
+            "znam"
+          ],
+          "answer": 0,
+          "explain": "musím = moram."
+        },
+        {
+          "id": "a1-07-g2-d2",
+          "kind": "choice",
+          "prompt": "Danes ne ___ priti, bolna sem.",
+          "cs": "Dnes nemůžu přijít, jsem nemocná.",
+          "options": [
+            "morem",
+            "moram",
+            "lahko"
+          ],
+          "answer": 0,
+          "explain": "nemůžu = ne morem (kladně: lahko)."
+        },
+        {
+          "id": "a1-07-g2-d3",
+          "kind": "fill",
+          "prompt": "Tukaj ne ___ parkirati. (smeti, vi)",
+          "cs": "Tady nesmíte parkovat.",
+          "answers": [
+            "smete"
+          ],
+          "explain": "smeti: smem, smeš, sme … vi smete."
+        },
+        {
+          "id": "a1-07-g2-d4",
+          "kind": "fill",
+          "prompt": "Ali ___ plavati? (znati, ti)",
+          "cs": "Umíš plavat?",
+          "answers": [
+            "znaš",
+            "znas"
+          ],
+          "explain": "znati = umět; ti znaš."
+        },
+        {
+          "id": "a1-07-g2-d5",
+          "kind": "choice",
+          "prompt": "Otroci ___ iti spat.",
+          "cs": "Děti nechtějí jít spát.",
+          "options": [
+            "nočejo",
+            "nimajo",
+            "ne morajo"
+          ],
+          "answer": 0,
+          "explain": "Zápor od hočejo je nočejo (nechtějí)."
+        },
+        {
+          "id": "a1-07-g2-d6",
+          "kind": "fill",
+          "prompt": "Popoldne ___ pridem.",
+          "cs": "Odpoledne můžu přijít.",
+          "answers": [
+            "lahko"
+          ],
+          "explain": "Můžu = lahko + přítomný čas: lahko pridem."
+        },
+        {
+          "id": "a1-07-g2-d7",
+          "kind": "order",
+          "words": [
+            "Ne",
+            "plavati",
+            "znam"
+          ],
+          "answer": "Ne znam plavati",
+          "cs": "Neumím plavat."
+        },
+        {
+          "id": "a1-07-g2-d8",
+          "kind": "order",
+          "words": [
+            "lahko",
+            "Ali",
+            "pomagam"
+          ],
+          "answer": "Ali lahko pomagam",
+          "cs": "Můžu pomoct?"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a1-07-r1",
+      "title": "Mojčin dan",
+      "text": "Mojca je medicinska sestra. Živi v Radovljici, dela pa na Jesenicah. Vsak dan vstane ob pol šestih. Najprej se stušira, potem se obleče in pije kavo. Zajtrkuje redko, ker se ji vedno mudi. Ob šestih gre z avtom v službo. Dela do dveh. Popoldne kuha kosilo in malo počiva. Zvečer gre včasih na sprehod ob Savi. Ob desetih gre spat, ker mora zgodaj vstati.",
+      "glossary": [
+        {
+          "t": "medicinska sestra",
+          "s": "zdravotní sestra"
+        },
+        {
+          "t": "najprej",
+          "s": "nejdřív"
+        },
+        {
+          "t": "stuširati se",
+          "s": "osprchovat se"
+        },
+        {
+          "t": "ker se ji mudi",
+          "s": "protože spěchá"
+        },
+        {
+          "t": "do dveh",
+          "s": "do dvou (hodin)"
+        },
+        {
+          "t": "sprehod",
+          "s": "procházka"
+        },
+        {
+          "t": "ob Savi",
+          "s": "podél Sávy"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kje dela Mojca?",
+          "options": [
+            "V Radovljici",
+            "Na Jesenicah",
+            "V Kranju"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kdaj vstane?",
+          "options": [
+            "Ob pol šestih",
+            "Ob šestih",
+            "Ob sedmih"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Zakaj redko zajtrkuje?",
+          "options": [
+            "Ker ni lačna",
+            "Ker se ji mudi",
+            "Ker nima kruha"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kdaj gre spat?",
+          "options": [
+            "Ob devetih",
+            "Ob desetih",
+            "Ob enajstih"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Mojca je zdravotní sestra. Bydlí v Radovljici, ale pracuje na Jesenicích. Každý den vstává v půl šesté. Nejdřív se osprchuje, potom se oblékne a pije kávu. Snídá málokdy, protože vždycky spěchá. V šest jede autem do práce. Pracuje do dvou. Odpoledne vaří oběd a trochu odpočívá. Večer jde někdy na procházku podél Sávy. V deset jde spát, protože musí brzy vstávat."
+    },
+    {
+      "id": "a1-07-r2",
+      "title": "V soboto na Bled",
+      "text": "A: Živijo, Tina! Ali greš v soboto z mano na Bled?\nB: Rada, ampak v soboto zjutraj moram delati.\nA: Kdaj imaš prosto?\nB: Popoldne. Ob dveh lahko pridem.\nA: Super. Dobiva se pri jezeru ob treh?\nB: V redu. Ali smem vzeti psa?\nA: Seveda! Okrog jezera greva peš. Pot traja približno eno uro.\nB: Odlično. Se vidiva v soboto!",
+      "glossary": [
+        {
+          "t": "z mano",
+          "s": "se mnou"
+        },
+        {
+          "t": "rada",
+          "s": "ráda (= ráda půjdu)"
+        },
+        {
+          "t": "imeti prosto",
+          "s": "mít volno"
+        },
+        {
+          "t": "dobiti se",
+          "s": "sejít se"
+        },
+        {
+          "t": "vzeti psa",
+          "s": "vzít psa"
+        },
+        {
+          "t": "okrog jezera",
+          "s": "kolem jezera"
+        },
+        {
+          "t": "Se vidiva!",
+          "s": "Uvidíme se! (my dva)"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kdaj mora Tina delati?",
+          "options": [
+            "V soboto zjutraj",
+            "V nedeljo",
+            "V petek zvečer"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Ob kateri uri se dobita?",
+          "options": [
+            "Ob dveh",
+            "Ob treh",
+            "Ob štirih"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Koga želi Tina vzeti s sabo?",
+          "options": [
+            "Prijateljico",
+            "Psa",
+            "Brata"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Koliko traja pot okrog jezera?",
+          "options": [
+            "Pol ure",
+            "Približno eno uro",
+            "Dve uri"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "A: Ahoj, Tino! Půjdeš se mnou v sobotu na Bled?\nB: Ráda, ale v sobotu ráno musím pracovat.\nA: Kdy máš volno?\nB: Odpoledne. Ve dvě můžu přijít.\nA: Super. Sejdeme se u jezera ve tři?\nB: Dobře. Smím vzít psa?\nA: Samozřejmě! Kolem jezera půjdeme pěšky. Cesta trvá asi hodinu.\nB: Výborně. Uvidíme se v sobotu!"
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a1-07-s1",
+      "task": "Popiš svůj běžný pracovní den od rána do večera, s časy. (5–6 vět)",
+      "useful": [
+        "Zjutraj vstanem ob …",
+        "Potem se umijem in oblečem.",
+        "Ob … grem v službo.",
+        "Zvečer …",
+        "Ob … grem spat."
+      ],
+      "model": "Zjutraj vstanem ob šestih. Potem se umijem, oblečem in pijem kavo. Ob sedmih grem v službo. Delam do treh. Popoldne kuham in počivam. Ob enajstih grem spat."
+    },
+    {
+      "id": "a1-07-s2",
+      "task": "Řekni, jak často co děláš. Použij vedno, pogosto, včasih, redko, nikoli. (5 vět)",
+      "useful": [
+        "Vedno …",
+        "Pogosto …",
+        "Včasih …",
+        "Redko …",
+        "Nikoli ne …"
+      ],
+      "model": "Vedno pijem kavo zjutraj. Pogosto kuham doma. Včasih grem v službo peš. Redko gledam televizijo. Nikoli ne vstanem pozno."
+    },
+    {
+      "id": "a1-07-s3",
+      "task": "Řekni, co tento týden musíš, co můžeš, co nesmíš a co umíš. (4–5 vět)",
+      "useful": [
+        "Moram …",
+        "Lahko …",
+        "Ne smem …",
+        "Znam …",
+        "Ne morem …"
+      ],
+      "model": "Ta teden moram veliko delati. V petek lahko pridem domov zgodaj. V službi ne smem piti kave pri računalniku. Znam dobro kuhati. V soboto ne morem priti na Bled."
+    }
+  ]
+}

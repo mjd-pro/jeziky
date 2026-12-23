@@ -1,0 +1,701 @@
+{
+  "resources": [
+    {
+      "id": "r-001",
+      "type": "listen",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "title": "Dave's challenge: Let's learn Slovene",
+      "source": "Radio Si (RTV Slovenija)",
+      "url": "https://www.rtvslo.si/radio/podkasti/daves-challenge-lets-learn-slovene/173251238",
+      "desc": "Krátké vtipné epizody o irském barmanovi Davovi, který se v Mariboru učí „slovinštinu na přežití“ – vysvětlováno anglicky.",
+      "task": "Pusť si jednu epizodu a vypiš si všech 5 nových slovíček; každé pak použij v jedné vlastní větě.",
+      "minutes": 10
+    },
+    {
+      "id": "r-002",
+      "type": "listen",
+      "levels": [
+        "A1"
+      ],
+      "title": "Learn Slovene with Fexingo",
+      "source": "Fexingo (Spreaker)",
+      "url": "https://www.spreaker.com/podcast/learn-slovene-with-fexingo--6958029",
+      "desc": "Začátečnický podcast s pomalými dialogy a základní slovní zásobou (pozdravy, čísla, kuchyně, měsíce).",
+      "task": "Vyber si epizodu na téma, které ještě neznáš (např. čísla nebo měsíce), poslechni ji dvakrát a nahlas zopakuj každou slovinskou frázi.",
+      "minutes": 10
+    },
+    {
+      "id": "r-003",
+      "type": "listen",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "title": "Lahko noč, otroci!",
+      "source": "Prvi, Radio Slovenija",
+      "url": "https://www.rtvslo.si/radio/podkasti/lahko-noc-otroci/54",
+      "desc": "Legendární večerníček – každý den nová pohádka v podání herců, 7–11 minut, jasná výslovnost.",
+      "task": "Poslechni si dnešní pohádku bez textu a pak česky shrň děj do tří vět; při druhém poslechu si zapiš 5 sloves v minulém čase.",
+      "minutes": 15
+    },
+    {
+      "id": "r-004",
+      "type": "listen",
+      "levels": [
+        "B1",
+        "B2"
+      ],
+      "title": "Jezikanje",
+      "source": "Val 202, Radio Slovenija",
+      "url": "https://www.rtvslo.si/radio/podkasti/jezikanje/173250741",
+      "desc": "Tříminutové jazykové okénko o původu slov a častých chybách ve slovinštině.",
+      "task": "Poslechni si jednu epizodu o původu slova a zjisti, jestli má stejné slovo v češtině stejný původ – odpověz si slovinsky jednou větou.",
+      "minutes": 5
+    },
+    {
+      "id": "r-005",
+      "type": "listen",
+      "levels": [
+        "B2",
+        "C1"
+      ],
+      "title": "Kotiček za jeziček",
+      "source": "Radio Koper (RTV Slovenija)",
+      "url": "https://www.rtvslo.si/radio/podkasti/koticek-za-jezicek/173250588",
+      "desc": "Dvouminutové rady studentů slovenistiky: chybné použití, vysvětlení a správný příklad, často i o nářečí.",
+      "task": "Poslechni si tři epizody za sebou a pro každou si zapiš chybný tvar a správný tvar; zítra je zkus použít v textu.",
+      "minutes": 8
+    },
+    {
+      "id": "r-006",
+      "type": "listen",
+      "levels": [
+        "B1",
+        "B2"
+      ],
+      "title": "Danes do 13:00",
+      "source": "Prvi, Radio Slovenija",
+      "url": "https://www.rtvslo.si/radio/podkasti/danes-do-1300/38",
+      "desc": "Denní zpravodajský souhrn domácích a zahraničních zpráv, cca 12–16 minut.",
+      "task": "Poslechni si první 3 zprávy dnešního vydání a ke každé napiš slovinsky jednu větu: kdo – co – kde.",
+      "minutes": 15
+    },
+    {
+      "id": "r-007",
+      "type": "listen",
+      "levels": [
+        "B2",
+        "C1"
+      ],
+      "title": "Aktualno 202",
+      "source": "Val 202, Radio Slovenija",
+      "url": "https://www.rtvslo.si/radio/podkasti/aktualno-202/173251477",
+      "desc": "Rozhovory a reportáže z aktuálního dění – právo, zdraví, doprava, kultura; 7–40 minut.",
+      "task": "Vyber epizodu do 15 minut s tématem z každodenního života (např. právo nebo doprava) a vypiš 8 odborných výrazů s českým překladem.",
+      "minutes": 20
+    },
+    {
+      "id": "r-008",
+      "type": "listen",
+      "levels": [
+        "B2",
+        "C1"
+      ],
+      "title": "18. vzporednik",
+      "source": "Prvi, Radio Slovenija",
+      "url": "https://www.rtvslo.si/radio/podkasti/18-vzporednik/47861243",
+      "desc": "Týdenní rozhovory se zahraničními zpravodaji RTV o dění ve světě, cca 15 minut.",
+      "task": "Poslechni si nejnovější díl a zapiš si, jak zpravodaj popisuje situaci v dané zemi – vyber 3 obraty, které bys použil v diskusi.",
+      "minutes": 18
+    },
+    {
+      "id": "r-009",
+      "type": "listen",
+      "levels": [
+        "B2",
+        "C1"
+      ],
+      "title": "Frekvenca X",
+      "source": "Val 202, Radio Slovenija",
+      "url": "https://www.rtvslo.si/radio/podkasti/frekvenca-x/31057643",
+      "desc": "Populárně-vědecký pořad o objevech moderní vědy, epizody kolem 20 minut.",
+      "task": "Poslechni si jednu epizodu a převyprávěj nahlas slovinsky za 1 minutu, o jakém výzkumu byla řeč.",
+      "minutes": 25
+    },
+    {
+      "id": "r-010",
+      "type": "listen",
+      "levels": [
+        "C1",
+        "C2"
+      ],
+      "title": "Jezikovni pogovori",
+      "source": "Ars, Radio Slovenija",
+      "url": "https://www.rtvslo.si/radio/podkasti/jezikovni-pogovori/47471518",
+      "desc": "Týdenní rozhovory s lingvisty, překladateli a odborníky o slovinštině a jazykové politice.",
+      "task": "Poslechni si nejnovější díl (cca 19 min) a napiš slovinsky krátký komentář (5 vět), zda s hlavní myšlenkou souhlasíš a proč.",
+      "minutes": 25
+    },
+    {
+      "id": "r-011",
+      "type": "listen",
+      "levels": [
+        "C1",
+        "C2"
+      ],
+      "title": "Studio ob 17.00",
+      "source": "Prvi, Radio Slovenija",
+      "url": "https://www.rtvslo.si/radio/podkasti/studioob17.00/87",
+      "desc": "Každodenní diskuse u kulatého stolu s odborníky o aktuálních společenských tématech, přes 50 minut.",
+      "task": "Poslechni si prvních 20 minut a zapiš si argumenty dvou hostů; pak shrň slovinsky, v čem se liší.",
+      "minutes": 25
+    },
+    {
+      "id": "r-012",
+      "type": "listen",
+      "levels": [
+        "C2"
+      ],
+      "title": "Ars humana",
+      "source": "Ars, Radio Slovenija",
+      "url": "https://www.rtvslo.si/radio/podkasti/ars-humana/15104106",
+      "desc": "Hodinové humanitní rozhovory s profesory, filozofy a vědci – náročný, bohatý jazyk.",
+      "task": "Vyber díl o slovinských dějinách nebo regionech, poslechni si 25 minut a vypiš 10 abstraktních výrazů, které bys rád aktivně používal.",
+      "minutes": 30
+    },
+    {
+      "id": "r-013",
+      "type": "listen",
+      "levels": [
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "title": "Kratka radijska igra",
+      "source": "Ars, Radio Slovenija",
+      "url": "https://www.rtvslo.si/radio/podkasti/kratka-radijska-igra/173250596",
+      "desc": "Krátké rozhlasové hry do 15 minut – herecky přednesené příběhy o všedním životě.",
+      "task": "Poslechni si jednu hru a popiš slovinsky hlavní postavu: kdo to je, co chce a jak to dopadne (4–5 vět).",
+      "minutes": 15
+    },
+    {
+      "id": "r-014",
+      "type": "listen",
+      "levels": [
+        "B1",
+        "B2"
+      ],
+      "title": "Izštekani",
+      "source": "Val 202, Radio Slovenija",
+      "url": "https://www.rtvslo.si/radio/podkasti/izstekani/52137502",
+      "desc": "Archiv akustických koncertů slovinských kapel s rozhovory mezi písněmi.",
+      "task": "Pusť si jeden koncert a vyber jednu píseň: najdi si její text na internetu a podtrhni slova, kterým nerozumíš.",
+      "minutes": 20
+    },
+    {
+      "id": "r-015",
+      "type": "listen",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "title": "Radio Kranj – živě",
+      "source": "Radio Kranj",
+      "url": "https://www.radio-kranj.si/",
+      "desc": "Regionální gorenjské rádio – místní zprávy, dopravní hlášení a oznámení z okolí.",
+      "task": "Poslouchej živé vysílání 10 minut a zachyť alespoň jednu zprávu nebo oznámení z Gorenjske – zapiš si, o které místo šlo.",
+      "minutes": 10
+    },
+    {
+      "id": "r-016",
+      "type": "listen",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "title": "Radio Sora – živě",
+      "source": "Radio Sora, Škofja Loka",
+      "url": "https://www.radio-sora.si/",
+      "desc": "Místní rádio ze Škofje Loky s regionálními zprávami, dopravou a hudbou.",
+      "task": "Zapni si rádio při vaření a zkus zachytit předpověď počasí nebo dopravní informaci – zapiš si teplotu a jednu silnici/místo.",
+      "minutes": 10
+    },
+    {
+      "id": "r-017",
+      "type": "watch",
+      "levels": [
+        "A1"
+      ],
+      "title": "Živalski čira čara",
+      "source": "RTV Živ žav",
+      "url": "https://ziv-zav.rtvslo.si/oddaja/zivalski-cira-cara/173250884",
+      "desc": "Dvouminutová dětská hádanka – podle nápověd se hádá, jaké zvíře je schované v krabici.",
+      "task": "Podívej se na 3 díly a pokus se uhodnout zvíře dřív než děti; slovinský název zvířete pak řekni nahlas celou větou „To je …“.",
+      "minutes": 8
+    },
+    {
+      "id": "r-018",
+      "type": "watch",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "title": "RTV Živ žav",
+      "source": "RTV Slovenija",
+      "url": "https://ziv-zav.rtvslo.si/",
+      "desc": "Portál dětského obsahu RTV pro věk 3–8 let: animáky, loutkové hry, sekce Raziskuj o zvířatech a těle.",
+      "task": "Otevři sekci Raziskuj, pusť si jedno krátké video o zvířatech nebo lidském těle a zapiš si 5 podstatných jmen.",
+      "minutes": 10
+    },
+    {
+      "id": "r-019",
+      "type": "watch",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "title": "Infodrom",
+      "source": "RTV Slovenija (Čist hudo)",
+      "url": "https://cist-hudo.rtvslo.si/infodrom",
+      "desc": "Týdenní zprávy pro děti a mládež (cca 13 min) – aktuální dění vysvětlené jednoduše a srozumitelně.",
+      "task": "Pusť si jednu reportáž (3–5 min) a zapiš si 5 nových slov; pak ji pusť znovu a zkontroluj, jestli rozumíš víc.",
+      "minutes": 15
+    },
+    {
+      "id": "r-020",
+      "type": "watch",
+      "levels": [
+        "B1",
+        "B2"
+      ],
+      "title": "Male sive celice",
+      "source": "TV Slovenija",
+      "url": "https://www.rtvslo.si/tv/otroski/arhiv/posnetkov/55",
+      "desc": "Vědomostní soutěž slovinských základních škol – otázky z celé škály předmětů.",
+      "task": "Podívej se na prvních 15 minut a soutěž s dětmi – zapiš si, na kolik otázek jsi odpověděl dřív než ony.",
+      "minutes": 15
+    },
+    {
+      "id": "r-021",
+      "type": "watch",
+      "levels": [
+        "B1",
+        "B2",
+        "C1"
+      ],
+      "title": "Dnevnik",
+      "source": "TV Slovenija",
+      "url": "https://www.rtvslo.si/tv/oddaja/dnevnik/92",
+      "desc": "Hlavní večerní zpravodajství slovinské televize s domácími i zahraničními zprávami.",
+      "task": "Podívej se na prvních 10 minut včerejšího Dnevniku a napiš si titulky tří hlavních zpráv vlastními slovinskými slovy.",
+      "minutes": 12
+    },
+    {
+      "id": "r-022",
+      "type": "watch",
+      "levels": [
+        "B1",
+        "B2"
+      ],
+      "title": "Ljudje in zemlja",
+      "source": "TV Slovenija (RTV 365)",
+      "url": "https://365.rtvslo.si/oddaja/ljudje-in-zemlja/117",
+      "desc": "Pořad o zemědělství a venkově – farmáři, lesy, vinaři, často i z Gorenjske; vysílá se s titulky.",
+      "task": "Pusť si jednu reportáž z nejnovějšího dílu se slovinskými titulky a vypiš 6 slov ze zemědělství (zvířata, stroje, plodiny).",
+      "minutes": 15
+    },
+    {
+      "id": "r-023",
+      "type": "watch",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "title": "Prisluhnimo tišini",
+      "source": "TV Slovenija (RTV 365)",
+      "url": "https://365.rtvslo.si/oddaja/prisluhnimo-tisini/184",
+      "desc": "Krátký osvětový pořad (cca 10 min) se slovinskými titulky – ideální na čtení a poslech zároveň.",
+      "task": "Podívej se na jeden díl se zapnutými titulky a pak ho pusť podruhé bez nich; zapiš si, co jsi napoprvé přehlédl.",
+      "minutes": 20
+    },
+    {
+      "id": "r-024",
+      "type": "watch",
+      "levels": [
+        "C1",
+        "C2"
+      ],
+      "title": "Kaj dogaja?",
+      "source": "TV Slovenija",
+      "url": "https://www.rtvslo.si/tv/razvedrilni/kaj-dogaja/arhiv-oddaj/arhiv",
+      "desc": "Satirický týdeník o slovinské politice a společnosti – slovní hříčky, hovorová řeč, narážky.",
+      "task": "Podívej se na jeden skeč a zkus vysvětlit (klidně česky), na jakou aktuální událost naráží a proč je vtipný.",
+      "minutes": 15
+    },
+    {
+      "id": "r-025",
+      "type": "speak",
+      "levels": [
+        "B1",
+        "B2"
+      ],
+      "title": "Rada v lékárně",
+      "source": "Lékárna",
+      "desc": "Popis drobných potíží a porozumění pokynům k užívání.",
+      "task": "V lékárně slovinsky popiš drobnou potíž (např. „Imam prehlad in me boli grlo“), zeptej se na doporučení a nech si vysvětlit, jak lék užívat.",
+      "minutes": 10
+    },
+    {
+      "id": "r-026",
+      "type": "watch",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "title": "Discover the Slovene language",
+      "source": "EU Academy (Online Language Support)",
+      "url": "https://academy.europa.eu/courses/discover-the-slovene-language-with-online-language-support/view/",
+      "desc": "Bezplatný úvodní kurz EU s krátkými videolekcemi (tábor, knedlíky, byt) a kurzy A1/A2 po přihlášení EU Login.",
+      "task": "Podívej se na jedno krátké video (např. o bytě) a zopakuj nahlas každou frázi, kterou uslyšíš.",
+      "minutes": 10
+    },
+    {
+      "id": "r-027",
+      "type": "watch",
+      "levels": [
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "title": "RTV 365",
+      "source": "RTV Slovenija",
+      "url": "https://365.rtvslo.si/",
+      "desc": "Bezplatný archiv TV a rozhlasu RTV – dokumenty, slovinské filmy, seriály a podcasty.",
+      "task": "Najdi v RTV 365 slovinský dokument nebo film, pusť si 20 minut se slovinskými titulky (pokud jsou) a zapiš si 3 věty, které se ti líbily.",
+      "minutes": 25
+    },
+    {
+      "id": "r-028",
+      "type": "read",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "title": "Enostavno – zprávy v jednoduché slovinštině",
+      "source": "RTV Slovenija",
+      "url": "https://www.rtvslo.si/enostavno",
+      "desc": "Zprávy psané snadno srozumitelným jazykem, krátké věty, často i z Gorenjske.",
+      "task": "Přečti si dva články a ke každému napiš jednu větu slovinsky, co se stalo; neznámá slova si vyhledej ve Franu.",
+      "minutes": 15
+    },
+    {
+      "id": "r-029",
+      "type": "read",
+      "levels": [
+        "B1",
+        "B2"
+      ],
+      "title": "Gorenjski glas",
+      "source": "Gorenjski glas",
+      "url": "https://www.gorenjskiglas.si/",
+      "desc": "Regionální noviny Gorenjske – zprávy z Radovljice, Bledu, Jesenic, Kranje; většina článků zdarma.",
+      "task": "Najdi článek o Radovljici nebo blízké obci, přečti ho a podtrhni všechna místní jména; zjisti, kde přesně se událost stala.",
+      "minutes": 15
+    },
+    {
+      "id": "r-030",
+      "type": "read",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "title": "MojaObčina – Radovljica",
+      "source": "MojaObčina.si",
+      "url": "https://www.mojaobcina.si/radovljica/",
+      "desc": "Místní portál obce Radovljica: krátké zprávy, akce, oznámení a tipy na výlety.",
+      "task": "Projdi seznam akcí na tento týden a vyber jednu, na kterou bys šel – zapiš si slovinsky kdy, kde a co to je.",
+      "minutes": 10
+    },
+    {
+      "id": "r-031",
+      "type": "read",
+      "levels": [
+        "B1",
+        "B2"
+      ],
+      "title": "Arhiv Gorenjskega glasa a Deželne novice",
+      "source": "Gorenjski glas",
+      "url": "https://arhiv.gorenjskiglas.si/",
+      "desc": "Bezplatný PDF archiv regionálních novin včetně radovljických Deželnih novic.",
+      "task": "Otevři jedno číslo Deželnih novic v PDF, přečti si jeden článek o místní akci a napiš o ní 3 věty slovinsky.",
+      "minutes": 15
+    },
+    {
+      "id": "r-032",
+      "type": "read",
+      "levels": [
+        "B2",
+        "C1"
+      ],
+      "title": "RTVSLO.si – zprávy",
+      "source": "RTV Slovenija",
+      "url": "https://www.rtvslo.si/",
+      "desc": "Hlavní zpravodajský web veřejnoprávní RTV – politika, kultura, sport, Slovinsko i svět.",
+      "task": "Přečti si jeden komentář nebo delší článek z rubriky Kultura a napiš k němu slovinsky shrnutí o 50 slovech.",
+      "minutes": 20
+    },
+    {
+      "id": "r-033",
+      "type": "read",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "title": "Fran – slovarji",
+      "source": "ZRC SAZU, Inštitut za slovenski jezik Frana Ramovša",
+      "url": "https://fran.si/",
+      "desc": "Největší portál slovinských slovníků (SSKJ, synonyma, nářečí) zdarma.",
+      "task": "Vyhledej ve Franu 3 slova, která sis dnes zapsal, a ke každému si opiš jeden příkladový kontext ze slovníku.",
+      "minutes": 10
+    },
+    {
+      "id": "r-034",
+      "type": "read",
+      "levels": [
+        "A1",
+        "A2",
+        "B1"
+      ],
+      "title": "Franček",
+      "source": "ZRC SAZU",
+      "url": "https://www.xn--franek-l2a.si/",
+      "desc": "Školní slovníkový portál pro žáky – jednoduché výklady, gramatika a výslovnost.",
+      "task": "Vyhledej ve Frančku jedno sloveso, které často používáš, a zapiš si jeho tvary v přítomném čase pro všechny osoby.",
+      "minutes": 10
+    },
+    {
+      "id": "r-035",
+      "type": "read",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "title": "Slonline – Slovene Learning Online",
+      "source": "Center za slovenščino kot drugi in tuji jezik (UL)",
+      "url": "https://slonline.si/",
+      "desc": "Bezplatný interaktivní online kurz slovinštiny pro samouky s audiem a cvičeními.",
+      "task": "Udělej jednu lekci Slonline a dialog z ní si přečti nahlas třikrát – potřetí bez dívání do textu.",
+      "minutes": 20
+    },
+    {
+      "id": "r-036",
+      "type": "read",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "title": "Stopenjska berila",
+      "source": "Center za slovenščino kot drugi in tuji jezik",
+      "url": "https://centerslo.si/knjige/stopenjska-berila/",
+      "desc": "Zjednodušené slovinské pověsti (Martin Krpan, Kralj Matjaž, Veronika Deseniška) podle úrovní A2–B1.",
+      "task": "Zjisti v katalogu knihovny, jestli mají Martina Krpana ve zjednodušené verzi, a přečti si první kapitolu.",
+      "minutes": 20
+    },
+    {
+      "id": "r-037",
+      "type": "read",
+      "levels": [
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "title": "dLib – Digitalna knjižnica Slovenije",
+      "source": "Narodna in univerzitetna knjižnica",
+      "url": "https://www.dlib.si/",
+      "desc": "Bezplatná digitální knihovna: staré knihy, noviny, časopisy a rukopisy.",
+      "task": "Najdi v dLibu článek nebo knihu o Radovljici či Linhartovi a přečti si jednu stranu – všimni si, jak se liší starší pravopis.",
+      "minutes": 20
+    },
+    {
+      "id": "r-038",
+      "type": "read",
+      "levels": [
+        "B2",
+        "C1"
+      ],
+      "title": "Slovenščina na dlani",
+      "source": "Univerza v Mariboru (FERI)",
+      "url": "https://www.slo-na-dlani.si/",
+      "desc": "Interaktivní cvičení ze slovinského pravopisu, gramatiky a frazeologie pro školy, zdarma i jako host.",
+      "task": "Přihlas se jako host a udělej jednu sadu cvičení na frazémy; dva z nich zkus dnes použít v rozhovoru.",
+      "minutes": 15
+    },
+    {
+      "id": "r-039",
+      "type": "read",
+      "levels": [
+        "B1",
+        "B2",
+        "C1",
+        "C2"
+      ],
+      "title": "Knjižnica A. T. Linharta Radovljica – e-knihy",
+      "source": "Knjižnica A. T. Linharta Radovljica",
+      "url": "https://www.knjiznica-radovljica.si/",
+      "desc": "Místní knihovna s pobočkami v Gorenjske; pro členy e-knihy přes COBISS Ela, audioknihy a filmy.",
+      "task": "Vypůjč si přes COBISS Ela jednu slovinskou e-knihu nebo audioknihu současného autora a přečti/poslechni si první kapitolu.",
+      "minutes": 25
+    },
+    {
+      "id": "r-040",
+      "type": "speak",
+      "levels": [
+        "A2",
+        "B1",
+        "B2",
+        "C1"
+      ],
+      "title": "Tandem – jazyková výměna",
+      "source": "Tandem",
+      "url": "https://www.tandem.net/",
+      "desc": "Aplikace pro jazykovou výměnu s rodilými mluvčími přes chat, hlasové zprávy a videohovory; základ zdarma.",
+      "task": "Najdi v aplikaci Slovince/Slovinku, který se učí česky, a pošli mu hlasovou zprávu (30 s), ve které se slovinsky představíš.",
+      "minutes": 15
+    },
+    {
+      "id": "r-041",
+      "type": "speak",
+      "levels": [
+        "A1"
+      ],
+      "title": "Káva jen slovinsky",
+      "source": "Kavárna v Radovljici",
+      "desc": "Nejjednodušší reálná konverzace – objednávka a placení.",
+      "task": "Objednej si v kavárně na Linhartově náměstí kávu jen slovinsky („Dober dan, eno kavo z mlekom, prosim“) a zaplať se slovy „Lahko plačam?“.",
+      "minutes": 10
+    },
+    {
+      "id": "r-042",
+      "type": "speak",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "title": "Nákup v pekárně nebo na trhu",
+      "source": "Pekárna / tržnice",
+      "desc": "Procvičení čísel, množství a zdvořilých frází.",
+      "task": "Kup si pečivo nebo zeleninu a řekni přesné množství slovinsky („pol kile jabolk“, „dve žemlji“); zeptej se na cenu „Koliko stane?“.",
+      "minutes": 10
+    },
+    {
+      "id": "r-043",
+      "type": "speak",
+      "levels": [
+        "A1",
+        "A2"
+      ],
+      "title": "Pozdrav na horské túře",
+      "source": "Gorenjske hory",
+      "desc": "Na túře se v Gorenjske zdraví všichni – ideální na krátké rozhovory.",
+      "task": "Na dnešní procházce nebo túře (Jelovica, Talež, Bled) pozdrav každého „Dober dan“ a jednoho turistu se zeptej „Koliko je še do vrha?“.",
+      "minutes": 15
+    },
+    {
+      "id": "r-044",
+      "type": "speak",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "title": "Dotaz v knihovně",
+      "source": "Místní knihovna (Radovljica, Bled, Lesce)",
+      "desc": "Knihovníci rádi poradí – a přirozeně mluví pomalu a zřetelně.",
+      "task": "Zeptej se v knihovně slovinsky „Mi lahko priporočite lahko slovensko knjigo za odrasle?“ a vypůjč si, co ti doporučí.",
+      "minutes": 15
+    },
+    {
+      "id": "r-045",
+      "type": "speak",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "title": "Small talk se sousedem",
+      "source": "Sousedé",
+      "desc": "Počasí a víkend – klasická témata slovinského small talku.",
+      "task": "Zahaj se sousedem rozhovor o počasí („Danes je pa lepo vreme, kajne?“) a zeptej se, co dělal o víkendu; udrž rozhovor aspoň 2 minuty.",
+      "minutes": 5
+    },
+    {
+      "id": "r-046",
+      "type": "speak",
+      "levels": [
+        "A2",
+        "B1"
+      ],
+      "title": "Hlasová zpráva kamarádovi",
+      "source": "Slovinský přítel/kolega",
+      "desc": "Krátký monolog bez tlaku živé konverzace.",
+      "task": "Nahraj slovinskému kamarádovi hlasovou zprávu (max. 1 min), ve které mu popíšeš, co jsi dnes dělal, a navrhneš schůzku na kafe.",
+      "minutes": 10
+    },
+    {
+      "id": "r-047",
+      "type": "speak",
+      "levels": [
+        "B1"
+      ],
+      "title": "Telefonát místo e-mailu",
+      "source": "Úřad / chata / služba",
+      "desc": "Telefonování bez gest je skvělý test porozumění.",
+      "task": "Zavolej na planinskou chatu, do kadeřnictví nebo na obecní úřad v Radovljici a zeptej se slovinsky na otevírací dobu nebo volný termín.",
+      "minutes": 10
+    },
+    {
+      "id": "r-048",
+      "type": "speak",
+      "levels": [
+        "B1",
+        "B2"
+      ],
+      "title": "Shadowing Infodromu",
+      "source": "RTV Slovenija (Čist hudo)",
+      "url": "https://cist-hudo.rtvslo.si/infodrom",
+      "desc": "Stínování – opakování těsně po moderátorovi – zlepšuje výslovnost a melodii řeči.",
+      "task": "Vyber 30sekundový úsek z Infodromu, pusť ho 5× a mluv současně s moderátorem; poslední pokus si nahraj a porovnej s originálem.",
+      "minutes": 10
+    },
+    {
+      "id": "r-049",
+      "type": "speak",
+      "levels": [
+        "C1",
+        "C2"
+      ],
+      "title": "Diskuse o místní zprávě",
+      "source": "Kolegové / přátelé",
+      "desc": "Argumentace na téma, které místní opravdu zajímá.",
+      "task": "Přečti si ráno jednu zprávu z Gorenjskega glasu a v práci nebo u oběda ji slovinsky převyprávěj a zeptej se kolegů na jejich názor.",
+      "minutes": 15
+    },
+    {
+      "id": "r-050",
+      "type": "speak",
+      "levels": [
+        "B2",
+        "C1"
+      ],
+      "title": "Dvouminutový monolog nahrávaný na mobil",
+      "source": "Samostatně",
+      "desc": "Plynulost bez opory – a nahrávka ukáže typické chyby.",
+      "task": "Nahraj se na mobil, jak 2 minuty slovinsky mluvíš o tom, proč ses přestěhoval do Gorenjske; pak si nahrávku pusť a vypiš 3 chyby.",
+      "minutes": 10
+    }
+  ]
+}

@@ -1,0 +1,1182 @@
+{
+  "id": "a1-05",
+  "level": "A1",
+  "order": 5,
+  "title": {
+    "t": "Dom in stanovanje",
+    "s": "Domov a bydlení"
+  },
+  "intro": "Naučíš se pojmenovat místnosti, nábytek a věci v domácnosti a domluvit se o pronájmu bytu. Pozor na zrádná slova stol a miza! V gramatice procvičíš lokál s předložkami v/na a genitiv po záporu (Nimam avta).",
+  "items": [
+    {
+      "id": "a1-05-001",
+      "kind": "word",
+      "t": "hiša",
+      "s": "dům",
+      "pos": "noun",
+      "g": "f",
+      "forms": "hiša, hiše",
+      "ex": {
+        "t": "Živimo v hiši v Radovljici.",
+        "s": "Bydlíme v domě v Radovljici."
+      },
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-002",
+      "kind": "word",
+      "t": "stanovanje",
+      "s": "byt",
+      "pos": "noun",
+      "g": "n",
+      "forms": "stanovanje, stanovanja",
+      "ex": {
+        "t": "Stanovanje je majhno, ampak lepo.",
+        "s": "Byt je malý, ale hezký."
+      },
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-003",
+      "kind": "word",
+      "t": "soba",
+      "s": "pokoj",
+      "pos": "noun",
+      "g": "f",
+      "forms": "soba, sobe",
+      "ex": {
+        "t": "Soba je velika in svetla.",
+        "s": "Pokoj je velký a světlý."
+      },
+      "tags": [
+        "home",
+        "rooms"
+      ]
+    },
+    {
+      "id": "a1-05-004",
+      "kind": "word",
+      "t": "kuhinja",
+      "s": "kuchyně",
+      "pos": "noun",
+      "g": "f",
+      "forms": "kuhinja, kuhinje",
+      "ex": {
+        "t": "Mama je v kuhinji.",
+        "s": "Máma je v kuchyni."
+      },
+      "tags": [
+        "home",
+        "rooms"
+      ]
+    },
+    {
+      "id": "a1-05-005",
+      "kind": "word",
+      "t": "dnevna soba",
+      "s": "obývací pokoj",
+      "pos": "noun",
+      "g": "f",
+      "forms": "dnevna soba, dnevne sobe",
+      "ex": {
+        "t": "Televizija je v dnevni sobi.",
+        "s": "Televize je v obývacím pokoji."
+      },
+      "tags": [
+        "home",
+        "rooms"
+      ]
+    },
+    {
+      "id": "a1-05-006",
+      "kind": "word",
+      "t": "spalnica",
+      "s": "ložnice",
+      "pos": "noun",
+      "g": "f",
+      "forms": "spalnica, spalnice",
+      "ex": {
+        "t": "Spalnica je v prvem nadstropju.",
+        "s": "Ložnice je v prvním patře."
+      },
+      "tags": [
+        "home",
+        "rooms"
+      ]
+    },
+    {
+      "id": "a1-05-007",
+      "kind": "word",
+      "t": "kopalnica",
+      "s": "koupelna",
+      "pos": "noun",
+      "g": "f",
+      "forms": "kopalnica, kopalnice",
+      "ex": {
+        "t": "Kopalnica nima okna.",
+        "s": "Koupelna nemá okno."
+      },
+      "tags": [
+        "home",
+        "rooms"
+      ]
+    },
+    {
+      "id": "a1-05-008",
+      "kind": "word",
+      "t": "stranišče",
+      "s": "záchod, toaleta",
+      "pos": "noun",
+      "g": "n",
+      "forms": "stranišče, stranišča",
+      "alt": [
+        "wc"
+      ],
+      "n": "Pozor: slovinské zahod znamená západ (světová strana)! Záchod je stranišče, hovorově též WC [vece].",
+      "ex": {
+        "t": "Stranišče je poleg kopalnice.",
+        "s": "Záchod je vedle koupelny."
+      },
+      "tags": [
+        "home",
+        "rooms"
+      ]
+    },
+    {
+      "id": "a1-05-009",
+      "kind": "word",
+      "t": "hodnik",
+      "s": "chodba",
+      "pos": "noun",
+      "g": "m",
+      "forms": "hodnik, hodnika",
+      "ex": {
+        "t": "Čevlji so na hodniku.",
+        "s": "Boty jsou na chodbě."
+      },
+      "tags": [
+        "home",
+        "rooms"
+      ]
+    },
+    {
+      "id": "a1-05-010",
+      "kind": "word",
+      "t": "balkon",
+      "s": "balkon",
+      "pos": "noun",
+      "g": "m",
+      "forms": "balkon, balkona",
+      "ex": {
+        "t": "Na balkonu imamo rože.",
+        "s": "Na balkoně máme květiny."
+      },
+      "tags": [
+        "home",
+        "rooms"
+      ]
+    },
+    {
+      "id": "a1-05-011",
+      "kind": "word",
+      "t": "vrt",
+      "s": "zahrada",
+      "pos": "noun",
+      "g": "m",
+      "forms": "vrt, vrta",
+      "ex": {
+        "t": "Otroci se igrajo na vrtu.",
+        "s": "Děti si hrají na zahradě."
+      },
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-012",
+      "kind": "word",
+      "t": "nadstropje",
+      "s": "patro, poschodí",
+      "pos": "noun",
+      "g": "n",
+      "forms": "nadstropje, nadstropja",
+      "n": "Přízemí = pritličje; první patro = prvo nadstropje (stejně jako v češtině).",
+      "ex": {
+        "t": "Stanovanje je v drugem nadstropju.",
+        "s": "Byt je ve druhém patře."
+      },
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-013",
+      "kind": "word",
+      "t": "stol",
+      "s": "židle",
+      "pos": "noun",
+      "g": "m",
+      "forms": "stol, stola",
+      "n": "Zrádné slovo! Slovinský stol je židle, český stůl je miza.",
+      "ex": {
+        "t": "Na balkonu sta dva stola.",
+        "s": "Na balkoně jsou dvě židle."
+      },
+      "ff": {
+        "cs": "stůl",
+        "cs_means": "miza"
+      },
+      "tags": [
+        "furniture",
+        "false-friend"
+      ]
+    },
+    {
+      "id": "a1-05-014",
+      "kind": "word",
+      "t": "miza",
+      "s": "stůl",
+      "pos": "noun",
+      "g": "f",
+      "forms": "miza, mize",
+      "n": "Zrádné slovo! Slovinská miza je stůl, česká mísa je skleda.",
+      "ex": {
+        "t": "Ključi so na mizi.",
+        "s": "Klíče jsou na stole."
+      },
+      "ff": {
+        "cs": "mísa",
+        "cs_means": "skleda"
+      },
+      "tags": [
+        "furniture",
+        "false-friend"
+      ]
+    },
+    {
+      "id": "a1-05-015",
+      "kind": "word",
+      "t": "postelja",
+      "s": "postel",
+      "pos": "noun",
+      "g": "f",
+      "forms": "postelja, postelje",
+      "ex": {
+        "t": "Postelja je v spalnici.",
+        "s": "Postel je v ložnici."
+      },
+      "tags": [
+        "furniture"
+      ]
+    },
+    {
+      "id": "a1-05-016",
+      "kind": "word",
+      "t": "omara",
+      "s": "skříň",
+      "pos": "noun",
+      "g": "f",
+      "forms": "omara, omare",
+      "ex": {
+        "t": "Oblačila so v omari.",
+        "s": "Oblečení je ve skříni."
+      },
+      "tags": [
+        "furniture"
+      ]
+    },
+    {
+      "id": "a1-05-017",
+      "kind": "word",
+      "t": "kavč",
+      "s": "gauč, pohovka",
+      "pos": "noun",
+      "g": "m",
+      "forms": "kavč, kavča",
+      "ex": {
+        "t": "Na kavču spi mačka.",
+        "s": "Na gauči spí kočka."
+      },
+      "tags": [
+        "furniture"
+      ]
+    },
+    {
+      "id": "a1-05-018",
+      "kind": "word",
+      "t": "okno",
+      "s": "okno",
+      "pos": "noun",
+      "g": "n",
+      "forms": "okno, okna",
+      "ex": {
+        "t": "Okno je odprto.",
+        "s": "Okno je otevřené."
+      },
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-019",
+      "kind": "word",
+      "t": "vrata",
+      "s": "dveře",
+      "pos": "noun",
+      "g": "pl",
+      "forms": "vrata, vrat",
+      "n": "Pomnožné podstatné jméno středního rodu: vrata so zaprta. Pozor, česká vrata jsou spíš velká brána.",
+      "ex": {
+        "t": "Vrata so zaprta.",
+        "s": "Dveře jsou zavřené."
+      },
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-020",
+      "kind": "word",
+      "t": "luč",
+      "s": "světlo, lampa",
+      "pos": "noun",
+      "g": "f",
+      "forms": "luč, luči",
+      "ex": {
+        "t": "Luč v kopalnici ne dela.",
+        "s": "Světlo v koupelně nefunguje."
+      },
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-021",
+      "kind": "word",
+      "t": "hladilnik",
+      "s": "lednice",
+      "pos": "noun",
+      "g": "m",
+      "forms": "hladilnik, hladilnika",
+      "ex": {
+        "t": "Mleko je v hladilniku.",
+        "s": "Mléko je v lednici."
+      },
+      "tags": [
+        "household"
+      ]
+    },
+    {
+      "id": "a1-05-022",
+      "kind": "word",
+      "t": "pralni stroj",
+      "s": "pračka",
+      "pos": "noun",
+      "g": "m",
+      "forms": "pralni stroj, pralnega stroja",
+      "ex": {
+        "t": "Pralni stroj je v kopalnici.",
+        "s": "Pračka je v koupelně."
+      },
+      "tags": [
+        "household"
+      ]
+    },
+    {
+      "id": "a1-05-023",
+      "kind": "word",
+      "t": "ključ",
+      "s": "klíč",
+      "pos": "noun",
+      "g": "m",
+      "forms": "ključ, ključa",
+      "ex": {
+        "t": "Ključ je v torbi.",
+        "s": "Klíč je v tašce."
+      },
+      "tags": [
+        "household"
+      ]
+    },
+    {
+      "id": "a1-05-024",
+      "kind": "word",
+      "t": "najemnina",
+      "s": "nájemné",
+      "pos": "noun",
+      "g": "f",
+      "forms": "najemnina, najemnine",
+      "ex": {
+        "t": "Najemnina je 600 evrov na mesec.",
+        "s": "Nájemné je 600 eur měsíčně."
+      },
+      "tags": [
+        "renting"
+      ]
+    },
+    {
+      "id": "a1-05-025",
+      "kind": "word",
+      "t": "najeti",
+      "s": "pronajmout si",
+      "pos": "verb",
+      "forms": "najeti, najamem",
+      "ex": {
+        "t": "Želimo najeti stanovanje v Kranju.",
+        "s": "Chceme si pronajmout byt v Kranji."
+      },
+      "tags": [
+        "renting"
+      ]
+    },
+    {
+      "id": "a1-05-026",
+      "kind": "word",
+      "t": "živeti",
+      "s": "bydlet, žít",
+      "pos": "verb",
+      "forms": "živeti, živim",
+      "ex": {
+        "t": "Živim v stanovanju v Ljubljani.",
+        "s": "Bydlím v bytě v Lublani."
+      },
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-028",
+      "kind": "word",
+      "t": "velik",
+      "s": "velký",
+      "pos": "adj",
+      "forms": "velik, velika, veliko",
+      "ex": {
+        "t": "Kuhinja je velika.",
+        "s": "Kuchyně je velká."
+      },
+      "tags": [
+        "adj"
+      ]
+    },
+    {
+      "id": "a1-05-029",
+      "kind": "word",
+      "t": "majhen",
+      "s": "malý",
+      "pos": "adj",
+      "forms": "majhen, majhna, majhno",
+      "ex": {
+        "t": "Naša hiša je majhna.",
+        "s": "Náš dům je malý."
+      },
+      "tags": [
+        "adj"
+      ]
+    },
+    {
+      "id": "a1-05-030",
+      "kind": "word",
+      "t": "svetel",
+      "s": "světlý",
+      "pos": "adj",
+      "forms": "svetel, svetla, svetlo",
+      "ex": {
+        "t": "Dnevna soba je zelo svetla.",
+        "s": "Obývací pokoj je velmi světlý."
+      },
+      "tags": [
+        "adj"
+      ]
+    },
+    {
+      "id": "a1-05-031",
+      "kind": "word",
+      "t": "udoben",
+      "s": "pohodlný",
+      "pos": "adj",
+      "forms": "udoben, udobna, udobno",
+      "ex": {
+        "t": "Kavč je zelo udoben.",
+        "s": "Gauč je velmi pohodlný."
+      },
+      "tags": [
+        "adj"
+      ]
+    },
+    {
+      "id": "a1-05-032",
+      "kind": "phrase",
+      "t": "Kje stanuješ?",
+      "s": "Kde bydlíš?",
+      "pos": "phrase",
+      "n": "Stanovati, stanujem = bydlet (o adrese). Vykání: Kje stanujete?",
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-033",
+      "kind": "phrase",
+      "t": "Iščem stanovanje.",
+      "s": "Hledám byt.",
+      "pos": "phrase",
+      "tags": [
+        "renting"
+      ]
+    },
+    {
+      "id": "a1-05-034",
+      "kind": "phrase",
+      "t": "Oddajam stanovanje.",
+      "s": "Pronajímám byt.",
+      "pos": "phrase",
+      "n": "Oddajati = pronajímat (někomu), najeti = pronajmout si (od někoho).",
+      "tags": [
+        "renting"
+      ]
+    },
+    {
+      "id": "a1-05-035",
+      "kind": "phrase",
+      "t": "Koliko je najemnina?",
+      "s": "Kolik je nájemné?",
+      "pos": "phrase",
+      "tags": [
+        "renting"
+      ]
+    },
+    {
+      "id": "a1-05-036",
+      "kind": "phrase",
+      "t": "Ali so stroški vključeni?",
+      "s": "Jsou v tom zahrnuté poplatky?",
+      "pos": "phrase",
+      "n": "Stroški = náklady, poplatky (elektřina, voda, topení).",
+      "tags": [
+        "renting"
+      ]
+    },
+    {
+      "id": "a1-05-037",
+      "kind": "phrase",
+      "t": "Imam dvosobno stanovanje.",
+      "s": "Mám dvoupokojový byt.",
+      "pos": "phrase",
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-038",
+      "kind": "phrase",
+      "t": "Nimam balkona.",
+      "s": "Nemám balkon.",
+      "pos": "phrase",
+      "n": "Po záporu genitiv: balkon → balkona.",
+      "tags": [
+        "home",
+        "grammar"
+      ]
+    },
+    {
+      "id": "a1-05-039",
+      "kind": "phrase",
+      "t": "Doma sem.",
+      "s": "Jsem doma.",
+      "pos": "phrase",
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-040",
+      "kind": "phrase",
+      "t": "Stanovanje je v pritličju.",
+      "s": "Byt je v přízemí.",
+      "pos": "phrase",
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-041",
+      "kind": "phrase",
+      "t": "Kje je stranišče?",
+      "s": "Kde je záchod?",
+      "pos": "phrase",
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-042",
+      "kind": "phrase",
+      "t": "Dobrodošli pri nas!",
+      "s": "Vítejte u nás!",
+      "pos": "phrase",
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a1-05-043",
+      "kind": "phrase",
+      "t": "Počutite se kot doma.",
+      "s": "Buďte jako doma.",
+      "pos": "phrase",
+      "tags": [
+        "home"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a1-05-g1",
+      "title": "Lokál s předložkami v/na (Kje?)",
+      "body": [
+        {
+          "p": "Na otázku **Kje?** (Kde?) odpovídáme předložkou **v** nebo **na** a **lokálem** (6. pád) – stejně jako v češtině."
+        },
+        {
+          "p": "Koncovky v jednotném čísle jsou velmi jednoduché: **mužský a střední rod → -u**, **ženský rod → -i**."
+        },
+        {
+          "table": [
+            [
+              "rod",
+              "Kaj? (1. pád)",
+              "Kje? (lokál)"
+            ],
+            [
+              "m",
+              "balkon, hladilnik",
+              "na balkonu, v hladilniku"
+            ],
+            [
+              "m",
+              "vrt, hodnik",
+              "na vrtu, na hodniku"
+            ],
+            [
+              "f",
+              "kuhinja, miza, hiša",
+              "v kuhinji, na mizi, v hiši"
+            ],
+            [
+              "f (souhláska)",
+              "luč",
+              "pri luči"
+            ],
+            [
+              "n",
+              "stanovanje, okno",
+              "v stanovanju, na oknu"
+            ],
+            [
+              "n",
+              "mesto",
+              "v mestu"
+            ]
+          ]
+        },
+        {
+          "ex": [
+            [
+              "Mleko je v hladilniku.",
+              "Mléko je v lednici."
+            ],
+            [
+              "Ključi so na mizi.",
+              "Klíče jsou na stole."
+            ],
+            [
+              "Živimo v stanovanju.",
+              "Bydlíme v bytě."
+            ],
+            [
+              "Ana živi na Bledu, Peter pa v Radovljici.",
+              "Ana bydlí na Bledu a Petr v Radovljici."
+            ]
+          ]
+        },
+        {
+          "p": "**v** = uvnitř (v hiši, v kuhinji, v omari), **na** = na povrchu nebo na otevřeném místě (na mizi, na balkonu, na vrtu). U míst se řídí zvykem: **v** Kranju, **v** Ljubljani, ale **na** Bledu, **na** Jesenicah."
+        },
+        {
+          "tip": "Na rozdíl od češtiny nemá slovinština v lokálu střídání hlásek ani koncovku -ě/-e: CZ na balkoně, v domě, ve městě → SL na balkonu, v hiši, v mestu. Mužský i střední rod mají vždy -u."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-05-g1-d1",
+          "kind": "choice",
+          "prompt": "Mleko je v ___.",
+          "cs": "Mléko je v lednici.",
+          "options": [
+            "hladilnik",
+            "hladilniku",
+            "hladilnika"
+          ],
+          "answer": 1,
+          "explain": "Mužský rod, lokál: -u → v hladilniku."
+        },
+        {
+          "id": "a1-05-g1-d2",
+          "kind": "choice",
+          "prompt": "Ključi so ___ mizi.",
+          "cs": "Klíče jsou na stole.",
+          "options": [
+            "v",
+            "na",
+            "iz"
+          ],
+          "answer": 1,
+          "explain": "Na povrchu stolu → na mizi."
+        },
+        {
+          "id": "a1-05-g1-d3",
+          "kind": "fill",
+          "prompt": "Mama je v ___ (kuhinja).",
+          "cs": "Máma je v kuchyni.",
+          "answers": [
+            "kuhinji"
+          ],
+          "explain": "Ženský rod na -a, lokál: -i → v kuhinji."
+        },
+        {
+          "id": "a1-05-g1-d4",
+          "kind": "fill",
+          "prompt": "Živimo v ___ (stanovanje).",
+          "cs": "Bydlíme v bytě.",
+          "answers": [
+            "stanovanju"
+          ],
+          "explain": "Střední rod, lokál: -u → v stanovanju."
+        },
+        {
+          "id": "a1-05-g1-d5",
+          "kind": "fill",
+          "prompt": "Rože so na ___ (balkon).",
+          "cs": "Květiny jsou na balkoně.",
+          "answers": [
+            "balkonu"
+          ],
+          "explain": "Mužský rod, lokál: -u → na balkonu (CZ na balkoně)."
+        },
+        {
+          "id": "a1-05-g1-d6",
+          "kind": "order",
+          "words": [
+            "je",
+            "Postelja",
+            "spalnici",
+            "v"
+          ],
+          "answer": "Postelja je v spalnici",
+          "cs": "Postel je v ložnici."
+        },
+        {
+          "id": "a1-05-g1-d7",
+          "kind": "choice",
+          "prompt": "Ana živi ___ Bledu.",
+          "cs": "Ana bydlí na Bledu.",
+          "options": [
+            "v",
+            "na",
+            "iz"
+          ],
+          "answer": 1,
+          "explain": "U Bledu se říká na Bledu (ale v Radovljici, v Kranju)."
+        },
+        {
+          "id": "a1-05-g1-d8",
+          "kind": "order",
+          "words": [
+            "na",
+            "Mačka",
+            "kavču",
+            "spi"
+          ],
+          "answer": "Mačka spi na kavču",
+          "cs": "Kočka spí na gauči."
+        }
+      ]
+    },
+    {
+      "id": "a1-05-g2",
+      "title": "Imeti / nimati a genitiv po záporu",
+      "body": [
+        {
+          "p": "Sloveso **imeti** (mít) má zápor jedním slovem: **nimam** (nemám) – podobně jako **je → ni** (je → není)."
+        },
+        {
+          "table": [
+            [
+              "",
+              "ednina",
+              "dvojina",
+              "množina"
+            ],
+            [
+              "1.",
+              "imam / nimam",
+              "imava / nimava",
+              "imamo / nimamo"
+            ],
+            [
+              "2.",
+              "imaš / nimaš",
+              "imata / nimata",
+              "imate / nimate"
+            ],
+            [
+              "3.",
+              "ima / nima",
+              "imata / nimata",
+              "imajo / nimajo"
+            ]
+          ]
+        },
+        {
+          "p": "Po záporu se **předmět dává do genitivu** (2. pád). V kladné větě je akuzativ, v záporné genitiv: m a n → **-a**, f → **-e** (f na souhlásku → **-i**)."
+        },
+        {
+          "table": [
+            [
+              "kladně",
+              "záporně"
+            ],
+            [
+              "Imam avto.",
+              "Nimam avta."
+            ],
+            [
+              "Imamo balkon.",
+              "Nimamo balkona."
+            ],
+            [
+              "Imam hišo.",
+              "Nimam hiše."
+            ],
+            [
+              "Imam stanovanje.",
+              "Nimam stanovanja."
+            ],
+            [
+              "Doma je kruh.",
+              "Doma ni kruha."
+            ],
+            [
+              "V sobi je luč.",
+              "V sobi ni luči."
+            ]
+          ]
+        },
+        {
+          "ex": [
+            [
+              "Nimava vrta, imava pa balkon.",
+              "Nemáme (my dva) zahradu, ale máme balkon."
+            ],
+            [
+              "V hladilniku ni mleka.",
+              "V lednici není mléko."
+            ]
+          ]
+        },
+        {
+          "tip": "V češtině je genitiv po záporu dnes skoro jen archaický (nemám času, není času). Ve slovinštině je **povinný**: CZ Nemám auto → SL Nimam avta. CZ Není tu chleba → SL Ni kruha (pozor: kruh = chléb!)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-05-g2-d1",
+          "kind": "choice",
+          "prompt": "Nimam ___.",
+          "cs": "Nemám auto.",
+          "options": [
+            "avto",
+            "avta",
+            "avtu"
+          ],
+          "answer": 1,
+          "explain": "Po záporu genitiv: avto → avta."
+        },
+        {
+          "id": "a1-05-g2-d2",
+          "kind": "fill",
+          "prompt": "Imamo balkon, ampak nimamo ___ (vrt).",
+          "cs": "Máme balkon, ale nemáme zahradu.",
+          "answers": [
+            "vrta"
+          ],
+          "explain": "Mužský rod, genitiv po záporu: vrt → vrta."
+        },
+        {
+          "id": "a1-05-g2-d3",
+          "kind": "fill",
+          "prompt": "V hladilniku ni ___ (mleko).",
+          "cs": "V lednici není mléko.",
+          "answers": [
+            "mleka"
+          ],
+          "explain": "Ni + genitiv: mleko → mleka."
+        },
+        {
+          "id": "a1-05-g2-d4",
+          "kind": "choice",
+          "prompt": "Peter ___ ključa.",
+          "cs": "Petr nemá klíč.",
+          "options": [
+            "nima",
+            "nimam",
+            "ni"
+          ],
+          "answer": 0,
+          "explain": "3. osoba jednotného čísla: on nima."
+        },
+        {
+          "id": "a1-05-g2-d5",
+          "kind": "choice",
+          "prompt": "Doma ___ kruha.",
+          "cs": "Doma není chleba.",
+          "options": [
+            "ni",
+            "nima",
+            "ne"
+          ],
+          "answer": 0,
+          "explain": "Zápor od je je ni (+ genitiv): Ni kruha."
+        },
+        {
+          "id": "a1-05-g2-d6",
+          "kind": "fill",
+          "prompt": "Soba nima ___ (omara).",
+          "cs": "Pokoj nemá skříň.",
+          "answers": [
+            "omare"
+          ],
+          "explain": "Ženský rod na -a, genitiv: omara → omare."
+        },
+        {
+          "id": "a1-05-g2-d7",
+          "kind": "order",
+          "words": [
+            "nimamo",
+            "Mi",
+            "balkona"
+          ],
+          "answer": "Mi nimamo balkona",
+          "cs": "My nemáme balkon."
+        },
+        {
+          "id": "a1-05-g2-d8",
+          "kind": "fill",
+          "prompt": "Ali ___ ključ? (ti, imeti)",
+          "cs": "Máš klíč?",
+          "answers": [
+            "imaš",
+            "imas"
+          ],
+          "explain": "2. osoba jednotného čísla: ti imaš. V kladné větě akuzativ: ključ."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a1-05-r1",
+      "title": "Stanovanje v Radovljici",
+      "text": "Petra in Tomaž iščeta stanovanje. V Radovljici najdeta oglas: »Oddajam dvosobno stanovanje v drugem nadstropju. Najemnina je 550 evrov na mesec.« Stanovanje ima veliko kuhinjo, dnevno sobo, spalnico in kopalnico. V kuhinji je miza, ob mizi so štirje stoli. V dnevni sobi je udoben kavč. Stanovanje ima tudi balkon, vrta pa nima. Stroški niso vključeni. Petra je vesela, ker je stanovanje svetlo. Tomaž pravi: »Stanovanje je blizu postaje. To je dobro.«",
+      "glossary": [
+        {
+          "t": "iskati, iščem",
+          "s": "hledat"
+        },
+        {
+          "t": "najti, najdem",
+          "s": "najít"
+        },
+        {
+          "t": "oglas",
+          "s": "inzerát"
+        },
+        {
+          "t": "ob mizi",
+          "s": "u stolu"
+        },
+        {
+          "t": "stroški",
+          "s": "poplatky, náklady"
+        },
+        {
+          "t": "vesel",
+          "s": "veselý, rád"
+        },
+        {
+          "t": "ker",
+          "s": "protože"
+        },
+        {
+          "t": "blizu postaje",
+          "s": "blízko nádraží"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kje je stanovanje?",
+          "options": [
+            "V Kranju",
+            "V Radovljici",
+            "Na Bledu"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Koliko je najemnina?",
+          "options": [
+            "450 evrov",
+            "550 evrov",
+            "650 evrov"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Česa stanovanje nima?",
+          "options": [
+            "Balkona",
+            "Vrta",
+            "Kopalnice"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kaj je v dnevni sobi?",
+          "options": [
+            "Postelja",
+            "Kavč",
+            "Hladilnik"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Petra a Tomáš hledají byt. V Radovljici najdou inzerát: „Pronajímám dvoupokojový byt ve druhém patře. Nájemné je 550 eur měsíčně.“ Byt má velkou kuchyň, obývací pokoj, ložnici a koupelnu. V kuchyni je stůl, u stolu jsou čtyři židle. V obývacím pokoji je pohodlný gauč. Byt má také balkon, zahradu ale nemá. Poplatky nejsou zahrnuté. Petra je ráda, protože byt je světlý. Tomáš říká: „Byt je blízko nádraží. To je dobře.“"
+    },
+    {
+      "id": "a1-05-r2",
+      "title": "Ogled stanovanja v Kranju",
+      "text": "A: Dober dan, gospa Kos. Prihajam glede stanovanja.\nB: Dober dan! Dobrodošli. Izvolite, naprej.\nA: Hvala. Oh, kuhinja je lepa. Ali je stanovanje opremljeno?\nB: Da. V kuhinji sta hladilnik in štedilnik, v spalnici sta postelja in omara.\nA: Ali je v kopalnici pralni stroj?\nB: Ne, pralni stroj je v kleti.\nA: Koliko je najemnina?\nB: Petsto evrov. Stroški niso vključeni.\nA: V redu. Ali imate parkirišče?\nB: Da, parkirišče je pred hišo.",
+      "glossary": [
+        {
+          "t": "glede stanovanja",
+          "s": "kvůli bytu, ohledně bytu"
+        },
+        {
+          "t": "Izvolite, naprej.",
+          "s": "Prosím, pojďte dál."
+        },
+        {
+          "t": "opremljen",
+          "s": "zařízený"
+        },
+        {
+          "t": "štedilnik",
+          "s": "sporák"
+        },
+        {
+          "t": "klet, v kleti",
+          "s": "sklep, ve sklepě"
+        },
+        {
+          "t": "parkirišče",
+          "s": "parkoviště"
+        },
+        {
+          "t": "pred hišo",
+          "s": "před domem"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Ali je stanovanje opremljeno?",
+          "options": [
+            "Da",
+            "Ne",
+            "Samo kuhinja"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kje je pralni stroj?",
+          "options": [
+            "V kopalnici",
+            "V kleti",
+            "V kuhinji"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Koliko je najemnina?",
+          "options": [
+            "400 evrov",
+            "500 evrov",
+            "700 evrov"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kje je parkirišče?",
+          "options": [
+            "Pred hišo",
+            "Za hišo",
+            "V kleti"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "A: Dobrý den, paní Kosová. Jdu kvůli bytu.\nB: Dobrý den! Vítejte. Prosím, pojďte dál.\nA: Děkuju. Ó, kuchyň je hezká. Je byt zařízený?\nB: Ano. V kuchyni je lednice a sporák, v ložnici postel a skříň.\nA: Je v koupelně pračka?\nB: Ne, pračka je ve sklepě.\nA: Kolik je nájemné?\nB: Pět set eur. Poplatky nejsou zahrnuté.\nA: Dobře. Máte parkoviště?\nB: Ano, parkoviště je před domem."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a1-05-s1",
+      "task": "Popiš svůj byt nebo dům: kde je, kolik má místností a co je kde. (4–6 vět)",
+      "useful": [
+        "Živim v …",
+        "Stanovanje ima …",
+        "V kuhinji je …",
+        "Na balkonu imam …",
+        "V dnevni sobi sta …"
+      ],
+      "model": "Živim v stanovanju v Radovljici. Stanovanje je v prvem nadstropju. Ima kuhinjo, dnevno sobo, spalnico in kopalnico. V kuhinji je velika miza. V dnevni sobi je udoben kavč. Na balkonu imam rože."
+    },
+    {
+      "id": "a1-05-s2",
+      "task": "Hledáš byt k pronájmu. Představ se pronajímateli a zeptej se na nájemné, poplatky, balkon a parkoviště. (4–5 otázek/vět)",
+      "useful": [
+        "Iščem stanovanje.",
+        "Koliko je najemnina?",
+        "Ali so stroški vključeni?",
+        "Ali ima stanovanje …?",
+        "Ali imate parkirišče?"
+      ],
+      "model": "Dober dan, ime mi je Jana. Iščem stanovanje v Kranju. Koliko je najemnina? Ali so stroški vključeni? Ali ima stanovanje balkon? Ali imate parkirišče?"
+    },
+    {
+      "id": "a1-05-s3",
+      "task": "Řekni, co doma máš a co nemáš. Použij genitiv po záporu. (4–5 vět)",
+      "useful": [
+        "Imam …",
+        "Nimam …",
+        "Nimamo …",
+        "Doma ni …"
+      ],
+      "model": "Imam majhno stanovanje. Imam balkon, vrta pa nimam. V kopalnici nimam pralnega stroja. Nimam avta, imam kolo. Danes v hladilniku ni mleka."
+    }
+  ]
+}

@@ -1,0 +1,1131 @@
+{
+  "id": "a1-02",
+  "level": "A1",
+  "order": 2,
+  "title": {
+    "t": "Številke, ura in koledar",
+    "s": "Čísla, čas a kalendář"
+  },
+  "intro": "Naučíš se čísla od 0 do 100, ptát se na čas, dny v týdnu a měsíce. Slovinština tu má dvě zvláštnosti: po čísle dva přichází duál (dva evra) a otázky ano/ne často začínají slovíčkem ali.",
+  "items": [
+    {
+      "id": "a1-02-001",
+      "kind": "word",
+      "t": "nič",
+      "s": "nula; nic",
+      "pos": "num",
+      "n": "Číslo 0 se řekne nič (při diktování čísel).",
+      "ex": {
+        "t": "Moja številka je nič štiri ena …",
+        "s": "Moje číslo je nula čtyři jedna …"
+      },
+      "tags": [
+        "numbers"
+      ]
+    },
+    {
+      "id": "a1-02-002",
+      "kind": "word",
+      "t": "en",
+      "s": "jeden",
+      "pos": "num",
+      "forms": "en, ena, eno",
+      "n": "Při počítání se říká ena: ena, dva, tri …",
+      "ex": {
+        "t": "Imam samo en avto.",
+        "s": "Mám jen jedno auto."
+      },
+      "tags": [
+        "numbers"
+      ]
+    },
+    {
+      "id": "a1-02-003",
+      "kind": "word",
+      "t": "dva",
+      "s": "dva",
+      "pos": "num",
+      "forms": "dva (m), dve (ž, s)",
+      "ex": {
+        "t": "Imam dva brata in dve sestri.",
+        "s": "Mám dva bratry a dvě sestry."
+      },
+      "tags": [
+        "numbers"
+      ]
+    },
+    {
+      "id": "a1-02-004",
+      "kind": "word",
+      "t": "trije",
+      "s": "tři",
+      "pos": "num",
+      "forms": "trije (m), tri (ž, s)",
+      "n": "Při počítání a u času: tri. Pozor na ř → r.",
+      "ex": {
+        "t": "Trije fantje igrajo nogomet.",
+        "s": "Tři kluci hrají fotbal."
+      },
+      "tags": [
+        "numbers"
+      ]
+    },
+    {
+      "id": "a1-02-005",
+      "kind": "word",
+      "t": "štirje",
+      "s": "čtyři",
+      "pos": "num",
+      "forms": "štirje (m), štiri (ž, s)",
+      "ex": {
+        "t": "Na mizi so štiri kave.",
+        "s": "Na stole jsou čtyři kávy."
+      },
+      "tags": [
+        "numbers"
+      ]
+    },
+    {
+      "id": "a1-02-006",
+      "kind": "word",
+      "t": "pet",
+      "s": "pět",
+      "pos": "num",
+      "ex": {
+        "t": "Pet in pet je deset.",
+        "s": "Pět a pět je deset."
+      },
+      "tags": [
+        "numbers"
+      ]
+    },
+    {
+      "id": "a1-02-007",
+      "kind": "word",
+      "t": "šest",
+      "s": "šest",
+      "pos": "num",
+      "ex": {
+        "t": "Vstanem ob šestih.",
+        "s": "Vstávám v šest."
+      },
+      "tags": [
+        "numbers"
+      ]
+    },
+    {
+      "id": "a1-02-008",
+      "kind": "word",
+      "t": "sedem",
+      "s": "sedm",
+      "pos": "num",
+      "ex": {
+        "t": "Teden ima sedem dni.",
+        "s": "Týden má sedm dní."
+      },
+      "tags": [
+        "numbers"
+      ]
+    },
+    {
+      "id": "a1-02-009",
+      "kind": "word",
+      "t": "osem",
+      "s": "osm",
+      "pos": "num",
+      "ex": {
+        "t": "Ura je osem.",
+        "s": "Je osm hodin."
+      },
+      "tags": [
+        "numbers"
+      ]
+    },
+    {
+      "id": "a1-02-010",
+      "kind": "word",
+      "t": "devet",
+      "s": "devět",
+      "pos": "num",
+      "ex": {
+        "t": "Delam od devetih do petih.",
+        "s": "Pracuji od devíti do pěti."
+      },
+      "tags": [
+        "numbers"
+      ]
+    },
+    {
+      "id": "a1-02-011",
+      "kind": "word",
+      "t": "deset",
+      "s": "deset",
+      "pos": "num",
+      "n": "11–19: enajst, dvanajst, trinajst, štirinajst, petnajst, šestnajst, sedemnajst, osemnajst, devetnajst.",
+      "ex": {
+        "t": "Imam deset evrov.",
+        "s": "Mám deset eur."
+      },
+      "tags": [
+        "numbers"
+      ]
+    },
+    {
+      "id": "a1-02-012",
+      "kind": "word",
+      "t": "dvajset",
+      "s": "dvacet",
+      "pos": "num",
+      "n": "Desítky: dvajset, trideset, štirideset, petdeset, šestdeset, sedemdeset, osemdeset, devetdeset.",
+      "ex": {
+        "t": "Vlak pride čez dvajset minut.",
+        "s": "Vlak přijede za dvacet minut."
+      },
+      "tags": [
+        "numbers"
+      ]
+    },
+    {
+      "id": "a1-02-013",
+      "kind": "word",
+      "t": "enaindvajset",
+      "s": "dvacet jedna",
+      "pos": "num",
+      "n": "Jako české „jedenadvacet“: nejdřív jednotky, pak desítky – vždy dohromady: dvaindvajset, petintrideset, devetindevetdeset.",
+      "ex": {
+        "t": "Avtobus številka enaindvajset gre v center.",
+        "s": "Autobus číslo dvacet jedna jede do centra."
+      },
+      "tags": [
+        "numbers"
+      ]
+    },
+    {
+      "id": "a1-02-014",
+      "kind": "word",
+      "t": "trideset",
+      "s": "třicet",
+      "pos": "num",
+      "ex": {
+        "t": "Junij ima trideset dni.",
+        "s": "Červen má třicet dní."
+      },
+      "tags": [
+        "numbers"
+      ]
+    },
+    {
+      "id": "a1-02-015",
+      "kind": "word",
+      "t": "sto",
+      "s": "sto",
+      "pos": "num",
+      "ex": {
+        "t": "To stane sto evrov.",
+        "s": "To stojí sto eur."
+      },
+      "tags": [
+        "numbers"
+      ]
+    },
+    {
+      "id": "a1-02-016",
+      "kind": "word",
+      "t": "ura",
+      "s": "hodina; hodinky, hodiny",
+      "pos": "noun",
+      "g": "f",
+      "forms": "ura, ure",
+      "ex": {
+        "t": "Imam samo eno uro časa.",
+        "s": "Mám jen hodinu času."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-02-017",
+      "kind": "phrase",
+      "t": "Koliko je ura?",
+      "s": "Kolik je hodin?",
+      "pos": "phrase",
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-02-018",
+      "kind": "phrase",
+      "t": "Ura je pet.",
+      "s": "Je pět hodin.",
+      "pos": "phrase",
+      "n": "Doslova „hodina je pět“. Podobně: Ura je ena. Ura je dve.",
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-02-019",
+      "kind": "word",
+      "t": "pol",
+      "s": "půl",
+      "pos": "num",
+      "n": "Stejná logika jako v češtině: pol osmih = půl osmé (7:30).",
+      "ex": {
+        "t": "Ura je pol osmih.",
+        "s": "Je půl osmé."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-02-020",
+      "kind": "word",
+      "t": "minuta",
+      "s": "minuta",
+      "pos": "noun",
+      "g": "f",
+      "forms": "minuta, minute",
+      "ex": {
+        "t": "Počakaj pet minut, prosim.",
+        "s": "Počkej pět minut, prosím."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-02-021",
+      "kind": "word",
+      "t": "ob",
+      "s": "v (o čase)",
+      "pos": "prep",
+      "n": "V kolik hodin? → ob + 6. pád: ob dveh, ob treh, ob petih, ob osmih.",
+      "ex": {
+        "t": "Kosilo je ob dvanajstih.",
+        "s": "Oběd je ve dvanáct."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-02-022",
+      "kind": "phrase",
+      "t": "Ob kateri uri?",
+      "s": "V kolik hodin?",
+      "pos": "phrase",
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-02-023",
+      "kind": "phrase",
+      "t": "Do kdaj imate odprto?",
+      "s": "Do kdy máte otevřeno?",
+      "pos": "phrase",
+      "tags": [
+        "time",
+        "shopping"
+      ]
+    },
+    {
+      "id": "a1-02-024",
+      "kind": "word",
+      "t": "ponedeljek",
+      "s": "pondělí",
+      "pos": "noun",
+      "g": "m",
+      "forms": "ponedeljek, ponedeljka",
+      "n": "Dny se píší malým písmenem. V pondělí = v ponedeljek.",
+      "ex": {
+        "t": "V ponedeljek delam v Ljubljani.",
+        "s": "V pondělí pracuji v Lublani."
+      },
+      "tags": [
+        "calendar"
+      ]
+    },
+    {
+      "id": "a1-02-025",
+      "kind": "word",
+      "t": "torek",
+      "s": "úterý",
+      "pos": "noun",
+      "g": "m",
+      "forms": "torek, torka",
+      "ex": {
+        "t": "V torek imam tečaj.",
+        "s": "V úterý mám kurz."
+      },
+      "tags": [
+        "calendar"
+      ]
+    },
+    {
+      "id": "a1-02-026",
+      "kind": "word",
+      "t": "sreda",
+      "s": "středa",
+      "pos": "noun",
+      "g": "f",
+      "forms": "sreda, srede",
+      "ex": {
+        "t": "V sredo grem k zdravniku.",
+        "s": "Ve středu jdu k lékaři."
+      },
+      "tags": [
+        "calendar"
+      ]
+    },
+    {
+      "id": "a1-02-027",
+      "kind": "word",
+      "t": "četrtek",
+      "s": "čtvrtek",
+      "pos": "noun",
+      "g": "m",
+      "forms": "četrtek, četrtka",
+      "ex": {
+        "t": "V četrtek je tržnica.",
+        "s": "Ve čtvrtek je trh."
+      },
+      "tags": [
+        "calendar"
+      ]
+    },
+    {
+      "id": "a1-02-028",
+      "kind": "word",
+      "t": "petek",
+      "s": "pátek",
+      "pos": "noun",
+      "g": "m",
+      "forms": "petek, petka",
+      "ex": {
+        "t": "V petek zvečer sem doma.",
+        "s": "V pátek večer jsem doma."
+      },
+      "tags": [
+        "calendar"
+      ]
+    },
+    {
+      "id": "a1-02-029",
+      "kind": "word",
+      "t": "sobota",
+      "s": "sobota",
+      "pos": "noun",
+      "g": "f",
+      "forms": "sobota, sobote",
+      "ex": {
+        "t": "V soboto grem na Bled.",
+        "s": "V sobotu jedu na Bled."
+      },
+      "tags": [
+        "calendar"
+      ]
+    },
+    {
+      "id": "a1-02-030",
+      "kind": "word",
+      "t": "nedelja",
+      "s": "neděle",
+      "pos": "noun",
+      "g": "f",
+      "forms": "nedelja, nedelje",
+      "ex": {
+        "t": "V nedeljo je trgovina zaprta.",
+        "s": "V neděli je obchod zavřený."
+      },
+      "tags": [
+        "calendar"
+      ]
+    },
+    {
+      "id": "a1-02-031",
+      "kind": "word",
+      "t": "teden",
+      "s": "týden",
+      "pos": "noun",
+      "g": "m",
+      "forms": "teden, tedna",
+      "ex": {
+        "t": "Ta teden imam veliko dela.",
+        "s": "Tento týden mám hodně práce."
+      },
+      "tags": [
+        "calendar"
+      ]
+    },
+    {
+      "id": "a1-02-032",
+      "kind": "word",
+      "t": "dan",
+      "s": "den",
+      "pos": "noun",
+      "g": "m",
+      "forms": "dan, dneva",
+      "ex": {
+        "t": "Dan ima štiriindvajset ur.",
+        "s": "Den má dvacet čtyři hodin."
+      },
+      "tags": [
+        "calendar"
+      ]
+    },
+    {
+      "id": "a1-02-033",
+      "kind": "word",
+      "t": "mesec",
+      "s": "měsíc",
+      "pos": "noun",
+      "g": "m",
+      "forms": "mesec, meseca",
+      "n": "Měsíce: januar, februar, marec, april, maj, junij, julij, avgust, september, oktober, november, december (malým písmenem).",
+      "ex": {
+        "t": "Julij je moj najljubši mesec.",
+        "s": "Červenec je můj nejoblíbenější měsíc."
+      },
+      "tags": [
+        "calendar"
+      ]
+    },
+    {
+      "id": "a1-02-034",
+      "kind": "word",
+      "t": "leto",
+      "s": "rok",
+      "pos": "noun",
+      "g": "n",
+      "forms": "leto, leta",
+      "n": "České léto = poletje.",
+      "ex": {
+        "t": "Leto ima dvanajst mesecev.",
+        "s": "Rok má dvanáct měsíců."
+      },
+      "ff": {
+        "cs": "léto",
+        "cs_means": "poletje"
+      },
+      "tags": [
+        "calendar"
+      ]
+    },
+    {
+      "id": "a1-02-035",
+      "kind": "word",
+      "t": "danes",
+      "s": "dnes",
+      "pos": "adv",
+      "ex": {
+        "t": "Danes je sobota.",
+        "s": "Dnes je sobota."
+      },
+      "tags": [
+        "calendar"
+      ]
+    },
+    {
+      "id": "a1-02-036",
+      "kind": "word",
+      "t": "jutri",
+      "s": "zítra",
+      "pos": "adv",
+      "n": "Pozor: jutri = zítra, jutro = ráno. Zítra ráno = jutri zjutraj.",
+      "ex": {
+        "t": "Jutri imam prost dan.",
+        "s": "Zítra mám volný den."
+      },
+      "tags": [
+        "calendar"
+      ]
+    },
+    {
+      "id": "a1-02-037",
+      "kind": "word",
+      "t": "jutro",
+      "s": "ráno, jitro",
+      "pos": "noun",
+      "g": "n",
+      "forms": "jutro, jutra",
+      "n": "Nezaměňuj s jutri (zítra).",
+      "ex": {
+        "t": "Jutro je hladno.",
+        "s": "Ráno je chladné."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-02-038",
+      "kind": "word",
+      "t": "včeraj",
+      "s": "včera",
+      "pos": "adv",
+      "ex": {
+        "t": "včeraj zvečer",
+        "s": "včera večer"
+      },
+      "tags": [
+        "calendar"
+      ]
+    },
+    {
+      "id": "a1-02-042",
+      "kind": "phrase",
+      "t": "Kateri dan je danes?",
+      "s": "Jaký je dnes den?",
+      "pos": "phrase",
+      "tags": [
+        "calendar"
+      ]
+    },
+    {
+      "id": "a1-02-043",
+      "kind": "phrase",
+      "t": "Se vidimo jutri!",
+      "s": "Uvidíme se zítra!",
+      "pos": "phrase",
+      "tags": [
+        "calendar",
+        "greeting"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a1-02-g1",
+      "title": "Číslovky a podstatná jména (1 evro, 2 evra, 5 evrov)",
+      "body": [
+        {
+          "p": "Tvar podstatného jména po číslovce závisí na čísle – podobně jako v češtině. Rozdíl je u **dvojky**: slovinština používá **duál**."
+        },
+        {
+          "table": [
+            [
+              "",
+              "mužský (evro)",
+              "ženský (kava)",
+              "střední (jabolko)"
+            ],
+            [
+              "1",
+              "en evro",
+              "ena kava",
+              "eno jabolko"
+            ],
+            [
+              "2",
+              "dva evra",
+              "dve kavi",
+              "dve jabolki"
+            ],
+            [
+              "3, 4",
+              "trije / štirje evri",
+              "tri / štiri kave",
+              "tri / štiri jabolka"
+            ],
+            [
+              "5+",
+              "pet evrov",
+              "pet kav",
+              "pet jabolk"
+            ]
+          ]
+        },
+        {
+          "p": "**1** – jednotné číslo, **2** – duál (dva evra, dve kavi), **3 a 4** – množné číslo, **5 a více** – 2. pád množného čísla (jako české „pět eur, pět káv“)."
+        },
+        {
+          "p": "Sloveso: to **je** en evro, to **sta** dva evra, to **so** trije evri, to **je** pet evrov."
+        },
+        {
+          "ex": [
+            [
+              "Kava stane dva evra.",
+              "Káva stojí dvě eura."
+            ],
+            [
+              "Prosim dve kavi.",
+              "Dvě kávy, prosím."
+            ],
+            [
+              "Kosilo stane dvanajst evrov.",
+              "Oběd stojí dvanáct eur."
+            ],
+            [
+              "Čakam pet minut.",
+              "Čekám pět minut."
+            ]
+          ]
+        },
+        {
+          "tip": "Na rozdíl od češtiny, kde 2, 3 a 4 mají stejný tvar (dvě/tři eura), má slovinština pro dvojku zvláštní tvar: dva evra × trije evri. Po slovese ve 4. pádě je u mužského rodu tvar tri/štiri evre: Stane tri evre."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-02-g1-d1",
+          "kind": "choice",
+          "prompt": "To sta dva ___.",
+          "cs": "To jsou dvě eura.",
+          "options": [
+            "evra",
+            "evri",
+            "evrov"
+          ],
+          "answer": 0,
+          "explain": "Po dva stojí duál: dva evra."
+        },
+        {
+          "id": "a1-02-g1-d2",
+          "kind": "fill",
+          "prompt": "To je pet ___ (evro).",
+          "cs": "To je pět eur.",
+          "answers": [
+            "evrov"
+          ],
+          "explain": "5 a více → 2. pád množného čísla: pet evrov."
+        },
+        {
+          "id": "a1-02-g1-d3",
+          "kind": "choice",
+          "prompt": "Prosim dve ___.",
+          "cs": "Dvě kávy, prosím.",
+          "options": [
+            "kava",
+            "kavi",
+            "kave"
+          ],
+          "answer": 1,
+          "explain": "Duál ženského rodu končí na -i: dve kavi."
+        },
+        {
+          "id": "a1-02-g1-d4",
+          "kind": "fill",
+          "prompt": "Tri ___ (kava), prosim.",
+          "cs": "Tři kávy, prosím.",
+          "answers": [
+            "kave"
+          ],
+          "explain": "3 a 4 → množné číslo: tri kave."
+        },
+        {
+          "id": "a1-02-g1-d5",
+          "kind": "choice",
+          "prompt": "Čakam deset ___.",
+          "cs": "Čekám deset minut.",
+          "options": [
+            "minuta",
+            "minute",
+            "minut"
+          ],
+          "answer": 2,
+          "explain": "5 a více → 2. pád množného čísla: deset minut."
+        },
+        {
+          "id": "a1-02-g1-d6",
+          "kind": "fill",
+          "prompt": "Imam dve ___ (jabolko).",
+          "cs": "Mám dvě jablka.",
+          "answers": [
+            "jabolki"
+          ],
+          "explain": "Duál středního rodu končí na -i: dve jabolki."
+        },
+        {
+          "id": "a1-02-g1-d7",
+          "kind": "choice",
+          "prompt": "To so ___ evri.",
+          "cs": "To jsou tři eura.",
+          "options": [
+            "dva",
+            "trije",
+            "pet"
+          ],
+          "answer": 1,
+          "explain": "Tvar evri (množné číslo) patří ke 3 a 4: trije evri."
+        },
+        {
+          "id": "a1-02-g1-d8",
+          "kind": "order",
+          "words": [
+            "evrov",
+            "stane",
+            "Kosilo",
+            "dvanajst"
+          ],
+          "answer": "Kosilo stane dvanajst evrov",
+          "cs": "Oběd stojí dvanáct eur."
+        }
+      ]
+    },
+    {
+      "id": "a1-02-g2",
+      "title": "Tázací slova a otázka s ali",
+      "body": [
+        {
+          "p": "Tázací slova jsou češtině velmi podobná:"
+        },
+        {
+          "table": [
+            [
+              "slovinsky",
+              "česky"
+            ],
+            [
+              "kaj",
+              "co"
+            ],
+            [
+              "kdo",
+              "kdo"
+            ],
+            [
+              "kje",
+              "kde"
+            ],
+            [
+              "kam",
+              "kam"
+            ],
+            [
+              "od kod",
+              "odkud"
+            ],
+            [
+              "kdaj",
+              "kdy"
+            ],
+            [
+              "koliko",
+              "kolik"
+            ],
+            [
+              "kako",
+              "jak"
+            ],
+            [
+              "zakaj",
+              "proč"
+            ],
+            [
+              "kateri, katera, katero",
+              "který, která, které"
+            ]
+          ]
+        },
+        {
+          "p": "Otázky typu ano/ne často začínají částicí **ali**. Do češtiny se nepřekládá: **Ali** si doma? = Jsi doma? Otázku lze položit i bez ali, jen intonací: Si doma?"
+        },
+        {
+          "p": "Druhý význam **ali** je **nebo**: Kava ali čaj? = Káva, nebo čaj?"
+        },
+        {
+          "ex": [
+            [
+              "Ali govorite češko?",
+              "Mluvíte česky?"
+            ],
+            [
+              "Kje živiš? – Na Bledu.",
+              "Kde bydlíš? – Na Bledu."
+            ],
+            [
+              "Kdaj gre vlak? – Ob osmih.",
+              "Kdy jede vlak? – V osm."
+            ],
+            [
+              "Kava ali čaj?",
+              "Káva, nebo čaj?"
+            ]
+          ]
+        },
+        {
+          "tip": "Past pro Čechy: ali ≠ ale! České „ale“ se řekne **ampak** (nebo pa, toda): Govorim slovensko, ampak slabo. V hovorové řeči se místo ali často říká jen **a**: A si doma?"
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-02-g2-d1",
+          "kind": "choice",
+          "prompt": "___ je ura?",
+          "cs": "Kolik je hodin?",
+          "options": [
+            "Koliko",
+            "Kaj",
+            "Kdo"
+          ],
+          "answer": 0,
+          "explain": "Kolik = koliko."
+        },
+        {
+          "id": "a1-02-g2-d2",
+          "kind": "fill",
+          "prompt": "___ živiš? – Na Bledu.",
+          "cs": "Kde bydlíš? – Na Bledu.",
+          "answers": [
+            "kje"
+          ],
+          "explain": "Kde = kje."
+        },
+        {
+          "id": "a1-02-g2-d3",
+          "kind": "choice",
+          "prompt": "Kava ___ čaj?",
+          "cs": "Káva, nebo čaj?",
+          "options": [
+            "ali",
+            "ale",
+            "ampak"
+          ],
+          "answer": 0,
+          "explain": "Nebo = ali. České „ale“ se slovinsky řekne ampak."
+        },
+        {
+          "id": "a1-02-g2-d4",
+          "kind": "choice",
+          "prompt": "Govorim slovensko, ___ slabo.",
+          "cs": "Mluvím slovinsky, ale špatně.",
+          "options": [
+            "ali",
+            "ampak",
+            "kdaj"
+          ],
+          "answer": 1,
+          "explain": "České ale = ampak. Ali znamená nebo, případně uvádí otázku."
+        },
+        {
+          "id": "a1-02-g2-d5",
+          "kind": "fill",
+          "prompt": "___ si doma? – Da, sem.",
+          "cs": "Jsi doma? – Ano, jsem.",
+          "answers": [
+            "ali",
+            "a"
+          ],
+          "explain": "Otázku ano/ne uvádí ali (hovorově a)."
+        },
+        {
+          "id": "a1-02-g2-d6",
+          "kind": "fill",
+          "prompt": "___ gre avtobus za Ljubljano? – Ob osmih.",
+          "cs": "Kdy jede autobus do Lublaně? – V osm.",
+          "answers": [
+            "kdaj"
+          ],
+          "explain": "Kdy = kdaj."
+        },
+        {
+          "id": "a1-02-g2-d7",
+          "kind": "order",
+          "words": [
+            "je",
+            "Kako",
+            "ime",
+            "ti"
+          ],
+          "answer": "Kako ti je ime",
+          "cs": "Jak se jmenuješ?"
+        },
+        {
+          "id": "a1-02-g2-d8",
+          "kind": "order",
+          "words": [
+            "Čehinja",
+            "Ali",
+            "si"
+          ],
+          "answer": "Ali si Čehinja",
+          "cs": "Jsi Češka?"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a1-02-r1",
+      "title": "Na avtobusni postaji v Kranju",
+      "text": "A: Oprostite, kdaj gre avtobus za Bled?\nB: Ob devetih in ob pol enajstih.\nA: Koliko je ura zdaj?\nB: Ura je osem in petdeset.\nA: Hvala. Koliko stane karta?\nB: Karta za Bled stane dva evra in petdeset centov.\nA: In kdaj gre avtobus nazaj?\nB: Vsako uro, do osmih zvečer.\nA: Odlično, hvala!\nB: Ni za kaj.",
+      "glossary": [
+        {
+          "t": "avtobusna postaja",
+          "s": "autobusové nádraží, zastávka"
+        },
+        {
+          "t": "gre",
+          "s": "jede (doslova jde)"
+        },
+        {
+          "t": "karta",
+          "s": "jízdenka"
+        },
+        {
+          "t": "stane",
+          "s": "stojí (cena)"
+        },
+        {
+          "t": "nazaj",
+          "s": "zpátky"
+        },
+        {
+          "t": "vsako uro",
+          "s": "každou hodinu"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kam gre avtobus?",
+          "options": [
+            "Na Bled",
+            "V Ljubljano",
+            "V Radovljico"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Koliko je ura?",
+          "options": [
+            "Osem in petdeset",
+            "Devet",
+            "Pol enajstih"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Koliko stane karta?",
+          "options": [
+            "2 evra",
+            "2,50 evra",
+            "5 evrov"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Do kdaj gre avtobus nazaj?",
+          "options": [
+            "Do devetih zjutraj",
+            "Do osmih zvečer",
+            "Do polnoči"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "A: Promiňte, kdy jede autobus na Bled?\nB: V devět a v půl jedenácté.\nA: Kolik je teď hodin?\nB: Je osm padesát.\nA: Díky. Kolik stojí jízdenka?\nB: Jízdenka na Bled stojí dvě eura padesát centů.\nA: A kdy jede autobus zpátky?\nB: Každou hodinu, do osmi večer.\nA: Výborně, díky!\nB: Není zač."
+    },
+    {
+      "id": "a1-02-r2",
+      "title": "Janin teden",
+      "text": "Jana živi v Radovljici. V ponedeljek, v sredo in v petek dela v Ljubljani. Vstane ob šestih zjutraj, ker gre vlak ob sedmih. V torek in v četrtek dela doma. Popoldne ob petih ima tečaj slovenščine v Kranju. V soboto gre na tržnico. V nedeljo ne dela: s prijateljico gresta na Bled. Danes je četrtek. Jutri je petek, zato gre Jana spet v Ljubljano.",
+      "glossary": [
+        {
+          "t": "vstane",
+          "s": "vstává"
+        },
+        {
+          "t": "ker",
+          "s": "protože"
+        },
+        {
+          "t": "tržnica",
+          "s": "tržnice, trh"
+        },
+        {
+          "t": "s prijateljico",
+          "s": "s kamarádkou"
+        },
+        {
+          "t": "gresta",
+          "s": "jdou / jedou (ony dvě)"
+        },
+        {
+          "t": "zato",
+          "s": "proto"
+        },
+        {
+          "t": "spet",
+          "s": "zase, opět"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kje dela Jana v ponedeljek?",
+          "options": [
+            "V Ljubljani",
+            "Doma",
+            "V Kranju"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kdaj ima Jana tečaj?",
+          "options": [
+            "Ob petih popoldne",
+            "Ob sedmih zjutraj",
+            "V nedeljo"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kateri dan je danes?",
+          "options": [
+            "Sreda",
+            "Četrtek",
+            "Petek"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kaj dela Jana v nedeljo?",
+          "options": [
+            "Dela v Ljubljani",
+            "Gre na Bled",
+            "Gre na tržnico"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Jana bydlí v Radovljici. V pondělí, ve středu a v pátek pracuje v Lublani. Vstává v šest ráno, protože vlak jede v sedm. V úterý a ve čtvrtek pracuje doma. Odpoledne v pět má kurz slovinštiny v Kranji. V sobotu jde na trh. V neděli nepracuje: s kamarádkou jedou na Bled. Dnes je čtvrtek. Zítra je pátek, a tak Jana zase jede do Lublaně."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a1-02-s1",
+      "task": "Popiš svůj týden: co děláš v jednotlivé dny a v kolik hodin. (5–6 vět)",
+      "useful": [
+        "V ponedeljek …",
+        "ob osmih",
+        "zjutraj / popoldne / zvečer",
+        "V nedeljo ne delam."
+      ],
+      "model": "V ponedeljek in v torek delam v Kranju. Vstanem ob šestih. Delam od osmih do štirih. V sredo popoldne imam tečaj slovenščine. V soboto grem na tržnico. V nedeljo ne delam."
+    },
+    {
+      "id": "a1-02-s2",
+      "task": "Jsi na nádraží v Radovljici. Zeptej se, kdy jede vlak do Lublaně, kolik je teď hodin a kolik stojí jízdenka.",
+      "useful": [
+        "Oprostite, kdaj gre vlak za Ljubljano?",
+        "Koliko je ura?",
+        "Koliko stane karta?"
+      ],
+      "model": "Dober dan. Oprostite, kdaj gre vlak za Ljubljano? Ob kateri uri? Koliko je ura zdaj? In koliko stane karta? Hvala lepa!"
+    },
+    {
+      "id": "a1-02-s3",
+      "task": "Nadiktuj své telefonní číslo po číslicích a řekni, kdy jsi k zastižení (dny a hodiny).",
+      "useful": [
+        "Moja številka je …",
+        "nič, ena, dva, tri …",
+        "od … do …",
+        "Ob … sem doma."
+      ],
+      "model": "Moja telefonska številka je nič štiri ena, dva tri štiri, pet šest sedem. Od ponedeljka do petka sem doma po petih popoldne. V soboto sem doma ves dan."
+    }
+  ]
+}

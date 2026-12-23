@@ -1,0 +1,100 @@
+{
+  "name": "jezik",
+  "productName": "Jezik",
+  "version": "0.1.0",
+  "description": "Daily language practice — Czech → Slovenian first, more pairs later. Wi-Fi sync between Android and desktop.",
+  "author": "Lutrik",
+  "license": "UNLICENSED",
+  "private": true,
+  "type": "module",
+  "main": "dist-electron/main.cjs",
+  "scripts": {
+    "dev": "vite",
+    "build:web": "vite build",
+    "build:electron": "node scripts/build-electron.mjs",
+    "build": "npm run typecheck && npm run build:web && npm run build:electron",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.node.json --noEmit",
+    "test": "vitest run",
+    "desktop": "npm run build && electron .",
+    "hub": "node scripts/build-electron.mjs && node dist-electron/hub-cli.cjs",
+    "icons": "node scripts/make-icons.mjs",
+    "android:sync": "npm run build:web && npx cap sync android",
+    "android:open": "npx cap open android",
+    "dist:win": "npm run build && electron-builder --win --x64",
+    "dist:mac": "npm run build && electron-builder --mac --x64 --arm64",
+    "dist:linux": "npm run build && electron-builder --linux AppImage",
+    "android:apk": "npm run android:sync && node scripts/android-apk.mjs"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@capacitor-community/text-to-speech": "^8.0.2",
+    "@capacitor/android": "^8.5.2",
+    "@capacitor/app": "^8.1.2",
+    "@capacitor/cli": "^8.5.2",
+    "@capacitor/core": "^8.5.2",
+    "@types/node": "^22.20.5",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^6.1.1",
+    "electron": "^44.5.1",
+    "electron-builder": "^26.15.3",
+    "esbuild": "^0.28.2",
+    "jsqr": "^1.4.0",
+    "png2icons": "^2.0.1",
+    "qrcode": "^1.5.4",
+    "react": "^19.3.0",
+    "react-dom": "^19.3.0",
+    "sharp": "^0.35.5",
+    "ts-fsrs": "^5.4.2",
+    "typescript": "~5.9.3",
+    "vite": "^8.3.2",
+    "vitest": "^5.0.3"
+  },
+  "build": {
+    "appId": "si.lutrik.jezik",
+    "productName": "Jezik",
+    "directories": {
+      "output": "release",
+      "buildResources": "build"
+    },
+    "files": [
+      "dist/**",
+      "dist-electron/main.cjs",
+      "dist-electron/preload.cjs",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ],
+      "icon": "build/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "artifactName": "Jezik-Setup-${version}.${ext}"
+    },
+    "portable": {
+      "artifactName": "Jezik-${version}-portable.${ext}"
+    },
+    "mac": {
+      "target": [
+        "dmg"
+      ],
+      "icon": "build/icon.icns",
+      "category": "public.app-category.education",
+      "artifactName": "Jezik-${version}-${arch}.${ext}",
+      "extendInfo": {
+        "NSMicrophoneUsageDescription": "Jezik records your voice for speaking practice so you can compare it with the model.",
+        "NSLocalNetworkUsageDescription": "Jezik syncs your progress with your phone over the local Wi-Fi network."
+      }
+    },
+    "linux": {
+      "icon": "build/icons",
+      "category": "Education"
+    },
+    "asar": true
+  }
+}

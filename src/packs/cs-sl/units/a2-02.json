@@ -1,0 +1,1079 @@
+{
+  "id": "a2-02",
+  "level": "A2",
+  "order": 12,
+  "title": {
+    "t": "Načrti in prihodnost",
+    "s": "Plány a budoucnost"
+  },
+  "intro": "Plány na víkend a dovolenou, pozvání a domlouvání schůzek. Slovinský budoucí čas se tvoří jinak než český: bom + příčestí na -l (bom delal = budu dělat) – a funguje i u dokonavých sloves (bom napisal = napíšu).",
+  "items": [
+    {
+      "id": "a2-02-001",
+      "kind": "word",
+      "t": "načrt",
+      "s": "plán",
+      "pos": "noun",
+      "g": "m",
+      "forms": "načrt, načrta",
+      "ex": {
+        "t": "Kakšne načrte imaš za vikend?",
+        "s": "Jaké máš plány na víkend?"
+      },
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-002",
+      "kind": "word",
+      "t": "načrtovati",
+      "s": "plánovat",
+      "pos": "verb",
+      "forms": "načrtovati, načrtujem",
+      "ex": {
+        "t": "Že zdaj načrtujemo poletni dopust.",
+        "s": "Už teď plánujeme letní dovolenou."
+      },
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-003",
+      "kind": "word",
+      "t": "dopust",
+      "s": "dovolená (z práce)",
+      "pos": "noun",
+      "g": "m",
+      "forms": "dopust, dopusta",
+      "ex": {
+        "t": "Avgusta bom na dopustu.",
+        "s": "V srpnu budu na dovolené."
+      },
+      "tags": [
+        "holiday"
+      ]
+    },
+    {
+      "id": "a2-02-004",
+      "kind": "word",
+      "t": "počitnice",
+      "s": "prázdniny",
+      "pos": "noun",
+      "g": "pl",
+      "forms": "počitnice, počitnic",
+      "ex": {
+        "t": "Poletne počitnice se začnejo konec junija.",
+        "s": "Letní prázdniny začínají koncem června."
+      },
+      "tags": [
+        "holiday"
+      ]
+    },
+    {
+      "id": "a2-02-005",
+      "kind": "word",
+      "t": "praznik",
+      "s": "svátek",
+      "pos": "noun",
+      "g": "m",
+      "forms": "praznik, praznika",
+      "n": "Státní nebo církevní svátek, volný den. České prázdniny = počitnice.",
+      "ex": {
+        "t": "Prvi maj je praznik, zato ne delamo.",
+        "s": "Prvního máje je svátek, takže nepracujeme."
+      },
+      "ff": {
+        "cs": "prázdniny",
+        "cs_means": "počitnice"
+      },
+      "tags": [
+        "holiday",
+        "false-friend"
+      ]
+    },
+    {
+      "id": "a2-02-006",
+      "kind": "word",
+      "t": "prost",
+      "s": "volný",
+      "pos": "adj",
+      "forms": "prost, prosta, prosto",
+      "n": "Prost = volný (nemám čas obsazený). České prostý = preprost.",
+      "ex": {
+        "t": "Ali si jutri zvečer prost?",
+        "s": "Máš zítra večer volno?"
+      },
+      "ff": {
+        "cs": "prostý",
+        "cs_means": "preprost"
+      },
+      "tags": [
+        "plans",
+        "false-friend"
+      ]
+    },
+    {
+      "id": "a2-02-009",
+      "kind": "word",
+      "t": "dogovoriti se",
+      "s": "domluvit se",
+      "pos": "verb",
+      "forms": "dogovoriti se, dogovorim se",
+      "ex": {
+        "t": "Dogovorimo se za petek ob petih.",
+        "s": "Domluvme se na pátek na pátou."
+      },
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-011",
+      "kind": "word",
+      "t": "termin",
+      "s": "termín",
+      "pos": "noun",
+      "g": "m",
+      "forms": "termin, termina",
+      "ex": {
+        "t": "Ali imate prost termin v četrtek?",
+        "s": "Máte volný termín ve čtvrtek?"
+      },
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-013",
+      "kind": "word",
+      "t": "rezervirati",
+      "s": "rezervovat",
+      "pos": "verb",
+      "forms": "rezervirati, rezerviram",
+      "ex": {
+        "t": "Rezervirala bom mizo za štiri osebe.",
+        "s": "Zarezervuju stůl pro čtyři osoby."
+      },
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-015",
+      "kind": "word",
+      "t": "potovanje",
+      "s": "cesta, cestování",
+      "pos": "noun",
+      "g": "n",
+      "forms": "potovanje, potovanja",
+      "n": "Česká cesta (silnice, trasa) = cesta, pot.",
+      "ex": {
+        "t": "Kako je bilo potovanje?",
+        "s": "Jaká byla cesta?"
+      },
+      "tags": [
+        "holiday"
+      ]
+    },
+    {
+      "id": "a2-02-018",
+      "kind": "word",
+      "t": "prihodnji",
+      "s": "příští",
+      "pos": "adj",
+      "forms": "prihodnji, prihodnja, prihodnje",
+      "ex": {
+        "t": "Prihodnji teden bom v Ljubljani.",
+        "s": "Příští týden budu v Lublani."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a2-02-019",
+      "kind": "word",
+      "t": "naslednji",
+      "s": "následující, další, příští",
+      "pos": "adj",
+      "forms": "naslednji, naslednja, naslednje",
+      "ex": {
+        "t": "Naslednji avtobus pelje čez deset minut.",
+        "s": "Další autobus jede za deset minut."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a2-02-020",
+      "kind": "word",
+      "t": "čez",
+      "s": "za (časově); přes",
+      "pos": "prep",
+      "n": "Časově + 4. pád: čez dva tedna = za dva týdny.",
+      "ex": {
+        "t": "Vrnil se bom čez dva tedna.",
+        "s": "Vrátím se za dva týdny."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a2-02-021",
+      "kind": "word",
+      "t": "pojutrišnjem",
+      "s": "pozítří",
+      "pos": "adv",
+      "ex": {
+        "t": "Pojutrišnjem gremo na Bled.",
+        "s": "Pozítří jedeme na Bled."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a2-02-022",
+      "kind": "word",
+      "t": "kmalu",
+      "s": "brzy, zanedlouho",
+      "pos": "adv",
+      "ex": {
+        "t": "Kmalu bo poletje.",
+        "s": "Brzy bude léto."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a2-02-023",
+      "kind": "word",
+      "t": "morda",
+      "s": "možná",
+      "pos": "adv",
+      "ex": {
+        "t": "Morda bom prišla malo pozneje.",
+        "s": "Možná přijdu trochu později."
+      },
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-024",
+      "kind": "word",
+      "t": "zagotovo",
+      "s": "určitě, jistě",
+      "pos": "adv",
+      "ex": {
+        "t": "Zagotovo bom prišel!",
+        "s": "Určitě přijdu!"
+      },
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-025",
+      "kind": "word",
+      "t": "nameravati",
+      "s": "mít v úmyslu, chystat se",
+      "pos": "verb",
+      "forms": "nameravati, nameravam",
+      "ex": {
+        "t": "Kaj nameravaš početi med počitnicami?",
+        "s": "Co máš v plánu dělat o prázdninách?"
+      },
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-026",
+      "kind": "word",
+      "t": "odpovedati",
+      "s": "zrušit, odvolat",
+      "pos": "verb",
+      "forms": "odpovedati, odpovem",
+      "ex": {
+        "t": "Žal moram odpovedati sestanek.",
+        "s": "Bohužel musím zrušit schůzku."
+      },
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-027",
+      "kind": "word",
+      "t": "koledar",
+      "s": "kalendář",
+      "pos": "noun",
+      "g": "m",
+      "forms": "koledar, koledarja",
+      "ex": {
+        "t": "Termin si bom zapisala v koledar.",
+        "s": "Termín si zapíšu do kalendáře."
+      },
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-028",
+      "kind": "word",
+      "t": "kupovati",
+      "s": "kupovat (nedok.)",
+      "pos": "verb",
+      "forms": "kupovati, kupujem",
+      "n": "Nedokonavé k kupiti.",
+      "ex": {
+        "t": "Zelenjavo kupujem na tržnici.",
+        "s": "Zeleninu kupuju na tržišti."
+      },
+      "tags": [
+        "aspect"
+      ]
+    },
+    {
+      "id": "a2-02-030",
+      "kind": "word",
+      "t": "narediti",
+      "s": "udělat (dok.)",
+      "pos": "verb",
+      "forms": "narediti, naredim",
+      "n": "Nedokonavé: delati.",
+      "ex": {
+        "t": "Do petka bom naredil vse.",
+        "s": "Do pátku všechno udělám."
+      },
+      "tags": [
+        "aspect"
+      ]
+    },
+    {
+      "id": "a2-02-031",
+      "kind": "word",
+      "t": "napisati",
+      "s": "napsat (dok.)",
+      "pos": "verb",
+      "forms": "napisati, napišem",
+      "n": "Nedokonavé: pisati, pišem.",
+      "ex": {
+        "t": "Šefu bom napisal e-pošto.",
+        "s": "Napíšu šéfovi e-mail."
+      },
+      "tags": [
+        "aspect"
+      ]
+    },
+    {
+      "id": "a2-02-032",
+      "kind": "word",
+      "t": "prebrati",
+      "s": "přečíst (dok.)",
+      "pos": "verb",
+      "forms": "prebrati, preberem",
+      "n": "Nedokonavé: brati = číst (pozor, ne „brát“ – to je jemati).",
+      "ex": {
+        "t": "To knjigo bom prebrala na dopustu.",
+        "s": "Tuhle knihu přečtu na dovolené."
+      },
+      "tags": [
+        "aspect"
+      ]
+    },
+    {
+      "id": "a2-02-041",
+      "kind": "word",
+      "t": "ostati",
+      "s": "zůstat",
+      "pos": "verb",
+      "forms": "ostati, ostanem",
+      "tags": [
+        "plans"
+      ],
+      "ex": {
+        "t": "Ta vikend bom ostala doma.",
+        "s": "Tento víkend zůstanu doma."
+      }
+    },
+    {
+      "id": "a2-02-042",
+      "kind": "word",
+      "t": "pripraviti",
+      "s": "připravit",
+      "pos": "verb",
+      "forms": "pripraviti, pripravim",
+      "tags": [
+        "plans"
+      ],
+      "ex": {
+        "t": "Za zabavo bom pripravila solato.",
+        "s": "Na večírek připravím salát."
+      }
+    },
+    {
+      "id": "a2-02-044",
+      "kind": "word",
+      "t": "prestaviti",
+      "s": "přesunout, odložit (termín)",
+      "pos": "verb",
+      "forms": "prestaviti, prestavim",
+      "tags": [
+        "plans"
+      ],
+      "ex": {
+        "t": "Ali lahko sestanek prestavimo na četrtek?",
+        "s": "Můžeme schůzku přesunout na čtvrtek?"
+      }
+    },
+    {
+      "id": "a2-02-045",
+      "kind": "word",
+      "t": "pozneje",
+      "s": "později",
+      "pos": "adv",
+      "tags": [
+        "time"
+      ],
+      "ex": {
+        "t": "Zdaj nimam časa, pokličem te pozneje.",
+        "s": "Teď nemám čas, zavolám ti později."
+      }
+    },
+    {
+      "id": "a2-02-033",
+      "kind": "phrase",
+      "t": "Kaj boš delal za vikend?",
+      "s": "Co budeš dělat o víkendu?",
+      "pos": "phrase",
+      "alt": [
+        "Kaj boš delala za vikend?",
+        "Kaj boš počel za vikend?"
+      ],
+      "n": "Ženě: Kaj boš delala za vikend?",
+      "tags": [
+        "plans",
+        "smalltalk"
+      ]
+    },
+    {
+      "id": "a2-02-034",
+      "kind": "phrase",
+      "t": "Imaš čas v soboto?",
+      "s": "Máš v sobotu čas?",
+      "pos": "phrase",
+      "alt": [
+        "Ali imaš čas v soboto?"
+      ],
+      "tags": [
+        "invitation"
+      ]
+    },
+    {
+      "id": "a2-02-035",
+      "kind": "phrase",
+      "t": "Greva na kavo?",
+      "s": "Půjdeme na kafe?",
+      "pos": "phrase",
+      "n": "Greva = duál (my dva). Pro více lidí: Gremo na kavo?",
+      "tags": [
+        "invitation"
+      ]
+    },
+    {
+      "id": "a2-02-036",
+      "kind": "phrase",
+      "t": "Z veseljem!",
+      "s": "Rád(a)! S radostí!",
+      "pos": "phrase",
+      "tags": [
+        "invitation"
+      ]
+    },
+    {
+      "id": "a2-02-037",
+      "kind": "phrase",
+      "t": "Žal ne morem.",
+      "s": "Bohužel nemůžu.",
+      "pos": "phrase",
+      "tags": [
+        "invitation"
+      ]
+    },
+    {
+      "id": "a2-02-038",
+      "kind": "phrase",
+      "t": "Kdaj ti ustreza?",
+      "s": "Kdy se ti to hodí?",
+      "pos": "phrase",
+      "n": "Vykání: Kdaj vam ustreza?",
+      "tags": [
+        "plans"
+      ]
+    },
+    {
+      "id": "a2-02-040",
+      "kind": "phrase",
+      "t": "Lepe praznike!",
+      "s": "Hezké svátky!",
+      "pos": "phrase",
+      "alt": [
+        "Vesele praznike!"
+      ],
+      "tags": [
+        "holiday"
+      ]
+    },
+    {
+      "id": "a2-02-046",
+      "kind": "phrase",
+      "t": "Dogovorjeno!",
+      "s": "Domluveno!",
+      "pos": "phrase",
+      "tags": [
+        "plans"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a2-02-g1",
+      "title": "Budoucí čas (bom delal)",
+      "body": [
+        {
+          "p": "Budoucí čas = **bom, boš, bo …** + **příčestí na -l** (stejný tvar jako v minulém čase). Na rozdíl od češtiny se **nepoužívá infinitiv**: česky budu dělat, slovinsky **bom delal** (ne *bom delati)."
+        },
+        {
+          "table": [
+            [
+              "",
+              "jednotné č.",
+              "dvojné č.",
+              "množné č."
+            ],
+            [
+              "1.",
+              "bom",
+              "bova",
+              "bomo"
+            ],
+            [
+              "2.",
+              "boš",
+              "bosta",
+              "boste"
+            ],
+            [
+              "3.",
+              "bo",
+              "bosta",
+              "bodo"
+            ]
+          ]
+        },
+        {
+          "p": "Příčestí se shoduje s podmětem: bom delal (muž), bom delala (žena), bova delala / delali, bomo delali / delale."
+        },
+        {
+          "p": "U slovesa **biti** stačí samotné **bom**: **Jutri bom doma.** = Zítra budu doma. Kje boš ob petih? = Kde budeš v pět?"
+        },
+        {
+          "ex": [
+            [
+              "Jutri bom delala do štirih.",
+              "Zítra budu pracovat do čtyř."
+            ],
+            [
+              "Kaj boste počeli poleti?",
+              "Co budete dělat v létě?"
+            ],
+            [
+              "Otroci bodo jutri pri babici.",
+              "Děti budou zítra u babičky."
+            ],
+            [
+              "Jutri ne bom delal.",
+              "Zítra nebudu pracovat."
+            ],
+            [
+              "Ali boš prišel?",
+              "Přijdeš?"
+            ]
+          ]
+        },
+        {
+          "tip": "Zápor je ne bom, ne boš … (dvě slova). Bom je příklonka – stojí na druhém místě: Jutri bom delal. / Delal bom jutri. Krátká zájmena stojí před bom: Poklical te bom."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-02-g1-d1",
+          "kind": "choice",
+          "prompt": "Jutri ___ doma.",
+          "cs": "Zítra budu doma.",
+          "options": [
+            "bom",
+            "sem",
+            "bo"
+          ],
+          "answer": 0,
+          "explain": "Budoucí čas od biti, 1. osoba: bom (stačí samotné)."
+        },
+        {
+          "id": "a2-02-g1-d2",
+          "kind": "fill",
+          "prompt": "Ali ___ prišel na zabavo?",
+          "cs": "Přijdeš na večírek?",
+          "answers": [
+            "boš"
+          ],
+          "explain": "2. osoba j. č.: boš + příčestí."
+        },
+        {
+          "id": "a2-02-g1-d3",
+          "kind": "choice",
+          "prompt": "V soboto bomo ___ v hribe.",
+          "cs": "V sobotu půjdeme na hory.",
+          "options": [
+            "šli",
+            "iti",
+            "gremo"
+          ],
+          "answer": 0,
+          "explain": "Po bomo následuje příčestí na -l, ne infinitiv: šli."
+        },
+        {
+          "id": "a2-02-g1-d4",
+          "kind": "order",
+          "words": [
+            "bova",
+            "Poleti",
+            "potovala",
+            "Italijo",
+            "v"
+          ],
+          "answer": "Poleti bova potovala v Italijo",
+          "cs": "V létě pojedeme (my dva) do Itálie."
+        },
+        {
+          "id": "a2-02-g1-d5",
+          "kind": "fill",
+          "prompt": "Otroci ___ jutri pri babici.",
+          "cs": "Děti budou zítra u babičky.",
+          "answers": [
+            "bodo"
+          ],
+          "explain": "3. osoba mn. č.: bodo."
+        },
+        {
+          "id": "a2-02-g1-d6",
+          "kind": "choice",
+          "prompt": "Jutri ___ delala, ker je praznik.",
+          "cs": "Zítra nebudu pracovat, protože je svátek.",
+          "options": [
+            "ne bom",
+            "nisem",
+            "ni"
+          ],
+          "answer": 0,
+          "explain": "Zápor v budoucím čase: ne bom (nisem je minulý/přítomný čas)."
+        },
+        {
+          "id": "a2-02-g1-d7",
+          "kind": "fill",
+          "prompt": "Ana in Maja bosta ___ kosilo.",
+          "cs": "Ana a Maja budou vařit oběd.",
+          "answers": [
+            "kuhali"
+          ],
+          "explain": "Dvě ženy = duál ženského rodu: kuhali."
+        },
+        {
+          "id": "a2-02-g1-d8",
+          "kind": "order",
+          "words": [
+            "boste",
+            "Kdaj",
+            "prišli"
+          ],
+          "answer": "Kdaj boste prišli",
+          "cs": "Kdy přijdete?"
+        }
+      ]
+    },
+    {
+      "id": "a2-02-g2",
+      "title": "Vid: dokonavá a nedokonavá slovesa (pisati / napisati)",
+      "body": [
+        {
+          "p": "Slovinština má vid stejně jako čeština: **nedovršni** (nedokonavý – děj, opakování) a **dovršni** (dokonavý – ukončený výsledek). Většina dvojic je velmi podobná češtině."
+        },
+        {
+          "table": [
+            [
+              "nedokonavé",
+              "dokonavé",
+              "česky"
+            ],
+            [
+              "kupovati",
+              "kupiti",
+              "kupovat / koupit"
+            ],
+            [
+              "delati",
+              "narediti",
+              "dělat / udělat"
+            ],
+            [
+              "pisati",
+              "napisati",
+              "psát / napsat"
+            ],
+            [
+              "brati",
+              "prebrati",
+              "číst / přečíst"
+            ],
+            [
+              "piti",
+              "popiti",
+              "pít / vypít"
+            ],
+            [
+              "jesti",
+              "pojesti",
+              "jíst / sníst"
+            ],
+            [
+              "klicati",
+              "poklicati",
+              "volat / zavolat"
+            ]
+          ]
+        },
+        {
+          "p": "**Hlavní rozdíl:** v češtině má dokonavé sloveso budoucnost bez „budu“ (napíšu) a „budu napsat“ nejde. Ve slovinštině se budoucí čas tvoří **u obou vidů stejně** – bom + příčestí: **bom pisal** = budu psát, **bom napisal** = napíšu."
+        },
+        {
+          "ex": [
+            [
+              "Jutri bom pisala poročilo.",
+              "Zítra budu psát zprávu."
+            ],
+            [
+              "Jutri bom napisala poročilo.",
+              "Zítra napíšu zprávu."
+            ],
+            [
+              "Včeraj sem brala knjigo.",
+              "Včera jsem četla knihu."
+            ],
+            [
+              "Včeraj sem prebrala knjigo.",
+              "Včera jsem přečetla knihu."
+            ]
+          ]
+        },
+        {
+          "tip": "Dokonavý přítomný tvar s významem budoucnosti (jako české zavolám) je ve slovinštině běžný hlavně ve vedlejších větách s ko a če a v hovoru: Ko pridem domov, te pokličem. = Až přijdu domů, zavolám ti. Neutrální spisovná budoucnost je ale bom + příčestí: Jutri te bom poklicala."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-02-g2-d1",
+          "kind": "choice",
+          "prompt": "Jutri bom ___ pismo in ga poslal.",
+          "cs": "Zítra napíšu dopis a pošlu ho.",
+          "options": [
+            "napisal",
+            "pisal",
+            "napišem"
+          ],
+          "answer": 0,
+          "explain": "Ukončený děj v budoucnosti: bom + dokonavé příčestí (napisal)."
+        },
+        {
+          "id": "a2-02-g2-d2",
+          "kind": "choice",
+          "prompt": "Vsak dan ___ kruh v trgovini.",
+          "cs": "Každý den kupuju chleba v obchodě.",
+          "options": [
+            "kupujem",
+            "kupim",
+            "kupil"
+          ],
+          "answer": 0,
+          "explain": "Opakovaný děj = nedokonavé sloveso: kupujem."
+        },
+        {
+          "id": "a2-02-g2-d3",
+          "kind": "fill",
+          "prompt": "Knjigo sem že ___.",
+          "cs": "Knihu jsem už přečetla.",
+          "answers": [
+            "prebrala"
+          ],
+          "explain": "Dokončený děj: prebrati → prebrala."
+        },
+        {
+          "id": "a2-02-g2-d4",
+          "kind": "order",
+          "words": [
+            "bom",
+            "Jutri",
+            "poklicala",
+            "te"
+          ],
+          "answer": "Jutri te bom poklicala",
+          "cs": "Zítra ti zavolám."
+        },
+        {
+          "id": "a2-02-g2-d5",
+          "kind": "choice",
+          "prompt": "Ves večer sem ___ televizijo.",
+          "cs": "Celý večer jsem se díval na televizi.",
+          "options": [
+            "gledal",
+            "pogledal",
+            "pogledam"
+          ],
+          "answer": 0,
+          "explain": "Trvající děj (celý večer) = nedokonavé: gledal."
+        },
+        {
+          "id": "a2-02-g2-d6",
+          "kind": "fill",
+          "prompt": "Domačo nalogo bom ___ do petka.",
+          "cs": "Domácí úkol udělám do pátku.",
+          "answers": [
+            "naredil",
+            "naredila"
+          ],
+          "explain": "Výsledek do určitého termínu = dokonavé: bom naredil/naredila."
+        },
+        {
+          "id": "a2-02-g2-d7",
+          "kind": "choice",
+          "prompt": "Ko pridem domov, te ___.",
+          "cs": "Až přijdu domů, zavolám ti.",
+          "options": [
+            "pokličem",
+            "kličem",
+            "klical"
+          ],
+          "answer": 0,
+          "explain": "Dokonavý přítomný tvar zde vyjadřuje budoucnost (jako české zavolám): pokličem. Možné je i „te bom poklical(a)“."
+        },
+        {
+          "id": "a2-02-g2-d8",
+          "kind": "order",
+          "words": [
+            "bom",
+            "Jutri",
+            "kupila",
+            "kruh"
+          ],
+          "answer": "Jutri bom kupila kruh",
+          "cs": "Zítra koupím chleba."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a2-02-r1",
+      "title": "Načrti za poletje",
+      "text": "Prihodnji mesec bo Mojca končno dobila dopust. Z družino bo dva tedna na morju v Piranu. Apartma so rezervirali že januarja. Mož Rok bo vozil, ker Mojca ne mara dolgih voženj. Otroka se že veselita, saj bosta lahko ves dan plavala in jedla sladoled. Mojca bo brala knjige in počivala na plaži. Ko se bodo vrnili domov v Radovljico, bodo imeli še en teden prosto. Takrat bodo šli v hribe. Rok želi na Triglav, Mojca pa raje na Golico, ker bo tam manj ljudi. Konec avgusta bodo kupili nove zvezke in torbe, saj se bo septembra začela šola.",
+      "glossary": [
+        {
+          "t": "dobiti",
+          "s": "dostat"
+        },
+        {
+          "t": "apartma",
+          "s": "apartmán"
+        },
+        {
+          "t": "vožnja",
+          "s": "jízda"
+        },
+        {
+          "t": "veseliti se",
+          "s": "těšit se"
+        },
+        {
+          "t": "plaža",
+          "s": "pláž"
+        },
+        {
+          "t": "zvezek",
+          "s": "sešit"
+        },
+        {
+          "t": "torba",
+          "s": "taška, aktovka"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kam bo šla družina na morje?",
+          "options": [
+            "V Piran",
+            "V Koper",
+            "Na Hrvaško"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Koliko časa bodo na morju?",
+          "options": [
+            "En teden",
+            "Dva tedna",
+            "Ves mesec"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Zakaj bo vozil Rok?",
+          "options": [
+            "Ker Mojca nima avta",
+            "Ker Mojca ne mara dolgih voženj",
+            "Ker je Mojca bolna"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Zakaj želi Mojca na Golico?",
+          "options": [
+            "Ker bo tam manj ljudi",
+            "Ker je višja",
+            "Ker je blizu morja"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "Příští měsíc dostane Mojca konečně dovolenou. S rodinou bude dva týdny u moře v Piranu. Apartmán zarezervovali už v lednu. Manžel Rok bude řídit, protože Mojca nemá ráda dlouhé jízdy. Obě děti se už těší, protože budou moct celý den plavat a jíst zmrzlinu. Mojca bude číst knihy a odpočívat na pláži. Až se vrátí domů do Radovljice, budou mít ještě týden volna. Tehdy půjdou na hory. Rok chce na Triglav, Mojca raději na Golici, protože tam bude méně lidí. Koncem srpna koupí nové sešity a tašky, protože v září začne škola."
+    },
+    {
+      "id": "a2-02-r2",
+      "title": "Piknik ob Savi",
+      "text": "A: Živijo, Tina! Tukaj Eva. Imaš čas v soboto?\nB: Živijo! V soboto dopoldne bom v službi, popoldne pa bom prosta. Zakaj?\nA: V soboto bom praznovala rojstni dan. Rada bi te povabila na piknik ob Savi v Kranju.\nB: Z veseljem! Ob kateri uri?\nA: Ob štirih. Prišli bodo tudi Luka, Maja in moj brat.\nB: Super. Kaj naj prinesem?\nA: Nič, vse bom pripravila sama. Morda samo kakšno pijačo.\nB: Prav, kupila bom sok in pecivo. Kaj pa, če bo deževalo?\nA: Potem bomo pri meni doma. Poslala ti bom naslov.\nB: Odlično. Se vidimo v soboto!",
+      "glossary": [
+        {
+          "t": "tukaj Eva",
+          "s": "tady Eva (u telefonu)"
+        },
+        {
+          "t": "praznovati",
+          "s": "slavit, oslavovat"
+        },
+        {
+          "t": "rada bi te povabila",
+          "s": "ráda bych tě pozvala"
+        },
+        {
+          "t": "Kaj naj prinesem?",
+          "s": "Co mám přinést?"
+        },
+        {
+          "t": "pijača",
+          "s": "pití, nápoj"
+        },
+        {
+          "t": "pecivo",
+          "s": "pečivo, sladké pečivo"
+        },
+        {
+          "t": "poslati",
+          "s": "poslat"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kdaj je Tina prosta?",
+          "options": [
+            "V soboto dopoldne",
+            "V soboto popoldne",
+            "V nedeljo"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kaj bo Eva praznovala?",
+          "options": [
+            "Rojstni dan",
+            "Novo službo",
+            "Praznik"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kaj bo Tina kupila?",
+          "options": [
+            "Meso in kruh",
+            "Sok in pecivo",
+            "Rože"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kje bodo, če bo deževalo?",
+          "options": [
+            "V kavarni",
+            "Pri Evi doma",
+            "Pri Tini"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "A: Ahoj, Tino! Tady Eva. Máš v sobotu čas?\nB: Ahoj! V sobotu dopoledne budu v práci, ale odpoledne budu mít volno. Proč?\nA: V sobotu budu slavit narozeniny. Ráda bych tě pozvala na piknik u Sávy v Kranji.\nB: Moc ráda! V kolik hodin?\nA: Ve čtyři. Přijdou taky Luka, Maja a můj bratr.\nB: Super. Co mám přinést?\nA: Nic, všechno připravím sama. Možná jen nějaké pití.\nB: Dobře, koupím džus a nějaké pečivo. A co když bude pršet?\nA: Pak budeme u mě doma. Pošlu ti adresu.\nB: Výborně. Uvidíme se v sobotu!"
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a2-02-s1",
+      "task": "Řekni, co budeš dělat o příštím víkendu: v sobotu, v neděli, s kým a kde. (5–6 vět v budoucím čase)",
+      "useful": [
+        "V soboto bom …",
+        "V nedeljo bomo …",
+        "Z možem bova …",
+        "Morda bom …",
+        "Zagotovo ne bom …"
+      ],
+      "model": "V soboto dopoldne bom pospravila stanovanje. Popoldne bova z možem kolesarila do Bleda. Zvečer bomo pri prijateljih v Kranju. V nedeljo bomo šli v hribe, morda na Stol. Zvečer bom brala knjigo. Zagotovo ne bom delala!"
+    },
+    {
+      "id": "a2-02-s2",
+      "task": "Pozvi kamarádku na kávu nebo na výlet. Domluvte den a čas. Pak si zkus i zdvořile odmítnout a navrhnout jiný termín.",
+      "useful": [
+        "Imaš čas v …?",
+        "Greva na kavo?",
+        "Kdaj ti ustreza?",
+        "Z veseljem!",
+        "Žal ne morem, ker …",
+        "Kaj pa v …?"
+      ],
+      "model": "Živijo, Nina! Imaš čas v petek popoldne? Greva na kavo v Radovljico? — Žal ne morem, ker bom v službi do šestih. Kaj pa v soboto dopoldne? — Z veseljem! Dobiva se ob desetih na Linhartovem trgu."
+    },
+    {
+      "id": "a2-02-s3",
+      "task": "Popiš své plány na letní dovolenou: kam pojedeš, s kým, na jak dlouho a co tam budeš dělat. (5–6 vět)",
+      "useful": [
+        "Poleti bom …",
+        "Šli bomo na morje / v hribe …",
+        "Ostali bomo … dni / tednov.",
+        "Rezervirali smo …",
+        "Tam bom …"
+      ],
+      "model": "Avgusta bom imela dva tedna dopusta. Z družino bomo šli na morje v Izolo. Apartma smo že rezervirali. Tam bom plavala, brala in jedla ribe. Potem bomo en teden doma v Radovljici. Morda bomo obiskali tudi starše v Brnu."
+    }
+  ]
+}

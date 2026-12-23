@@ -1,0 +1,430 @@
+{
+  "id": "a2-10",
+  "level": "A2",
+  "order": 20,
+  "title": { "t": "Uradne zadeve", "s": "Úřední záležitosti" },
+  "intro": "Naučíš se vyřídit věci na poště, v bance a na správním úřadě (upravna enota): doklady, formuláře, platby, formální e-maily i telefonáty. Z gramatiky si procvičíš slovinské vykání (pozor – liší se od českého!) a neurčitá a záporná zájmena jako nekdo, nihče, nič, nikjer.",
+  "items": [
+    {
+      "id": "a2-10-001", "kind": "word", "t": "urad", "s": "úřad", "pos": "noun", "g": "m",
+      "forms": "urad, urada",
+      "ex": { "t": "Urad je odprt od osmih do treh.", "s": "Úřad je otevřený od osmi do tří." },
+      "tags": ["office"]
+    },
+    {
+      "id": "a2-10-002", "kind": "word", "t": "upravna enota", "s": "správní úřad (doklady, pobyt, registrace auta)", "pos": "noun", "g": "f",
+      "forms": "upravna enota, upravne enote",
+      "n": "Státní úřad v každém větším městě (např. UE Radovljica): vyřizuje osobní doklady, přihlášení pobytu, řidičáky a registraci aut.",
+      "ex": { "t": "Potrdilo o prijavi prebivanja dobiš na upravni enoti.", "s": "Potvrzení o registraci pobytu dostaneš na správním úřadě." },
+      "tags": ["office"]
+    },
+    {
+      "id": "a2-10-003", "kind": "word", "t": "uradnik", "s": "úředník", "pos": "noun", "g": "m",
+      "forms": "uradnik, uradnika",
+      "n": "Ženský tvar: uradnica.",
+      "alt": ["uradnica"],
+      "ex": { "t": "Uradnica mi je vse lepo razložila.", "s": "Úřednice mi všechno pěkně vysvětlila." },
+      "tags": ["office", "people"]
+    },
+    {
+      "id": "a2-10-004", "kind": "word", "t": "okence", "s": "přepážka, okénko", "pos": "noun", "g": "n",
+      "forms": "okence, okenca",
+      "ex": { "t": "Za pakete pojdite k okencu številka dve.", "s": "S balíky jděte k přepážce číslo dvě." },
+      "tags": ["office", "post"]
+    },
+    {
+      "id": "a2-10-005", "kind": "word", "t": "vrsta", "s": "fronta; řada; druh", "pos": "noun", "g": "f",
+      "forms": "vrsta, vrste",
+      "n": "čakati v vrsti = stát ve frontě; Kdo je na vrsti? = Kdo je na řadě?",
+      "ex": { "t": "Na pošti je bila dolga vrsta.", "s": "Na poště byla dlouhá fronta." },
+      "tags": ["office"]
+    },
+    {
+      "id": "a2-10-006", "kind": "word", "t": "obrazec", "s": "formulář", "pos": "noun", "g": "m",
+      "forms": "obrazec, obrazca",
+      "ex": { "t": "Obrazec najdete na spletni strani upravne enote.", "s": "Formulář najdete na webových stránkách správního úřadu." },
+      "ff": { "cs": "obrázek", "cs_means": "slika" },
+      "tags": ["documents", "false-friend"]
+    },
+    {
+      "id": "a2-10-007", "kind": "word", "t": "izpolniti", "s": "vyplnit; splnit", "pos": "verb",
+      "forms": "izpolniti, izpolnim",
+      "ex": { "t": "Prosim, izpolnite ta obrazec.", "s": "Vyplňte prosím tento formulář." },
+      "tags": ["documents"]
+    },
+    {
+      "id": "a2-10-008", "kind": "word", "t": "podpisati", "s": "podepsat", "pos": "verb",
+      "forms": "podpisati, podpišem",
+      "n": "podpisati se = podepsat se. Rozkaz: podpiši / podpišite.",
+      "ex": { "t": "Tukaj se podpišite, prosim.", "s": "Tady se prosím podepište." },
+      "tags": ["documents"]
+    },
+    {
+      "id": "a2-10-009", "kind": "word", "t": "podpis", "s": "podpis", "pos": "noun", "g": "m",
+      "forms": "podpis, podpisa",
+      "ex": { "t": "Brez podpisa vloga ni veljavna.", "s": "Bez podpisu žádost není platná." },
+      "tags": ["documents"]
+    },
+    {
+      "id": "a2-10-010", "kind": "word", "t": "dokument", "s": "dokument, doklad", "pos": "noun", "g": "m",
+      "forms": "dokument, dokumenta",
+      "ex": { "t": "Katere dokumente moram prinesti?", "s": "Jaké doklady musím přinést?" },
+      "tags": ["documents"]
+    },
+    {
+      "id": "a2-10-011", "kind": "word", "t": "potrdilo", "s": "potvrzení", "pos": "noun", "g": "n",
+      "forms": "potrdilo, potrdila",
+      "ex": { "t": "Delodajalec mi je dal potrdilo o zaposlitvi.", "s": "Zaměstnavatel mi dal potvrzení o zaměstnání." },
+      "tags": ["documents"]
+    },
+    {
+      "id": "a2-10-012", "kind": "phrase", "t": "potrdilo o prijavi prebivanja", "s": "potvrzení o registraci pobytu", "pos": "phrase",
+      "n": "Potřebují ho občané EU, kteří ve Slovinsku žijí déle než tři měsíce. Vydává ho upravna enota.",
+      "ex": { "t": "Za potrdilo o prijavi prebivanja potrebujem potni list in pogodbo o zaposlitvi.", "s": "K potvrzení o registraci pobytu potřebuji pas a pracovní smlouvu." },
+      "tags": ["documents", "office"]
+    },
+    {
+      "id": "a2-10-013", "kind": "word", "t": "prijaviti", "s": "přihlásit, nahlásit, zaregistrovat", "pos": "verb",
+      "forms": "prijaviti, prijavim",
+      "n": "prijaviti prebivališče = přihlásit bydliště; prijaviti se na tečaj = přihlásit se na kurz.",
+      "ex": { "t": "Prebivališče morate prijaviti na upravni enoti.", "s": "Bydliště musíte nahlásit na správním úřadě." },
+      "tags": ["office"]
+    },
+    {
+      "id": "a2-10-014", "kind": "word", "t": "prebivališče", "s": "bydliště", "pos": "noun", "g": "n",
+      "forms": "prebivališče, prebivališča",
+      "n": "stalno prebivališče = trvalé bydliště; začasno prebivališče = přechodné bydliště.",
+      "ex": { "t": "Kje imate stalno prebivališče?", "s": "Kde máte trvalé bydliště?" },
+      "tags": ["documents", "office"]
+    },
+    {
+      "id": "a2-10-015", "kind": "word", "t": "naslov", "s": "adresa; název, nadpis", "pos": "noun", "g": "m",
+      "forms": "naslov, naslova",
+      "n": "Naslov znamená adresu i název knihy nebo filmu.",
+      "ex": { "t": "Napišite svoj naslov in telefonsko številko.", "s": "Napište svou adresu a telefonní číslo." },
+      "tags": ["documents"]
+    },
+    {
+      "id": "a2-10-016", "kind": "word", "t": "vloga", "s": "žádost (úřední); role", "pos": "noun", "g": "f",
+      "forms": "vloga, vloge",
+      "n": "oddati vlogo = podat žádost.",
+      "ex": { "t": "Vlogo lahko oddate osebno ali po pošti.", "s": "Žádost můžete podat osobně nebo poštou." },
+      "tags": ["documents", "office"]
+    },
+    {
+      "id": "a2-10-017", "kind": "word", "t": "rok", "s": "lhůta, termín (do kdy)", "pos": "noun", "g": "m",
+      "forms": "rok, roka",
+      "n": "rok trajanja = datum trvanlivosti. Český „rok“ je slovinsky leto.",
+      "ex": { "t": "Rok za plačilo je petnajst dni.", "s": "Lhůta k zaplacení je patnáct dní." },
+      "ff": { "cs": "rok", "cs_means": "leto" },
+      "tags": ["documents", "false-friend"]
+    },
+    {
+      "id": "a2-10-018", "kind": "word", "t": "veljaven", "s": "platný", "pos": "adj",
+      "forms": "veljaven, veljavna, veljavno",
+      "ex": { "t": "Ali je vaš potni list še veljaven?", "s": "Je váš pas ještě platný?" },
+      "tags": ["documents"]
+    },
+    {
+      "id": "a2-10-019", "kind": "word", "t": "poteči", "s": "vypršet, skončit (o platnosti)", "pos": "verb",
+      "forms": "poteči, potečem",
+      "n": "Většinou ve 3. osobě: poteče; minulý čas: je potekel, je potekla.",
+      "ex": { "t": "Osebna izkaznica mi poteče maja.", "s": "Občanka mi vyprší v květnu." },
+      "tags": ["documents"]
+    },
+    {
+      "id": "a2-10-020", "kind": "word", "t": "paket", "s": "balík", "pos": "noun", "g": "m",
+      "forms": "paket, paketa",
+      "ex": { "t": "Paket bo prispel v treh dneh.", "s": "Balík dorazí za tři dny." },
+      "tags": ["post"]
+    },
+    {
+      "id": "a2-10-021", "kind": "word", "t": "pismo", "s": "dopis", "pos": "noun", "g": "n",
+      "forms": "pismo, pisma",
+      "ex": { "t": "Danes sem dobila pismo iz banke.", "s": "Dnes jsem dostala dopis z banky." },
+      "tags": ["post"]
+    },
+    {
+      "id": "a2-10-022", "kind": "phrase", "t": "priporočeno pismo", "s": "doporučený dopis", "pos": "phrase",
+      "ex": { "t": "Priporočeno pismo morate prevzeti na pošti.", "s": "Doporučený dopis si musíte vyzvednout na poště." },
+      "tags": ["post"]
+    },
+    {
+      "id": "a2-10-023", "kind": "word", "t": "poslati", "s": "poslat", "pos": "verb",
+      "forms": "poslati, pošljem",
+      "ex": { "t": "Ta paket bi rada poslala na Češko.", "s": "Tenhle balík bych ráda poslala do Česka." },
+      "tags": ["post"]
+    },
+    {
+      "id": "a2-10-024", "kind": "word", "t": "prejeti", "s": "obdržet, dostat", "pos": "verb",
+      "forms": "prejeti, prejmem",
+      "ex": { "t": "Ali ste prejeli moje sporočilo?", "s": "Dostal jste mou zprávu?" },
+      "tags": ["post", "email"]
+    },
+    {
+      "id": "a2-10-025", "kind": "word", "t": "bančni račun", "s": "bankovní účet", "pos": "noun", "g": "m",
+      "forms": "bančni račun, bančnega računa",
+      "n": "Často jen račun (= účet; také účtenka). odpreti račun = založit účet.",
+      "ex": { "t": "Rada bi odprla račun pri vaši banki.", "s": "Ráda bych si u vaší banky otevřela účet." },
+      "tags": ["bank"]
+    },
+    {
+      "id": "a2-10-026", "kind": "word", "t": "položnica", "s": "složenka, platební příkaz", "pos": "noun", "g": "f",
+      "forms": "položnica, položnice",
+      "ex": { "t": "Položnico lahko plačate na pošti ali prek spleta.", "s": "Složenku můžete zaplatit na poště nebo přes internet." },
+      "tags": ["bank", "post"]
+    },
+    {
+      "id": "a2-10-027", "kind": "phrase", "t": "dvigniti denar", "s": "vybrat peníze", "pos": "phrase",
+      "n": "dvigniti, dvignem = zvednout.",
+      "ex": { "t": "Pred kosilom moram na bankomatu dvigniti denar.", "s": "Před obědem musím vybrat peníze z bankomatu." },
+      "tags": ["bank"]
+    },
+    {
+      "id": "a2-10-028", "kind": "word", "t": "nakazilo", "s": "převod (peněz), platba na účet", "pos": "noun", "g": "n",
+      "forms": "nakazilo, nakazila",
+      "ex": { "t": "Nakazilo bo na vašem računu jutri.", "s": "Převod bude na vašem účtu zítra." },
+      "tags": ["bank"]
+    },
+    {
+      "id": "a2-10-029", "kind": "word", "t": "bankomat", "s": "bankomat", "pos": "noun", "g": "m",
+      "forms": "bankomat, bankomata",
+      "ex": { "t": "Najbližji bankomat je zraven pošte.", "s": "Nejbližší bankomat je vedle pošty." },
+      "tags": ["bank"]
+    },
+    {
+      "id": "a2-10-030", "kind": "word", "t": "e-pošta", "s": "e-mail, elektronická pošta", "pos": "noun", "g": "f",
+      "forms": "e-pošta, e-pošte",
+      "n": "po e-pošti = e-mailem. Hovorově také „mail“.",
+      "ex": { "t": "Dokumente vam pošljem po e-pošti.", "s": "Dokumenty vám pošlu e-mailem." },
+      "tags": ["email"]
+    },
+    {
+      "id": "a2-10-031", "kind": "word", "t": "zadeva", "s": "věc, záležitost; předmět (e-mailu)", "pos": "noun", "g": "f",
+      "forms": "zadeva, zadeve",
+      "n": "V e-mailu a dopise: „Zadeva: …“ = „Věc: …“ / „Předmět: …“.",
+      "ex": { "t": "To zadevo morate urediti na upravni enoti.", "s": "Tu záležitost musíte vyřídit na správním úřadě." },
+      "tags": ["email", "office"]
+    },
+    {
+      "id": "a2-10-032", "kind": "word", "t": "spoštovan", "s": "vážený", "pos": "adj",
+      "forms": "spoštovan, spoštovana, spoštovano",
+      "n": "Oslovení v e-mailu: Spoštovani, (obecně) / Spoštovana gospa … / Spoštovani gospod …",
+      "ex": { "t": "Spoštovana gospa Kovač, zahvaljujem se vam za odgovor.", "s": "Vážená paní Kovačová, děkuji vám za odpověď." },
+      "tags": ["email", "polite"]
+    },
+    {
+      "id": "a2-10-033", "kind": "phrase", "t": "V priponki vam pošiljam …", "s": "V příloze vám posílám …", "pos": "phrase",
+      "n": "priponka = příloha e-mailu.",
+      "ex": { "t": "V priponki vam pošiljam izpolnjen obrazec.", "s": "V příloze vám posílám vyplněný formulář." },
+      "tags": ["email"]
+    },
+    {
+      "id": "a2-10-034", "kind": "word", "t": "poklicati", "s": "zavolat", "pos": "verb",
+      "forms": "poklicati, pokličem",
+      "ex": { "t": "Pokličite nas med uradnimi urami.", "s": "Zavolejte nám v úředních hodinách." },
+      "tags": ["phone"]
+    },
+    {
+      "id": "a2-10-035", "kind": "word", "t": "nekdo", "s": "někdo", "pos": "pron",
+      "forms": "nekdo, nekoga",
+      "ex": { "t": "Nekdo vas čaka pred vrati.", "s": "Někdo na vás čeká přede dveřmi." },
+      "tags": ["pronoun"]
+    },
+    {
+      "id": "a2-10-036", "kind": "word", "t": "nihče", "s": "nikdo", "pos": "pron",
+      "forms": "nihče, nikogar",
+      "n": "Pozor na tvar: CZ nikdo = SL nihče. Se slovesem vždy dvojí zápor: Nihče ni prišel.",
+      "ex": { "t": "Poklicala sem dvakrat, pa se nihče ni oglasil.", "s": "Volala jsem dvakrát, ale nikdo to nezvedl." },
+      "tags": ["pronoun"]
+    },
+    {
+      "id": "a2-10-037", "kind": "word", "t": "nekaj", "s": "něco; několik", "pos": "pron",
+      "forms": "nekaj, nečesa",
+      "n": "nekaj dni = několik dní.",
+      "ex": { "t": "Nekaj vas moram vprašati.", "s": "Musím se vás na něco zeptat." },
+      "tags": ["pronoun"]
+    },
+    {
+      "id": "a2-10-038", "kind": "phrase", "t": "Lep pozdrav", "s": "S pozdravem", "pos": "phrase",
+      "alt": ["Lep pozdrav,"],
+      "n": "Závěr e-mailu nebo dopisu. Formálnější: S spoštovanjem (S úctou).",
+      "tags": ["email", "polite"]
+    },
+    {
+      "id": "a2-10-039", "kind": "phrase", "t": "Kdaj imate uradne ure?", "s": "Kdy máte úřední hodiny?", "pos": "phrase",
+      "tags": ["office"]
+    },
+    {
+      "id": "a2-10-040", "kind": "phrase", "t": "Kaj potrebujem za …?", "s": "Co potřebuji k …?", "pos": "phrase",
+      "ex": { "t": "Kaj potrebujem za novo osebno izkaznico?", "s": "Co potřebuji k novému občanskému průkazu?" },
+      "tags": ["office"]
+    },
+    {
+      "id": "a2-10-041", "kind": "phrase", "t": "Ali lahko govorim z gospo …?", "s": "Mohu mluvit s paní …?", "pos": "phrase",
+      "n": "S mužem: z gospodom … Ženská příjmení nemají -ová a neskloňují se: z gospo Novak.",
+      "ex": { "t": "Dober dan, ali lahko govorim z gospo Novak?", "s": "Dobrý den, mohu mluvit s paní Novákovou?" },
+      "tags": ["phone", "polite"]
+    },
+    {
+      "id": "a2-10-042", "kind": "phrase", "t": "Trenutek, prosim.", "s": "Moment, prosím.", "pos": "phrase",
+      "n": "Do telefonu také: Povežem vas. = Přepojím vás.",
+      "tags": ["phone"]
+    },
+    {
+      "id": "a2-10-043", "kind": "phrase", "t": "Ali bi mi lahko pomagali?", "s": "Mohl(a) byste mi pomoct?", "pos": "phrase",
+      "n": "Zdvořilá prosba s „bi“; při vykání příčestí v množném čísle: pomagali.",
+      "tags": ["polite"]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a2-10-g1",
+      "title": "Vykání a zdvořilost",
+      "body": [
+        { "p": "Slovinské **vikanje** se tvoří jako české vykání: zájmeno **vi** a sloveso ve 2. osobě množného čísla (Kje živite? Ali ste utrujeni?). Na úřadě, v bance a s cizími dospělými lidmi vždy vykej." },
+        { "table": [
+          ["", "tykání (ti)", "vykání (vi)", "česky (vy)"],
+          ["přítomný čas", "Kje živiš?", "Kje živite?", "Kde bydlíte?"],
+          ["minulý čas", "Ali si bila že tukaj?", "Ali ste bili že tukaj?", "Byla jste už tady?"],
+          ["přídavné jméno", "Si utrujena?", "Ste utrujeni?", "Jste unavená?"],
+          ["rozkaz", "Podpiši!", "Podpišite!", "Podepište!"],
+          ["zájmena", "te, ti", "vas, vam", "vás, vám"]
+        ] },
+        { "p": "**Na rozdíl od češtiny** má příčestí na -l i přídavné jméno při vykání tvar **množného čísla (mužský rod)** – i když mluvíš s jednou ženou: Gospa Novak, ali ste že **izpolnili** obrazec? (česky: Už jste **vyplnila** formulář?)." },
+        { "p": "Oslovení: **gospa** / **gospod** + příjmení. Ženská příjmení nemají -ová a neskloňují se: gospa Novak, z gospo Novak." },
+        { "p": "Formální e-mail začíná **Spoštovani,** (obecně) nebo **Spoštovana gospa Kovač,** / **Spoštovani gospod Kos,** a končí **Lep pozdrav,** nebo formálněji **S spoštovanjem,** + jméno. V dopisech se Vi, Vas, Vam často píšou s velkým písmenem." },
+        { "ex": [
+          ["Ali ste že izpolnili obrazec?", "Už jste vyplnil(a) formulář?"],
+          ["Gospa Novak, ali ste bili zadovoljni?", "Paní Nováková, byla jste spokojená?"],
+          ["Tukaj se podpišite, prosim.", "Tady se prosím podepište."],
+          ["Spoštovani, v priponki vam pošiljam vlogo. Lep pozdrav, Jana Novák", "Dobrý den, v příloze vám posílám žádost. S pozdravem Jana Nováková"]
+        ] },
+        { "tip": "Hovorově uslyšíš i „Ste bila?“ nebo „Ste bil?“ (tzv. polvikanje – příčestí v jednotném čísle jako v češtině). Ve spisovné slovinštině a v e-mailech ale vždy piš **ste bili**, **ste prišli**, **ste prejeli**." }
+      ],
+      "drills": [
+        { "id": "a2-10-g1-d1", "kind": "choice", "prompt": "Gospa Kos, ali ___ že izpolnili obrazec?", "cs": "Paní Kosová, už jste vyplnila formulář?",
+          "options": ["ste", "si", "je"], "answer": 0, "explain": "Vykání = 2. osoba množného čísla: ste." },
+        { "id": "a2-10-g1-d2", "kind": "choice", "prompt": "Gospa, ali ste ___ že pri nas?", "cs": "Paní, byla jste už u nás?",
+          "options": ["bili", "bila", "bil"], "answer": 0, "explain": "Spisovně má příčestí při vykání tvar množného čísla: ste bili – i když mluvíte se ženou. „Ste bila“ je hovorové." },
+        { "id": "a2-10-g1-d3", "kind": "choice", "prompt": "Gospod, kako ___ je ime?", "cs": "Pane, jak se jmenujete?",
+          "options": ["vam", "ti", "vas"], "answer": 0, "explain": "Kako vam je ime? – zdvořilé „vam“ (3. pád)." },
+        { "id": "a2-10-g1-d4", "kind": "fill", "prompt": "Prosim, ___ obrazec tukaj spodaj.", "cs": "Podepište prosím formulář tady dole.",
+          "answers": ["podpišite"], "explain": "Rozkaz při vykání: podpišite (ti: podpiši)." },
+        { "id": "a2-10-g1-d5", "kind": "fill", "prompt": "___ gospod Novak, v priponki vam pošiljam vlogo.", "cs": "Vážený pane Nováku, v příloze vám posílám žádost.",
+          "answers": ["spoštovani", "Spoštovani"], "explain": "Formální oslovení muže: Spoštovani gospod …" },
+        { "id": "a2-10-g1-d6", "kind": "fill", "prompt": "Gospa Horák, ali ste ___ moje sporočilo?", "cs": "Paní Horáková, dostala jste mou zprávu?",
+          "answers": ["prejeli"], "explain": "prejeti → ste prejeli (množné číslo i při vykání ženě)." },
+        { "id": "a2-10-g1-d7", "kind": "order", "words": ["Ali", "ste", "že", "izpolnili", "obrazec"], "answer": "Ali ste že izpolnili obrazec",
+          "cs": "Už jste vyplnil(a) formulář?" },
+        { "id": "a2-10-g1-d8", "kind": "order", "words": ["Kdaj", "ste", "bili", "na", "upravni", "enoti"], "answer": "Kdaj ste bili na upravni enoti",
+          "cs": "Kdy jste byl(a) na správním úřadě?" }
+      ]
+    },
+    {
+      "id": "a2-10-g2",
+      "title": "Neurčitá a záporná zájmena",
+      "body": [
+        { "p": "Neurčitá zájmena tvoří slovinština předponou **ne-** (česky ně-), záporná předponou **ni-** – skoro jako čeština. Některé tvary se ale liší:" },
+        { "table": [
+          ["otázka", "neurčité", "záporné", "česky"],
+          ["kdo", "nekdo", "nihče", "někdo / nikdo"],
+          ["kaj", "nekaj", "nič", "něco / nic"],
+          ["kje", "nekje", "nikjer", "někde / nikde"],
+          ["kam", "nekam", "nikamor", "někam / nikam"],
+          ["kdaj", "kdaj (v otázce), nekoč", "nikoli (nikdar)", "někdy, kdysi / nikdy"],
+          ["kateri", "nekateri", "noben", "některý / žádný"]
+        ] },
+        { "p": "**Dvojí zápor** funguje stejně jako v češtině: záporné zájmeno + zápor u slovesa. Nihče ni prišel. Nič ne vem. Nikoli nisem bila v Mariboru." },
+        { "p": "Skloňování: nekdo → **nekoga**, nihče → **nikogar**, nekaj → **nečesa**, nič → **ničesar**. Po záporu přichází 2. pád: Doma ni bilo nikogar. Ničesar nisem razumela." },
+        { "ex": [
+          ["Nihče ni prišel.", "Nikdo nepřišel."],
+          ["Nič ne vem.", "Nic nevím."],
+          ["Ali je kdo doma? – Ne, nikogar ni.", "Je někdo doma? – Ne, nikdo tam není."],
+          ["Osebne izkaznice ne najdem nikjer.", "Občanku nemůžu nikde najít."],
+          ["Nekdo vas je iskal.", "Někdo vás hledal."]
+        ] },
+        { "tip": "Pozor na tvary, které se od češtiny liší: CZ nikdo → **nihče**, CZ nikdy → **nikoli**, CZ nikde → **nikjer**, CZ žádný → **noben**. A **nekaj** znamená také „několik“: nekaj dni = několik dní. V otázce stačí krátké kdo / kaj: Ali kdo ve? = Ví to někdo?" }
+      ],
+      "drills": [
+        { "id": "a2-10-g2-d1", "kind": "choice", "prompt": "___ ni prišel na sestanek.", "cs": "Nikdo nepřišel na schůzku.",
+          "options": ["Nihče", "Nekdo", "Nič"], "answer": 0, "explain": "nikdo = nihče; dvojí zápor: Nihče ni prišel." },
+        { "id": "a2-10-g2-d2", "kind": "choice", "prompt": "Nič ___ vem o tem.", "cs": "Nic o tom nevím.",
+          "options": ["ne", "ni", "nisem"], "answer": 0, "explain": "Dvojí zápor jako v češtině: Nič ne vem." },
+        { "id": "a2-10-g2-d3", "kind": "choice", "prompt": "Doma ni bilo ___.", "cs": "Doma nikdo nebyl.",
+          "options": ["nikogar", "nihče", "nekoga"], "answer": 0, "explain": "Po záporném „ni bilo“ následuje 2. pád: nikogar." },
+        { "id": "a2-10-g2-d4", "kind": "fill", "prompt": "Osebne izkaznice ne najdem ___.", "cs": "Občanku nemůžu nikde najít.",
+          "answers": ["nikjer"], "explain": "nikde = nikjer." },
+        { "id": "a2-10-g2-d5", "kind": "fill", "prompt": "___ vas kliče po telefonu.", "cs": "Někdo vám volá.",
+          "answers": ["nekdo", "Nekdo"], "explain": "někdo = nekdo." },
+        { "id": "a2-10-g2-d6", "kind": "fill", "prompt": "Na upravni enoti še ___ nisem bila.", "cs": "Na správním úřadě jsem ještě nikdy nebyla.",
+          "answers": ["nikoli", "nikdar"], "explain": "nikdy = nikoli (nebo nikdar); sloveso zůstává v záporu." },
+        { "id": "a2-10-g2-d7", "kind": "order", "words": ["Nihče", "mi", "ni", "odgovoril"], "answer": "Nihče mi ni odgovoril",
+          "cs": "Nikdo mi neodpověděl." },
+        { "id": "a2-10-g2-d8", "kind": "order", "words": ["Ali", "je", "kdo", "doma"], "answer": "Ali je kdo doma",
+          "cs": "Je někdo doma?" }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a2-10-r1",
+      "title": "E-pošta upravni enoti",
+      "text": "Zadeva: Potrdilo o prijavi prebivanja\n\nSpoštovani,\n\nsem češka državljanka in od septembra živim v Radovljici, kjer delam v vrtcu. Rada bi prijavila prebivanje v Sloveniji. Na vaši spletni strani sem našla obrazec, vendar mi nekaj ni jasno. Ali moram priti osebno ali lahko vlogo pošljem po pošti? Katere dokumente potrebujem? Imam veljaven potni list in osebno izkaznico, pogodbo o zaposlitvi in najemno pogodbo za stanovanje.\n\nVčeraj sem vas poklicala dvakrat, vendar se nihče ni oglasil. Ali se lahko naročim na termin? Najbolj mi ustreza torek ali četrtek dopoldne.\n\nV priponki vam pošiljam izpolnjen obrazec.\n\nVnaprej hvala za odgovor.\n\nLep pozdrav,\nTereza Horáková",
+      "glossary": [
+        { "t": "državljanka", "s": "občanka (státní)" },
+        { "t": "vrtec", "s": "mateřská školka" },
+        { "t": "pogodba o zaposlitvi", "s": "pracovní smlouva" },
+        { "t": "najemna pogodba", "s": "nájemní smlouva" },
+        { "t": "oglasiti se", "s": "ozvat se, zvednout telefon" },
+        { "t": "vnaprej", "s": "předem" }
+      ],
+      "questions": [
+        { "q": "Kje živi Tereza?", "options": ["V Kranju", "V Radovljici", "V Ljubljani"], "answer": 1 },
+        { "q": "Kaj se je zgodilo, ko je poklicala upravno enoto?", "options": ["Nihče se ni oglasil", "Uradnica je bila nevljudna", "Takoj je dobila termin"], "answer": 0 },
+        { "q": "Kdaj ji termin najbolj ustreza?", "options": ["V ponedeljek popoldne", "V torek ali četrtek dopoldne", "V petek zjutraj"], "answer": 1 },
+        { "q": "Kaj je poslala v priponki?", "options": ["Potni list", "Izpolnjen obrazec", "Najemno pogodbo"], "answer": 1 }
+      ],
+      "translation": "Předmět: Potvrzení o registraci pobytu\n\nDobrý den,\n\njsem česká občanka a od září bydlím v Radovljici, kde pracuji ve školce. Chtěla bych si zaregistrovat pobyt ve Slovinsku. Na vašich webových stránkách jsem našla formulář, ale něco mi není jasné. Musím přijít osobně, nebo můžu žádost poslat poštou? Jaké doklady potřebuji? Mám platný pas a občanský průkaz, pracovní smlouvu a nájemní smlouvu na byt.\n\nVčera jsem vám dvakrát volala, ale nikdo to nezvedl. Můžu se objednat na termín? Nejvíc mi vyhovuje úterý nebo čtvrtek dopoledne.\n\nV příloze vám posílám vyplněný formulář.\n\nPředem děkuji za odpověď.\n\nS pozdravem\nTereza Horáková"
+    },
+    {
+      "id": "a2-10-r2",
+      "title": "Na upravni enoti",
+      "text": "A: Dober dan. Prišla sem po potrdilo o prijavi prebivanja. Naročena sem ob desetih.\nB: Dober dan. Vaše ime, prosim?\nA: Tereza Horáková.\nB: Da, imam vas. Ali imate s seboj potni list ali osebno izkaznico?\nA: Osebno izkaznico. Izvolite.\nB: Hvala. Ali ste že izpolnili obrazec?\nA: Da, poslala sem ga po e-pošti, ampak nekaj sem pozabila napisati – številko stanovanja.\nB: Nič hudega, to lahko dopišete tukaj. In tukaj se podpišite, prosim.\nA: Ali moram kaj plačati?\nB: Da, upravno takso. Plačate lahko s kartico ali z gotovino.\nA: S kartico, prosim. Kdaj bo potrdilo gotovo?\nB: Takoj. Izvolite. Dobro ga shranite, ker ga boste še potrebovali, na primer na banki.\nA: Najlepša hvala. Nasvidenje!\nB: Nasvidenje in lep dan še naprej.",
+      "glossary": [
+        { "t": "naročen", "s": "objednaný" },
+        { "t": "dopisati", "s": "dopsat" },
+        { "t": "Nič hudega.", "s": "To nevadí." },
+        { "t": "upravna taksa", "s": "správní poplatek" },
+        { "t": "shraniti", "s": "uschovat, uložit" }
+      ],
+      "questions": [
+        { "q": "Ob kateri uri je Tereza naročena?", "options": ["Ob devetih", "Ob desetih", "Ob enajstih"], "answer": 1 },
+        { "q": "Kaj je pozabila napisati v obrazec?", "options": ["Svoje ime", "Številko stanovanja", "Telefonsko številko"], "answer": 1 },
+        { "q": "Kako plača takso?", "options": ["Z gotovino", "S kartico", "Po položnici"], "answer": 1 },
+        { "q": "Kdaj dobi potrdilo?", "options": ["Takoj", "Čez en teden", "Po pošti"], "answer": 0 }
+      ],
+      "translation": "A: Dobrý den. Přišla jsem si pro potvrzení o registraci pobytu. Jsem objednaná na desátou.\nB: Dobrý den. Vaše jméno, prosím?\nA: Tereza Horáková.\nB: Ano, mám vás tu. Máte s sebou pas nebo občanský průkaz?\nA: Občanský průkaz. Prosím.\nB: Děkuji. Už jste vyplnila formulář?\nA: Ano, poslala jsem ho e-mailem, ale něco jsem zapomněla napsat – číslo bytu.\nB: To nevadí, to můžete dopsat tady. A tady se prosím podepište.\nA: Musím něco zaplatit?\nB: Ano, správní poplatek. Můžete platit kartou nebo v hotovosti.\nA: Kartou, prosím. Kdy bude potvrzení hotové?\nB: Hned. Prosím. Dobře si ho uschovejte, protože ho budete ještě potřebovat, například v bance.\nA: Moc děkuji. Na shledanou!\nB: Na shledanou a ať se vám daří."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a2-10-s1",
+      "task": "Napiš krátký formální e-mail do banky: chceš si otevřít účet a ptáš se, jaké doklady potřebuješ a kdy můžeš přijít. Použij správné oslovení a závěr. (5–6 vět)",
+      "useful": ["Zadeva: …", "Spoštovani,", "Rada bi odprla račun …", "Kaj potrebujem za …?", "Ali se lahko naročim na termin?", "Vnaprej hvala za odgovor.", "Lep pozdrav,"],
+      "model": "Zadeva: Odprtje računa\n\nSpoštovani,\n\nrada bi odprla račun pri vaši banki. Ali mi lahko sporočite, katere dokumente potrebujem? Imam potni list in potrdilo o prijavi prebivanja. Ali se lahko naročim na termin v sredo popoldne?\n\nVnaprej hvala za odgovor.\n\nLep pozdrav,\nTereza Horáková"
+    },
+    {
+      "id": "a2-10-s2",
+      "task": "Telefonát: zavolej na poštu. Představ se, řekni, že ti nepřišel balík z Česka, a zeptej se, co máš dělat. Vykej. (5–6 vět)",
+      "useful": ["Dober dan, kliče …", "Ali lahko govorim z …?", "Pred dvema tednoma …", "Paket še ni prispel.", "Kaj naj naredim?", "Ali bi mi lahko pomagali?"],
+      "model": "Dober dan, kliče Tereza Horáková iz Radovljice. Pred dvema tednoma mi je mama s Češke poslala paket, vendar še ni prispel. Številko paketa imam. Ali bi mi lahko pomagali? Ali moram priti na pošto ali lahko vlogo oddam po e-pošti? Hvala lepa, nasvidenje."
+    },
+    {
+      "id": "a2-10-s3",
+      "task": "Vyprávěj o nepovedeném dni na úřadě, kde nic nefungovalo. Použij aspoň tři záporná zájmena (nihče, nič, nikjer, nikoli, noben). (4–5 vět)",
+      "useful": ["Nihče ni …", "Nič ni …", "Nikjer nisem našla …", "Še nikoli nisem …", "Nobeno okence ni bilo …"],
+      "model": "Včeraj sem šla na upravno enoto, ampak nič ni delovalo. Na vratih ni bilo nobenega obvestila in nikjer nisem našla pravega okenca. Vprašala sem v vrsti, pa nihče ni ničesar vedel. Še nikoli nisem tako dolgo čakala. Na koncu sem odšla domov brez potrdila."
+    }
+  ]
+}

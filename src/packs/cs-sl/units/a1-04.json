@@ -1,0 +1,1145 @@
+{
+  "id": "a1-04",
+  "level": "A1",
+  "order": 4,
+  "title": {
+    "t": "Hrana in pijača",
+    "s": "Jídlo a pití"
+  },
+  "intro": "Naučíš se objednat si v kavárně a restauraci, nakoupit v obchodě a poznáš typická slovinská jídla. V gramatice si projdeš časování sloves v přítomném čase a 4. pád (Pijem kavo).",
+  "items": [
+    {
+      "id": "a1-04-001",
+      "kind": "word",
+      "t": "hrana",
+      "s": "jídlo, potraviny",
+      "pos": "noun",
+      "g": "f",
+      "forms": "hrana, hrane",
+      "ex": {
+        "t": "Hrana na Bledu je draga.",
+        "s": "Jídlo na Bledu je drahé."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-002",
+      "kind": "word",
+      "t": "pijača",
+      "s": "nápoj, pití",
+      "pos": "noun",
+      "g": "f",
+      "forms": "pijača, pijače",
+      "ex": {
+        "t": "Pijača je v hladilniku.",
+        "s": "Pití je v lednici."
+      },
+      "tags": [
+        "drinks"
+      ]
+    },
+    {
+      "id": "a1-04-006",
+      "kind": "word",
+      "t": "kruh",
+      "s": "chléb, chleba",
+      "pos": "noun",
+      "g": "m",
+      "forms": "kruh, kruha",
+      "n": "České kruh = krog.",
+      "ex": {
+        "t": "Ta kruh je še topel.",
+        "s": "Ten chleba je ještě teplý."
+      },
+      "ff": {
+        "cs": "kruh",
+        "cs_means": "krog"
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-007",
+      "kind": "word",
+      "t": "voda",
+      "s": "voda",
+      "pos": "noun",
+      "g": "f",
+      "forms": "voda, vode",
+      "ex": {
+        "t": "Kozarec vode, prosim.",
+        "s": "Sklenici vody, prosím."
+      },
+      "tags": [
+        "drinks"
+      ]
+    },
+    {
+      "id": "a1-04-008",
+      "kind": "word",
+      "t": "kava",
+      "s": "káva",
+      "pos": "noun",
+      "g": "f",
+      "forms": "kava, kave",
+      "ex": {
+        "t": "Pijem kavo brez sladkorja.",
+        "s": "Piju kávu bez cukru."
+      },
+      "tags": [
+        "drinks"
+      ]
+    },
+    {
+      "id": "a1-04-009",
+      "kind": "word",
+      "t": "čaj",
+      "s": "čaj",
+      "pos": "noun",
+      "g": "m",
+      "forms": "čaj, čaja",
+      "ex": {
+        "t": "Zvečer pijem čaj.",
+        "s": "Večer piju čaj."
+      },
+      "tags": [
+        "drinks"
+      ]
+    },
+    {
+      "id": "a1-04-010",
+      "kind": "word",
+      "t": "mleko",
+      "s": "mléko",
+      "pos": "noun",
+      "g": "n",
+      "forms": "mleko, mleka",
+      "ex": {
+        "t": "Kavo z mlekom, prosim.",
+        "s": "Kávu s mlékem, prosím."
+      },
+      "tags": [
+        "drinks"
+      ]
+    },
+    {
+      "id": "a1-04-011",
+      "kind": "word",
+      "t": "pivo",
+      "s": "pivo",
+      "pos": "noun",
+      "g": "n",
+      "forms": "pivo, piva",
+      "ex": {
+        "t": "Eno pivo, prosim.",
+        "s": "Jedno pivo, prosím."
+      },
+      "tags": [
+        "drinks"
+      ]
+    },
+    {
+      "id": "a1-04-012",
+      "kind": "word",
+      "t": "vino",
+      "s": "víno",
+      "pos": "noun",
+      "g": "n",
+      "forms": "vino, vina",
+      "ex": {
+        "t": "Kozarec belega vina, prosim.",
+        "s": "Sklenku bílého vína, prosím."
+      },
+      "tags": [
+        "drinks"
+      ]
+    },
+    {
+      "id": "a1-04-013",
+      "kind": "word",
+      "t": "sok",
+      "s": "džus, šťáva",
+      "pos": "noun",
+      "g": "m",
+      "forms": "sok, soka",
+      "ex": {
+        "t": "Otroci pijejo jabolčni sok.",
+        "s": "Děti pijí jablečný džus."
+      },
+      "tags": [
+        "drinks"
+      ]
+    },
+    {
+      "id": "a1-04-014",
+      "kind": "word",
+      "t": "meso",
+      "s": "maso",
+      "pos": "noun",
+      "g": "n",
+      "forms": "meso, mesa",
+      "n": "V záporu 2. pád: Ne jem mesa.",
+      "ex": {
+        "t": "Ne jem mesa.",
+        "s": "Nejím maso."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-015",
+      "kind": "word",
+      "t": "riba",
+      "s": "ryba",
+      "pos": "noun",
+      "g": "f",
+      "forms": "riba, ribe",
+      "ex": {
+        "t": "V petek jemo ribo.",
+        "s": "V pátek jíme rybu."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-016",
+      "kind": "word",
+      "t": "sir",
+      "s": "sýr",
+      "pos": "noun",
+      "g": "m",
+      "forms": "sir, sira",
+      "ex": {
+        "t": "Rad imam sir.",
+        "s": "Mám rád sýr."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-017",
+      "kind": "word",
+      "t": "jajce",
+      "s": "vejce",
+      "pos": "noun",
+      "g": "n",
+      "forms": "jajce, jajca",
+      "ex": {
+        "t": "Za zajtrk jem dve jajci.",
+        "s": "K snídani jím dvě vejce."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-018",
+      "kind": "word",
+      "t": "sadje",
+      "s": "ovoce",
+      "pos": "noun",
+      "g": "n",
+      "forms": "sadje, sadja",
+      "ex": {
+        "t": "Sadje je zdravo.",
+        "s": "Ovoce je zdravé."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-019",
+      "kind": "word",
+      "t": "zelenjava",
+      "s": "zelenina",
+      "pos": "noun",
+      "g": "f",
+      "forms": "zelenjava, zelenjave",
+      "ex": {
+        "t": "Zelenjavo kupujem na tržnici.",
+        "s": "Zeleninu kupuji na trhu."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-020",
+      "kind": "word",
+      "t": "krompir",
+      "s": "brambory",
+      "pos": "noun",
+      "g": "m",
+      "forms": "krompir, krompirja",
+      "n": "Jednotné číslo, i když česky jsou brambory v množném.",
+      "ex": {
+        "t": "Za kosilo je meso s krompirjem.",
+        "s": "K obědu je maso s bramborami."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-021",
+      "kind": "word",
+      "t": "juha",
+      "s": "polévka",
+      "pos": "noun",
+      "g": "f",
+      "forms": "juha, juhe",
+      "ex": {
+        "t": "Najprej je goveja juha.",
+        "s": "Nejdřív je hovězí polévka."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-022",
+      "kind": "word",
+      "t": "sladica",
+      "s": "dezert, moučník",
+      "pos": "noun",
+      "g": "f",
+      "forms": "sladica, sladice",
+      "ex": {
+        "t": "Kaj je za sladico?",
+        "s": "Co je jako dezert?"
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-023",
+      "kind": "word",
+      "t": "potica",
+      "s": "potica (svátečně stočený koláč z kynutého těsta, nejčastěji s ořechovou náplní)",
+      "pos": "noun",
+      "g": "f",
+      "forms": "potica, potice",
+      "ex": {
+        "t": "Za božič vedno pečemo potico.",
+        "s": "Na Vánoce vždycky pečeme potici."
+      },
+      "tags": [
+        "food",
+        "slovenia"
+      ]
+    },
+    {
+      "id": "a1-04-024",
+      "kind": "word",
+      "t": "štruklji",
+      "s": "štruklji (vařené nebo pečené rolky z těsta s náplní, např. s tvarohem)",
+      "pos": "noun",
+      "g": "pl",
+      "forms": "štruklji, štrukljev",
+      "n": "Obvykle v množném čísle; jednotné číslo štrukelj.",
+      "ex": {
+        "t": "Babica dela skutne štruklje.",
+        "s": "Babička dělá tvarohové štruklji."
+      },
+      "tags": [
+        "food",
+        "slovenia"
+      ]
+    },
+    {
+      "id": "a1-04-025",
+      "kind": "word",
+      "t": "kranjska klobasa",
+      "s": "kraňská klobása",
+      "pos": "noun",
+      "g": "f",
+      "forms": "kranjska klobasa, kranjske klobase",
+      "n": "Slavná slovinská uzená klobása, podává se s hořčicí, křenem a chlebem.",
+      "ex": {
+        "t": "Rad bi kranjsko klobaso z gorčico.",
+        "s": "Chtěl bych kraňskou klobásu s hořčicí."
+      },
+      "tags": [
+        "food",
+        "slovenia"
+      ]
+    },
+    {
+      "id": "a1-04-026",
+      "kind": "word",
+      "t": "jota",
+      "s": "jota (hustá polévka z fazolí, kysaného zelí nebo kysané řepy a brambor)",
+      "pos": "noun",
+      "g": "f",
+      "forms": "jota, jote",
+      "ex": {
+        "t": "Pozimi rada jem joto.",
+        "s": "V zimě ráda jím jotu."
+      },
+      "tags": [
+        "food",
+        "slovenia"
+      ]
+    },
+    {
+      "id": "a1-04-027",
+      "kind": "word",
+      "t": "jesti",
+      "s": "jíst",
+      "pos": "verb",
+      "forms": "jesti, jem",
+      "n": "Nepravidelné: jem, ješ, je; jeva, jesta, jesta; jemo, jeste, jedo.",
+      "ex": {
+        "t": "Kaj ješ za zajtrk?",
+        "s": "Co jíš k snídani?"
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-028",
+      "kind": "word",
+      "t": "piti",
+      "s": "pít",
+      "pos": "verb",
+      "forms": "piti, pijem",
+      "ex": {
+        "t": "Zjutraj pijem kavo.",
+        "s": "Ráno piju kávu."
+      },
+      "tags": [
+        "drinks"
+      ]
+    },
+    {
+      "id": "a1-04-029",
+      "kind": "word",
+      "t": "kuhati",
+      "s": "vařit",
+      "pos": "verb",
+      "forms": "kuhati, kuham",
+      "ex": {
+        "t": "Matej rad kuha.",
+        "s": "Matej rád vaří."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-030",
+      "kind": "word",
+      "t": "lačen",
+      "s": "hladový",
+      "pos": "adj",
+      "forms": "lačen, lačna, lačno",
+      "ex": {
+        "t": "Ali si lačen? – Ja, zelo.",
+        "s": "Máš hlad? – Jo, velký."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-031",
+      "kind": "word",
+      "t": "žejen",
+      "s": "žíznivý",
+      "pos": "adj",
+      "forms": "žejen, žejna, žejno",
+      "ex": {
+        "t": "Otroci so žejni.",
+        "s": "Děti mají žízeň."
+      },
+      "tags": [
+        "drinks"
+      ]
+    },
+    {
+      "id": "a1-04-032",
+      "kind": "word",
+      "t": "dober",
+      "s": "dobrý",
+      "pos": "adj",
+      "forms": "dober, dobra, dobro",
+      "ex": {
+        "t": "Ta juha je zelo dobra.",
+        "s": "Ta polévka je moc dobrá."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a1-04-034",
+      "kind": "phrase",
+      "t": "Rad bi …",
+      "s": "Chtěl bych …",
+      "pos": "phrase",
+      "n": "Žena: Rada bi … Za tím následuje 4. pád: Rad bi kavo.",
+      "ex": {
+        "t": "Rada bi kavo z mlekom.",
+        "s": "Chtěla bych kávu s mlékem."
+      },
+      "tags": [
+        "restaurant"
+      ]
+    },
+    {
+      "id": "a1-04-035",
+      "kind": "phrase",
+      "t": "Račun, prosim.",
+      "s": "Účet, prosím. / Zaplatím.",
+      "pos": "phrase",
+      "tags": [
+        "restaurant"
+      ]
+    },
+    {
+      "id": "a1-04-036",
+      "kind": "phrase",
+      "t": "Dober tek!",
+      "s": "Dobrou chuť!",
+      "pos": "phrase",
+      "tags": [
+        "restaurant"
+      ]
+    },
+    {
+      "id": "a1-04-037",
+      "kind": "phrase",
+      "t": "Na zdravje!",
+      "s": "Na zdraví!",
+      "pos": "phrase",
+      "tags": [
+        "restaurant"
+      ]
+    },
+    {
+      "id": "a1-04-038",
+      "kind": "phrase",
+      "t": "Kaj priporočate?",
+      "s": "Co doporučujete?",
+      "pos": "phrase",
+      "tags": [
+        "restaurant"
+      ]
+    },
+    {
+      "id": "a1-04-039",
+      "kind": "phrase",
+      "t": "jedilni list",
+      "s": "jídelní lístek",
+      "pos": "phrase",
+      "ex": {
+        "t": "Ali lahko dobim jedilni list?",
+        "s": "Můžu dostat jídelní lístek?"
+      },
+      "tags": [
+        "restaurant"
+      ]
+    },
+    {
+      "id": "a1-04-040",
+      "kind": "phrase",
+      "t": "Izvolite.",
+      "s": "Prosím (tady máte). / Co si přejete?",
+      "pos": "phrase",
+      "n": "Říká se, když něco podáváš, nebo když tě prodavač vyzývá k objednávce.",
+      "tags": [
+        "restaurant",
+        "shopping"
+      ]
+    },
+    {
+      "id": "a1-04-041",
+      "kind": "word",
+      "t": "trgovina",
+      "s": "obchod",
+      "pos": "noun",
+      "g": "f",
+      "forms": "trgovina, trgovine",
+      "ex": {
+        "t": "Trgovina je odprta do osmih.",
+        "s": "Obchod má otevřeno do osmi."
+      },
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "a1-04-042",
+      "kind": "phrase",
+      "t": "Koliko stane?",
+      "s": "Kolik to stojí?",
+      "pos": "phrase",
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "a1-04-043",
+      "kind": "word",
+      "t": "vrečka",
+      "s": "taška, sáček",
+      "pos": "noun",
+      "g": "f",
+      "forms": "vrečka, vrečke",
+      "ex": {
+        "t": "Ali potrebujete vrečko?",
+        "s": "Potřebujete tašku?"
+      },
+      "tags": [
+        "shopping"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a1-04-g1",
+      "title": "Přítomný čas sloves: typy -am, -im, -em, -jem",
+      "body": [
+        {
+          "p": "Slovinská slovesa se v přítomném čase dělí podle koncovky 1. osoby: **-am** (delati → delam), **-im** (govoriti → govorim), **-em** (pisati → pišem) a **-jem** (piti → pijem). Koncovky jsou pak u všech typů podobné."
+        },
+        {
+          "table": [
+            [
+              "",
+              "delati",
+              "govoriti",
+              "pisati",
+              "piti"
+            ],
+            [
+              "jaz",
+              "delam",
+              "govorim",
+              "pišem",
+              "pijem"
+            ],
+            [
+              "ti",
+              "delaš",
+              "govoriš",
+              "pišeš",
+              "piješ"
+            ],
+            [
+              "on, ona",
+              "dela",
+              "govori",
+              "piše",
+              "pije"
+            ],
+            [
+              "midva",
+              "delava",
+              "govoriva",
+              "piševa",
+              "pijeva"
+            ],
+            [
+              "vidva",
+              "delata",
+              "govorita",
+              "pišeta",
+              "pijeta"
+            ],
+            [
+              "onadva",
+              "delata",
+              "govorita",
+              "pišeta",
+              "pijeta"
+            ],
+            [
+              "mi",
+              "delamo",
+              "govorimo",
+              "pišemo",
+              "pijemo"
+            ],
+            [
+              "vi",
+              "delate",
+              "govorite",
+              "pišete",
+              "pijete"
+            ],
+            [
+              "oni",
+              "delajo",
+              "govorijo",
+              "pišejo",
+              "pijejo"
+            ]
+          ]
+        },
+        {
+          "p": "Nepravidelné **jesti**: jem, ješ, je; jeva, jesta, jesta; jemo, jeste, **jedo**."
+        },
+        {
+          "ex": [
+            [
+              "Delam v Kranju.",
+              "Pracuji v Kranji."
+            ],
+            [
+              "Doma govoriva češko.",
+              "Doma mluvíme (my dva) česky."
+            ],
+            [
+              "Otroci pijejo sok.",
+              "Děti pijí džus."
+            ],
+            [
+              "Mama piše pismo.",
+              "Máma píše dopis."
+            ]
+          ]
+        },
+        {
+          "tip": "Na rozdíl od češtiny: 1. osoba má vždy -m (pišem, pijem – česky píšu, piju), 3. osoba množného čísla končí na **-jo** (delajo, govorijo, pišejo) a duál má koncovky **-va, -ta, -ta**. Kmen v přítomném čase nejde vždy odvodit z infinitivu (pisati → pišem), proto se ho uč s každým slovesem."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-04-g1-d1",
+          "kind": "choice",
+          "prompt": "Jaz ___ v Kranju.",
+          "cs": "Pracuji v Kranji.",
+          "options": [
+            "delam",
+            "dela",
+            "delajo"
+          ],
+          "answer": 0,
+          "explain": "1. osoba jednotného čísla: delam."
+        },
+        {
+          "id": "a1-04-g1-d2",
+          "kind": "fill",
+          "prompt": "Oni ___ slovensko.",
+          "cs": "Oni mluví slovinsky.",
+          "answers": [
+            "govorijo"
+          ],
+          "explain": "3. osoba množného čísla: govorijo."
+        },
+        {
+          "id": "a1-04-g1-d3",
+          "kind": "choice",
+          "prompt": "Kaj ___ za zajtrk?",
+          "cs": "Co piješ k snídani?",
+          "options": [
+            "pijem",
+            "piješ",
+            "pije"
+          ],
+          "answer": 1,
+          "explain": "2. osoba jednotného čísla: piješ."
+        },
+        {
+          "id": "a1-04-g1-d4",
+          "kind": "fill",
+          "prompt": "Midva ___ kavo.",
+          "cs": "My dva pijeme kávu.",
+          "answers": [
+            "pijeva"
+          ],
+          "explain": "Duál, 1. osoba: pijeva."
+        },
+        {
+          "id": "a1-04-g1-d5",
+          "kind": "choice",
+          "prompt": "Mama ___ pismo.",
+          "cs": "Máma píše dopis.",
+          "options": [
+            "pisa",
+            "piše",
+            "pišem"
+          ],
+          "answer": 1,
+          "explain": "Pisati patří k typu -em: piše."
+        },
+        {
+          "id": "a1-04-g1-d6",
+          "kind": "fill",
+          "prompt": "Ali vidva ___ doma? (kuhati)",
+          "cs": "Vaříte (vy dva) doma?",
+          "answers": [
+            "kuhata"
+          ],
+          "explain": "Duál, 2. osoba: kuhata."
+        },
+        {
+          "id": "a1-04-g1-d7",
+          "kind": "order",
+          "words": [
+            "jedo",
+            "Otroci",
+            "kosilo"
+          ],
+          "answer": "Otroci jedo kosilo",
+          "cs": "Děti obědvají."
+        },
+        {
+          "id": "a1-04-g1-d8",
+          "kind": "order",
+          "words": [
+            "govoriva",
+            "Doma",
+            "češko"
+          ],
+          "answer": "Doma govoriva češko",
+          "cs": "Doma mluvíme (my dva) česky."
+        }
+      ]
+    },
+    {
+      "id": "a1-04-g2",
+      "title": "Akuzativ (4. pád) jednotného čísla",
+      "body": [
+        {
+          "p": "4. pád používáš po slovesech jako jesti, piti, imeti, kupiti a po **rad bi**. Tvoří se podobně jako v češtině:"
+        },
+        {
+          "table": [
+            [
+              "rod",
+              "1. pád",
+              "4. pád",
+              "česky"
+            ],
+            [
+              "ženský -a",
+              "kava",
+              "kavo",
+              "kávu"
+            ],
+            [
+              "mužský neživotný",
+              "kruh",
+              "kruh",
+              "chléb"
+            ],
+            [
+              "mužský životný",
+              "brat",
+              "brata",
+              "bratra"
+            ],
+            [
+              "střední",
+              "mleko",
+              "mleko",
+              "mléko"
+            ]
+          ]
+        },
+        {
+          "p": "Přídavná jména se přizpůsobí: dobra kava → **dobro kavo**, dober kruh → **dober kruh**, dober prijatelj → **dobrega prijatelja**."
+        },
+        {
+          "ex": [
+            [
+              "Pijem kavo.",
+              "Piju kávu."
+            ],
+            [
+              "Jem kruh.",
+              "Jím chléb."
+            ],
+            [
+              "Imam brata.",
+              "Mám bratra."
+            ],
+            [
+              "Rada bi kranjsko klobaso.",
+              "Chtěla bych kraňskou klobásu."
+            ]
+          ]
+        },
+        {
+          "tip": "Na rozdíl od češtiny končí ženský rod ve 4. pádě na **-o**, ne na -u: kávu → kavo, vodu → vodo. A pozor: v záporu se používá 2. pád – Ne pijem **kave**. Ne jem **mesa**. (česky nepiju kávu)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-04-g2-d1",
+          "kind": "choice",
+          "prompt": "Pijem ___.",
+          "cs": "Piju kávu.",
+          "options": [
+            "kava",
+            "kavo",
+            "kavu"
+          ],
+          "answer": 1,
+          "explain": "Ženský rod ve 4. pádě: -a → -o."
+        },
+        {
+          "id": "a1-04-g2-d2",
+          "kind": "fill",
+          "prompt": "Rad bi ___ (voda), prosim.",
+          "cs": "Chtěl bych vodu, prosím.",
+          "answers": [
+            "vodo"
+          ],
+          "explain": "Po rad bi následuje 4. pád: vodo."
+        },
+        {
+          "id": "a1-04-g2-d3",
+          "kind": "choice",
+          "prompt": "Jem ___.",
+          "cs": "Jím chléb.",
+          "options": [
+            "kruh",
+            "kruha",
+            "kruho"
+          ],
+          "answer": 0,
+          "explain": "Mužský neživotný rod: 4. pád = 1. pád."
+        },
+        {
+          "id": "a1-04-g2-d4",
+          "kind": "fill",
+          "prompt": "Imam ___ (brat) in sestro.",
+          "cs": "Mám bratra a sestru.",
+          "answers": [
+            "brata"
+          ],
+          "explain": "Mužský životný rod: 4. pád končí na -a, jako v češtině."
+        },
+        {
+          "id": "a1-04-g2-d5",
+          "kind": "choice",
+          "prompt": "Za kosilo imamo ___.",
+          "cs": "K obědu máme hovězí polévku.",
+          "options": [
+            "goveja juha",
+            "govejo juho",
+            "goveje juhe"
+          ],
+          "answer": 1,
+          "explain": "Ženský rod ve 4. pádě: přídavné jméno i podstatné jméno končí na -o."
+        },
+        {
+          "id": "a1-04-g2-d6",
+          "kind": "fill",
+          "prompt": "Ne pijem ___ (kava).",
+          "cs": "Nepiju kávu.",
+          "answers": [
+            "kave"
+          ],
+          "explain": "V záporu se ve slovinštině používá 2. pád: kave."
+        },
+        {
+          "id": "a1-04-g2-d7",
+          "kind": "order",
+          "words": [
+            "kranjsko",
+            "Jem",
+            "klobaso"
+          ],
+          "answer": "Jem kranjsko klobaso",
+          "cs": "Jím kraňskou klobásu."
+        },
+        {
+          "id": "a1-04-g2-d8",
+          "kind": "order",
+          "words": [
+            "bi",
+            "čaj",
+            "Rada",
+            "zeleni"
+          ],
+          "answer": "Rada bi zeleni čaj",
+          "cs": "Chtěla bych zelený čaj."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a1-04-r1",
+      "title": "V kavarni na Bledu",
+      "text": "A: Dober dan! Kaj želite?\nB: Dober dan. Rada bi kavo z mlekom in kozarec vode, prosim.\nA: Seveda. Ali želite tudi kremšnito? Blejska kremšnita je zelo dobra.\nB: Ja, rada. Koliko stane?\nA: Kremšnita stane pet evrov, kava pa dva evra in petdeset centov.\nB: V redu. … Račun, prosim.\nA: Sedem evrov in petdeset centov, prosim.\nB: Izvolite. Hvala!\nA: Hvala vam. Lep dan!",
+      "glossary": [
+        {
+          "t": "kavarna",
+          "s": "kavárna"
+        },
+        {
+          "t": "Kaj želite?",
+          "s": "Co si přejete?"
+        },
+        {
+          "t": "kozarec",
+          "s": "sklenice"
+        },
+        {
+          "t": "kremšnita",
+          "s": "krémový řez (blejská specialita)"
+        },
+        {
+          "t": "v redu",
+          "s": "v pořádku, dobře"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kaj pije gospa?",
+          "options": [
+            "Čaj",
+            "Kavo z mlekom",
+            "Pivo"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Koliko stane kremšnita?",
+          "options": [
+            "Dva evra",
+            "Pet evrov",
+            "Sedem evrov"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Koliko je račun?",
+          "options": [
+            "5 evrov",
+            "7,50 evra",
+            "2 evra"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "A: Dobrý den! Co si přejete?\nB: Dobrý den. Chtěla bych kávu s mlékem a sklenici vody, prosím.\nA: Samozřejmě. Dáte si i krémový řez? Blejský krémový řez je moc dobrý.\nB: Ano, ráda. Kolik stojí?\nA: Krémový řez stojí pět eur a káva dvě eura padesát.\nB: Dobře. … Zaplatím, prosím.\nA: Sedm eur padesát, prosím.\nB: Tady máte. Děkuji!\nA: Děkuji vám. Hezký den!"
+    },
+    {
+      "id": "a1-04-r2",
+      "title": "Nedeljsko kosilo",
+      "text": "V nedeljo gresta Jana in Matej z otrokoma na kosilo k Matejevim staršem na Bled. Matejeva mama dobro kuha. Najprej je goveja juha, potem pa pečenka s krompirjem in solata. Oče pije vino, otroci pijejo sok, Jana pa vodo. Za sladico je potica z orehi. Jana ima potico zelo rada. Tašča reče: »Jej, Jana, še en kos!« Jana se smeje: »Hvala, ampak nisem več lačna.«",
+      "glossary": [
+        {
+          "t": "z otrokoma",
+          "s": "s (oběma) dětmi"
+        },
+        {
+          "t": "k Matejevim staršem",
+          "s": "k Matejovým rodičům"
+        },
+        {
+          "t": "pečenka",
+          "s": "pečeně"
+        },
+        {
+          "t": "orehi",
+          "s": "ořechy"
+        },
+        {
+          "t": "tašča",
+          "s": "tchyně"
+        },
+        {
+          "t": "Jej!",
+          "s": "Jez!"
+        },
+        {
+          "t": "kos",
+          "s": "kus"
+        },
+        {
+          "t": "ne … več",
+          "s": "už ne"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kje je kosilo?",
+          "options": [
+            "Na Bledu",
+            "V Kranju",
+            "V Radovljici"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kaj pijejo otroci?",
+          "options": [
+            "Vino",
+            "Sok",
+            "Vodo"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kaj je za sladico?",
+          "options": [
+            "Štruklji",
+            "Potica",
+            "Kremšnita"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Ali je Jana še lačna?",
+          "options": [
+            "Da, je.",
+            "Ne, ni."
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "V neděli jedou Jana a Matej s dětmi na oběd k Matejovým rodičům na Bled. Matejova maminka dobře vaří. Nejdřív je hovězí polévka, potom pečeně s bramborami a salát. Táta pije víno, děti pijí džus a Jana vodu. Jako dezert je potica s ořechy. Jana má poticu moc ráda. Tchyně říká: „Jez, Jano, ještě jeden kousek!“ Jana se směje: „Děkuji, ale už nemám hlad.“"
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a1-04-s1",
+      "task": "Jsi v kavárně v Radovljici. Objednej si pití a něco k jídlu, zeptej se na cenu a požádej o účet.",
+      "useful": [
+        "Rad/rada bi …",
+        "Kaj priporočate?",
+        "Koliko stane?",
+        "Račun, prosim."
+      ],
+      "model": "Dober dan! Rada bi čaj in kos potice, prosim. Kaj še priporočate? Koliko stane potica? Hvala. … Račun, prosim."
+    },
+    {
+      "id": "a1-04-s2",
+      "task": "Řekni, co obvykle jíš a piješ k snídani, k obědu a k večeři. (5–6 vět)",
+      "useful": [
+        "Za zajtrk jem …",
+        "Za kosilo …",
+        "Zvečer pijem …",
+        "Ne jem …"
+      ],
+      "model": "Za zajtrk jem kruh s sirom in pijem kavo. Za kosilo jem juho in meso s krompirjem. Zvečer jem samo solato ali sadje. Pijem veliko vode. Ne pijem piva."
+    },
+    {
+      "id": "a1-04-s3",
+      "task": "V obchodě v Kranji: kup chléb, mléko a sýr, zeptej se na cenu a odmítni tašku.",
+      "useful": [
+        "Rad/rada bi …",
+        "Ali imate …?",
+        "Koliko stane?",
+        "Vrečke ne potrebujem."
+      ],
+      "model": "Dober dan. Rada bi en kruh in liter mleka. Ali imate tudi domači sir? Koliko stane? Ne, vrečke ne potrebujem, hvala."
+    }
+  ]
+}

@@ -1,0 +1,1049 @@
+{
+  "id": "a2-09",
+  "level": "A2",
+  "order": 19,
+  "title": {
+    "t": "Čustva in mnenje",
+    "s": "Pocity a názory"
+  },
+  "intro": "Naučíš se říct, jak se cítíš, vyjádřit názor, souhlasit i nesouhlasit a zdůvodnit to. Z gramatiky procvičíš vedlejší věty s da, ker, ko, če a vztažné zájmeno ki – pozor na falešné přátele „da“ a „že“.",
+  "items": [
+    {
+      "id": "a2-09-001",
+      "kind": "word",
+      "t": "čustvo",
+      "s": "cit, emoce",
+      "pos": "noun",
+      "g": "n",
+      "forms": "čustvo, čustva",
+      "ex": {
+        "t": "Težko govorim o svojih čustvih.",
+        "s": "Těžko mluvím o svých citech."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-002",
+      "kind": "word",
+      "t": "vesel",
+      "s": "veselý, rád (že…)",
+      "pos": "adj",
+      "forms": "vesel, vesela, veselo",
+      "ex": {
+        "t": "Vesela sem, da si prišla.",
+        "s": "Jsem ráda, že jsi přišla."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-003",
+      "kind": "word",
+      "t": "žalosten",
+      "s": "smutný",
+      "pos": "adj",
+      "forms": "žalosten, žalostna, žalostno",
+      "ex": {
+        "t": "Otrok je žalosten, ker je izgubil igračo.",
+        "s": "Dítě je smutné, protože ztratilo hračku."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-004",
+      "kind": "word",
+      "t": "jezen",
+      "s": "naštvaný, rozzlobený",
+      "pos": "adj",
+      "forms": "jezen, jezna, jezno",
+      "n": "jezen na koga = naštvaný na koho.",
+      "ex": {
+        "t": "Šef je jezen name, ker sem zamudila.",
+        "s": "Šéf je na mě naštvaný, protože jsem přišla pozdě."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-006",
+      "kind": "word",
+      "t": "zaskrbljen",
+      "s": "ustaraný, znepokojený",
+      "pos": "adj",
+      "forms": "zaskrbljen, zaskrbljena, zaskrbljeno",
+      "ex": {
+        "t": "Mama je zaskrbljena, ker sin še ni prišel domov.",
+        "s": "Maminka má starost, protože syn ještě nepřišel domů."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-007",
+      "kind": "word",
+      "t": "skrb",
+      "s": "starost, obava; péče",
+      "pos": "noun",
+      "g": "f",
+      "forms": "skrb, skrbi",
+      "n": "České „starost“ (obava) je slovinsky skrb.",
+      "ex": {
+        "t": "Imam veliko skrbi zaradi službe.",
+        "s": "Mám hodně starostí kvůli práci."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-009",
+      "kind": "word",
+      "t": "skrbeti",
+      "s": "dělat si starosti; starat se (o)",
+      "pos": "verb",
+      "forms": "skrbeti, skrbim",
+      "n": "Skrbi me = dělám si starosti. Skrbeti za otroke = starat se o děti.",
+      "ex": {
+        "t": "Skrbi me, ker hči ne odgovarja na telefon.",
+        "s": "Dělám si starosti, protože dcera nebere telefon."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-010",
+      "kind": "word",
+      "t": "bati se",
+      "s": "bát se",
+      "pos": "verb",
+      "forms": "bati se, bojim se",
+      "n": "S 2. pádem jako v češtině: bojim se psov.",
+      "ex": {
+        "t": "Hčerka se boji psov.",
+        "s": "Dcera se bojí psů."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-011",
+      "kind": "word",
+      "t": "srečen",
+      "s": "šťastný",
+      "pos": "adj",
+      "forms": "srečen, srečna, srečno",
+      "ex": {
+        "t": "V Radovljici sem zelo srečna.",
+        "s": "V Radovljici jsem velmi šťastná."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-012",
+      "kind": "word",
+      "t": "nervozen",
+      "s": "nervózní",
+      "pos": "adj",
+      "forms": "nervozen, nervozna, nervozno",
+      "ex": {
+        "t": "Pred izpitom sem bila zelo nervozna.",
+        "s": "Před zkouškou jsem byla velmi nervózní."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-013",
+      "kind": "word",
+      "t": "presenečen",
+      "s": "překvapený",
+      "pos": "adj",
+      "forms": "presenečen, presenečena, presenečeno",
+      "ex": {
+        "t": "Bila sem presenečena, ko sem ga videla.",
+        "s": "Byla jsem překvapená, když jsem ho uviděla."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-014",
+      "kind": "word",
+      "t": "razočaran",
+      "s": "zklamaný",
+      "pos": "adj",
+      "forms": "razočaran, razočarana, razočarano",
+      "n": "razočaran nad čim = zklamaný čím.",
+      "ex": {
+        "t": "Razočaran sem nad tem filmom.",
+        "s": "Jsem zklamaný tím filmem."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-015",
+      "kind": "word",
+      "t": "ponosen",
+      "s": "hrdý",
+      "pos": "adj",
+      "forms": "ponosen, ponosna, ponosno",
+      "ex": {
+        "t": "Ponosna sem na svojo hčerko.",
+        "s": "Jsem hrdá na svou dceru."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-017",
+      "kind": "word",
+      "t": "mnenje",
+      "s": "názor",
+      "pos": "noun",
+      "g": "n",
+      "forms": "mnenje, mnenja",
+      "ex": {
+        "t": "Kakšno je tvoje mnenje?",
+        "s": "Jaký je tvůj názor?"
+      },
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "a2-09-018",
+      "kind": "word",
+      "t": "misliti",
+      "s": "myslet",
+      "pos": "verb",
+      "forms": "misliti, mislim",
+      "ex": {
+        "t": "Mislim, da bo jutri deževalo.",
+        "s": "Myslím, že zítra bude pršet."
+      },
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "a2-09-019",
+      "kind": "word",
+      "t": "strinjati se",
+      "s": "souhlasit",
+      "pos": "verb",
+      "forms": "strinjati se, strinjam se",
+      "ex": {
+        "t": "Popolnoma se strinjam s teboj.",
+        "s": "Naprosto s tebou souhlasím."
+      },
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "a2-09-020",
+      "kind": "word",
+      "t": "upati",
+      "s": "doufat",
+      "pos": "verb",
+      "forms": "upati, upam",
+      "n": "upati si = odvážit se.",
+      "ex": {
+        "t": "Upam, da se kmalu vidiva.",
+        "s": "Doufám, že se brzy uvidíme."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-021",
+      "kind": "word",
+      "t": "veseliti se",
+      "s": "těšit se (na)",
+      "pos": "verb",
+      "forms": "veseliti se, veselim se",
+      "n": "Na rozdíl od češtiny bez předložky a s 2. pádem: veselim se počitnic (těším se na prázdniny).",
+      "ex": {
+        "t": "Že zdaj se veselim poletja.",
+        "s": "Už teď se těším na léto."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-022",
+      "kind": "word",
+      "t": "jeziti se",
+      "s": "zlobit se, vztekat se",
+      "pos": "verb",
+      "forms": "jeziti se, jezim se",
+      "ex": {
+        "t": "Ne jezi se, saj ni nič hudega.",
+        "s": "Nezlob se, vždyť se nic nestalo."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-023",
+      "kind": "word",
+      "t": "smejati se",
+      "s": "smát se",
+      "pos": "verb",
+      "forms": "smejati se, smejem se",
+      "ex": {
+        "t": "Zakaj se smeješ?",
+        "s": "Proč se směješ?"
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-024",
+      "kind": "word",
+      "t": "jokati",
+      "s": "plakat",
+      "pos": "verb",
+      "forms": "jokati, jokam",
+      "ex": {
+        "t": "Dojenček je jokal vso noč.",
+        "s": "Miminko plakalo celou noc."
+      },
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-025",
+      "kind": "word",
+      "t": "razlog",
+      "s": "důvod",
+      "pos": "noun",
+      "g": "m",
+      "forms": "razlog, razloga",
+      "ex": {
+        "t": "Kaj je razlog za to odločitev?",
+        "s": "Jaký je důvod tohoto rozhodnutí?"
+      },
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "a2-09-026",
+      "kind": "word",
+      "t": "prepričan",
+      "s": "přesvědčený, jistý",
+      "pos": "adj",
+      "forms": "prepričan, prepričana, prepričano",
+      "ex": {
+        "t": "Prepričana sem, da imaš prav.",
+        "s": "Jsem si jistá, že máš pravdu."
+      },
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "a2-09-028",
+      "kind": "word",
+      "t": "ker",
+      "s": "protože",
+      "pos": "conj",
+      "ex": {
+        "t": "Ne pridem, ker sem bolna.",
+        "s": "Nepřijdu, protože jsem nemocná."
+      },
+      "tags": [
+        "conjunction"
+      ]
+    },
+    {
+      "id": "a2-09-029",
+      "kind": "word",
+      "t": "ko",
+      "s": "když (časově), až",
+      "pos": "conj",
+      "ex": {
+        "t": "Ko pridem domov, skuham večerjo.",
+        "s": "Až přijdu domů, uvařím večeři."
+      },
+      "tags": [
+        "conjunction"
+      ]
+    },
+    {
+      "id": "a2-09-030",
+      "kind": "word",
+      "t": "če",
+      "s": "jestli, když, pokud (podmínka)",
+      "pos": "conj",
+      "ex": {
+        "t": "Če bo lepo vreme, gremo na Bled.",
+        "s": "Jestli bude hezky, pojedeme na Bled."
+      },
+      "tags": [
+        "conjunction"
+      ]
+    },
+    {
+      "id": "a2-09-031",
+      "kind": "word",
+      "t": "zato",
+      "s": "proto, a tak",
+      "pos": "adv",
+      "ex": {
+        "t": "Bila sem utrujena, zato sem šla zgodaj spat.",
+        "s": "Byla jsem unavená, a tak jsem šla brzy spát."
+      },
+      "tags": [
+        "conjunction"
+      ]
+    },
+    {
+      "id": "a2-09-032",
+      "kind": "word",
+      "t": "že",
+      "s": "už, již",
+      "pos": "adv",
+      "ex": {
+        "t": "Ali si že jedla?",
+        "s": "Už jsi jedla?"
+      },
+      "ff": {
+        "cs": "že",
+        "cs_means": "da"
+      },
+      "tags": [
+        "false-friend"
+      ]
+    },
+    {
+      "id": "a2-09-033",
+      "kind": "word",
+      "t": "ali",
+      "s": "nebo; tázací částice (zda)",
+      "pos": "conj",
+      "ex": {
+        "t": "Ali greš z nami ali ostaneš doma?",
+        "s": "Jdeš s námi, nebo zůstaneš doma?"
+      },
+      "ff": {
+        "cs": "ale",
+        "cs_means": "ampak"
+      },
+      "tags": [
+        "false-friend"
+      ]
+    },
+    {
+      "id": "a2-09-034",
+      "kind": "word",
+      "t": "vendar",
+      "s": "ale, avšak, přesto",
+      "pos": "conj",
+      "ex": {
+        "t": "Utrujena sem, vendar bom prišla.",
+        "s": "Jsem unavená, ale přijdu."
+      },
+      "tags": [
+        "conjunction"
+      ]
+    },
+    {
+      "id": "a2-09-035",
+      "kind": "phrase",
+      "t": "Imaš prav.",
+      "s": "Máš pravdu.",
+      "pos": "phrase",
+      "alt": [
+        "Prav imaš."
+      ],
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "a2-09-036",
+      "kind": "phrase",
+      "t": "Ne strinjam se.",
+      "s": "Nesouhlasím.",
+      "pos": "phrase",
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "a2-09-037",
+      "kind": "phrase",
+      "t": "po mojem mnenju",
+      "s": "podle mého názoru",
+      "pos": "phrase",
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "a2-09-038",
+      "kind": "phrase",
+      "t": "Zdi se mi, da …",
+      "s": "Zdá se mi, že …",
+      "pos": "phrase",
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "a2-09-039",
+      "kind": "phrase",
+      "t": "Žal mi je.",
+      "s": "Je mi líto.",
+      "pos": "phrase",
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-041",
+      "kind": "phrase",
+      "t": "Strah me je.",
+      "s": "Bojím se. / Mám strach.",
+      "pos": "phrase",
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-042",
+      "kind": "phrase",
+      "t": "Kaj je narobe?",
+      "s": "Co se děje? Co je špatně?",
+      "pos": "phrase",
+      "tags": [
+        "feelings"
+      ]
+    },
+    {
+      "id": "a2-09-043",
+      "kind": "phrase",
+      "t": "Brez skrbi!",
+      "s": "Bez obav! Neboj se!",
+      "pos": "phrase",
+      "tags": [
+        "feelings"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a2-09-g1",
+      "title": "Vedlejší věty: da, ker, ko, če",
+      "body": [
+        {
+          "p": "Vedlejší věty fungují jako v češtině a vždy se oddělují **čárkou**. Hlavní spojky:"
+        },
+        {
+          "table": [
+            [
+              "slovinsky",
+              "česky",
+              "příklad"
+            ],
+            [
+              "da",
+              "že",
+              "Mislim, da ima prav."
+            ],
+            [
+              "ker",
+              "protože",
+              "Ne pridem, ker sem bolna."
+            ],
+            [
+              "ko",
+              "když (časově), až",
+              "Ko pridem domov, te pokličem."
+            ],
+            [
+              "če",
+              "když, jestli, pokud (podmínka)",
+              "Če bo lepo vreme, gremo na Bled."
+            ],
+            [
+              "ali",
+              "jestli, zda (nepřímá otázka)",
+              "Ne vem, ali bo prišel."
+            ]
+          ]
+        },
+        {
+          "p": "České **když** se ve slovinštině dělí na dvě spojky: **ko** pro čas (Ko sem bila majhna … = Když jsem byla malá …) a **če** pro podmínku (Če imaš čas, pridi. = Když máš čas, přijď.)."
+        },
+        {
+          "ex": [
+            [
+              "Vesela sem, da si prišla.",
+              "Jsem ráda, že jsi přišla."
+            ],
+            [
+              "Ko bom prišla domov, te bom poklicala.",
+              "Až přijdu domů, zavolám ti."
+            ],
+            [
+              "Če bo deževalo, ostanemo doma.",
+              "Jestli bude pršet, zůstaneme doma."
+            ]
+          ]
+        },
+        {
+          "tip": "Falešný přítel: slovinské **že** znamená „už“! Česká věta „Myslím, že…“ je slovinsky **Mislim, da …**. V nepřímé otázce je spisovně **ali** (Ne vem, ali pride); hovorově se říká i „če“."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-09-g1-d1",
+          "kind": "choice",
+          "prompt": "Mislim, ___ ima prav.",
+          "cs": "Myslím, že má pravdu.",
+          "options": [
+            "da",
+            "že",
+            "ker"
+          ],
+          "answer": 0,
+          "explain": "České „že“ = slovinské „da“. Slovinské „že“ znamená „už“."
+        },
+        {
+          "id": "a2-09-g1-d2",
+          "kind": "choice",
+          "prompt": "Danes ne pridem, ___ sem bolna.",
+          "cs": "Dnes nepřijdu, protože jsem nemocná.",
+          "options": [
+            "ker",
+            "ko",
+            "če"
+          ],
+          "answer": 0,
+          "explain": "Důvod: ker = protože."
+        },
+        {
+          "id": "a2-09-g1-d3",
+          "kind": "choice",
+          "prompt": "___ pridem domov, skuham večerjo.",
+          "cs": "Až přijdu domů, uvařím večeři.",
+          "options": [
+            "Ko",
+            "Če",
+            "Da"
+          ],
+          "answer": 0,
+          "explain": "Časové „když / až“ = ko."
+        },
+        {
+          "id": "a2-09-g1-d4",
+          "kind": "fill",
+          "prompt": "___ bo jutri lepo vreme, gremo na Bled.",
+          "cs": "Jestli bude zítra hezky, pojedeme na Bled.",
+          "answers": [
+            "če",
+            "Če"
+          ],
+          "explain": "Podmínka: če = jestli, když."
+        },
+        {
+          "id": "a2-09-g1-d5",
+          "kind": "fill",
+          "prompt": "Vesela sem, ___ si prišel.",
+          "cs": "Jsem ráda, že jsi přišel.",
+          "answers": [
+            "da"
+          ],
+          "explain": "da = že (spojka)."
+        },
+        {
+          "id": "a2-09-g1-d6",
+          "kind": "order",
+          "words": [
+            "Mislim,",
+            "da",
+            "bo",
+            "jutri",
+            "deževalo"
+          ],
+          "answer": "Mislim, da bo jutri deževalo",
+          "cs": "Myslím, že zítra bude pršet."
+        },
+        {
+          "id": "a2-09-g1-d7",
+          "kind": "order",
+          "words": [
+            "Ostala",
+            "sem",
+            "doma,",
+            "ker",
+            "sem",
+            "bila",
+            "utrujena"
+          ],
+          "answer": "Ostala sem doma, ker sem bila utrujena",
+          "cs": "Zůstala jsem doma, protože jsem byla unavená."
+        },
+        {
+          "id": "a2-09-g1-d8",
+          "kind": "choice",
+          "prompt": "Ne vem, ___ bo prišel.",
+          "cs": "Nevím, jestli přijde.",
+          "options": [
+            "ali",
+            "da",
+            "ker"
+          ],
+          "answer": 0,
+          "explain": "Nepřímá otázka (jestli, zda): spisovně ali."
+        }
+      ]
+    },
+    {
+      "id": "a2-09-g2",
+      "title": "Vztažné zájmeno „ki“",
+      "body": [
+        {
+          "p": "Slovinské **ki** odpovídá českému **který / jenž**, ale **nemění tvar**. Pád se vyjádří krátkým osobním zájmenem ve vedlejší větě (jo, ga, mu, jih …)."
+        },
+        {
+          "table": [
+            [
+              "česky",
+              "slovinsky"
+            ],
+            [
+              "žena, která bydlí v Kranji",
+              "ženska, ki živi v Kranju"
+            ],
+            [
+              "kniha, kterou čtu",
+              "knjiga, ki jo berem"
+            ],
+            [
+              "kamarád, kterému pomáhám",
+              "prijatelj, ki mu pomagam"
+            ],
+            [
+              "film, který jsme viděli",
+              "film, ki smo ga videli"
+            ],
+            [
+              "dům, ve kterém bydlím",
+              "hiša, v kateri živim"
+            ],
+            [
+              "kolega, se kterým pracuji",
+              "sodelavec, s katerim delam"
+            ]
+          ]
+        },
+        {
+          "p": "Po **předložce** se místo ki používá skloňované **kateri, katera, katero**: hiša, v kateri živim; mesto, v katerem sem se rodila."
+        },
+        {
+          "ex": [
+            [
+              "To je človek, ki živi v Radovljici.",
+              "To je člověk, který bydlí v Radovljici."
+            ],
+            [
+              "Knjiga, ki jo berem, je zanimiva.",
+              "Kniha, kterou čtu, je zajímavá."
+            ],
+            [
+              "Hiša, v kateri živim, je stara.",
+              "Dům, ve kterém bydlím, je starý."
+            ]
+          ]
+        },
+        {
+          "tip": "Příklonky stojí hned za ki ve správném pořadí: film, ki **smo ga** videli (ne „ki ga smo“)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-09-g2-d1",
+          "kind": "choice",
+          "prompt": "To je ženska, ___ živi v Kranju.",
+          "cs": "To je žena, která bydlí v Kranji.",
+          "options": [
+            "ki",
+            "kateri",
+            "ko"
+          ],
+          "answer": 0,
+          "explain": "Bez předložky: ki."
+        },
+        {
+          "id": "a2-09-g2-d2",
+          "kind": "choice",
+          "prompt": "Knjiga, ki ___ berem, je zanimiva.",
+          "cs": "Kniha, kterou čtu, je zajímavá.",
+          "options": [
+            "jo",
+            "ga",
+            "jih"
+          ],
+          "answer": 0,
+          "explain": "Knjiga je ženského rodu, 4. pád: jo."
+        },
+        {
+          "id": "a2-09-g2-d3",
+          "kind": "fill",
+          "prompt": "Hiša, v ___ živim, je stara.",
+          "cs": "Dům, ve kterém bydlím, je starý.",
+          "answers": [
+            "kateri"
+          ],
+          "explain": "Po předložce: kateri (hiša je ženského rodu, 6. pád)."
+        },
+        {
+          "id": "a2-09-g2-d4",
+          "kind": "fill",
+          "prompt": "Film, ki sva ___ gledala, je bil dober.",
+          "cs": "Film, na který jsme se (my dva) dívali, byl dobrý.",
+          "answers": [
+            "ga"
+          ],
+          "explain": "Film je mužského rodu, 4. pád: ga. Pořadí: ki sva ga."
+        },
+        {
+          "id": "a2-09-g2-d5",
+          "kind": "order",
+          "words": [
+            "Prijatelj,",
+            "ki",
+            "mu",
+            "pomagam,",
+            "je",
+            "bolan"
+          ],
+          "answer": "Prijatelj, ki mu pomagam, je bolan",
+          "cs": "Kamarád, kterému pomáhám, je nemocný."
+        },
+        {
+          "id": "a2-09-g2-d6",
+          "kind": "choice",
+          "prompt": "Sodelavec, s ___ delam, je z Bleda.",
+          "cs": "Kolega, se kterým pracuji, je z Bledu.",
+          "options": [
+            "katerim",
+            "ki",
+            "kateri"
+          ],
+          "answer": 0,
+          "explain": "Po předložce s: katerim (7. pád mužského rodu)."
+        },
+        {
+          "id": "a2-09-g2-d7",
+          "kind": "fill",
+          "prompt": "Ljudje, ki ___ (živeti) na Gorenjskem, radi hodijo v hribe.",
+          "cs": "Lidé, kteří žijí na Gorenjsku, rádi chodí na hory.",
+          "answers": [
+            "živijo"
+          ],
+          "explain": "3. osoba množného čísla: živijo."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a2-09-r1",
+      "title": "Promet na Bledu",
+      "text": "A: Ana, zakaj si tako jezna?\nB: Ker sem danes potrebovala eno uro od Radovljice do Bleda. Poleti je povsod preveč turistov in avtomobilov.\nA: Razumem te, ampak mislim, da je turizem za Bled pomemben. Veliko ljudi ima zaradi njega delo.\nB: Imaš prav, Petra, vendar domačini ne morejo normalno živeti. Stanovanja so predraga, ker jih veliko oddajajo turistom.\nA: To je res. Zdi se mi, da bi morali turisti več uporabljati avtobuse in vlake.\nB: Strinjam se. Če bi bilo več avtobusov, bi bilo manj prometa.\nA: Ko bom jaz županja, bom to uredila!\nB: Potem bom zagotovo glasovala zate. Ampak do takrat se bom na Bled raje vozila s kolesom.",
+      "glossary": [
+        {
+          "t": "domačin",
+          "s": "místní obyvatel"
+        },
+        {
+          "t": "oddajati",
+          "s": "pronajímat"
+        },
+        {
+          "t": "promet",
+          "s": "doprava, provoz"
+        },
+        {
+          "t": "županja",
+          "s": "starostka"
+        },
+        {
+          "t": "glasovati",
+          "s": "hlasovat, volit"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Zakaj je Ana jezna?",
+          "options": [
+            "Ker je bila dolgo v prometu",
+            "Ker je bolna",
+            "Ker ni dobila službe"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kaj misli Petra o turizmu?",
+          "options": [
+            "Da je za Bled pomemben",
+            "Da je nepotreben",
+            "Da ga je premalo"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "S čim se strinjata?",
+          "options": [
+            "Da bi turisti morali več uporabljati avtobuse in vlake",
+            "Da bi morali zapreti Bled",
+            "Da je stanovanj dovolj"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kako se bo Ana vozila na Bled?",
+          "options": [
+            "Z avtom",
+            "S kolesom",
+            "Z vlakom"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "A: Ano, proč jsi tak naštvaná?\nB: Protože mi dnes cesta z Radovljice na Bled trvala hodinu. V létě je všude příliš mnoho turistů a aut.\nA: Chápu tě, ale myslím, že turismus je pro Bled důležitý. Hodně lidí díky němu má práci.\nB: Máš pravdu, Petro, ale místní nemůžou normálně žít. Byty jsou příliš drahé, protože hodně z nich pronajímají turistům.\nA: To je pravda. Zdá se mi, že by turisté měli víc jezdit autobusy a vlaky.\nB: Souhlasím. Kdyby bylo víc autobusů, byl by menší provoz.\nA: Až budu starostka, zařídím to!\nB: Pak pro tebe určitě budu hlasovat. Ale do té doby budu na Bled raději jezdit na kole."
+    },
+    {
+      "id": "a2-09-r2",
+      "title": "Prvo leto v Sloveniji",
+      "text": "Tereza je iz Brna. Pred enim letom se je preselila v Radovljico, ker je njen mož dobil službo v Kranju. Na začetku je bila zelo zaskrbljena. Mislila je, da se ne bo nikoli naučila slovenščine in da ne bo našla prijateljev. Ko je šla prvič sama v trgovino, ni razumela prodajalke in sram jo je bilo. Potem se je vpisala na tečaj, ki ga vodi prijazna učiteljica Mojca. Zdaj je veliko bolj vesela. Pravi, da je slovenščina podobna češčini, vendar nekatere besede pomenijo nekaj čisto drugega. Še vedno jo včasih skrbi, ker ne razume gorenjskega narečja. Ampak ko gre ob koncu tedna v hribe in vidi Triglav, je srečna. »Če bom vsak dan vadila, bom kmalu govorila kot domačinka,« pravi z nasmehom.",
+      "glossary": [
+        {
+          "t": "preseliti se",
+          "s": "přestěhovat se"
+        },
+        {
+          "t": "sram jo je bilo",
+          "s": "styděla se"
+        },
+        {
+          "t": "vpisati se",
+          "s": "zapsat se"
+        },
+        {
+          "t": "narečje",
+          "s": "nářečí"
+        },
+        {
+          "t": "vaditi",
+          "s": "cvičit, procvičovat"
+        },
+        {
+          "t": "nasmeh",
+          "s": "úsměv"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Zakaj se je Tereza preselila v Radovljico?",
+          "options": [
+            "Ker je mož dobil službo v Kranju",
+            "Ker je študirala v Ljubljani",
+            "Ker ima rada gore"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kako se je počutila na začetku?",
+          "options": [
+            "Vesela",
+            "Zaskrbljena",
+            "Jezna"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kdo vodi tečaj?",
+          "options": [
+            "Njen mož",
+            "Učiteljica Mojca",
+            "Prodajalka"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kdaj je Tereza srečna?",
+          "options": [
+            "Ko gre v hribe in vidi Triglav",
+            "Ko ne razume narečja",
+            "Ko je v trgovini"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "Tereza je z Brna. Před rokem se přestěhovala do Radovljice, protože její manžel dostal práci v Kranji. Na začátku měla velké obavy. Myslela si, že se nikdy nenaučí slovinsky a že si nenajde přátele. Když šla poprvé sama do obchodu, nerozuměla prodavačce a styděla se. Pak se zapsala do kurzu, který vede milá učitelka Mojca. Teď je mnohem veselejší. Říká, že slovinština je podobná češtině, ale některá slova znamenají něco úplně jiného. Pořád si občas dělá starosti, protože nerozumí gorenjskému nářečí. Ale když jde o víkendu na hory a vidí Triglav, je šťastná. „Když budu každý den cvičit, brzy budu mluvit jako místní,“ říká s úsměvem."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a2-09-s1",
+      "task": "Řekni, jak se dnes cítíš a proč. Použij aspoň dvakrát „ker“ a jednou „ko“. (4–5 vět)",
+      "useful": [
+        "Danes sem …, ker …",
+        "Ko sem prišla domov, …",
+        "Skrbi me, ker …",
+        "Veselim se …"
+      ],
+      "model": "Danes sem malo utrujena, ker sem slabo spala. Ampak sem tudi vesela, ker je petek. Ko sem zjutraj prišla v službo, me je šefica pohvalila. Veselim se vikenda, ker gremo na Bled."
+    },
+    {
+      "id": "a2-09-s2",
+      "task": "Vyjádři názor: Je lepší bydlet ve městě, nebo na vesnici? Uveď dva důvody a reaguj na opačný názor. (5–6 vět)",
+      "useful": [
+        "Mislim, da …",
+        "Po mojem mnenju …",
+        "Imaš prav, vendar …",
+        "Ne strinjam se, ker …",
+        "Če …"
+      ],
+      "model": "Po mojem mnenju je bolje živeti na vasi. Mislim, da je tam življenje bolj mirno in zdravo. Imaš prav, da je v mestu več služb, vendar je tam tudi veliko prometa. Če imaš otroke, je vas boljša, ker se lahko igrajo zunaj."
+    },
+    {
+      "id": "a2-09-s3",
+      "task": "Popiš člověka, kterého obdivuješ nebo máš ráda. Použij aspoň dvakrát „ki“. (4–5 vět)",
+      "useful": [
+        "To je človek, ki …",
+        "Ima prijateljico, ki jo …",
+        "Živi v hiši, v kateri …",
+        "Ponosna sem na …"
+      ],
+      "model": "Najbolj občudujem svojo babico, ki živi v Brnu. To je ženska, ki nikoli ni jezna. Živi v stari hiši, v kateri sem preživela otroštvo. Ima vrt, ki ga ima zelo rada. Ponosna sem nanjo."
+    }
+  ]
+}

@@ -1,0 +1,1084 @@
+{
+  "id": "a2-01",
+  "level": "A2",
+  "order": 11,
+  "title": {
+    "t": "Kaj si delal včeraj?",
+    "s": "Co jsi dělal včera?"
+  },
+  "intro": "Vyprávění o tom, co se stalo: víkend, výlety, návštěvy. Hlavní rozdíl oproti češtině: slovinský minulý čas má pomocné sloveso vždy, i ve 3. osobě (on je delal = on dělal). Naučíš se také zápor (nisem bil) a otázky v minulém čase.",
+  "items": [
+    {
+      "id": "a2-01-002",
+      "kind": "word",
+      "t": "predvčerajšnjim",
+      "s": "předevčírem",
+      "pos": "adv",
+      "ex": {
+        "t": "Predvčerajšnjim je snežilo.",
+        "s": "Předevčírem sněžilo."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a2-01-003",
+      "kind": "word",
+      "t": "lani",
+      "s": "loni",
+      "pos": "adv",
+      "ex": {
+        "t": "Lani smo bili na morju na Hrvaškem.",
+        "s": "Loni jsme byli u moře v Chorvatsku."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a2-01-004",
+      "kind": "word",
+      "t": "prejšnji",
+      "s": "minulý, předchozí",
+      "pos": "adj",
+      "forms": "prejšnji, prejšnja, prejšnje",
+      "ex": {
+        "t": "Prejšnji teden sem bil bolan.",
+        "s": "Minulý týden jsem byl nemocný."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a2-01-005",
+      "kind": "word",
+      "t": "pred",
+      "s": "před (časově)",
+      "pos": "prep",
+      "n": "Časově se 7. pádem: pred enim tednom, pred tremi dnevi, pred dvema letoma (duál).",
+      "ex": {
+        "t": "Pred dvema letoma sva se preselila v Radovljico.",
+        "s": "Před dvěma lety jsme se (my dva) přestěhovali do Radovljice."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a2-01-006",
+      "kind": "word",
+      "t": "vikend",
+      "s": "víkend",
+      "pos": "noun",
+      "g": "m",
+      "forms": "vikend, vikenda",
+      "ex": {
+        "t": "Ta vikend sem bila doma.",
+        "s": "Tento víkend jsem byla doma."
+      },
+      "tags": [
+        "leisure"
+      ]
+    },
+    {
+      "id": "a2-01-007",
+      "kind": "word",
+      "t": "izlet",
+      "s": "výlet",
+      "pos": "noun",
+      "g": "m",
+      "forms": "izlet, izleta",
+      "ex": {
+        "t": "V soboto smo šli na izlet na Vogel.",
+        "s": "V sobotu jsme jeli na výlet na Vogel."
+      },
+      "tags": [
+        "leisure"
+      ]
+    },
+    {
+      "id": "a2-01-008",
+      "kind": "word",
+      "t": "sprehod",
+      "s": "procházka",
+      "pos": "noun",
+      "g": "m",
+      "forms": "sprehod, sprehoda",
+      "ex": {
+        "t": "Po kosilu smo šli na sprehod ob Savi.",
+        "s": "Po obědě jsme šli na procházku podél Sávy."
+      },
+      "tags": [
+        "leisure"
+      ]
+    },
+    {
+      "id": "a2-01-009",
+      "kind": "word",
+      "t": "obisk",
+      "s": "návštěva",
+      "pos": "noun",
+      "g": "m",
+      "forms": "obisk, obiska",
+      "ex": {
+        "t": "V nedeljo smo bili na obisku pri babici.",
+        "s": "V neděli jsme byli na návštěvě u babičky."
+      },
+      "tags": [
+        "leisure"
+      ]
+    },
+    {
+      "id": "a2-01-010",
+      "kind": "word",
+      "t": "obiskati",
+      "s": "navštívit",
+      "pos": "verb",
+      "forms": "obiskati, obiščem",
+      "ex": {
+        "t": "Lani sem obiskala prijateljico v Pragi.",
+        "s": "Loni jsem navštívila kamarádku v Praze."
+      },
+      "tags": [
+        "leisure"
+      ]
+    },
+    {
+      "id": "a2-01-011",
+      "kind": "word",
+      "t": "srečati",
+      "s": "potkat",
+      "pos": "verb",
+      "forms": "srečati, srečam",
+      "ex": {
+        "t": "Včeraj sem v trgovini srečala sosedo.",
+        "s": "Včera jsem v obchodě potkala sousedku."
+      },
+      "tags": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "a2-01-013",
+      "kind": "word",
+      "t": "priti",
+      "s": "přijít, přijet",
+      "pos": "verb",
+      "forms": "priti, pridem",
+      "n": "Minulý čas: prišel, prišla; prišli.",
+      "ex": {
+        "t": "Gostje so prišli ob sedmih.",
+        "s": "Hosté přišli v sedm."
+      },
+      "tags": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "a2-01-014",
+      "kind": "word",
+      "t": "videti",
+      "s": "vidět",
+      "pos": "verb",
+      "forms": "videti, vidim",
+      "ex": {
+        "t": "Ali si videl novo kavarno na Linhartovem trgu?",
+        "s": "Viděl jsi tu novou kavárnu na Linhartově náměstí?"
+      },
+      "tags": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "a2-01-017",
+      "kind": "word",
+      "t": "pospraviti",
+      "s": "uklidit",
+      "pos": "verb",
+      "forms": "pospraviti, pospravim",
+      "ex": {
+        "t": "V soboto sem pospravila stanovanje.",
+        "s": "V sobotu jsem uklidila byt."
+      },
+      "tags": [
+        "verbs",
+        "home"
+      ]
+    },
+    {
+      "id": "a2-01-023",
+      "kind": "phrase",
+      "t": "rojstni dan",
+      "s": "narozeniny",
+      "pos": "phrase",
+      "ex": {
+        "t": "Včeraj je Petra praznovala rojstni dan.",
+        "s": "Petra včera slavila narozeniny."
+      },
+      "tags": [
+        "leisure"
+      ]
+    },
+    {
+      "id": "a2-01-026",
+      "kind": "word",
+      "t": "ves",
+      "s": "celý, všechen",
+      "pos": "pron",
+      "forms": "ves, vsa, vse",
+      "ex": {
+        "t": "Ves dan je deževalo.",
+        "s": "Celý den pršelo."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a2-01-027",
+      "kind": "word",
+      "t": "končno",
+      "s": "konečně",
+      "pos": "adv",
+      "ex": {
+        "t": "Končno sem prebrala to knjigo.",
+        "s": "Konečně jsem dočetla tu knihu."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a2-01-028",
+      "kind": "word",
+      "t": "najprej",
+      "s": "nejdřív, nejprve",
+      "pos": "adv",
+      "ex": {
+        "t": "Najprej smo zajtrkovali, potem smo šli na sprehod.",
+        "s": "Nejdřív jsme snídali, potom jsme šli na procházku."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a2-01-029",
+      "kind": "word",
+      "t": "potem",
+      "s": "potom, pak",
+      "pos": "adv",
+      "ex": {
+        "t": "Potem smo šli domov.",
+        "s": "Pak jsme šli domů."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a2-01-030",
+      "kind": "word",
+      "t": "nato",
+      "s": "poté, nato",
+      "pos": "adv",
+      "ex": {
+        "t": "Večerjali smo, nato smo gledali televizijo.",
+        "s": "Povečeřeli jsme a poté jsme se dívali na televizi."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a2-01-034",
+      "kind": "word",
+      "t": "preživeti",
+      "s": "strávit (čas); přežít",
+      "pos": "verb",
+      "forms": "preživeti, preživim",
+      "ex": {
+        "t": "Kje ste preživeli poletje?",
+        "s": "Kde jste strávili léto?"
+      },
+      "tags": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "a2-01-042",
+      "kind": "word",
+      "t": "pozabiti",
+      "s": "zapomenout",
+      "pos": "verb",
+      "forms": "pozabiti, pozabim",
+      "tags": [
+        "verbs"
+      ],
+      "ex": {
+        "t": "Včeraj sem pozabila ključe doma.",
+        "s": "Včera jsem zapomněla klíče doma."
+      }
+    },
+    {
+      "id": "a2-01-043",
+      "kind": "word",
+      "t": "izgubiti",
+      "s": "ztratit",
+      "pos": "verb",
+      "forms": "izgubiti, izgubim",
+      "tags": [
+        "verbs"
+      ],
+      "ex": {
+        "t": "Na izletu sem izgubil sončna očala.",
+        "s": "Na výletě jsem ztratil sluneční brýle."
+      }
+    },
+    {
+      "id": "a2-01-044",
+      "kind": "word",
+      "t": "dobiti",
+      "s": "dostat",
+      "pos": "verb",
+      "forms": "dobiti, dobim",
+      "tags": [
+        "verbs"
+      ],
+      "ex": {
+        "t": "Za rojstni dan sem dobila knjigo.",
+        "s": "K narozeninám jsem dostala knihu."
+      }
+    },
+    {
+      "id": "a2-01-045",
+      "kind": "word",
+      "t": "odločiti se",
+      "s": "rozhodnout se",
+      "pos": "verb",
+      "forms": "odločiti se, odločim se",
+      "tags": [
+        "verbs"
+      ],
+      "ex": {
+        "t": "Odločili smo se, da gremo na Bled.",
+        "s": "Rozhodli jsme se, že pojedeme na Bled."
+      }
+    },
+    {
+      "id": "a2-01-046",
+      "kind": "word",
+      "t": "pogovarjati se",
+      "s": "povídat si, bavit se",
+      "pos": "verb",
+      "forms": "pogovarjati se, pogovarjam se",
+      "tags": [
+        "verbs"
+      ],
+      "ex": {
+        "t": "Z mamo sva se dolgo pogovarjali po telefonu.",
+        "s": "S mámou jsme si dlouho povídaly po telefonu."
+      }
+    },
+    {
+      "id": "a2-01-047",
+      "kind": "word",
+      "t": "zaspati",
+      "s": "usnout",
+      "pos": "verb",
+      "forms": "zaspati, zaspim",
+      "tags": [
+        "verbs"
+      ],
+      "ex": {
+        "t": "Sinoči sem zaspala že ob devetih.",
+        "s": "Včera večer jsem usnula už v devět."
+      }
+    },
+    {
+      "id": "a2-01-048",
+      "kind": "word",
+      "t": "sinoči",
+      "s": "včera večer",
+      "pos": "adv",
+      "tags": [
+        "time"
+      ],
+      "ex": {
+        "t": "Sinoči smo bili v kinu.",
+        "s": "Včera večer jsme byli v kině."
+      }
+    },
+    {
+      "id": "a2-01-049",
+      "kind": "word",
+      "t": "nazadnje",
+      "s": "naposledy",
+      "pos": "adv",
+      "tags": [
+        "time"
+      ],
+      "ex": {
+        "t": "Kdaj si bila nazadnje na morju?",
+        "s": "Kdy jsi byla naposledy u moře?"
+      }
+    },
+    {
+      "id": "a2-01-050",
+      "kind": "word",
+      "t": "šele",
+      "s": "až (teprve)",
+      "pos": "adv",
+      "n": "Časové české „až“ ve smyslu „teprve“ = šele. Až (budoucnost, „až přijdu“) = ko.",
+      "tags": [
+        "time"
+      ],
+      "ex": {
+        "t": "Domov sem prišla šele ob polnoči.",
+        "s": "Domů jsem přišla až o půlnoci."
+      }
+    },
+    {
+      "id": "a2-01-051",
+      "kind": "word",
+      "t": "takoj",
+      "s": "hned, ihned",
+      "pos": "adv",
+      "tags": [
+        "time"
+      ],
+      "ex": {
+        "t": "Počakaj, pridem takoj!",
+        "s": "Počkej, hned přijdu!"
+      }
+    },
+    {
+      "id": "a2-01-052",
+      "kind": "phrase",
+      "t": "pred kratkim",
+      "s": "nedávno",
+      "pos": "phrase",
+      "tags": [
+        "time"
+      ],
+      "ex": {
+        "t": "Pred kratkim sva bila v Pragi.",
+        "s": "Nedávno jsme (my dva) byli v Praze."
+      }
+    },
+    {
+      "id": "a2-01-035",
+      "kind": "phrase",
+      "t": "Kaj si delal včeraj?",
+      "s": "Co jsi dělal včera?",
+      "pos": "phrase",
+      "alt": [
+        "Kaj si delala včeraj?",
+        "Kaj si včeraj delal?"
+      ],
+      "n": "Ženě: Kaj si delala včeraj?",
+      "tags": [
+        "smalltalk"
+      ]
+    },
+    {
+      "id": "a2-01-036",
+      "kind": "phrase",
+      "t": "Kako je bilo?",
+      "s": "Jaké to bylo?",
+      "pos": "phrase",
+      "tags": [
+        "smalltalk"
+      ]
+    },
+    {
+      "id": "a2-01-037",
+      "kind": "phrase",
+      "t": "Lepo je bilo.",
+      "s": "Bylo to hezké.",
+      "pos": "phrase",
+      "tags": [
+        "smalltalk"
+      ]
+    },
+    {
+      "id": "a2-01-038",
+      "kind": "phrase",
+      "t": "Kako si preživel vikend?",
+      "s": "Jak jsi strávil víkend?",
+      "pos": "phrase",
+      "alt": [
+        "Kako si preživela vikend?"
+      ],
+      "tags": [
+        "smalltalk"
+      ]
+    },
+    {
+      "id": "a2-01-039",
+      "kind": "phrase",
+      "t": "Nisem imel časa.",
+      "s": "Neměl jsem čas.",
+      "pos": "phrase",
+      "alt": [
+        "Nisem imela časa."
+      ],
+      "n": "Po záporu 2. pád: časa.",
+      "tags": [
+        "smalltalk"
+      ]
+    },
+    {
+      "id": "a2-01-040",
+      "kind": "phrase",
+      "t": "Kaj se je zgodilo?",
+      "s": "Co se stalo?",
+      "pos": "phrase",
+      "tags": [
+        "smalltalk"
+      ]
+    },
+    {
+      "id": "a2-01-041",
+      "kind": "phrase",
+      "t": "Nič posebnega.",
+      "s": "Nic zvláštního.",
+      "pos": "phrase",
+      "tags": [
+        "smalltalk"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a2-01-g1",
+      "title": "Minulý čas (sem bil, je delal)",
+      "body": [
+        {
+          "p": "Minulý čas = přítomný čas slovesa **biti** (sem, si, je …) + **příčestí na -l** – jako v češtině. Velký rozdíl: slovinština má pomocné sloveso **vždy, i ve 3. osobě**. Česky „on dělal“, slovinsky **on je delal**; „oni byli“ = **oni so bili**."
+        },
+        {
+          "table": [
+            [
+              "",
+              "jednotné č.",
+              "dvojné č.",
+              "množné č."
+            ],
+            [
+              "1.",
+              "sem delal / delala",
+              "sva delala / delali",
+              "smo delali / delale"
+            ],
+            [
+              "2.",
+              "si delal / delala",
+              "sta delala / delali",
+              "ste delali / delale"
+            ],
+            [
+              "3.",
+              "je delal / delala / delalo",
+              "sta delala / delali",
+              "so delali / delale"
+            ]
+          ]
+        },
+        {
+          "p": "Koncovky příčestí: **-l, -la, -lo** (j. č.), **-la / -li** (duál: muži / ženy), **-li / -le** (mn. č.: muži / ženy). Pozor: duál mužského rodu má -la (sva bila), duál ženského -li (sta bili)."
+        },
+        {
+          "p": "Nepravidelná příčestí: iti → **šel, šla**; priti → **prišel, prišla**; jesti → **jedel, jedla**; reči → **rekel, rekla**; moči → **mogel, mogla**."
+        },
+        {
+          "ex": [
+            [
+              "Marko je bil včeraj v Ljubljani.",
+              "Marek byl včera v Lublani."
+            ],
+            [
+              "Ana in Petra sta bili na Bledu.",
+              "Ana a Petra byly na Bledu."
+            ],
+            [
+              "Midva z Janom sva šla v kino.",
+              "Já a Jan jsme šli do kina."
+            ],
+            [
+              "Otroci so se igrali v gozdu.",
+              "Děti si hrály v lese."
+            ],
+            [
+              "Sestre so skuhale kosilo.",
+              "Sestry uvařily oběd."
+            ]
+          ]
+        },
+        {
+          "tip": "Pomocné sloveso je příklonka – stojí na druhém místě ve větě: Včeraj sem delal. / Delal sem. Nikdy *Sem delal na začátku věty (ve spisovném jazyce)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-01-g1-d1",
+          "kind": "choice",
+          "prompt": "Včeraj ___ bil v Ljubljani.",
+          "cs": "Včera jsem byl v Lublani.",
+          "options": [
+            "sem",
+            "je",
+            "sta"
+          ],
+          "answer": 0,
+          "explain": "1. osoba j. č.: sem bil."
+        },
+        {
+          "id": "a2-01-g1-d2",
+          "kind": "choice",
+          "prompt": "Marko ___ delal ves dan.",
+          "cs": "Marek celý den pracoval.",
+          "options": [
+            "je",
+            "sem",
+            "so"
+          ],
+          "answer": 0,
+          "explain": "Na rozdíl od češtiny je ve 3. osobě pomocné sloveso povinné: je delal."
+        },
+        {
+          "id": "a2-01-g1-d3",
+          "kind": "fill",
+          "prompt": "Ana in Petra sta ___ na Bledu.",
+          "cs": "Ana a Petra byly na Bledu.",
+          "answers": [
+            "bili"
+          ],
+          "explain": "Dvě ženy = duál ženského rodu: bili."
+        },
+        {
+          "id": "a2-01-g1-d4",
+          "kind": "fill",
+          "prompt": "Otroci so se ___ v gozdu.",
+          "cs": "Děti si hrály v lese.",
+          "answers": [
+            "igrali"
+          ],
+          "explain": "Otroci = mužský rod, množné číslo: igrali."
+        },
+        {
+          "id": "a2-01-g1-d5",
+          "kind": "choice",
+          "prompt": "Midva z Janom ___ šla v kino.",
+          "cs": "Já a Jan jsme šli do kina.",
+          "options": [
+            "sva",
+            "smo",
+            "sta"
+          ],
+          "answer": 0,
+          "explain": "Midva = my dva, 1. osoba duálu: sva."
+        },
+        {
+          "id": "a2-01-g1-d6",
+          "kind": "order",
+          "words": [
+            "sem",
+            "Lani",
+            "smučala",
+            "Krvavcu",
+            "na"
+          ],
+          "answer": "Lani sem smučala na Krvavcu",
+          "cs": "Loni jsem lyžovala na Krvavci."
+        },
+        {
+          "id": "a2-01-g1-d7",
+          "kind": "fill",
+          "prompt": "Sestre so ___ kosilo.",
+          "cs": "Sestry uvařily oběd.",
+          "answers": [
+            "skuhale"
+          ],
+          "explain": "Ženy, množné číslo: -le (skuhale)."
+        },
+        {
+          "id": "a2-01-g1-d8",
+          "kind": "order",
+          "words": [
+            "sva",
+            "Včeraj",
+            "bila",
+            "kinu",
+            "v"
+          ],
+          "answer": "Včeraj sva bila v kinu",
+          "cs": "Včera jsme (my dva) byli v kině."
+        }
+      ]
+    },
+    {
+      "id": "a2-01-g2",
+      "title": "Zápor a otázka v minulém čase (nisem bil, Ali si bil?)",
+      "body": [
+        {
+          "p": "**Zápor:** místo sem, si, je … se použije **nisem, nisi, ni, nisva, nista, nismo, niste, niso** + příčestí. Česky zapíráme příčestí (nedělal jsem), slovinsky pomocné sloveso: **nisem delal**."
+        },
+        {
+          "table": [
+            [
+              "kladně",
+              "záporně",
+              "česky"
+            ],
+            [
+              "sem bil",
+              "nisem bil",
+              "nebyl jsem"
+            ],
+            [
+              "si delala",
+              "nisi delala",
+              "nedělala jsi"
+            ],
+            [
+              "je prišel",
+              "ni prišel",
+              "nepřišel"
+            ],
+            [
+              "sva šla",
+              "nisva šla",
+              "nešli jsme (my dva)"
+            ],
+            [
+              "so videli",
+              "niso videli",
+              "neviděli"
+            ]
+          ]
+        },
+        {
+          "p": "Po záporu se předmět dává do **2. pádu** (jako ve starší češtině): Nisem imel **časa**. Nismo videli **filma**."
+        },
+        {
+          "p": "**Otázka:** tázací částice **ali** na začátku (Ali si bil na Bledu?) nebo jen intonace (v hovoru: Si bil na Bledu?). S tázacím slovem stojí pomocné sloveso hned za ním: **Kje ste bili? Kaj si delal? Kdaj je prišla?**"
+        },
+        {
+          "ex": [
+            [
+              "Ali ste bili lani na morju?",
+              "Byli jste loni u moře?"
+            ],
+            [
+              "Kje si bil včeraj?",
+              "Kde jsi byl včera?"
+            ],
+            [
+              "Si že bila na Bledu? — Sem. / Nisem.",
+              "Už jsi byla na Bledu? — Byla. / Nebyla."
+            ],
+            [
+              "Gostje niso prišli.",
+              "Hosté nepřišli."
+            ]
+          ]
+        },
+        {
+          "tip": "Krátká odpověď se tvoří pomocným slovesem: Ali si bil doma? — Sem. / Nisem. (česky: Byl. / Nebyl.)"
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-01-g2-d1",
+          "kind": "choice",
+          "prompt": "Včeraj ___ bil v službi, bil sem bolan.",
+          "cs": "Včera jsem nebyl v práci, byl jsem nemocný.",
+          "options": [
+            "nisem",
+            "ne sem",
+            "ni"
+          ],
+          "answer": 0,
+          "explain": "Zápor 1. osoby: nisem (jedno slovo)."
+        },
+        {
+          "id": "a2-01-g2-d2",
+          "kind": "fill",
+          "prompt": "Petra včeraj ___ prišla na tečaj.",
+          "cs": "Petra včera nepřišla na kurz.",
+          "answers": [
+            "ni"
+          ],
+          "explain": "Zápor 3. osoby j. č.: ni."
+        },
+        {
+          "id": "a2-01-g2-d3",
+          "kind": "choice",
+          "prompt": "Nisem imel ___.",
+          "cs": "Neměl jsem čas.",
+          "options": [
+            "časa",
+            "čas",
+            "časom"
+          ],
+          "answer": 0,
+          "explain": "Po záporu 2. pád: časa."
+        },
+        {
+          "id": "a2-01-g2-d4",
+          "kind": "order",
+          "words": [
+            "si",
+            "Kje",
+            "bil",
+            "včeraj"
+          ],
+          "answer": "Kje si bil včeraj",
+          "cs": "Kde jsi byl včera?"
+        },
+        {
+          "id": "a2-01-g2-d5",
+          "kind": "fill",
+          "prompt": "___ ste bili lani na morju?",
+          "cs": "Byli jste loni u moře?",
+          "answers": [
+            "ali"
+          ],
+          "explain": "Tázací částice ali na začátku otázky."
+        },
+        {
+          "id": "a2-01-g2-d6",
+          "kind": "choice",
+          "prompt": "Ali sta bila v Kranju? — Ne, ___.",
+          "cs": "Byli jste (vy dva) v Kranji? — Ne, nebyli.",
+          "options": [
+            "nisva",
+            "nista",
+            "nismo"
+          ],
+          "answer": 0,
+          "explain": "Odpovídáme za nás dva: nisva."
+        },
+        {
+          "id": "a2-01-g2-d7",
+          "kind": "order",
+          "words": [
+            "niso",
+            "Gostje",
+            "prišli"
+          ],
+          "answer": "Gostje niso prišli",
+          "cs": "Hosté nepřišli."
+        },
+        {
+          "id": "a2-01-g2-d8",
+          "kind": "choice",
+          "prompt": "Kdaj ___ prišla domov, Maja?",
+          "cs": "Kdy jsi přišla domů, Majo?",
+          "options": [
+            "si",
+            "je",
+            "sem"
+          ],
+          "answer": 0,
+          "explain": "Mluvíme na Maju (2. osoba): si."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a2-01-r1",
+      "title": "Sobota na Bledu",
+      "text": "V soboto zjutraj sva se z možem Tomažem zbudila zgodaj. Vreme je bilo lepo, zato sva se odločila, da greva na izlet. Z avtobusom sva se iz Radovljice odpeljala na Bled. Najprej sva šla na sprehod okoli jezera. Pot je dolga približno šest kilometrov in hodila sva skoraj dve uri. Potem sva se povzpela na Ojstrico, kjer je čudovit razgled na otok in grad. Opoldne sva v kavarni pojedla vsak svojo kremno rezino. Popoldne je začelo deževati, zato sva se vrnila domov. Zvečer so prišli na obisk prijatelji iz Kranja. Skupaj smo kuhali, se pogovarjali in gledali film. Spat smo šli šele ob polnoči. V nedeljo nisem naredila ničesar, samo sem brala in počivala.",
+      "glossary": [
+        {
+          "t": "zbuditi se",
+          "s": "probudit se"
+        },
+        {
+          "t": "odločiti se",
+          "s": "rozhodnout se"
+        },
+        {
+          "t": "odpeljati se",
+          "s": "odjet"
+        },
+        {
+          "t": "povzpeti se",
+          "s": "vystoupat"
+        },
+        {
+          "t": "razgled",
+          "s": "výhled"
+        },
+        {
+          "t": "kremna rezina",
+          "s": "krémový řez (bledský dezert)"
+        },
+        {
+          "t": "vrniti se",
+          "s": "vrátit se"
+        },
+        {
+          "t": "šele",
+          "s": "až"
+        }
+      ],
+      "questions": [
+        {
+          "q": "S kom je pripovedovalka šla na Bled?",
+          "options": [
+            "S prijateljico",
+            "Z možem",
+            "Sama"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Koliko časa sta hodila okoli jezera?",
+          "options": [
+            "Pol ure",
+            "Skoraj dve uri",
+            "Ves dan"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kaj sta jedla v kavarni?",
+          "options": [
+            "Kremno rezino",
+            "Pico",
+            "Sladoled"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kaj je delala v nedeljo?",
+          "options": [
+            "Šla je v hribe",
+            "Brala je in počivala",
+            "Kuhala je za prijatelje"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "V sobotu ráno jsme se s manželem Tomažem probudili brzy. Počasí bylo hezké, a tak jsme se rozhodli, že pojedeme na výlet. Autobusem jsme z Radovljice odjeli na Bled. Nejdřív jsme šli na procházku kolem jezera. Cesta je dlouhá asi šest kilometrů a šli jsme skoro dvě hodiny. Pak jsme vystoupali na Ojstrici, odkud je nádherný výhled na ostrov a hrad. V poledne jsme si v kavárně dali každý jeden krémový řez. Odpoledne začalo pršet, a tak jsme se vrátili domů. Večer k nám přišli na návštěvu přátelé z Kranje. Společně jsme vařili, povídali si a dívali se na film. Spát jsme šli až o půlnoci. V neděli jsem nedělala nic, jen jsem četla a odpočívala."
+    },
+    {
+      "id": "a2-01-r2",
+      "title": "Ponedeljek v pisarni",
+      "text": "A: Dobro jutro, Jana! Kako si preživela vikend?\nB: Dobro jutro, Matej! Super je bilo. V petek zvečer sem bila na koncertu v Križankah.\nA: Res? Kdo je igral?\nB: Neki mlad slovenski bend. Ime sem že pozabila, ampak glasba je bila odlična. Pa ti? Kaj si delal?\nA: Nič posebnega. V soboto sem pospravil stanovanje in kupil novo kolo.\nB: Novo kolo? Si ga že preizkusil?\nA: Sem. V nedeljo sem se z njim peljal do Kranja in nazaj.\nB: Do Kranja? To je več kot petdeset kilometrov!\nA: Zato me danes bolijo noge. Ampak lani sem prevozil še več.\nB: Jaz pa lani nisem niti enkrat sedla na kolo.",
+      "glossary": [
+        {
+          "t": "pisarna",
+          "s": "kancelář"
+        },
+        {
+          "t": "Križanke",
+          "s": "letní scéna v centru Lublaně"
+        },
+        {
+          "t": "pozabiti",
+          "s": "zapomenout"
+        },
+        {
+          "t": "preizkusiti",
+          "s": "vyzkoušet"
+        },
+        {
+          "t": "peljati se",
+          "s": "jet"
+        },
+        {
+          "t": "prevoziti",
+          "s": "ujet, najezdit"
+        },
+        {
+          "t": "niti enkrat",
+          "s": "ani jednou"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kje je bila Jana v petek?",
+          "options": [
+            "V kinu",
+            "Na koncertu",
+            "Doma"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kaj je Matej kupil v soboto?",
+          "options": [
+            "Novo kolo",
+            "Nov avto",
+            "Nov telefon"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kam se je Matej peljal v nedeljo?",
+          "options": [
+            "Na Bled",
+            "Do Kranja in nazaj",
+            "V Radovljico"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Zakaj Mateja danes bolijo noge?",
+          "options": [
+            "Ker je veliko kolesaril",
+            "Ker je padel",
+            "Ker je plesal"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "A: Dobré ráno, Jano! Jak jsi strávila víkend?\nB: Dobré ráno, Mateji! Bylo to super. V pátek večer jsem byla na koncertě v Križankách.\nA: Vážně? Kdo hrál?\nB: Nějaká mladá slovinská kapela. Jméno už jsem zapomněla, ale hudba byla výborná. A ty? Co jsi dělal?\nA: Nic zvláštního. V sobotu jsem uklidil byt a koupil si nové kolo.\nB: Nové kolo? Už jsi ho vyzkoušel?\nA: Jo. V neděli jsem na něm jel do Kranje a zpátky.\nB: Do Kranje? To je víc než padesát kilometrů!\nA: Proto mě dnes bolí nohy. Ale loni jsem najezdil ještě víc.\nB: A já jsem loni nesedla na kolo ani jednou."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a2-01-s1",
+      "task": "Popiš svůj minulý víkend: co jsi dělala v sobotu a v neděli, s kým a jaké to bylo. (5–6 vět)",
+      "useful": [
+        "V soboto sem …",
+        "Najprej … potem …",
+        "Z možem / s prijateljico sva …",
+        "Lepo je bilo.",
+        "V nedeljo nisem …"
+      ],
+      "model": "V soboto sem vstala zgodaj in šla na tržnico v Radovljici. Popoldne sva z možem kolesarila do Bleda. Tam sva pojedla kremno rezino. Zvečer so prišli na obisk prijatelji. V nedeljo nisem delala nič, samo sem počivala. Lepo je bilo."
+    },
+    {
+      "id": "a2-01-s2",
+      "task": "V pondělí v práci: zeptej se kolegy na jeho víkend (aspoň 4 otázky v minulém čase).",
+      "useful": [
+        "Kako si preživel vikend?",
+        "Kje si bil?",
+        "Kaj si delal?",
+        "S kom si šel …?",
+        "Ali si gledal tekmo?"
+      ],
+      "model": "Živijo, Matej! Kako si preživel vikend? Kje si bil v soboto? Ali si šel v hribe? S kom si bil? Ali si gledal tekmo v nedeljo?"
+    },
+    {
+      "id": "a2-01-s3",
+      "task": "Vyprávěj, co se stalo před rokem nebo před dvěma lety – například jak ses přestěhovala do Slovinska. (5–6 vět)",
+      "useful": [
+        "Pred dvema letoma …",
+        "Lani …",
+        "Preselila sem se v …",
+        "Najprej … potem …",
+        "Nisem znala …"
+      ],
+      "model": "Pred dvema letoma sem se preselila iz Brna v Radovljico. Najprej nisem znala slovensko. Potem sem začela hoditi na tečaj. Lani sem dobila službo v Kranju. Spoznala sem veliko novih ljudi. Zdaj se tukaj počutim kot doma."
+    }
+  ]
+}

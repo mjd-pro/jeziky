@@ -1,0 +1,1168 @@
+{
+  "id": "a1-01",
+  "level": "A1",
+  "order": 1,
+  "title": {
+    "t": "Pozdravi in predstavitev",
+    "s": "Pozdravy a představení"
+  },
+  "intro": "V první lekci se naučíš pozdravit, představit se a říct, odkud jsi. Uvidíš také, jak si díky pravidelným hláskovým změnám (hlava → glava) můžeš mnoho slovinských slov odvodit z češtiny.",
+  "items": [
+    {
+      "id": "a1-01-001",
+      "kind": "phrase",
+      "t": "dober dan",
+      "s": "dobrý den",
+      "pos": "phrase",
+      "n": "Nejběžnější pozdrav během dne, formální i neformální.",
+      "ex": {
+        "t": "Dober dan, gospa Novak!",
+        "s": "Dobrý den, paní Nováková!"
+      },
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-002",
+      "kind": "phrase",
+      "t": "dobro jutro",
+      "s": "dobré ráno",
+      "pos": "phrase",
+      "n": "Jutro = ráno. Pozor: jutri = zítra.",
+      "ex": {
+        "t": "Dobro jutro! Kako si?",
+        "s": "Dobré ráno! Jak se máš?"
+      },
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-003",
+      "kind": "phrase",
+      "t": "dober večer",
+      "s": "dobrý večer",
+      "pos": "phrase",
+      "ex": {
+        "t": "Dober večer, gospod Kovač.",
+        "s": "Dobrý večer, pane Kovači."
+      },
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-004",
+      "kind": "word",
+      "t": "živijo",
+      "s": "ahoj, čau",
+      "pos": "interj",
+      "alt": [
+        "zdravo"
+      ],
+      "n": "Neformální pozdrav při setkání i při loučení. Podobně se používá zdravo.",
+      "ex": {
+        "t": "Živijo, Maja!",
+        "s": "Ahoj, Majo!"
+      },
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-005",
+      "kind": "word",
+      "t": "nasvidenje",
+      "s": "na shledanou",
+      "pos": "interj",
+      "n": "Píše se dohromady jako jedno slovo.",
+      "ex": {
+        "t": "Nasvidenje in lep dan!",
+        "s": "Na shledanou a hezký den!"
+      },
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-006",
+      "kind": "word",
+      "t": "adijo",
+      "s": "ahoj, sbohem (při loučení)",
+      "pos": "interj",
+      "n": "Hovorové, ale velmi běžné rozloučení.",
+      "ex": {
+        "t": "Adijo, se vidimo!",
+        "s": "Ahoj, uvidíme se!"
+      },
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-007",
+      "kind": "phrase",
+      "t": "lahko noč",
+      "s": "dobrou noc",
+      "pos": "phrase",
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-008",
+      "kind": "word",
+      "t": "hvala",
+      "s": "děkuji, díky",
+      "pos": "interj",
+      "n": "Hvala lepa = moc děkuji.",
+      "ex": {
+        "t": "Hvala za pomoč!",
+        "s": "Díky za pomoc!"
+      },
+      "ff": {
+        "cs": "chvála",
+        "cs_means": "pohvala"
+      },
+      "tags": [
+        "courtesy"
+      ]
+    },
+    {
+      "id": "a1-01-009",
+      "kind": "word",
+      "t": "prosim",
+      "s": "prosím",
+      "pos": "part",
+      "n": "Jako v češtině: prosba, odpověď na poděkování i „prosím?“, když jsi něco nezaslechl.",
+      "ex": {
+        "t": "Kavo, prosim.",
+        "s": "Kávu, prosím."
+      },
+      "tags": [
+        "courtesy"
+      ]
+    },
+    {
+      "id": "a1-01-010",
+      "kind": "phrase",
+      "t": "Ni za kaj.",
+      "s": "Není zač.",
+      "pos": "phrase",
+      "tags": [
+        "courtesy"
+      ]
+    },
+    {
+      "id": "a1-01-011",
+      "kind": "word",
+      "t": "oprostite",
+      "s": "promiňte",
+      "pos": "interj",
+      "n": "Vykání; tykání: oprosti.",
+      "ex": {
+        "t": "Oprostite, kje je postaja?",
+        "s": "Promiňte, kde je zastávka?"
+      },
+      "ff": {
+        "cs": "oprostit",
+        "cs_means": "osvoboditi"
+      },
+      "tags": [
+        "courtesy"
+      ]
+    },
+    {
+      "id": "a1-01-012",
+      "kind": "word",
+      "t": "ime",
+      "s": "jméno",
+      "pos": "noun",
+      "g": "n",
+      "forms": "ime, imena",
+      "ex": {
+        "t": "Ime mi je Jana.",
+        "s": "Jmenuji se Jana."
+      },
+      "tags": [
+        "introduction"
+      ]
+    },
+    {
+      "id": "a1-01-013",
+      "kind": "phrase",
+      "t": "Kako ti je ime?",
+      "s": "Jak se jmenuješ?",
+      "pos": "phrase",
+      "n": "Doslova „Jak ti je jméno?“. Odpověď: Ime mi je …",
+      "tags": [
+        "introduction"
+      ]
+    },
+    {
+      "id": "a1-01-014",
+      "kind": "phrase",
+      "t": "Kako vam je ime?",
+      "s": "Jak se jmenujete?",
+      "pos": "phrase",
+      "tags": [
+        "introduction"
+      ]
+    },
+    {
+      "id": "a1-01-015",
+      "kind": "phrase",
+      "t": "Me veseli.",
+      "s": "Těší mě.",
+      "pos": "phrase",
+      "alt": [
+        "Veseli me."
+      ],
+      "tags": [
+        "introduction"
+      ]
+    },
+    {
+      "id": "a1-01-016",
+      "kind": "phrase",
+      "t": "Kako si?",
+      "s": "Jak se máš?",
+      "pos": "phrase",
+      "n": "Vykání: Kako ste?",
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-017",
+      "kind": "phrase",
+      "t": "Dobro, hvala. Pa ti?",
+      "s": "Dobře, díky. A ty?",
+      "pos": "phrase",
+      "alt": [
+        "Dobro, hvala. In ti?"
+      ],
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-018",
+      "kind": "phrase",
+      "t": "Od kod si?",
+      "s": "Odkud jsi?",
+      "pos": "phrase",
+      "n": "Vykání: Od kod ste?",
+      "tags": [
+        "introduction"
+      ]
+    },
+    {
+      "id": "a1-01-019",
+      "kind": "phrase",
+      "t": "Sem iz Češke.",
+      "s": "Jsem z Česka.",
+      "pos": "phrase",
+      "tags": [
+        "introduction",
+        "countries"
+      ]
+    },
+    {
+      "id": "a1-01-020",
+      "kind": "phrase",
+      "t": "Živim v Radovljici.",
+      "s": "Bydlím v Radovljici.",
+      "pos": "phrase",
+      "n": "Sloveso živeti (živim) znamená žít i bydlet.",
+      "tags": [
+        "introduction"
+      ]
+    },
+    {
+      "id": "a1-01-021",
+      "kind": "word",
+      "t": "Češka",
+      "s": "Česko",
+      "pos": "noun",
+      "g": "f",
+      "forms": "Češka, Češke",
+      "n": "Pozor: Češka je země (Česko). Česká žena je Čehinja.",
+      "ex": {
+        "t": "Češka in Slovenija nista daleč narazen.",
+        "s": "Česko a Slovinsko nejsou daleko od sebe."
+      },
+      "tags": [
+        "countries"
+      ]
+    },
+    {
+      "id": "a1-01-022",
+      "kind": "word",
+      "t": "Čeh",
+      "s": "Čech",
+      "pos": "noun",
+      "g": "m",
+      "forms": "Čeh, Čeha",
+      "ex": {
+        "t": "Petr je Čeh.",
+        "s": "Petr je Čech."
+      },
+      "tags": [
+        "countries"
+      ]
+    },
+    {
+      "id": "a1-01-023",
+      "kind": "word",
+      "t": "Čehinja",
+      "s": "Češka (žena)",
+      "pos": "noun",
+      "g": "f",
+      "forms": "Čehinja, Čehinje",
+      "n": "Česká žena = Čehinja, ne Češka (to je země).",
+      "ex": {
+        "t": "Jana je Čehinja.",
+        "s": "Jana je Češka."
+      },
+      "tags": [
+        "countries"
+      ]
+    },
+    {
+      "id": "a1-01-024",
+      "kind": "word",
+      "t": "češki",
+      "s": "český",
+      "pos": "adj",
+      "forms": "češki, češka, češko",
+      "ex": {
+        "t": "To je češko pivo.",
+        "s": "To je české pivo."
+      },
+      "tags": [
+        "countries"
+      ]
+    },
+    {
+      "id": "a1-01-025",
+      "kind": "word",
+      "t": "Slovenija",
+      "s": "Slovinsko",
+      "pos": "noun",
+      "g": "f",
+      "forms": "Slovenija, Slovenije",
+      "ex": {
+        "t": "Slovenija je majhna država.",
+        "s": "Slovinsko je malý stát."
+      },
+      "tags": [
+        "countries"
+      ]
+    },
+    {
+      "id": "a1-01-026",
+      "kind": "word",
+      "t": "Slovenec",
+      "s": "Slovinec",
+      "pos": "noun",
+      "g": "m",
+      "forms": "Slovenec, Slovenca",
+      "ex": {
+        "t": "Moj mož je Slovenec.",
+        "s": "Můj manžel je Slovinec."
+      },
+      "tags": [
+        "countries"
+      ]
+    },
+    {
+      "id": "a1-01-027",
+      "kind": "word",
+      "t": "Slovenka",
+      "s": "Slovinka",
+      "pos": "noun",
+      "g": "f",
+      "forms": "Slovenka, Slovenke",
+      "ex": {
+        "t": "Moja soseda je Slovenka.",
+        "s": "Moje sousedka je Slovinka."
+      },
+      "tags": [
+        "countries"
+      ]
+    },
+    {
+      "id": "a1-01-028",
+      "kind": "word",
+      "t": "slovenski",
+      "s": "slovinský",
+      "pos": "adj",
+      "forms": "slovenski, slovenska, slovensko",
+      "ex": {
+        "t": "Triglav je slovenska gora.",
+        "s": "Triglav je slovinská hora."
+      },
+      "tags": [
+        "countries"
+      ]
+    },
+    {
+      "id": "a1-01-029",
+      "kind": "word",
+      "t": "slovenščina",
+      "s": "slovinština",
+      "pos": "noun",
+      "g": "f",
+      "forms": "slovenščina, slovenščine",
+      "ex": {
+        "t": "Slovenščina je lep jezik.",
+        "s": "Slovinština je krásný jazyk."
+      },
+      "tags": [
+        "language"
+      ]
+    },
+    {
+      "id": "a1-01-030",
+      "kind": "word",
+      "t": "češčina",
+      "s": "čeština",
+      "pos": "noun",
+      "g": "f",
+      "forms": "češčina, češčine",
+      "ex": {
+        "t": "Češčina in slovenščina sta podobni.",
+        "s": "Čeština a slovinština jsou si podobné."
+      },
+      "tags": [
+        "language"
+      ]
+    },
+    {
+      "id": "a1-01-031",
+      "kind": "word",
+      "t": "govoriti",
+      "s": "mluvit",
+      "pos": "verb",
+      "forms": "govoriti, govorim",
+      "n": "Mluvit česky / slovinsky = govoriti češko / slovensko.",
+      "ex": {
+        "t": "Ali govorite češko?",
+        "s": "Mluvíte česky?"
+      },
+      "tags": [
+        "language"
+      ]
+    },
+    {
+      "id": "a1-01-032",
+      "kind": "word",
+      "t": "razumeti",
+      "s": "rozumět",
+      "pos": "verb",
+      "forms": "razumeti, razumem",
+      "ex": {
+        "t": "Razumem, ampak slabo govorim.",
+        "s": "Rozumím, ale mluvím špatně."
+      },
+      "tags": [
+        "language"
+      ]
+    },
+    {
+      "id": "a1-01-033",
+      "kind": "phrase",
+      "t": "Ne razumem.",
+      "s": "Nerozumím.",
+      "pos": "phrase",
+      "n": "Ne se píše zvlášť: ne razumem.",
+      "tags": [
+        "language",
+        "courtesy"
+      ]
+    },
+    {
+      "id": "a1-01-034",
+      "kind": "word",
+      "t": "počasi",
+      "s": "pomalu",
+      "pos": "adv",
+      "ex": {
+        "t": "Govorim počasi.",
+        "s": "Mluvím pomalu."
+      },
+      "ff": {
+        "cs": "počasí",
+        "cs_means": "vreme"
+      },
+      "tags": [
+        "language"
+      ]
+    },
+    {
+      "id": "a1-01-035",
+      "kind": "phrase",
+      "t": "Počasi, prosim.",
+      "s": "Pomalu, prosím.",
+      "pos": "phrase",
+      "tags": [
+        "language",
+        "courtesy"
+      ]
+    },
+    {
+      "id": "a1-01-036",
+      "kind": "phrase",
+      "t": "Lahko ponovite, prosim?",
+      "s": "Můžete to zopakovat, prosím?",
+      "pos": "phrase",
+      "tags": [
+        "language",
+        "courtesy"
+      ]
+    },
+    {
+      "id": "a1-01-037",
+      "kind": "word",
+      "t": "gospod",
+      "s": "pan",
+      "pos": "noun",
+      "g": "m",
+      "forms": "gospod, gospoda",
+      "ex": {
+        "t": "Dober dan, gospod Kovač.",
+        "s": "Dobrý den, pane Kovači."
+      },
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "a1-01-038",
+      "kind": "word",
+      "t": "gospa",
+      "s": "paní",
+      "pos": "noun",
+      "g": "f",
+      "forms": "gospa, gospe",
+      "n": "Příjmení se u žen ve slovinštině nepřechyluje: gospa Novak = paní Nováková.",
+      "ex": {
+        "t": "Gospa Novak je moja soseda.",
+        "s": "Paní Nováková je moje sousedka."
+      },
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "a1-01-039",
+      "kind": "word",
+      "t": "da",
+      "s": "ano",
+      "pos": "part",
+      "ex": {
+        "t": "Ali ste Čehinja? – Da, sem.",
+        "s": "Jste Češka? – Ano, jsem."
+      },
+      "tags": [
+        "basic"
+      ]
+    },
+    {
+      "id": "a1-01-040",
+      "kind": "word",
+      "t": "ja",
+      "s": "ano (hovorově)",
+      "pos": "part",
+      "n": "Hovorové „ano“, slyšíš ho všude. Spisovně da.",
+      "ex": {
+        "t": "Ja, seveda.",
+        "s": "Jo, jasně."
+      },
+      "ff": {
+        "cs": "já",
+        "cs_means": "jaz"
+      },
+      "tags": [
+        "basic"
+      ]
+    },
+    {
+      "id": "a1-01-041",
+      "kind": "word",
+      "t": "ne",
+      "s": "ne",
+      "pos": "part",
+      "ex": {
+        "t": "Ne, nisem Slovenka.",
+        "s": "Ne, nejsem Slovinka."
+      },
+      "tags": [
+        "basic"
+      ]
+    },
+    {
+      "id": "a1-01-042",
+      "kind": "word",
+      "t": "tudi",
+      "s": "také, taky",
+      "pos": "adv",
+      "ex": {
+        "t": "Tudi jaz sem iz Češke.",
+        "s": "Já jsem taky z Česka."
+      },
+      "tags": [
+        "basic"
+      ]
+    },
+    {
+      "id": "a1-01-043",
+      "kind": "word",
+      "t": "dobrodošli",
+      "s": "vítejte",
+      "pos": "interj",
+      "ex": {
+        "t": "Dobrodošli v Radovljici!",
+        "s": "Vítejte v Radovljici!"
+      },
+      "tags": [
+        "greeting"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a1-01-g1",
+      "title": "Hláskové korespondence čeština ↔ slovinština",
+      "body": [
+        {
+          "p": "Čeština a slovinština pocházejí ze stejného základu, ale každá prošla jinými hláskovými změnami. Když znáš hlavní **pravidelné korespondence**, můžeš mnoho slovinských slov uhodnout."
+        },
+        {
+          "table": [
+            [
+              "čeština",
+              "slovinština",
+              "příklady"
+            ],
+            [
+              "h",
+              "g",
+              "hlava → glava, hora → gora, noha → noga, hrad → grad"
+            ],
+            [
+              "ch",
+              "h",
+              "chodit → hoditi, ucho → uho, suchý → suh"
+            ],
+            [
+              "ř",
+              "r",
+              "řeka → reka, tři → tri, kříž → križ"
+            ],
+            [
+              "ě",
+              "e",
+              "město → mesto, dělat → delati, měsíc → mesec"
+            ],
+            [
+              "y, ý",
+              "i",
+              "syn → sin, ryba → riba, sýr → sir"
+            ],
+            [
+              "ů",
+              "o",
+              "dům → dom, kůň → konj"
+            ],
+            [
+              "u, ou",
+              "o (často)",
+              "ruka → roka, zub → zob, holub → golob, mouka → moka"
+            ],
+            [
+              "u, ou",
+              "u (někdy)",
+              "moucha → muha, koupit → kupiti"
+            ]
+          ]
+        },
+        {
+          "p": "Slovinština **nemá písmena ř, ů, ý, ě ani čárky** – délka samohlásek se nepíše: rád → rad, víno → vino, mír → mir. Písmena **č, š, ž** jsou stejná jako v češtině: čaj, šola, žena."
+        },
+        {
+          "p": "**lj** a **nj** se před samohláskou vyslovují měkce, podobně jako ľ a české ň: Ljubljana, ljudje (lidé), konja (koně). Na konci slova nebo před souhláskou se j nevyslovuje: konj [kon] (kůň)."
+        },
+        {
+          "p": "Přídavná jména typu dobrý, nový, starý mají v mužském rodě často krátký tvar bez koncovky: **dober, nov, star**."
+        },
+        {
+          "ex": [
+            [
+              "Triglav je visoka gora.",
+              "Triglav je vysoká hora."
+            ],
+            [
+              "Reka Sava je dolga.",
+              "Řeka Sáva je dlouhá."
+            ],
+            [
+              "To je moj dom.",
+              "To je můj domov."
+            ]
+          ]
+        },
+        {
+          "tip": "Korespondence nejsou stoprocentní: české u/ou odpovídá někdy slovinskému u, často ale o (ruka → roka). Když tvar s u nesedí, zkus o. A pozor na falešné přátele – podobné slovo může znamenat něco jiného (počasi = pomalu)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-01-g1-d1",
+          "kind": "choice",
+          "prompt": "hora → ___",
+          "cs": "hora",
+          "options": [
+            "gora",
+            "hora",
+            "gura"
+          ],
+          "answer": 0,
+          "explain": "České h odpovídá slovinskému g: hora → gora."
+        },
+        {
+          "id": "a1-01-g1-d2",
+          "kind": "fill",
+          "prompt": "noha → ___",
+          "cs": "noha",
+          "answers": [
+            "noga"
+          ],
+          "explain": "h → g: noha → noga."
+        },
+        {
+          "id": "a1-01-g1-d3",
+          "kind": "choice",
+          "prompt": "řeka → ___",
+          "cs": "řeka",
+          "options": [
+            "rjeka",
+            "reka",
+            "řeka"
+          ],
+          "answer": 1,
+          "explain": "Slovinština nemá ř, místo něj je r: řeka → reka."
+        },
+        {
+          "id": "a1-01-g1-d4",
+          "kind": "fill",
+          "prompt": "město → ___",
+          "cs": "město",
+          "answers": [
+            "mesto"
+          ],
+          "explain": "ě → e: město → mesto."
+        },
+        {
+          "id": "a1-01-g1-d5",
+          "kind": "choice",
+          "prompt": "ruka → ___",
+          "cs": "ruka",
+          "options": [
+            "ruka",
+            "rouka",
+            "roka"
+          ],
+          "answer": 2,
+          "explain": "Zde české u odpovídá slovinskému o: ruka → roka."
+        },
+        {
+          "id": "a1-01-g1-d6",
+          "kind": "fill",
+          "prompt": "sýr → ___",
+          "cs": "sýr",
+          "answers": [
+            "sir"
+          ],
+          "explain": "Slovinština nemá ý ani y, místo nich je i: sýr → sir."
+        },
+        {
+          "id": "a1-01-g1-d7",
+          "kind": "choice",
+          "prompt": "dům → ___",
+          "cs": "dům",
+          "options": [
+            "dum",
+            "dom",
+            "dóm"
+          ],
+          "answer": 1,
+          "explain": "České ů vzniklo z o, ve slovinštině zůstalo o: dům → dom."
+        },
+        {
+          "id": "a1-01-g1-d8",
+          "kind": "order",
+          "words": [
+            "visoka",
+            "Triglav",
+            "gora",
+            "je"
+          ],
+          "answer": "Triglav je visoka gora",
+          "cs": "Triglav je vysoká hora."
+        }
+      ]
+    },
+    {
+      "id": "a1-01-g2",
+      "title": "Sloveso biti (být) v přítomném čase a zápor",
+      "body": [
+        {
+          "p": "Sloveso **biti** se časuje podobně jako české být, ale slovinština má kromě jednotného a množného čísla i **dvojné číslo (duál)** – pro dvě osoby."
+        },
+        {
+          "table": [
+            [
+              "",
+              "ednina",
+              "dvojina",
+              "množina"
+            ],
+            [
+              "1.",
+              "(jaz) sem",
+              "(midva/midve) sva",
+              "(mi) smo"
+            ],
+            [
+              "2.",
+              "(ti) si",
+              "(vidva/vidve) sta",
+              "(vi) ste"
+            ],
+            [
+              "3.",
+              "(on/ona/ono) je",
+              "(onadva/onidve) sta",
+              "(oni/one/ona) so"
+            ]
+          ]
+        },
+        {
+          "p": "**Zápor** se netvoří pomocí ne + sem, ale samostatným slovem s předponou **ni-**:"
+        },
+        {
+          "table": [
+            [
+              "",
+              "ednina",
+              "dvojina",
+              "množina"
+            ],
+            [
+              "1.",
+              "nisem",
+              "nisva",
+              "nismo"
+            ],
+            [
+              "2.",
+              "nisi",
+              "nista",
+              "niste"
+            ],
+            [
+              "3.",
+              "ni",
+              "nista",
+              "niso"
+            ]
+          ]
+        },
+        {
+          "ex": [
+            [
+              "Jaz sem Jana. Nisem Slovenka, sem Čehinja.",
+              "Jsem Jana. Nejsem Slovinka, jsem Češka."
+            ],
+            [
+              "Midva sva iz Brna.",
+              "My dva jsme z Brna."
+            ],
+            [
+              "Peter ni doma.",
+              "Petr není doma."
+            ],
+            [
+              "Ana in Maja sta v Kranju.",
+              "Ana a Maja jsou v Kranji."
+            ]
+          ]
+        },
+        {
+          "tip": "Na rozdíl od češtiny: „není“ = **ni** (nikdy *ne je*). A když jde o dvě osoby, použij duál: Ana in Maja **sta** (ne *so*)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-01-g2-d1",
+          "kind": "choice",
+          "prompt": "Jaz ___ Čehinja.",
+          "cs": "Já jsem Češka.",
+          "options": [
+            "sem",
+            "si",
+            "je"
+          ],
+          "answer": 0,
+          "explain": "1. osoba jednotného čísla: sem."
+        },
+        {
+          "id": "a1-01-g2-d2",
+          "kind": "fill",
+          "prompt": "Midva ___ iz Brna.",
+          "cs": "My dva jsme z Brna.",
+          "answers": [
+            "sva"
+          ],
+          "explain": "Duál, 1. osoba: sva."
+        },
+        {
+          "id": "a1-01-g2-d3",
+          "kind": "choice",
+          "prompt": "Peter ___ doma.",
+          "cs": "Petr není doma.",
+          "options": [
+            "ne je",
+            "ni",
+            "nisi"
+          ],
+          "answer": 1,
+          "explain": "Zápor 3. osoby jednotného čísla je ni."
+        },
+        {
+          "id": "a1-01-g2-d4",
+          "kind": "fill",
+          "prompt": "Mi ___ iz Slovenije.",
+          "cs": "Nejsme ze Slovinska.",
+          "answers": [
+            "nismo"
+          ],
+          "explain": "Zápor 1. osoby množného čísla: nismo."
+        },
+        {
+          "id": "a1-01-g2-d5",
+          "kind": "choice",
+          "prompt": "Ali ___ vidva iz Kranja?",
+          "cs": "Jste (vy dva) z Kranje?",
+          "options": [
+            "ste",
+            "sta",
+            "sva"
+          ],
+          "answer": 1,
+          "explain": "Vidva = vy dva → duál, 2. osoba: sta."
+        },
+        {
+          "id": "a1-01-g2-d6",
+          "kind": "fill",
+          "prompt": "Ana in Maja ___ v Radovljici.",
+          "cs": "Ana a Maja jsou v Radovljici.",
+          "answers": [
+            "sta"
+          ],
+          "explain": "Dvě osoby → duál: sta (ne so)."
+        },
+        {
+          "id": "a1-01-g2-d7",
+          "kind": "order",
+          "words": [
+            "nisem",
+            "Slovenka",
+            "Jaz"
+          ],
+          "answer": "Jaz nisem Slovenka",
+          "cs": "Já nejsem Slovinka."
+        },
+        {
+          "id": "a1-01-g2-d8",
+          "kind": "order",
+          "words": [
+            "gospod",
+            "ste",
+            "Ali",
+            "Novak"
+          ],
+          "answer": "Ali ste gospod Novak",
+          "cs": "Jste pan Novák?"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a1-01-r1",
+      "title": "Nova soseda",
+      "text": "Jana je Čehinja. Je iz Brna, zdaj pa živi v Radovljici. V hiši poleg nje živi gospa Marija. Marija je Slovenka. »Dober dan! Jaz sem Marija,« reče soseda. »Dober dan! Me veseli. Ime mi je Jana.« »Od kod ste?« »Sem iz Češke. Govorim samo malo slovensko.« »Nič hudega. Jaz govorim počasi.« Jana se nasmeje. Slovenščina in češčina sta podobni, ampak nista enaki.",
+      "glossary": [
+        {
+          "t": "soseda",
+          "s": "sousedka"
+        },
+        {
+          "t": "zdaj",
+          "s": "teď"
+        },
+        {
+          "t": "poleg nje",
+          "s": "vedle ní"
+        },
+        {
+          "t": "reče",
+          "s": "řekne"
+        },
+        {
+          "t": "nič hudega",
+          "s": "nevadí"
+        },
+        {
+          "t": "se nasmeje",
+          "s": "usměje se"
+        },
+        {
+          "t": "enaki",
+          "s": "stejné"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Od kod je Jana?",
+          "options": [
+            "Iz Radovljice",
+            "Iz Brna",
+            "Iz Ljubljane"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kdo je Marija?",
+          "options": [
+            "Janina soseda",
+            "Janina sestra",
+            "Učiteljica"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Ali je Marija Čehinja?",
+          "options": [
+            "Da, je.",
+            "Ne, ni. Je Slovenka.",
+            "Ne, ni. Je iz Brna."
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Jana je Češka. Je z Brna, ale teď bydlí v Radovljici. V domě vedle ní bydlí paní Marija. Marija je Slovinka. „Dobrý den! Já jsem Marija,“ řekne sousedka. „Dobrý den! Těší mě. Jmenuji se Jana.“ „Odkud jste?“ „Jsem z Česka. Mluvím jen trochu slovinsky.“ „Nevadí. Já mluvím pomalu.“ Jana se usměje. Slovinština a čeština jsou si podobné, ale nejsou stejné."
+    },
+    {
+      "id": "a1-01-r2",
+      "title": "Tečaj slovenščine v Kranju",
+      "text": "A: Dober dan! Tukaj je tečaj slovenščine. Kako vam je ime?\nB: Dober dan. Ime mi je Petr.\nA: Me veseli, Petr. Jaz sem Nina, učiteljica. Od kod ste?\nB: Sem iz Češke, iz Prage. Zdaj živim v Kranju.\nA: Odlično. Ali govorite slovensko?\nB: Malo. Razumem veliko, govorim pa slabo.\nA: Ni problema. To je normalno.\nB: Oprostite, ne razumem. Počasi, prosim.\nA: Seveda. Govorim počasi.\nB: Aha, hvala!",
+      "glossary": [
+        {
+          "t": "tečaj",
+          "s": "kurz"
+        },
+        {
+          "t": "tukaj",
+          "s": "tady"
+        },
+        {
+          "t": "učiteljica",
+          "s": "učitelka"
+        },
+        {
+          "t": "veliko",
+          "s": "hodně"
+        },
+        {
+          "t": "slabo",
+          "s": "špatně"
+        },
+        {
+          "t": "seveda",
+          "s": "samozřejmě"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kje živi Petr?",
+          "options": [
+            "V Pragi",
+            "V Kranju",
+            "Na Bledu"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kdo je Nina?",
+          "options": [
+            "Učiteljica",
+            "Soseda",
+            "Natakarica"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kako Petr govori slovensko?",
+          "options": [
+            "Zelo dobro",
+            "Malo",
+            "Nič"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "A: Dobrý den! Tady je kurz slovinštiny. Jak se jmenujete?\nB: Dobrý den. Jmenuji se Petr.\nA: Těší mě, Petře. Já jsem Nina, učitelka. Odkud jste?\nB: Jsem z Česka, z Prahy. Teď bydlím v Kranji.\nA: Výborně. Mluvíte slovinsky?\nB: Trochu. Rozumím hodně, ale mluvím špatně.\nA: To nevadí. To je normální.\nB: Promiňte, nerozumím. Pomalu, prosím.\nA: Samozřejmě. Mluvím pomalu.\nB: Aha, díky!"
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a1-01-s1",
+      "task": "Představ se: jak se jmenuješ, odkud jsi, kde bydlíš a jakými jazyky mluvíš. (4–5 vět)",
+      "useful": [
+        "Ime mi je …",
+        "Sem iz …",
+        "Živim v …",
+        "Govorim češko in malo slovensko."
+      ],
+      "model": "Dober dan! Ime mi je Jana. Sem Čehinja, iz Brna. Zdaj živim v Radovljici. Govorim češko in malo slovensko."
+    },
+    {
+      "id": "a1-01-s2",
+      "task": "Na úřadě mluví úřednice moc rychle. Řekni, že nerozumíš, požádej, aby mluvila pomalu a zopakovala to, a poděkuj.",
+      "useful": [
+        "Oprostite, …",
+        "Ne razumem.",
+        "Počasi, prosim.",
+        "Lahko ponovite, prosim?",
+        "Hvala lepa."
+      ],
+      "model": "Oprostite, ne razumem. Nisem Slovenka, sem iz Češke. Počasi, prosim. Lahko ponovite, prosim? Hvala lepa!"
+    },
+    {
+      "id": "a1-01-s3",
+      "task": "Potkáš nového souseda. Pozdrav ho, zeptej se, jak se jmenuje, odkud je a jak se má. Řekni něco i o sobě.",
+      "useful": [
+        "Kako vam je ime?",
+        "Od kod ste?",
+        "Kako ste?",
+        "Me veseli."
+      ],
+      "model": "Dober dan! Jaz sem Jana, vaša nova soseda. Kako vam je ime? Me veseli. Od kod ste? Jaz sem iz Češke. Kako ste?"
+    }
+  ]
+}

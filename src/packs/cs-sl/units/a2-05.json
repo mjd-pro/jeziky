@@ -1,0 +1,1095 @@
+{
+  "id": "a2-05",
+  "level": "A2",
+  "order": 15,
+  "title": {
+    "t": "Prosti čas",
+    "s": "Volný čas"
+  },
+  "intro": "V této lekci se naučíš mluvit o koníčcích, sportu, kultuře a zábavě a také někoho pozvat nebo pozvání přijmout či odmítnout. Z gramatiky: dativ podstatných jmen (komu?) a vyjadřování toho, co se ti líbí: všeč mi je a rad + sloveso.",
+  "items": [
+    {
+      "id": "a2-05-001",
+      "kind": "word",
+      "t": "prosti čas",
+      "s": "volný čas",
+      "pos": "noun",
+      "g": "m",
+      "forms": "prosti čas, prostega časa",
+      "ex": {
+        "t": "V prostem času rada berem.",
+        "s": "Ve volném čase ráda čtu."
+      },
+      "tags": [
+        "hobby"
+      ]
+    },
+    {
+      "id": "a2-05-002",
+      "kind": "word",
+      "t": "hobi",
+      "s": "koníček, hobby",
+      "pos": "noun",
+      "g": "m",
+      "forms": "hobi, hobija",
+      "alt": [
+        "konjiček"
+      ],
+      "n": "Také „konjiček“ (konjička).",
+      "ex": {
+        "t": "Moj hobi je fotografija.",
+        "s": "Můj koníček je fotografování."
+      },
+      "tags": [
+        "hobby"
+      ]
+    },
+    {
+      "id": "a2-05-003",
+      "kind": "word",
+      "t": "ukvarjati se",
+      "s": "věnovat se, zabývat se",
+      "pos": "verb",
+      "forms": "ukvarjati se, ukvarjam se",
+      "n": "Pojí se s z/s + instrumentál: ukvarjati se s športom.",
+      "ex": {
+        "t": "S katerim športom se ukvarjaš?",
+        "s": "Jakému sportu se věnuješ?"
+      },
+      "tags": [
+        "sport"
+      ]
+    },
+    {
+      "id": "a2-05-004",
+      "kind": "word",
+      "t": "šport",
+      "s": "sport",
+      "pos": "noun",
+      "g": "m",
+      "forms": "šport, športa",
+      "ex": {
+        "t": "Kateri šport imaš najraje?",
+        "s": "Jaký sport máš nejraději?"
+      },
+      "tags": [
+        "sport"
+      ]
+    },
+    {
+      "id": "a2-05-007",
+      "kind": "phrase",
+      "t": "hoditi v hribe",
+      "s": "chodit na hory (na túry)",
+      "pos": "phrase",
+      "n": "Ustálené spojení: „v hribe“ znamená obecně do hor, i na vysoké hory.",
+      "ex": {
+        "t": "Ob vikendih rada hodim v hribe.",
+        "s": "O víkendech ráda chodím na hory."
+      },
+      "tags": [
+        "sport"
+      ]
+    },
+    {
+      "id": "a2-05-009",
+      "kind": "word",
+      "t": "planinska koča",
+      "s": "horská chata",
+      "pos": "noun",
+      "g": "f",
+      "forms": "planinska koča, planinske koče",
+      "n": "Ješprenj = kroupová polévka, typické jídlo na horských chatách.",
+      "ex": {
+        "t": "Na planinski koči smo jedli ješprenj.",
+        "s": "Na horské chatě jsme jedli kroupovou polévku."
+      },
+      "tags": [
+        "sport"
+      ]
+    },
+    {
+      "id": "a2-05-010",
+      "kind": "word",
+      "t": "kolesariti",
+      "s": "jezdit na kole",
+      "pos": "verb",
+      "forms": "kolesariti, kolesarim",
+      "ex": {
+        "t": "Ob Savi rad kolesarim.",
+        "s": "Rád jezdím na kole podél Sávy."
+      },
+      "tags": [
+        "sport"
+      ]
+    },
+    {
+      "id": "a2-05-011",
+      "kind": "word",
+      "t": "kolo",
+      "s": "kolo (jízdní)",
+      "pos": "noun",
+      "g": "n",
+      "forms": "kolo, kolesa",
+      "n": "Pozor na kmen v ostatních pádech: kolesa, s kolesom.",
+      "ex": {
+        "t": "Z kolesom grem v službo.",
+        "s": "Do práce jezdím na kole."
+      },
+      "tags": [
+        "sport"
+      ]
+    },
+    {
+      "id": "a2-05-012",
+      "kind": "word",
+      "t": "plavati",
+      "s": "plavat",
+      "pos": "verb",
+      "forms": "plavati, plavam",
+      "ex": {
+        "t": "Poleti plavamo v Blejskem jezeru.",
+        "s": "V létě plaveme v Bledském jezeře."
+      },
+      "tags": [
+        "sport"
+      ]
+    },
+    {
+      "id": "a2-05-013",
+      "kind": "word",
+      "t": "smučati",
+      "s": "lyžovat",
+      "pos": "verb",
+      "forms": "smučati, smučam",
+      "ex": {
+        "t": "Pozimi smučamo na Voglu.",
+        "s": "V zimě lyžujeme na Voglu."
+      },
+      "tags": [
+        "sport"
+      ]
+    },
+    {
+      "id": "a2-05-014",
+      "kind": "word",
+      "t": "teči",
+      "s": "běžet, běhat",
+      "pos": "verb",
+      "forms": "teči, tečem",
+      "ex": {
+        "t": "Vsako jutro tečem pol ure.",
+        "s": "Každé ráno běhám půl hodiny."
+      },
+      "tags": [
+        "sport"
+      ]
+    },
+    {
+      "id": "a2-05-015",
+      "kind": "word",
+      "t": "igrati",
+      "s": "hrát",
+      "pos": "verb",
+      "forms": "igrati, igram",
+      "ex": {
+        "t": "Ob sredah igram tenis s sosedom.",
+        "s": "Ve středu hraju tenis se sousedem."
+      },
+      "tags": [
+        "sport"
+      ]
+    },
+    {
+      "id": "a2-05-016",
+      "kind": "word",
+      "t": "tekma",
+      "s": "zápas, závod",
+      "pos": "noun",
+      "g": "f",
+      "forms": "tekma, tekme",
+      "ex": {
+        "t": "V nedeljo gremo na nogometno tekmo.",
+        "s": "V neděli jdeme na fotbalový zápas."
+      },
+      "tags": [
+        "sport"
+      ]
+    },
+    {
+      "id": "a2-05-017",
+      "kind": "word",
+      "t": "gledališče",
+      "s": "divadlo",
+      "pos": "noun",
+      "g": "n",
+      "forms": "gledališče, gledališča",
+      "ex": {
+        "t": "Včeraj smo bili v gledališču v Ljubljani.",
+        "s": "Včera jsme byli v divadle v Lublani."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "a2-05-018",
+      "kind": "word",
+      "t": "predstava",
+      "s": "představení",
+      "pos": "noun",
+      "g": "f",
+      "forms": "predstava, predstave",
+      "ex": {
+        "t": "Predstava se začne ob pol osmih.",
+        "s": "Představení začíná v půl osmé."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "a2-05-019",
+      "kind": "word",
+      "t": "razstava",
+      "s": "výstava",
+      "pos": "noun",
+      "g": "f",
+      "forms": "razstava, razstave",
+      "ex": {
+        "t": "V galeriji v Kranju je nova razstava.",
+        "s": "V galerii v Kranji je nová výstava."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "a2-05-020",
+      "kind": "word",
+      "t": "vstopnica",
+      "s": "vstupenka",
+      "pos": "noun",
+      "g": "f",
+      "forms": "vstopnica, vstopnice",
+      "ex": {
+        "t": "Vstopnice smo kupili na spletu.",
+        "s": "Vstupenky jsme koupili na internetu."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "a2-05-021",
+      "kind": "word",
+      "t": "prireditev",
+      "s": "akce, kulturní událost",
+      "pos": "noun",
+      "g": "f",
+      "forms": "prireditev, prireditve",
+      "ex": {
+        "t": "Poleti je v Radovljici veliko prireditev.",
+        "s": "V létě je v Radovljici hodně akcí."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "a2-05-022",
+      "kind": "word",
+      "t": "zabava",
+      "s": "večírek, párty; zábava",
+      "pos": "noun",
+      "g": "f",
+      "forms": "zabava, zabave",
+      "n": "Nejčastěji ve významu večírek: iti na zabavo = jít na párty.",
+      "ex": {
+        "t": "V soboto imamo zabavo za Juretov rojstni dan.",
+        "s": "V sobotu máme večírek na Juretovy narozeniny."
+      },
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "a2-05-023",
+      "kind": "word",
+      "t": "praznovati",
+      "s": "slavit, oslavovat",
+      "pos": "verb",
+      "forms": "praznovati, praznujem",
+      "ex": {
+        "t": "Rojstni dan bomo praznovali v soboto.",
+        "s": "Narozeniny budeme slavit v sobotu."
+      },
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "a2-05-024",
+      "kind": "word",
+      "t": "povabiti",
+      "s": "pozvat",
+      "pos": "verb",
+      "forms": "povabiti, povabim",
+      "ex": {
+        "t": "Povabila sem prijatelje na večerjo.",
+        "s": "Pozvala jsem přátele na večeři."
+      },
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "a2-05-025",
+      "kind": "word",
+      "t": "vabilo",
+      "s": "pozvánka, pozvání",
+      "pos": "noun",
+      "g": "n",
+      "forms": "vabilo, vabila",
+      "ex": {
+        "t": "Dobila sem vabilo na poroko.",
+        "s": "Dostala jsem pozvánku na svatbu."
+      },
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "a2-05-026",
+      "kind": "word",
+      "t": "dobiti se",
+      "s": "sejít se, potkat se",
+      "pos": "verb",
+      "forms": "dobiti se, dobim se",
+      "ex": {
+        "t": "Dobimo se ob sedmih pred kinom.",
+        "s": "Sejdeme se v sedm před kinem."
+      },
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "a2-05-027",
+      "kind": "word",
+      "t": "plesati",
+      "s": "tancovat",
+      "pos": "verb",
+      "forms": "plesati, plešem",
+      "ex": {
+        "t": "Na zabavi smo plesali do polnoči.",
+        "s": "Na večírku jsme tancovali do půlnoci."
+      },
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "a2-05-029",
+      "kind": "word",
+      "t": "konec tedna",
+      "s": "víkend",
+      "pos": "noun",
+      "g": "m",
+      "forms": "konec tedna, konca tedna",
+      "alt": [
+        "vikend"
+      ],
+      "n": "Běžně se říká i „vikend“. O víkendu = ob koncu tedna.",
+      "ex": {
+        "t": "Kaj boš počela ob koncu tedna?",
+        "s": "Co budeš dělat o víkendu?"
+      },
+      "tags": [
+        "hobby"
+      ]
+    },
+    {
+      "id": "a2-05-030",
+      "kind": "word",
+      "t": "zanimiv",
+      "s": "zajímavý",
+      "pos": "adj",
+      "forms": "zanimiv, zanimiva, zanimivo",
+      "ex": {
+        "t": "Razstava je bila zelo zanimiva.",
+        "s": "Výstava byla velmi zajímavá."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "a2-05-031",
+      "kind": "word",
+      "t": "dolgočasen",
+      "s": "nudný",
+      "pos": "adj",
+      "forms": "dolgočasen, dolgočasna, dolgočasno",
+      "ex": {
+        "t": "Film je bil precej dolgočasen.",
+        "s": "Film byl dost nudný."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "a2-05-032",
+      "kind": "word",
+      "t": "knjižnica",
+      "s": "knihovna",
+      "pos": "noun",
+      "g": "f",
+      "forms": "knjižnica, knjižnice",
+      "ex": {
+        "t": "Knjige si izposojam v knjižnici.",
+        "s": "Knihy si půjčuji v knihovně."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "a2-05-042",
+      "kind": "word",
+      "t": "navijati",
+      "s": "fandit",
+      "pos": "verb",
+      "forms": "navijati, navijam",
+      "n": "navijati za koga = fandit komu.",
+      "tags": [
+        "sport"
+      ],
+      "ex": {
+        "t": "Navijamo za slovenske košarkarje.",
+        "s": "Fandíme slovinským basketbalistům."
+      }
+    },
+    {
+      "id": "a2-05-043",
+      "kind": "word",
+      "t": "telovadnica",
+      "s": "tělocvična, posilovna",
+      "pos": "noun",
+      "g": "f",
+      "forms": "telovadnica, telovadnice",
+      "tags": [
+        "sport"
+      ],
+      "ex": {
+        "t": "Dvakrat na teden hodim v telovadnico.",
+        "s": "Dvakrát týdně chodím do posilovny."
+      }
+    },
+    {
+      "id": "a2-05-033",
+      "kind": "phrase",
+      "t": "Kaj rad počneš v prostem času?",
+      "s": "Co rád děláš ve volném čase?",
+      "pos": "phrase",
+      "alt": [
+        "Kaj rada počneš v prostem času?"
+      ],
+      "n": "Ženě: Kaj rada počneš …?",
+      "tags": [
+        "hobby",
+        "question"
+      ]
+    },
+    {
+      "id": "a2-05-034",
+      "kind": "phrase",
+      "t": "Ali imaš čas v petek zvečer?",
+      "s": "Máš čas v pátek večer?",
+      "pos": "phrase",
+      "tags": [
+        "invitation",
+        "question"
+      ]
+    },
+    {
+      "id": "a2-05-035",
+      "kind": "phrase",
+      "t": "Ali greš z mano v kino?",
+      "s": "Půjdeš se mnou do kina?",
+      "pos": "phrase",
+      "tags": [
+        "invitation",
+        "question"
+      ]
+    },
+    {
+      "id": "a2-05-038",
+      "kind": "phrase",
+      "t": "Dolgčas mi je.",
+      "s": "Nudím se.",
+      "pos": "phrase",
+      "n": "Doslova „je mi dlouhá chvíle“ – stejná stavba s dativem jako „všeč mi je“.",
+      "tags": [
+        "hobby"
+      ]
+    },
+    {
+      "id": "a2-05-039",
+      "kind": "phrase",
+      "t": "Se vidimo!",
+      "s": "Uvidíme se! Tak zatím!",
+      "pos": "phrase",
+      "n": "Mezi dvěma lidmi (my dva): Se vidiva!",
+      "tags": [
+        "social"
+      ]
+    },
+    {
+      "id": "a2-05-040",
+      "kind": "phrase",
+      "t": "Kako je bilo na koncertu?",
+      "s": "Jaké to bylo na koncertě?",
+      "pos": "phrase",
+      "tags": [
+        "culture",
+        "question"
+      ]
+    },
+    {
+      "id": "a2-05-041",
+      "kind": "phrase",
+      "t": "rad imam …",
+      "s": "mám rád …",
+      "pos": "phrase",
+      "n": "S akuzativem: Rada imam glasbo. = Mám ráda hudbu.",
+      "ex": {
+        "t": "Rad imam jazz in klasično glasbo.",
+        "s": "Mám rád jazz a klasickou hudbu."
+      },
+      "tags": [
+        "hobby"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a2-05-g1",
+      "title": "Dativ podstatných jmen (komu? čemu?)",
+      "body": [
+        {
+          "p": "Dativ používáš pro osobu, **které** něco dáváš, píšeš, pomáháš apod. (dati, pisati, poslati, pomagati, reči), a po předložkách **k / h** (ke komu) a **proti**."
+        },
+        {
+          "table": [
+            [
+              "rod",
+              "dativ j. č.",
+              "dativ mn. č."
+            ],
+            [
+              "mužský",
+              "-u: prijatelju, bratu, zdravniku",
+              "-om / -em: bratom, prijateljem"
+            ],
+            [
+              "ženský",
+              "-i: mami, sestri, prijateljici",
+              "-am: sestram, prijateljicam"
+            ],
+            [
+              "střední",
+              "-u: mestu, dekletu",
+              "-om: mestom"
+            ]
+          ]
+        },
+        {
+          "p": "Předložka **k** se před **k** a **g** mění na **h**: k zdravniku, k mami, ale **h kolegu, h Gregorju**."
+        },
+        {
+          "ex": [
+            [
+              "Knjigo bom dala prijatelju.",
+              "Knihu dám kamarádovi."
+            ],
+            [
+              "Vsak dan pišem mami.",
+              "Každý den píšu mámě."
+            ],
+            [
+              "Jutri grem k zdravniku.",
+              "Zítra jdu k lékaři."
+            ],
+            [
+              "Popoldne grem h kolegu.",
+              "Odpoledne jdu za kolegou."
+            ],
+            [
+              "Pomagam sestri pri selitvi.",
+              "Pomáhám sestře se stěhováním."
+            ]
+          ]
+        },
+        {
+          "tip": "Na rozdíl od češtiny nemá mužský rod koncovku -ovi: česky bratrovi, kamarádovi – slovinsky jen **bratu, prijatelju**. A místo české dvojice k/ke má slovinština k/h."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-05-g1-d1",
+          "kind": "choice",
+          "prompt": "Knjigo bom dala ___.",
+          "cs": "Knihu dám kamarádovi.",
+          "options": [
+            "prijatelju",
+            "prijatelja",
+            "prijateljem"
+          ],
+          "answer": 0,
+          "explain": "Komu? Mužský rod v dativu: -u → prijatelju."
+        },
+        {
+          "id": "a2-05-g1-d2",
+          "kind": "fill",
+          "prompt": "Vsak dan pišem ___. (mama)",
+          "cs": "Každý den píšu mámě.",
+          "answers": [
+            "mami"
+          ],
+          "explain": "Ženský rod v dativu: -i → mami."
+        },
+        {
+          "id": "a2-05-g1-d3",
+          "kind": "choice",
+          "prompt": "Jutri grem ___ zdravniku.",
+          "cs": "Zítra jdu k lékaři.",
+          "options": [
+            "k",
+            "h",
+            "v"
+          ],
+          "answer": 0,
+          "explain": "Před z- zůstává k; h se píše jen před k a g."
+        },
+        {
+          "id": "a2-05-g1-d4",
+          "kind": "choice",
+          "prompt": "Popoldne grem ___ kolegu.",
+          "cs": "Odpoledne jdu za kolegou.",
+          "options": [
+            "k",
+            "h",
+            "ke"
+          ],
+          "answer": 1,
+          "explain": "Před k- se k mění na h: h kolegu."
+        },
+        {
+          "id": "a2-05-g1-d5",
+          "kind": "fill",
+          "prompt": "Grem k ___ na kavo. (prijateljica)",
+          "cs": "Jdu ke kamarádce na kávu.",
+          "answers": [
+            "prijateljici"
+          ],
+          "explain": "Ženský rod v dativu: prijateljica → prijateljici."
+        },
+        {
+          "id": "a2-05-g1-d6",
+          "kind": "order",
+          "words": [
+            "Pomagam",
+            "bratu",
+            "pri",
+            "nalogi"
+          ],
+          "answer": "Pomagam bratu pri nalogi",
+          "cs": "Pomáhám bratrovi s úkolem."
+        },
+        {
+          "id": "a2-05-g1-d7",
+          "kind": "fill",
+          "prompt": "Za rojstni dan sem kupila darilo ___. (sestra)",
+          "cs": "K narozeninám jsem koupila dárek sestře.",
+          "answers": [
+            "sestri"
+          ],
+          "explain": "Komu? Ženský rod v dativu: sestra → sestri."
+        }
+      ]
+    },
+    {
+      "id": "a2-05-g2",
+      "title": "Všeč mi je / so a rad + sloveso",
+      "body": [
+        {
+          "p": "**Všeč mi je** funguje jako české **líbí se mi**: věc, která se líbí, je podmět v 1. pádě a sloveso biti se řídí jí; osoba je v dativu (mi, ti, mu, ji …)."
+        },
+        {
+          "table": [
+            [
+              "",
+              "jednotné",
+              "duál",
+              "množné"
+            ],
+            [
+              "přítomný čas",
+              "Film mi je všeč.",
+              "Filma sta mi všeč.",
+              "Gore so mi všeč."
+            ],
+            [
+              "zápor",
+              "Ni mi všeč.",
+              "Nista mi všeč.",
+              "Niso mi všeč."
+            ],
+            [
+              "minulý čas",
+              "Film mi je bil všeč.",
+              "Filma sta mi bila všeč.",
+              "Gore so mi bile všeč."
+            ]
+          ]
+        },
+        {
+          "table": [
+            [
+              "osoba",
+              "dativ (krátký tvar)"
+            ],
+            [
+              "jaz / ti",
+              "mi / ti"
+            ],
+            [
+              "on / ona",
+              "mu / ji"
+            ],
+            [
+              "midva / vidva / onadva",
+              "nama / vama / jima"
+            ],
+            [
+              "mi / vi / oni",
+              "nam / vam / jim"
+            ]
+          ]
+        },
+        {
+          "p": "**Rad + sloveso** = rád něco dělám. „Rad“ se shoduje s podmětem: **rad** (m), **rada** (ž), duál **rada** (m) / **radi** (ž), množné **radi** (m) / **rade** (ž). Stupňování: rad – **raje** – **najraje** (rád – raději – nejraději)."
+        },
+        {
+          "ex": [
+            [
+              "Bled mi je zelo všeč.",
+              "Bled se mi moc líbí."
+            ],
+            [
+              "Ta glasba mi ni všeč.",
+              "Tahle hudba se mi nelíbí."
+            ],
+            [
+              "Koncert mu je bil všeč.",
+              "Koncert se mu líbil."
+            ],
+            [
+              "Rada hodim v hribe, mož pa raje kolesari.",
+              "Ráda chodím na hory, manžel raději jezdí na kole."
+            ]
+          ]
+        },
+        {
+          "tip": "Slovo „všeč“ se nemění. Krátké tvary (mi, je) stojí na druhém místě ve větě: **Všeč mi je.** / **Film mi je všeč.** Nikdy nezačínej větu tvarem „mi“."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-05-g2-d1",
+          "kind": "choice",
+          "prompt": "Ta film ___ je všeč.",
+          "cs": "Ten film se mi líbí.",
+          "options": [
+            "mi",
+            "mene",
+            "jaz"
+          ],
+          "answer": 0,
+          "explain": "Krátký tvar dativu od jaz: mi."
+        },
+        {
+          "id": "a2-05-g2-d2",
+          "kind": "choice",
+          "prompt": "Gore ___ mi všeč.",
+          "cs": "Hory se mi líbí.",
+          "options": [
+            "je",
+            "so",
+            "sta"
+          ],
+          "answer": 1,
+          "explain": "Podmět „gore“ je v množném čísle, proto so."
+        },
+        {
+          "id": "a2-05-g2-d3",
+          "kind": "fill",
+          "prompt": "Ta glasba mi ___ všeč.",
+          "cs": "Tahle hudba se mi nelíbí.",
+          "answers": [
+            "ni"
+          ],
+          "explain": "Zápor od je: ni."
+        },
+        {
+          "id": "a2-05-g2-d4",
+          "kind": "choice",
+          "prompt": "Ana ___ plava.",
+          "cs": "Ana ráda plave.",
+          "options": [
+            "rad",
+            "rada",
+            "radi"
+          ],
+          "answer": 1,
+          "explain": "Ženský rod jednotného čísla: rada."
+        },
+        {
+          "id": "a2-05-g2-d5",
+          "kind": "fill",
+          "prompt": "Midva ___ hodiva v hribe.",
+          "cs": "My dva rádi chodíme na hory.",
+          "answers": [
+            "rada"
+          ],
+          "explain": "Duál mužského rodu: rada (stejně jako ženský tvar jednotného čísla)."
+        },
+        {
+          "id": "a2-05-g2-d6",
+          "kind": "order",
+          "words": [
+            "mi",
+            "Bled",
+            "je",
+            "všeč"
+          ],
+          "answer": "Bled mi je všeč",
+          "cs": "Bled se mi líbí."
+        },
+        {
+          "id": "a2-05-g2-d7",
+          "kind": "choice",
+          "prompt": "Ali ___ je bila razstava všeč?",
+          "cs": "Líbila se ti výstava?",
+          "options": [
+            "ti",
+            "tebe",
+            "te"
+          ],
+          "answer": 0,
+          "explain": "Dativ od ti: krátký tvar ti."
+        },
+        {
+          "id": "a2-05-g2-d8",
+          "kind": "fill",
+          "prompt": "Koncert ___ je bil všeč.",
+          "cs": "Koncert se mu líbil.",
+          "answers": [
+            "mu"
+          ],
+          "explain": "Dativ od on: mu."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a2-05-r1",
+      "title": "Prosti čas v Radovljici",
+      "text": "Klara živi v Radovljici že tri leta in prosti čas najraje preživi zunaj. Ob vikendih z možem hodi v hribe. Prejšnjo soboto sta šla na Stol. Pot je bila dolga in naporna, ampak razgled z vrha je bil čudovit. Na planinski koči sta jedla ješprenj in pila čaj. Poleti Klara rada kolesari ob Savi in plava v Blejskem jezeru. Mož raje igra tenis. V Radovljici je vsako leto veliko prireditev. Spomladi je Festival čokolade, ki je posebej všeč otrokom. Avgusta je Festival Radovljica s koncerti stare glasbe. Klara je lani kupila vstopnice za dva koncerta in povabila prijateljico iz Prage. Koncerti so ji bili zelo všeč. Letos bo spet šla, tokrat s sodelavko.",
+      "glossary": [
+        {
+          "t": "preživeti",
+          "s": "strávit"
+        },
+        {
+          "t": "zunaj",
+          "s": "venku"
+        },
+        {
+          "t": "naporen",
+          "s": "namáhavý"
+        },
+        {
+          "t": "razgled",
+          "s": "výhled"
+        },
+        {
+          "t": "vrh",
+          "s": "vrchol"
+        },
+        {
+          "t": "ješprenj",
+          "s": "kroupová polévka"
+        },
+        {
+          "t": "posebej",
+          "s": "zvlášť"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kam sta šla Klara in mož prejšnjo soboto?",
+          "options": [
+            "Na Triglav",
+            "Na Stol",
+            "Na Bled"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kaj Klarin mož rad počne?",
+          "options": [
+            "Igra tenis",
+            "Smuča",
+            "Plava"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kdaj je v Radovljici Festival čokolade?",
+          "options": [
+            "Spomladi",
+            "Poleti",
+            "Pozimi"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "S kom bo Klara letos šla na koncert?",
+          "options": [
+            "S prijateljico iz Prage",
+            "Z možem",
+            "S sodelavko"
+          ],
+          "answer": 2
+        }
+      ],
+      "translation": "Klara žije v Radovljici už tři roky a volný čas nejraději tráví venku. O víkendech chodí s manželem na hory. Minulou sobotu šli na Stol. Cesta byla dlouhá a namáhavá, ale výhled z vrcholu byl nádherný. Na horské chatě jedli kroupovou polévku a pili čaj. V létě Klara ráda jezdí na kole podél Sávy a plave v Bledském jezeře. Manžel raději hraje tenis. V Radovljici je každý rok spousta akcí. Na jaře je Festival čokolády, který se líbí hlavně dětem. V srpnu je Festival Radovljica s koncerty staré hudby. Klara loni koupila vstupenky na dva koncerty a pozvala kamarádku z Prahy. Koncerty se jí moc líbily. Letos půjde znovu, tentokrát s kolegyní."
+    },
+    {
+      "id": "a2-05-r2",
+      "title": "Vabilo na zabavo",
+      "text": "A: Živjo, Nina! Kaj boš počela v soboto zvečer?\nB: Še ne vem. Zakaj?\nA: Moj fant Jure ima rojstni dan. Pri nas bomo imeli majhno zabavo. Ali bi prišla?\nB: Z veseljem! Ob kateri uri?\nA: Ob osmih. Lahko prideš tudi z Markom.\nB: Hvala. Kaj naj prinesem?\nA: Nič, hrane bo dovolj. Če želiš, lahko prineseš kakšno pijačo.\nB: Kaj je Juretu všeč? Rada bi mu kupila darilo.\nA: Rad bere kriminalke in rad kuha. Morda kakšno kuharsko knjigo?\nB: Odlična ideja! V knjigarni v Kranju imajo veliko kuharskih knjig.\nA: Super. Ampak Juretu nič ne povej, zabava je presenečenje!\nB: Ne skrbi, nič ne bom rekla. Se vidimo v soboto!",
+      "glossary": [
+        {
+          "t": "fant",
+          "s": "kluk; přítel (partner)"
+        },
+        {
+          "t": "prinesti",
+          "s": "přinést"
+        },
+        {
+          "t": "dovolj",
+          "s": "dost"
+        },
+        {
+          "t": "kriminalka",
+          "s": "detektivka"
+        },
+        {
+          "t": "knjigarna",
+          "s": "knihkupectví"
+        },
+        {
+          "t": "presenečenje",
+          "s": "překvapení"
+        },
+        {
+          "t": "ne skrbi",
+          "s": "neboj se"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Zakaj bo v soboto zabava?",
+          "options": [
+            "Ker ima Jure rojstni dan",
+            "Ker Nina praznuje",
+            "Ker je konec šole"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Ob kateri uri se začne zabava?",
+          "options": [
+            "Ob sedmih",
+            "Ob osmih",
+            "Ob devetih"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kaj bo Nina verjetno kupila Juretu?",
+          "options": [
+            "Pijačo",
+            "Kuharsko knjigo",
+            "Vstopnico za koncert"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Zakaj Nina ne sme ničesar povedati Juretu?",
+          "options": [
+            "Ker je zabava presenečenje",
+            "Ker Jure ne mara zabav",
+            "Ker darilo še ni kupljeno"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "A: Ahoj, Nino! Co budeš dělat v sobotu večer?\nB: Ještě nevím. Proč?\nA: Můj přítel Jure má narozeniny. U nás bude malý večírek. Přišla bys?\nB: Ráda! V kolik hodin?\nA: V osm. Můžeš přijít i s Markem.\nB: Díky. Co mám přinést?\nA: Nic, jídla bude dost. Jestli chceš, můžeš přinést nějaké pití.\nB: Co se Juremu líbí? Ráda bych mu koupila dárek.\nA: Rád čte detektivky a rád vaří. Možná nějakou kuchařku?\nB: Skvělý nápad! V knihkupectví v Kranji mají spoustu kuchařek.\nA: Super. Ale Juremu nic neříkej, večírek je překvapení!\nB: Neboj, nic neřeknu. Uvidíme se v sobotu!"
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a2-05-s1",
+      "task": "Popiš, co děláš ve volném čase: koníčky, sport, co děláš v létě a v zimě a jak trávíš víkend. (5–6 vět)",
+      "useful": [
+        "V prostem času rada …",
+        "Ob vikendih …",
+        "Poleti …, pozimi …",
+        "Najraje …",
+        "Ukvarjam se s …"
+      ],
+      "model": "V prostem času rada berem in hodim v hribe. Ob vikendih z možem pogosto greva na pohod, na primer na Stol. Poleti kolesarim ob Savi in plavam v Blejskem jezeru. Pozimi rada smučam na Voglu. Zvečer včasih greva v kino ali v gledališče. Najraje pa imam mirne nedelje doma."
+    },
+    {
+      "id": "a2-05-s2",
+      "task": "Pozvi kamarádku na akci (koncert, výstavu nebo túru): co, kdy a kde se sejdete. Napiš nebo zahraj celý rozhovor i s její odpovědí. (6–8 replik)",
+      "useful": [
+        "Ali imaš čas v …?",
+        "Ali greš z mano na …?",
+        "Z veseljem! / Žal ne morem.",
+        "Ob kateri uri?",
+        "Dobiva se pred …"
+      ],
+      "model": "A: Živjo, Petra! Ali imaš čas v soboto zvečer?\nB: Mislim, da imam. Zakaj?\nA: Na Linhartovem trgu v Radovljici bo koncert. Ali greš z mano?\nB: Z veseljem! Ob kateri uri?\nA: Ob osmih. Dobiva se ob pol osmih pred cerkvijo.\nB: Super, se vidiva!"
+    },
+    {
+      "id": "a2-05-s3",
+      "task": "Řekni, co se ti ve Slovinsku líbí a co ne. Použij všeč mi je / so / ni a rad(a). (5–6 vět)",
+      "useful": [
+        "Všeč so mi …",
+        "Všeč mi je, da …",
+        "Ni mi všeč, da …",
+        "Rada …",
+        "Najbolj mi je všeč …"
+      ],
+      "model": "V Sloveniji so mi zelo všeč gore in jezera. Všeč mi je tudi, da so ljudje prijazni. Rada hodim na tržnico v Radovljici. Ni mi všeč, da so trgovine ob nedeljah zaprte. Tudi dež mi ni všeč, ampak tukaj pogosto dežuje. Najbolj pa mi je všeč Bled pozimi."
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "appId": "si.lutrik.jezik",
+  "appName": "Jezik",
+  "webDir": "dist",
+  "android": { "allowMixedContent": true },
+  "plugins": { "CapacitorHttp": { "enabled": false } }
+}

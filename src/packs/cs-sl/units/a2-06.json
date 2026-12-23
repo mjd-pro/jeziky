@@ -1,0 +1,1238 @@
+{
+  "id": "a2-06",
+  "level": "A2",
+  "order": 16,
+  "title": {
+    "t": "V trgovini in na tržnici",
+    "s": "V obchodě a na trhu"
+  },
+  "intro": "V této lekci se naučíš nakupovat v obchodě i na trhu: ptát se na ceny, objednat správné množství, zaplatit hotově nebo kartou a vrátit či vyměnit zboží. Z gramatiky: stupňování přídavných jmen (pozor na zrádné lepši × boljši) a 2. pád po výrazech množství.",
+  "items": [
+    {
+      "id": "a2-06-001",
+      "kind": "word",
+      "t": "tržnica",
+      "s": "trh, tržnice",
+      "pos": "noun",
+      "g": "f",
+      "forms": "tržnica, tržnice",
+      "n": "Tržnice = venkovní trh s ovocem, zeleninou a domácími výrobky (Ljubljanska tržnica, sobotní tržnice v Radovljici).",
+      "ex": {
+        "t": "V soboto grem na tržnico v Ljubljano.",
+        "s": "V sobotu jdu na trh do Lublaně."
+      },
+      "tags": [
+        "shopping",
+        "market"
+      ]
+    },
+    {
+      "id": "a2-06-002",
+      "kind": "word",
+      "t": "stojnica",
+      "s": "stánek",
+      "pos": "noun",
+      "g": "f",
+      "forms": "stojnica, stojnice",
+      "ex": {
+        "t": "Na tej stojnici prodajajo domač sir.",
+        "s": "U tohoto stánku prodávají domácí sýr."
+      },
+      "tags": [
+        "market"
+      ]
+    },
+    {
+      "id": "a2-06-003",
+      "kind": "word",
+      "t": "prodajalka",
+      "s": "prodavačka",
+      "pos": "noun",
+      "g": "f",
+      "forms": "prodajalka, prodajalke",
+      "ex": {
+        "t": "Prodajalka je bila zelo prijazna.",
+        "s": "Prodavačka byla velmi milá."
+      },
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "a2-06-004",
+      "kind": "word",
+      "t": "kupec",
+      "s": "kupující, zákazník",
+      "pos": "noun",
+      "g": "m",
+      "forms": "kupec, kupca",
+      "n": "Pozor na kmen: kupca, kupcu (vypadává e).",
+      "ex": {
+        "t": "V trgovini je bilo veliko kupcev.",
+        "s": "V obchodě bylo hodně zákazníků."
+      },
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "a2-06-005",
+      "kind": "word",
+      "t": "blagajna",
+      "s": "pokladna",
+      "pos": "noun",
+      "g": "f",
+      "forms": "blagajna, blagajne",
+      "ex": {
+        "t": "Pri blagajni je dolga vrsta.",
+        "s": "U pokladny je dlouhá fronta."
+      },
+      "tags": [
+        "shopping",
+        "payment"
+      ]
+    },
+    {
+      "id": "a2-06-006",
+      "kind": "word",
+      "t": "cena",
+      "s": "cena",
+      "pos": "noun",
+      "g": "f",
+      "forms": "cena, cene",
+      "ex": {
+        "t": "Cene na tržnici so višje kot v trgovini.",
+        "s": "Ceny na trhu jsou vyšší než v obchodě."
+      },
+      "tags": [
+        "shopping",
+        "price"
+      ]
+    },
+    {
+      "id": "a2-06-007",
+      "kind": "word",
+      "t": "popust",
+      "s": "sleva",
+      "pos": "noun",
+      "g": "m",
+      "forms": "popust, popusta",
+      "ex": {
+        "t": "Danes imajo dvajset odstotkov popusta na vse čevlje.",
+        "s": "Dnes mají dvacetiprocentní slevu na všechny boty."
+      },
+      "tags": [
+        "shopping",
+        "price"
+      ]
+    },
+    {
+      "id": "a2-06-008",
+      "kind": "word",
+      "t": "akcija",
+      "s": "akce, akční nabídka (sleva)",
+      "pos": "noun",
+      "g": "f",
+      "forms": "akcija, akcije",
+      "n": "V obchodě: biti v akciji = být v akci, ve slevě.",
+      "ex": {
+        "t": "Kava je ta teden v akciji.",
+        "s": "Káva je tento týden v akci."
+      },
+      "tags": [
+        "shopping",
+        "price"
+      ]
+    },
+    {
+      "id": "a2-06-009",
+      "kind": "word",
+      "t": "račun",
+      "s": "účtenka; účet",
+      "pos": "noun",
+      "g": "m",
+      "forms": "račun, računa",
+      "n": "Jedno slovo pro účtenku v obchodě, účet v restauraci i bankovní účet (bančni račun).",
+      "ex": {
+        "t": "Shranite račun, če boste izdelek vrnili.",
+        "s": "Schovejte si účtenku, pokud budete zboží vracet."
+      },
+      "tags": [
+        "shopping",
+        "payment"
+      ]
+    },
+    {
+      "id": "a2-06-010",
+      "kind": "word",
+      "t": "gotovina",
+      "s": "hotovost",
+      "pos": "noun",
+      "g": "f",
+      "forms": "gotovina, gotovine",
+      "n": "Platit v hotovosti = plačati z gotovino (instrumentál).",
+      "ex": {
+        "t": "Na tržnici večinoma plačujemo z gotovino.",
+        "s": "Na trhu většinou platíme v hotovosti."
+      },
+      "tags": [
+        "payment"
+      ]
+    },
+    {
+      "id": "a2-06-011",
+      "kind": "word",
+      "t": "drobiž",
+      "s": "drobné (mince)",
+      "pos": "noun",
+      "g": "m",
+      "forms": "drobiž, drobiža",
+      "ex": {
+        "t": "V denarnici imam samo še malo drobiža.",
+        "s": "V peněžence mám už jen pár drobných."
+      },
+      "tags": [
+        "payment"
+      ]
+    },
+    {
+      "id": "a2-06-012",
+      "kind": "word",
+      "t": "denarnica",
+      "s": "peněženka",
+      "pos": "noun",
+      "g": "f",
+      "forms": "denarnica, denarnice",
+      "ex": {
+        "t": "Denarnico sem pozabila doma.",
+        "s": "Peněženku jsem zapomněla doma."
+      },
+      "tags": [
+        "payment"
+      ]
+    },
+    {
+      "id": "a2-06-013",
+      "kind": "word",
+      "t": "evro",
+      "s": "euro",
+      "pos": "noun",
+      "g": "m",
+      "forms": "evro, evra",
+      "n": "en evro, dva evra (duál), trije/štirje evri, pet evrov (2. pád mn. č.).",
+      "ex": {
+        "t": "Jagode stanejo pet evrov.",
+        "s": "Jahody stojí pět eur."
+      },
+      "tags": [
+        "price"
+      ]
+    },
+    {
+      "id": "a2-06-014",
+      "kind": "word",
+      "t": "plačati",
+      "s": "zaplatit",
+      "pos": "verb",
+      "forms": "plačati, plačam",
+      "ex": {
+        "t": "Za vse sem plačala dvajset evrov.",
+        "s": "Za všechno jsem zaplatila dvacet eur."
+      },
+      "tags": [
+        "payment"
+      ]
+    },
+    {
+      "id": "a2-06-015",
+      "kind": "word",
+      "t": "vrniti",
+      "s": "vrátit",
+      "pos": "verb",
+      "forms": "vrniti, vrnem",
+      "ex": {
+        "t": "Ali lahko vrnem ta pulover?",
+        "s": "Můžu vrátit tenhle svetr?"
+      },
+      "tags": [
+        "shopping",
+        "returns"
+      ]
+    },
+    {
+      "id": "a2-06-016",
+      "kind": "word",
+      "t": "zamenjati",
+      "s": "vyměnit",
+      "pos": "verb",
+      "forms": "zamenjati, zamenjam",
+      "ex": {
+        "t": "Hlače so mi premajhne, rada bi jih zamenjala.",
+        "s": "Kalhoty jsou mi malé, ráda bych je vyměnila."
+      },
+      "tags": [
+        "shopping",
+        "returns"
+      ]
+    },
+    {
+      "id": "a2-06-017",
+      "kind": "word",
+      "t": "reklamacija",
+      "s": "reklamace",
+      "pos": "noun",
+      "g": "f",
+      "forms": "reklamacija, reklamacije",
+      "ex": {
+        "t": "Za reklamacijo potrebujete račun.",
+        "s": "K reklamaci potřebujete účtenku."
+      },
+      "tags": [
+        "returns"
+      ]
+    },
+    {
+      "id": "a2-06-018",
+      "kind": "word",
+      "t": "nakupovati",
+      "s": "nakupovat",
+      "pos": "verb",
+      "forms": "nakupovati, nakupujem",
+      "ex": {
+        "t": "Ob sobotah nakupujem na tržnici.",
+        "s": "O sobotách nakupuji na trhu."
+      },
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "a2-06-019",
+      "kind": "word",
+      "t": "nakupovalni center",
+      "s": "nákupní centrum",
+      "pos": "noun",
+      "g": "m",
+      "forms": "nakupovalni center, nakupovalnega centra",
+      "ex": {
+        "t": "V Kranju je velik nakupovalni center.",
+        "s": "V Kranji je velké nákupní centrum."
+      },
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "a2-06-020",
+      "kind": "word",
+      "t": "kilogram",
+      "s": "kilogram, kilo",
+      "pos": "noun",
+      "g": "m",
+      "forms": "kilogram, kilograma",
+      "n": "Hovorově kila: pol kile, dve kili. Ve spisovném jazyce kilogram: pol kilograma.",
+      "ex": {
+        "t": "Kilogram jabolk stane dva evra.",
+        "s": "Kilo jablek stojí dvě eura."
+      },
+      "tags": [
+        "quantity"
+      ]
+    },
+    {
+      "id": "a2-06-021",
+      "kind": "word",
+      "t": "liter",
+      "s": "litr",
+      "pos": "noun",
+      "g": "m",
+      "forms": "liter, litra",
+      "ex": {
+        "t": "Kupi liter mleka, prosim.",
+        "s": "Kup prosím litr mléka."
+      },
+      "tags": [
+        "quantity"
+      ]
+    },
+    {
+      "id": "a2-06-022",
+      "kind": "word",
+      "t": "steklenica",
+      "s": "láhev",
+      "pos": "noun",
+      "g": "f",
+      "forms": "steklenica, steklenice",
+      "ex": {
+        "t": "Za večerjo sva kupila steklenico vina.",
+        "s": "K večeři jsme koupili láhev vína."
+      },
+      "tags": [
+        "quantity"
+      ]
+    },
+    {
+      "id": "a2-06-023",
+      "kind": "word",
+      "t": "škatla",
+      "s": "krabice",
+      "pos": "noun",
+      "g": "f",
+      "forms": "škatla, škatle",
+      "n": "Zdrobnělina škatlica = krabička (např. škatlica jagod).",
+      "ex": {
+        "t": "Kupila sem škatlo piškotov.",
+        "s": "Koupila jsem krabici sušenek."
+      },
+      "tags": [
+        "quantity"
+      ]
+    },
+    {
+      "id": "a2-06-024",
+      "kind": "word",
+      "t": "kos",
+      "s": "kus",
+      "pos": "noun",
+      "g": "m",
+      "forms": "kos, kosa",
+      "ex": {
+        "t": "Za malico sem pojedel kos kruha s sirom.",
+        "s": "Ke svačině jsem snědl kus chleba se sýrem."
+      },
+      "tags": [
+        "quantity"
+      ]
+    },
+    {
+      "id": "a2-06-025",
+      "kind": "word",
+      "t": "jabolko",
+      "s": "jablko",
+      "pos": "noun",
+      "g": "n",
+      "forms": "jabolko, jabolka",
+      "n": "2. pád mn. č.: jabolk (kilogram jabolk) – bez vloženého e, na rozdíl od českého jablek.",
+      "ex": {
+        "t": "Ta jabolka so iz domačega sadovnjaka.",
+        "s": "Tato jablka jsou z domácího sadu."
+      },
+      "tags": [
+        "food",
+        "market"
+      ]
+    },
+    {
+      "id": "a2-06-026",
+      "kind": "word",
+      "t": "paradižnik",
+      "s": "rajče",
+      "pos": "noun",
+      "g": "m",
+      "forms": "paradižnik, paradižnika",
+      "ex": {
+        "t": "Paradižnik z domačega vrta je najboljši.",
+        "s": "Rajčata z domácí zahrádky jsou nejlepší."
+      },
+      "tags": [
+        "food",
+        "market"
+      ]
+    },
+    {
+      "id": "a2-06-027",
+      "kind": "word",
+      "t": "jagoda",
+      "s": "jahoda",
+      "pos": "noun",
+      "g": "f",
+      "forms": "jagoda, jagode",
+      "ex": {
+        "t": "Spomladi so jagode na tržnici zelo drage.",
+        "s": "Na jaře jsou jahody na trhu hodně drahé."
+      },
+      "tags": [
+        "food",
+        "market"
+      ]
+    },
+    {
+      "id": "a2-06-028",
+      "kind": "word",
+      "t": "skuta",
+      "s": "tvaroh",
+      "pos": "noun",
+      "g": "f",
+      "forms": "skuta, skute",
+      "ex": {
+        "t": "Za štruklje potrebujem pol kilograma skute.",
+        "s": "Na štrukle potřebuju půl kila tvarohu."
+      },
+      "tags": [
+        "food",
+        "market"
+      ]
+    },
+    {
+      "id": "a2-06-029",
+      "kind": "word",
+      "t": "med",
+      "s": "med",
+      "pos": "noun",
+      "g": "m",
+      "forms": "med, medu",
+      "n": "Gorenjsko je kraj včelařů – v Radovljici je Včelařské muzeum (Čebelarski muzej).",
+      "ex": {
+        "t": "Kupila sem kozarec domačega medu.",
+        "s": "Koupila jsem sklenici domácího medu."
+      },
+      "tags": [
+        "food",
+        "market"
+      ]
+    },
+    {
+      "id": "a2-06-030",
+      "kind": "word",
+      "t": "svež",
+      "s": "čerstvý",
+      "pos": "adj",
+      "forms": "svež, sveža, sveže",
+      "ex": {
+        "t": "Ali je riba sveža?",
+        "s": "Je ta ryba čerstvá?"
+      },
+      "tags": [
+        "food",
+        "market"
+      ]
+    },
+    {
+      "id": "a2-06-031",
+      "kind": "word",
+      "t": "domač",
+      "s": "domácí",
+      "pos": "adj",
+      "forms": "domač, domača, domače",
+      "ex": {
+        "t": "Na tržnici prodajajo domača jajca.",
+        "s": "Na trhu prodávají domácí vejce."
+      },
+      "tags": [
+        "food",
+        "market"
+      ]
+    },
+    {
+      "id": "a2-06-032",
+      "kind": "word",
+      "t": "lepši",
+      "s": "hezčí, krásnější",
+      "pos": "adj",
+      "forms": "lepši, lepša, lepše",
+      "n": "2. stupeň od lep (hezký). Český „lepší“ se řekne boljši!",
+      "ff": {
+        "cs": "lepší",
+        "cs_means": "boljši"
+      },
+      "ex": {
+        "t": "Ta majica je lepša od tiste.",
+        "s": "Tohle tričko je hezčí než tamto."
+      },
+      "tags": [
+        "comparison",
+        "falsefriend"
+      ]
+    },
+    {
+      "id": "a2-06-033",
+      "kind": "word",
+      "t": "boljši",
+      "s": "lepší (kvalitnější)",
+      "pos": "adj",
+      "forms": "boljši, boljša, boljše",
+      "n": "Nepravidelný 2. stupeň od dober: dober – boljši – najboljši.",
+      "ex": {
+        "t": "Domač kruh je boljši od kupljenega.",
+        "s": "Domácí chléb je lepší než kupovaný."
+      },
+      "tags": [
+        "comparison"
+      ]
+    },
+    {
+      "id": "a2-06-034",
+      "kind": "phrase",
+      "t": "Po čem so jagode?",
+      "s": "Za kolik jsou jahody?",
+      "pos": "phrase",
+      "n": "Typická otázka na trhu: Po čem je …? / Po čem so …? (za kolik za kilo/kus).",
+      "tags": [
+        "market",
+        "price"
+      ]
+    },
+    {
+      "id": "a2-06-035",
+      "kind": "phrase",
+      "t": "Prosim, kilogram jabolk.",
+      "s": "Kilo jablek, prosím.",
+      "pos": "phrase",
+      "tags": [
+        "market",
+        "quantity"
+      ]
+    },
+    {
+      "id": "a2-06-036",
+      "kind": "phrase",
+      "t": "Še kaj?",
+      "s": "Ještě něco? Bude to všechno?",
+      "pos": "phrase",
+      "n": "Tak se ptá prodavač(ka).",
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "a2-06-037",
+      "kind": "phrase",
+      "t": "To je vse, hvala.",
+      "s": "To je všechno, děkuji.",
+      "pos": "phrase",
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "a2-06-038",
+      "kind": "phrase",
+      "t": "Koliko sem dolžna?",
+      "s": "Kolik platím? (kolik jsem dlužná)",
+      "pos": "phrase",
+      "alt": [
+        "Koliko sem dolžan?"
+      ],
+      "n": "Muž říká: Koliko sem dolžan?",
+      "tags": [
+        "payment"
+      ]
+    },
+    {
+      "id": "a2-06-039",
+      "kind": "phrase",
+      "t": "Z gotovino ali s kartico?",
+      "s": "Hotově, nebo kartou?",
+      "pos": "phrase",
+      "n": "Předložka z/s se řídí následující hláskou: z gotovino, ale s kartico.",
+      "tags": [
+        "payment"
+      ]
+    },
+    {
+      "id": "a2-06-040",
+      "kind": "phrase",
+      "t": "Nimam drobiža.",
+      "s": "Nemám drobné.",
+      "pos": "phrase",
+      "n": "Po záporu 2. pád: nimam drobiža.",
+      "tags": [
+        "payment"
+      ]
+    },
+    {
+      "id": "a2-06-041",
+      "kind": "phrase",
+      "t": "Ali lahko dobim račun?",
+      "s": "Můžu dostat účtenku?",
+      "pos": "phrase",
+      "tags": [
+        "payment"
+      ]
+    },
+    {
+      "id": "a2-06-042",
+      "kind": "phrase",
+      "t": "Ali lahko to zamenjam?",
+      "s": "Můžu si to vyměnit?",
+      "pos": "phrase",
+      "tags": [
+        "returns"
+      ]
+    },
+    {
+      "id": "a2-06-043",
+      "kind": "phrase",
+      "t": "Je to v akciji?",
+      "s": "Je to v akci (ve slevě)?",
+      "pos": "phrase",
+      "alt": [
+        "Ali je to v akciji?"
+      ],
+      "tags": [
+        "price"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a2-06-g1",
+      "title": "2. a 3. stupeň přídavných jmen (boljši, najboljši)",
+      "body": [
+        {
+          "p": "**2. stupeň** se tvoří příponou **-ši / -ji / -ejši**, **3. stupeň** předponou **naj-** (stejně jako v češtině nej-). Některá přídavná jména jsou nepravidelná – a ta jsou nejčastější."
+        },
+        {
+          "table": [
+            [
+              "základní",
+              "2. stupeň",
+              "3. stupeň"
+            ],
+            [
+              "lep (hezký)",
+              "lepši",
+              "najlepši"
+            ],
+            [
+              "mlad",
+              "mlajši",
+              "najmlajši"
+            ],
+            [
+              "drag",
+              "dražji",
+              "najdražji"
+            ],
+            [
+              "star",
+              "starejši",
+              "najstarejši"
+            ],
+            [
+              "nov",
+              "novejši",
+              "najnovejši"
+            ],
+            [
+              "dober",
+              "boljši",
+              "najboljši"
+            ],
+            [
+              "slab",
+              "slabši",
+              "najslabši"
+            ],
+            [
+              "velik",
+              "večji",
+              "največji"
+            ],
+            [
+              "majhen",
+              "manjši",
+              "najmanjši"
+            ],
+            [
+              "poceni",
+              "cenejši",
+              "najcenejši"
+            ],
+            [
+              "zanimiv",
+              "bolj zanimiv",
+              "najbolj zanimiv"
+            ]
+          ]
+        },
+        {
+          "p": "U mnoha (zvlášť delších) přídavných jmen se stupňuje opisně: **bolj** + přídavné jméno, **najbolj** + přídavné jméno. České **než** se řekne **kot** (+ 1. pád) nebo **od** (+ 2. pád): večji kot jaz = večji od mene."
+        },
+        {
+          "ex": [
+            [
+              "Ta jabolka so lepša, ampak tista so boljša.",
+              "Tato jablka jsou hezčí, ale tamta jsou lepší (chutnější)."
+            ],
+            [
+              "Na tržnici je sadje dražje kot v trgovini.",
+              "Na trhu je ovoce dražší než v obchodě."
+            ],
+            [
+              "Ta paradižnik je boljši od tistega.",
+              "Tohle rajče je lepší než tamto."
+            ],
+            [
+              "Katera stojnica je najcenejša?",
+              "Který stánek je nejlevnější?"
+            ],
+            [
+              "Ta knjiga je bolj zanimiva od filma.",
+              "Tahle kniha je zajímavější než film."
+            ]
+          ]
+        },
+        {
+          "tip": "Pozor, zrádné slovo! České **lepší** = slovinské **boljši** (od dober). Slovinské **lepši** znamená **hezčí, krásnější** (od lep). „Ta kava je lepša“ tedy znamená, že káva lépe vypadá, ne že lépe chutná."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-06-g1-d1",
+          "kind": "choice",
+          "prompt": "Domač kruh je ___ od kupljenega.",
+          "cs": "Domácí chléb je lepší než kupovaný.",
+          "options": [
+            "boljši",
+            "lepši",
+            "dobrejši"
+          ],
+          "answer": 0,
+          "explain": "České „lepší“ = boljši (2. stupeň od dober). Lepši znamená hezčí."
+        },
+        {
+          "id": "a2-06-g1-d2",
+          "kind": "fill",
+          "prompt": "Na tržnici je sadje ___ kot v trgovini. (drag)",
+          "cs": "Na trhu je ovoce dražší než v obchodě.",
+          "answers": [
+            "dražje"
+          ],
+          "explain": "Sadje je střední rod: dražji → dražje."
+        },
+        {
+          "id": "a2-06-g1-d3",
+          "kind": "choice",
+          "prompt": "Ta stojnica je ___ na tržnici.",
+          "cs": "Tento stánek je nejlevnější na trhu.",
+          "options": [
+            "najcenejša",
+            "cenejša",
+            "najcenejši"
+          ],
+          "answer": 0,
+          "explain": "3. stupeň s naj-, ženský rod (stojnica): najcenejša."
+        },
+        {
+          "id": "a2-06-g1-d4",
+          "kind": "fill",
+          "prompt": "Moj brat je ___ od mene. (velik)",
+          "cs": "Můj bratr je větší než já.",
+          "answers": [
+            "večji"
+          ],
+          "explain": "Nepravidelný 2. stupeň: velik → večji."
+        },
+        {
+          "id": "a2-06-g1-d5",
+          "kind": "order",
+          "words": [
+            "je",
+            "Ta",
+            "bolj",
+            "knjiga",
+            "zanimiva"
+          ],
+          "answer": "Ta knjiga je bolj zanimiva",
+          "cs": "Tahle kniha je zajímavější."
+        },
+        {
+          "id": "a2-06-g1-d6",
+          "kind": "choice",
+          "prompt": "Ana je starejša ___ Petra.",
+          "cs": "Ana je starší než Petra.",
+          "options": [
+            "kot",
+            "od",
+            "než"
+          ],
+          "answer": 0,
+          "explain": "Kot + 1. pád (Petra). S od by muselo následovat Petre (2. pád). „Než“ je české."
+        },
+        {
+          "id": "a2-06-g1-d7",
+          "kind": "fill",
+          "prompt": "To je ___ stanovanje v hiši. (majhen, 3. stupeň)",
+          "cs": "To je nejmenší byt v domě.",
+          "answers": [
+            "najmanjše"
+          ],
+          "explain": "majhen → manjši → najmanjši; střední rod (stanovanje): najmanjše."
+        },
+        {
+          "id": "a2-06-g1-d8",
+          "kind": "choice",
+          "prompt": "Ta majica je ___ od tiste.",
+          "cs": "Tohle tričko je hezčí než tamto.",
+          "options": [
+            "lepša",
+            "boljša",
+            "lepši"
+          ],
+          "answer": 0,
+          "explain": "Hezčí = lepša (od lep), ženský rod podle majica."
+        }
+      ]
+    },
+    {
+      "id": "a2-06-g2",
+      "title": "Množství s 2. pádem (kilogram jabolk, liter mleka)",
+      "body": [
+        {
+          "p": "Po výrazech množství (**kilogram, liter, steklenica, kos, škatla, kozarec**) a po slovech **malo, veliko, nekaj, dovolj, preveč** stojí podstatné jméno ve **2. pádě** – stejně jako v češtině (kilo jablek, litr mléka)."
+        },
+        {
+          "table": [
+            [
+              "1. pád",
+              "množství + 2. pád"
+            ],
+            [
+              "mleko",
+              "liter mleka"
+            ],
+            [
+              "vino",
+              "steklenica vina"
+            ],
+            [
+              "sir",
+              "malo sira"
+            ],
+            [
+              "kruh",
+              "kos kruha"
+            ],
+            [
+              "skuta",
+              "pol kilograma skute"
+            ],
+            [
+              "jabolko",
+              "kilogram jabolk"
+            ],
+            [
+              "jajce",
+              "deset jajc"
+            ],
+            [
+              "jagoda",
+              "škatlica jagod"
+            ],
+            [
+              "paradižnik",
+              "pet paradižnikov"
+            ]
+          ]
+        },
+        {
+          "p": "Číslovky: **1** + 1. pád j. č. (en kilogram), **2** + duál (**dva kilograma, dve steklenici**), **3–4** + 1. pád mn. č. (trije kilogrami, tri steklenice), **5 a více** + 2. pád mn. č. (pet kilogramov, pet steklenic)."
+        },
+        {
+          "ex": [
+            [
+              "Prosim, kilogram jabolk in pol kilograma skute.",
+              "Kilo jablek a půl kila tvarohu, prosím."
+            ],
+            [
+              "Kupi liter mleka in deset jajc.",
+              "Kup litr mléka a deset vajec."
+            ],
+            [
+              "Dva kilograma krompirja, prosim.",
+              "Dvě kila brambor, prosím."
+            ],
+            [
+              "Na tržnici je bilo veliko ljudi.",
+              "Na trhu bylo hodně lidí."
+            ],
+            [
+              "Jagode stanejo pet evrov.",
+              "Jahody stojí pět eur."
+            ]
+          ]
+        },
+        {
+          "tip": "Princip je stejný jako v češtině, liší se tvary: 2. pád mn. č. **jabolk** (ne „jablek“), **jajc** (ne „vajec“), a u čísla 2 duál: **dva evra, dve steklenici**. Brambory se ve slovinštině počítají jako hmota: kilogram **krompirja** (j. č.)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-06-g2-d1",
+          "kind": "choice",
+          "prompt": "Prosim, kilogram ___.",
+          "cs": "Kilo jablek, prosím.",
+          "options": [
+            "jabolk",
+            "jabolka",
+            "jabolke"
+          ],
+          "answer": 0,
+          "explain": "Po kilogram 2. pád mn. č.: jabolk."
+        },
+        {
+          "id": "a2-06-g2-d2",
+          "kind": "fill",
+          "prompt": "Kupi liter ___. (mleko)",
+          "cs": "Kup litr mléka.",
+          "answers": [
+            "mleka"
+          ],
+          "explain": "Liter + 2. pád: mleka."
+        },
+        {
+          "id": "a2-06-g2-d3",
+          "kind": "fill",
+          "prompt": "Potrebujem deset ___. (jajce)",
+          "cs": "Potřebuju deset vajec.",
+          "answers": [
+            "jajc"
+          ],
+          "explain": "Od 5 výše 2. pád mn. č.: jajc."
+        },
+        {
+          "id": "a2-06-g2-d4",
+          "kind": "choice",
+          "prompt": "Dva ___ krompirja, prosim.",
+          "cs": "Dvě kila brambor, prosím.",
+          "options": [
+            "kilograma",
+            "kilogrami",
+            "kilogramov"
+          ],
+          "answer": 0,
+          "explain": "Po dva duál: dva kilograma."
+        },
+        {
+          "id": "a2-06-g2-d5",
+          "kind": "choice",
+          "prompt": "Za zabavo sva kupila pet ___ vina.",
+          "cs": "Na večírek jsme koupili pět lahví vína.",
+          "options": [
+            "steklenic",
+            "steklenici",
+            "steklenice"
+          ],
+          "answer": 0,
+          "explain": "Pět + 2. pád mn. č.: steklenic."
+        },
+        {
+          "id": "a2-06-g2-d6",
+          "kind": "order",
+          "words": [
+            "mi",
+            "Dajte",
+            "kos",
+            "kruha"
+          ],
+          "answer": "Dajte mi kos kruha",
+          "cs": "Dejte mi kus chleba."
+        },
+        {
+          "id": "a2-06-g2-d7",
+          "kind": "fill",
+          "prompt": "Jagode stanejo pet ___. (evro)",
+          "cs": "Jahody stojí pět eur.",
+          "answers": [
+            "evrov"
+          ],
+          "explain": "Pět + 2. pád mn. č.: evrov."
+        },
+        {
+          "id": "a2-06-g2-d8",
+          "kind": "choice",
+          "prompt": "Na tržnici je bilo veliko ___.",
+          "cs": "Na trhu bylo hodně lidí.",
+          "options": [
+            "ljudi",
+            "ljudje",
+            "človek"
+          ],
+          "answer": 0,
+          "explain": "Veliko + 2. pád mn. č.: ljudi. Sloveso je ve středním rodě: je bilo."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a2-06-r1",
+      "title": "Sobota na tržnici",
+      "text": "Mojca živi v Radovljici, ampak vsako drugo soboto gre z vlakom v Ljubljano na tržnico. Ljubljanska tržnica je večja od tržnice v Radovljici in ima več stojnic. Prejšnjo soboto je prišla že ob osmih, ker je zjutraj sadje najbolj sveže. Najprej je kupila kilogram jabolk in pol kilograma jagod. Jagode so bile drage, štiri evre za škatlico, ampak so bile zelo dobre. Potem je šla k stojnici z mlečnimi izdelki. Kupila je liter mleka, malo skute in kos domačega sira. Pri zadnji stojnici je kupila še deset jajc in kozarec medu z Gorenjske. Prodajalka jo je vprašala: »Z gotovino ali s kartico?« Mojca je plačala z gotovino, ker nekatere stojnice ne sprejemajo kartic. Mojca pravi, da je hrana na tržnici malo dražja kot v trgovini, ampak je boljša in bolj sveža. Tudi vzdušje je lepše.",
+      "glossary": [
+        {
+          "t": "vsako drugo soboto",
+          "s": "každou druhou sobotu"
+        },
+        {
+          "t": "mlečni izdelki",
+          "s": "mléčné výrobky"
+        },
+        {
+          "t": "kozarec",
+          "s": "sklenice (i na med), skleněná nádoba"
+        },
+        {
+          "t": "z Gorenjske",
+          "s": "z Gorenjska"
+        },
+        {
+          "t": "sprejemati",
+          "s": "přijímat"
+        },
+        {
+          "t": "vzdušje",
+          "s": "atmosféra"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kako Mojca pride v Ljubljano?",
+          "options": [
+            "Z avtom",
+            "Z vlakom",
+            "Z avtobusom"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Zakaj je prišla že ob osmih?",
+          "options": [
+            "Ker je zjutraj sadje najbolj sveže",
+            "Ker je takrat najmanj ljudi",
+            "Ker mora potem v službo"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Koliko je stala škatlica jagod?",
+          "options": [
+            "Dva evra",
+            "Štiri evre",
+            "Pet evrov"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Zakaj je Mojca plačala z gotovino?",
+          "options": [
+            "Ker nima kartice",
+            "Ker nekatere stojnice ne sprejemajo kartic",
+            "Ker je dobila popust"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Mojca bydlí v Radovljici, ale každou druhou sobotu jezdí vlakem do Lublaně na trh. Lublaňský trh je větší než trh v Radovljici a má víc stánků. Minulou sobotu přišla už v osm, protože ráno je ovoce nejčerstvější. Nejdřív koupila kilo jablek a půl kila jahod. Jahody byly drahé, čtyři eura za krabičku, ale byly moc dobré. Potom šla ke stánku s mléčnými výrobky. Koupila litr mléka, trochu tvarohu a kus domácího sýra. U posledního stánku koupila ještě deset vajec a sklenici medu z Gorenjska. Prodavačka se jí zeptala: „Hotově, nebo kartou?“ Mojca zaplatila hotově, protože některé stánky karty nepřijímají. Mojca říká, že jídlo na trhu je trochu dražší než v obchodě, ale je lepší a čerstvější. I atmosféra je hezčí."
+    },
+    {
+      "id": "a2-06-r2",
+      "title": "Menjava jakne",
+      "text": "A: Dober dan. Vam lahko pomagam?\nB: Dober dan. Prejšnji teden sem tukaj kupila to jakno, ampak mi je premajhna. Ali jo lahko zamenjam za večjo?\nA: Seveda. Ali imate račun?\nB: Da, izvolite.\nA: Hvala. Katero velikost potrebujete?\nB: L, v rdeči barvi.\nA: Žal rdeče jakne v velikosti L nimamo več. Imamo jo v modri in črni barvi.\nB: Hm, modra mi ni preveč všeč. Ali lahko jakno vrnem in dobim denar nazaj?\nA: Lahko. Ampak poglejte, tukaj imamo podobno jakno, ki je zdaj v akciji – trideset odstotkov popusta.\nB: Res? Ta je celo lepša od moje! In cenejša.\nA: Je pa malo daljša. Pomerite jo.\nB: Odlična je. Vzela bom to. Koliko moram doplačati?\nA: Nič. Ta jakna je cenejša, zato vam vrnemo šest evrov.\nB: Super, hvala lepa!",
+      "glossary": [
+        {
+          "t": "premajhen",
+          "s": "příliš malý"
+        },
+        {
+          "t": "podoben",
+          "s": "podobný"
+        },
+        {
+          "t": "odstotek",
+          "s": "procento"
+        },
+        {
+          "t": "celo",
+          "s": "dokonce"
+        },
+        {
+          "t": "pomeriti",
+          "s": "vyzkoušet (oblečení)"
+        },
+        {
+          "t": "doplačati",
+          "s": "doplatit"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Zakaj ženska prinese jakno nazaj?",
+          "options": [
+            "Ker je pokvarjena",
+            "Ker ji je premajhna",
+            "Ker ji barva ni všeč"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kaj prodajalka potrebuje za zamenjavo?",
+          "options": [
+            "Račun",
+            "Osebno izkaznico",
+            "Plačilno kartico"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Koliko popusta ima nova jakna?",
+          "options": [
+            "Dvajset odstotkov",
+            "Trideset odstotkov",
+            "Petdeset odstotkov"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kaj se zgodi na koncu?",
+          "options": [
+            "Ženska doplača šest evrov",
+            "Ženska dobi šest evrov nazaj",
+            "Ženska vrne jakno in odide"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "A: Dobrý den. Můžu vám pomoct?\nB: Dobrý den. Minulý týden jsem tady koupila tuhle bundu, ale je mi malá. Můžu ji vyměnit za větší?\nA: Samozřejmě. Máte účtenku?\nB: Ano, tady je.\nA: Děkuji. Jakou velikost potřebujete?\nB: L, v červené barvě.\nA: Bohužel červenou bundu ve velikosti L už nemáme. Máme ji v modré a černé barvě.\nB: Hm, modrá se mi moc nelíbí. Můžu bundu vrátit a dostat peníze zpátky?\nA: Můžete. Ale podívejte, tady máme podobnou bundu, která je teď v akci – třicet procent sleva.\nB: Opravdu? Tahle je dokonce hezčí než moje! A levnější.\nA: Je ale trochu delší. Vyzkoušejte si ji.\nB: Je skvělá. Vezmu si tuhle. Kolik musím doplatit?\nA: Nic. Tahle bunda je levnější, takže vám vrátíme šest eur.\nB: Super, moc děkuji!"
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a2-06-s1",
+      "task": "Jsi na sobotním trhu v Radovljici. Pozdrav, zeptej se na cenu, objednej 3–4 věci i s množstvím (kilo, litr, kus …) a zaplať. (5–7 vět)",
+      "useful": [
+        "Po čem so …?",
+        "Prosim, kilogram …",
+        "pol kilograma …",
+        "To je vse, hvala.",
+        "Koliko sem dolžna?"
+      ],
+      "model": "Dober dan! Po čem so jabolka? Prosim, dva kilograma jabolk in pol kilograma jagod. Ali imate tudi domač med? Potem še en kozarec medu, prosim. To je vse, hvala. Koliko sem dolžna? Plačam z gotovino."
+    },
+    {
+      "id": "a2-06-s2",
+      "task": "Vracíš zboží v obchodě: řekni, co a kdy jsi koupila, co je špatně a co chceš (výměnu, nebo peníze zpátky). (4–6 vět)",
+      "useful": [
+        "Včeraj sem tukaj kupila …",
+        "… mi je premajhen / premajhna.",
+        "Ali lahko to zamenjam?",
+        "Tukaj je račun.",
+        "dobiti denar nazaj"
+      ],
+      "model": "Dober dan. Včeraj sem tukaj kupila te čevlje, ampak so mi premajhni. Ali jih lahko zamenjam za večjo številko? Tukaj je račun. Če nimate večje številke, bi rada čevlje vrnila in dobila denar nazaj."
+    },
+    {
+      "id": "a2-06-s3",
+      "task": "Porovnej dvě místa, kde nakupuješ (např. trh v Radovljici a nákupní centrum v Kranji). Použij 2. a 3. stupeň přídavných jmen. (5–6 vět)",
+      "useful": [
+        "… je boljši / cenejši / dražji kot …",
+        "bolj svež",
+        "največji / najcenejši",
+        "izbira",
+        "Najraje nakupujem …"
+      ],
+      "model": "Najraje nakupujem na tržnici v Radovljici. Sadje in zelenjava sta tam bolj sveža in boljša kot v trgovini, ampak sta malo dražja. V nakupovalnem centru v Kranju je izbira večja in cene so nižje. Tam je najceneje, ampak je tudi največ ljudi. Tržnica je zame najlepši kraj za sobotno jutro."
+    }
+  ]
+}

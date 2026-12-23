@@ -1,0 +1,17 @@
+node_modules/
+dist/
+dist-electron/
+release/
+scratch/
+android/app/build/
+android/build/
+android/.gradle/
+android/app/src/main/assets/public/
+android/local.properties
+*.log
+
+# signing keys never go into git (repo will be public)
+*.keystore
+*.jks
+keystore.properties
+signing/

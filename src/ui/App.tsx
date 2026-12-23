@@ -1,0 +1,139 @@
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { App as CapApp } from '@capacitor/app';
+import { platform } from '../platform';
+import type { Store } from '../core/store';
+import type { Syncer } from '../sync/client';
+import { Ctx, useStoreVersion, type AppCtx, type Screen } from './ctx';
+import { People } from './People';
+import { PersonSetup } from './PersonSetup';
+import { Home } from './Home';
+import { Session } from './Session';
+import { Library } from './Library';
+import { SyncScreen } from './SyncScreen';
+import { Settings } from './Settings';
+import { Stats } from './Stats';
+import { ReportFooter } from './common';
+import { setReportContext } from '../core/report';
+
+function applyTheme(theme: 'auto' | 'light' | 'dark' | undefined) {
+  const dark = theme === 'dark' || (theme !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+  document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+}
+
+export function App({ store, syncer }: { store: Store; syncer: Syncer }) {
+  const version = useStoreVersion(store);
+  const [screen, setScreen] = useState<Screen>({ name: 'people' });
+  const [toastMsg, setToast] = useState<string | null>(null);
+  const [booted, setBooted] = useState(false);
+
+  const persons = useMemo(() => store.persons(), [store, version]);
+  const person = persons.find((p) => p.id === store.meta.lastPerson);
+  const courses = useMemo(() => (person ? store.courses(person.id) : []), [store, person, version]);
+  const course = courses.find((c) => c.id === store.meta.lastCourse) ?? courses[0];
+
+  useEffect(() => {
+    applyTheme(store.meta.theme);
+    const mq = window.matchMedia('(prefers-color-scheme: dark)');
+    const fn = () => applyTheme(store.meta.theme);
+    mq.addEventListener('change', fn);
+    return () => mq.removeEventListener('change', fn);
+  }, [store, version]);
+
+  // start where we left off
+  useEffect(() => {
+    if (booted) return;
+    setBooted(true);
+    if (person && course) setScreen({ name: 'home' });
+  }, [booted, person, course]);
+
+  useEffect(() => {
+    document.documentElement.lang = person?.ui ?? 'cs';
+  }, [person]);
+
+  const toast = useCallback((msg: string) => {
+    setToast(msg);
+    window.setTimeout(() => setToast((m) => (m === msg ? null : m)), 2600);
+  }, []);
+
+  const nav = useCallback((s: Screen) => {
+    setScreen(s);
+    window.scrollTo(0, 0);
+  }, []);
+
+  // Android hardware back button: go up one level, leave the app from the top screens
+  const screenRef = useRef(screen);
+  screenRef.current = screen;
+  useEffect(() => {
+    if (platform !== 'android') return;
+    /** returns 'exit' when the app should go to the background */
+    const back = () => {
+      const s = screenRef.current;
+      if (s.name === 'library' && s.unitId) nav({ name: 'library' });
+      else if (s.name === 'people' || (s.name === 'home' && person)) return 'exit';
+      else nav(person && course ? { name: 'home' } : { name: 'people' });
+      return 'stay';
+    };
+    window.__jezikBack = back; // android-lite shell
+    if (window.JezikAndroid) return;
+    const h = CapApp.addListener('backButton', () => {
+      if (back() === 'exit') void CapApp.minimizeApp();
+    });
+    return () => void h.then((x) => x.remove());
+  }, [nav, person, course]);
+
+  // where is the user? (used by "report a bug")
+  useEffect(() => {
+    setReportContext(
+      {
+        screen: screen.name,
+        course: course ? `${course.pack} (${course.id})` : undefined,
+        level: course?.level,
+        uiLang: person?.ui,
+      },
+    ); // merged (children's effects run first and add details; they clean up their own keys)
+  }, [screen, course, person]);
+
+  const ctx: AppCtx = {
+    store,
+    syncer,
+    nav,
+    toast,
+    person,
+    course,
+    setPerson: (id) => void store.saveMeta({ lastPerson: id }),
+    setCourse: (id) => void store.saveMeta({ lastCourse: id }),
+  };
+
+  // a person disappeared (deleted on another device) → back to the list
+  const needsPerson = ['home', 'session', 'library', 'stats'].includes(screen.name);
+  const view =
+    needsPerson && (!person || !course) ? (
+      <People />
+    ) : screen.name === 'people' ? (
+      <People />
+    ) : screen.name === 'person' ? (
+      <PersonSetup personId={screen.personId} />
+    ) : screen.name === 'home' ? (
+      <Home />
+    ) : screen.name === 'session' ? (
+      <Session extra={screen.extra} />
+    ) : screen.name === 'library' ? (
+      <Library unitId={screen.unitId} />
+    ) : screen.name === 'sync' ? (
+      <SyncScreen />
+    ) : screen.name === 'settings' ? (
+      <Settings />
+    ) : (
+      <Stats />
+    );
+
+  return (
+    <Ctx.Provider value={ctx}>
+      <div className="app">
+        {view}
+        <ReportFooter />
+      </div>
+      {toastMsg && <div className="toast">{toastMsg}</div>}
+    </Ctx.Provider>
+  );
+}
