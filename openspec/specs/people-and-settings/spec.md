@@ -41,6 +41,10 @@ Západ, Sépie (warm browns) and Černobílá (black accents in light, near-whit
 - **WHEN** the person picks Sépie in Settings
 - **THEN** buttons, the top glow and accents turn warm brown in both light and dark themes
 
+#### Scenario: Android phone in dark mode
+- **WHEN** the theme is System and the Android phone is in dark mode
+- **THEN** the app opens dark, status and navigation bars included
+
 ### Requirement: Device voices
 The app SHALL use the text-to-speech voices installed on the device, let the learner test them in Settings, hide
 speaker buttons when there is no voice for the language and say how to install one.
