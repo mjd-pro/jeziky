@@ -10,6 +10,10 @@ export interface DesktopBridge {
   hubRegenerate(): Promise<string>;
   hubRename(name: string): Promise<string>;
   appInfo(): Promise<{ version: string; platform: string; arch: string; host: string }>;
+  /** Lutrik App Centre: remember a finished session in "Recent courses" (texts already in the UI language). */
+  sessionDone?(s: { personId: string; courseId: string; title: string; detail?: string }): Promise<boolean>;
+  /** Lutrik App Centre: a recent course was opened; returns an unsubscribe function. */
+  onOpenCourse?(cb: (c: { personId: string; courseId: string }) => void): () => void;
 }
 
 /** Native bridge of the lightweight Android shell (android-lite/). */

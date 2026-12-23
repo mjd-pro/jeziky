@@ -6,6 +6,10 @@
 #   (sometimes slow) runner is done.
 # Build files are kept for one day only (storage); the release keeps its own copies.
 # The APK is signed with Jeziky's own key from the secrets JEZIKY_KEYSTORE_B64 and JEZIKY_KS_PASS (never committed).
+# Since the SDK migration (openspec/specs/app-centre) npm ci needs the private @lutrik/sdk: every build job puts the app
+# at work/Jezik/Source and lutrikappcentre at work/LutrikAppCentre (the LUTRIK\Software layout the file: link expects),
+# with the secret LUTRIK_RELEASES_TOKEN (Contents: read on lutrikappcentre). The SDK ref is the repo variable
+# LUTRIK_SDK_REF, or main. The App Centre release (tags jeziky-v*) is release.yml.
 name: Build Jeziky
 on:
   workflow_dispatch:
@@ -15,13 +19,21 @@ on:
 permissions:
   contents: write
 
+env:
+  SDK_REF: ${{ vars.LUTRIK_SDK_REF || 'main' }}
+
 jobs:
   android:
     runs-on: ubuntu-latest
+    defaults: { run: { working-directory: work/Jezik/Source, shell: bash } }
     steps:
       - uses: actions/checkout@v4
+        with: { path: work/Jezik/Source }
+      - name: Check out the SDK (private lutrikappcentre)
+        uses: actions/checkout@v4
+        with: { repository: mjd-pro/lutrikappcentre, ref: '${{ env.SDK_REF }}', path: work/LutrikAppCentre, token: '${{ secrets.LUTRIK_RELEASES_TOKEN }}' }
       - uses: actions/setup-node@v4
-        with: { node-version: 22, cache: npm }
+        with: { node-version: 24, cache: npm, cache-dependency-path: work/Jezik/Source/package-lock.json }
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: 21 }
       - run: npm ci
@@ -43,26 +55,36 @@ jobs:
           "$BT/apksigner" verify --print-certs "../release/Jeziky-$VERSION.apk" | grep -i "SHA-256"
           rm -f "$RUNNER_TEMP/jeziky.jks"
       - uses: actions/upload-artifact@v4
-        with: { name: Jeziky-android, path: 'release/*.apk', retention-days: 1 }
+        with: { name: Jeziky-android, path: 'work/Jezik/Source/release/*.apk', retention-days: 1 }
 
   windows:
     runs-on: windows-latest
+    defaults: { run: { working-directory: work/Jezik/Source, shell: bash } }
     steps:
       - uses: actions/checkout@v4
+        with: { path: work/Jezik/Source }
+      - name: Check out the SDK (private lutrikappcentre)
+        uses: actions/checkout@v4
+        with: { repository: mjd-pro/lutrikappcentre, ref: '${{ env.SDK_REF }}', path: work/LutrikAppCentre, token: '${{ secrets.LUTRIK_RELEASES_TOKEN }}' }
       - uses: actions/setup-node@v4
-        with: { node-version: 22, cache: npm }
+        with: { node-version: 24, cache: npm, cache-dependency-path: work/Jezik/Source/package-lock.json }
       - run: npm ci
       - run: npm run dist:win
         env: { CSC_IDENTITY_AUTO_DISCOVERY: 'false' }
       - uses: actions/upload-artifact@v4
-        with: { name: Jeziky-windows, path: 'release/*.exe', retention-days: 1 }
+        with: { name: Jeziky-windows, path: 'work/Jezik/Source/release/*.exe', retention-days: 1 }
 
   linux:
     runs-on: ubuntu-latest
+    defaults: { run: { working-directory: work/Jezik/Source, shell: bash } }
     steps:
       - uses: actions/checkout@v4
+        with: { path: work/Jezik/Source }
+      - name: Check out the SDK (private lutrikappcentre)
+        uses: actions/checkout@v4
+        with: { repository: mjd-pro/lutrikappcentre, ref: '${{ env.SDK_REF }}', path: work/LutrikAppCentre, token: '${{ secrets.LUTRIK_RELEASES_TOKEN }}' }
       - uses: actions/setup-node@v4
-        with: { node-version: 22, cache: npm }
+        with: { node-version: 24, cache: npm, cache-dependency-path: work/Jezik/Source/package-lock.json }
       - run: sudo apt-get update && sudo apt-get install -y rpm
       - run: npm ci
       - run: npm run dist:linux
@@ -71,8 +93,8 @@ jobs:
           name: Jeziky-linux
           retention-days: 1
           path: |
-            release/*.rpm
-            release/*.AppImage
+            work/Jezik/Source/release/*.rpm
+            work/Jezik/Source/release/*.AppImage
 
   release:
     if: startsWith(github.ref, 'refs/tags/v')
@@ -95,15 +117,20 @@ jobs:
     runs-on: macos-15
     needs: [release]
     if: ${{ !cancelled() && (needs.release.result == 'success' || needs.release.result == 'skipped') }}
+    defaults: { run: { working-directory: work/Jezik/Source } }
     steps:
       - uses: actions/checkout@v4
+        with: { path: work/Jezik/Source }
+      - name: Check out the SDK (private lutrikappcentre)
+        uses: actions/checkout@v4
+        with: { repository: mjd-pro/lutrikappcentre, ref: '${{ env.SDK_REF }}', path: work/LutrikAppCentre, token: '${{ secrets.LUTRIK_RELEASES_TOKEN }}' }
       - uses: actions/setup-node@v4
-        with: { node-version: 22, cache: npm }
+        with: { node-version: 24, cache: npm, cache-dependency-path: work/Jezik/Source/package-lock.json }
       - run: npm ci
       - run: npm run dist:mac
         env: { CSC_IDENTITY_AUTO_DISCOVERY: 'false' }
       - uses: actions/upload-artifact@v4
-        with: { name: Jeziky-macos, path: 'release/*.dmg', retention-days: 1 }
+        with: { name: Jeziky-macos, path: 'work/Jezik/Source/release/*.dmg', retention-days: 1 }
       - name: Add the DMGs to the draft release
         if: startsWith(github.ref, 'refs/tags/v')
         env: { GH_TOKEN: '${{ github.token }}', TAG: '${{ github.ref_name }}' }

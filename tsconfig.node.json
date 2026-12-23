@@ -1,14 +1,15 @@
 {
   "compilerOptions": {
     "target": "ES2022",
-    "lib": ["ES2022"],
+    "lib": ["ES2022", "DOM"],
     "module": "ESNext",
     "moduleResolution": "Bundler",
     "strict": true,
     "resolveJsonModule": true,
     "esModuleInterop": true,
     "skipLibCheck": true,
-    "types": ["node"]
+    "types": ["node"],
+    "preserveSymlinks": true
   },
-  "include": ["electron", "src/sync/protocol.ts", "src/sync/hub.ts"]
+  "include": ["electron", "src/sync/protocol.ts", "src/sync/hub.ts", "src/plugin", "tests/app-centre.test.ts"]
 }

@@ -1,15 +1,152 @@
-# Push an annotated tag "jeziky-v0.1.1" (its message = release notes) → installers in mjd-pro/lutrik-releases + App Centre catalogue.
-# Jeziky is not on @lutrik/sdk yet (no heartbeat/recents); the App Centre finds it through the OS (uninstall entry "Jeziky").
-# Needs the secrets LUTRIK_SIGNING_KEY and LUTRIK_RELEASES_TOKEN (LutrikAppCentre/docs/RELEASING.md).
-name: Release
+# App Centre release (openspec/specs/app-centre): push an annotated tag "jeziky-v0.3.0" (its message = "What's new" in
+# the App Centre, one "• " line per change) → Windows Setup + portable and Fedora rpm + AppImage in the public
+# mjd-pro/lutrik-releases, listed in SHA256SUMS signed with the Lutrik key, and the version added to the catalogue.
+#
+# Why not `uses: mjd-pro/lutrikappcentre/.github/workflows/release-app.yml`: that repo is private and this one is
+# public, and GitHub shares a private repo's reusable workflows only with other private repos. So the jobs of
+# release-app.yml are copied here (keep them in step with it), while the logic stays in lutrikappcentre's scripts
+# (scripts/release/collect.mjs, sign.mjs, update-catalog.mjs), checked out with the token below.
+#
+# macOS is left out: this account has had no macOS runner so far, and a queued job would block publishing.
+# Secrets (repo): LUTRIK_RELEASES_TOKEN (Contents read+write on lutrik-releases, read on lutrikappcentre) and
+# LUTRIK_SIGNING_KEY (private key PEM). See LutrikAppCentre/docs/RELEASING.md.
+# Test build without a release: Actions → Release (App Centre) → Run workflow, with the version from package.json.
+# The GitHub draft release with the APK (Obtainium) stays build.yml, tags v*.
+name: Release (App Centre)
 on:
   push:
     tags: ['jeziky-v*']
+  workflow_dispatch:
+    inputs:
+      version: { description: 'Version to build (= package.json)', required: true, type: string }
+      publish: { description: 'Publish to lutrik-releases (needs a jeziky-v<version> tag on this commit)', type: boolean, default: false }
+
+permissions:
+  contents: read
+
+env:
+  APP_ID: jeziky
+  PRODUCT: Jeziky
+  APP_DIR: Jezik/Source
+  W: ${{ github.workspace }}/work
+  SDK_REF: ${{ vars.LUTRIK_SDK_REF || 'main' }}
+  REPO: mjd-pro/lutrik-releases
+
 jobs:
-  release:
-    uses: mjd-pro/lutrikappcentre/.github/workflows/release-app.yml@main
-    with:
-      app-id: jeziky
-      product-name: Jeziky
-      app-dir: Jezik/Source
-    secrets: inherit
+  meta:
+    runs-on: ubuntu-latest
+    outputs:
+      version: ${{ steps.v.outputs.version }}
+      tag: ${{ steps.v.outputs.tag }}
+      publish: ${{ steps.v.outputs.publish }}
+    steps:
+      - id: v
+        shell: bash
+        run: |
+          prefix="$APP_ID-v"
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            tag="${prefix}${{ inputs.version }}"; publish="${{ inputs.publish }}"
+          else
+            tag="$GITHUB_REF_NAME"; publish=true
+          fi
+          [[ "$tag" == "$prefix"* ]] || { echo "::error::tag $tag does not start with $prefix"; exit 1; }
+          version="${tag#$prefix}"
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+(-[0-9A-Za-z.-]+)?$ ]] || { echo "::error::$version is not semver"; exit 1; }
+          { echo "version=$version"; echo "tag=$tag"; echo "publish=$publish"; } >> "$GITHUB_OUTPUT"
+
+  build:
+    needs: meta
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { os: windows-latest, platform: win, cmd: 'npm run build && npx electron-builder --win nsis portable --publish never' }
+          - { os: ubuntu-latest, platform: linux, cmd: 'npm run build && npx electron-builder --linux AppImage rpm --publish never' }
+    runs-on: ${{ matrix.os }}
+    defaults: { run: { shell: bash, working-directory: 'work/Jezik/Source' } }
+    steps:
+      - name: Check out the app
+        uses: actions/checkout@v4
+        with: { path: 'work/Jezik/Source', fetch-depth: 0 }
+      - name: Check out the SDK and release scripts (private lutrikappcentre)
+        uses: actions/checkout@v4
+        with: { repository: mjd-pro/lutrikappcentre, ref: '${{ env.SDK_REF }}', path: work/LutrikAppCentre, token: '${{ secrets.LUTRIK_RELEASES_TOKEN }}' }
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, cache: npm, cache-dependency-path: work/Jezik/Source/package-lock.json }
+      - name: rpm tools
+        if: matrix.platform == 'linux'
+        run: sudo apt-get update && sudo apt-get install -y rpm
+      - name: Install
+        run: npm ci --no-audit --no-fund && (node node_modules/electron/install.js || true)
+      - name: Check the version matches the tag
+        run: |
+          v=$(node -p "require('./package.json').version")
+          [ "$v" = "${{ needs.meta.outputs.version }}" ] || { echo "::error::package.json says $v, the tag says ${{ needs.meta.outputs.version }}"; exit 1; }
+      - name: OpenSpec check
+        env: { OPENSPEC_TELEMETRY: '0' }
+        run: node "$W/LutrikAppCentre/packages/sdk/bin/lutrik-openspec.mjs" .
+      - name: Build (${{ matrix.platform }})
+        env: { CSC_IDENTITY_AUTO_DISCOVERY: 'false' }
+        run: ${{ matrix.cmd }}
+      - name: Collect installers
+        run: node "$W/LutrikAppCentre/scripts/release/collect.mjs" --platform ${{ matrix.platform }} --dir release --name "$PRODUCT" --version ${{ needs.meta.outputs.version }} --out "$W/out"
+      - uses: actions/upload-artifact@v4
+        with: { name: 'installers-${{ matrix.platform }}', path: work/out/*, if-no-files-found: error, retention-days: 1 }
+
+  publish:
+    needs: [meta, build]
+    if: ${{ needs.meta.outputs.publish == 'true' }}
+    runs-on: ubuntu-latest
+    # one catalogue update at a time, whichever app repo releases
+    concurrency: { group: lutrik-catalog, cancel-in-progress: false }
+    env:
+      GH_TOKEN: ${{ secrets.LUTRIK_RELEASES_TOKEN }}
+      TAG: ${{ needs.meta.outputs.tag }}
+      VERSION: ${{ needs.meta.outputs.version }}
+    steps:
+      - name: Check out the app (release notes from the tag message)
+        uses: actions/checkout@v4
+        with: { path: 'work/Jezik/Source', fetch-depth: 0 }
+      - name: Check out lutrikappcentre (scripts, registry, public key)
+        uses: actions/checkout@v4
+        with: { repository: mjd-pro/lutrikappcentre, ref: '${{ env.SDK_REF }}', path: work/LutrikAppCentre, token: '${{ secrets.LUTRIK_RELEASES_TOKEN }}' }
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - uses: actions/download-artifact@v4
+        with: { pattern: 'installers-*', path: work/out, merge-multiple: true }
+      - name: SHA256SUMS + Lutrik signature
+        env: { LUTRIK_SIGNING_KEY: '${{ secrets.LUTRIK_SIGNING_KEY }}' }
+        run: node "$W/LutrikAppCentre/scripts/release/sign.mjs" --sums "$W/out" --check "$W/LutrikAppCentre/appcentre/config/signing-public.pem"
+      - name: Release notes
+        working-directory: work/Jezik/Source
+        run: |
+          git fetch --force --tags origin
+          git rev-parse -q --verify "refs/tags/$TAG" >/dev/null || { echo "::error::tag $TAG does not exist"; exit 1; }
+          git tag -l --format='%(contents)' "$TAG" | sed '/-----BEGIN PGP/,$d' > "$W/notes.txt"
+          [ -s "$W/notes.txt" ] || echo "$PRODUCT $VERSION" > "$W/notes.txt"
+          cat "$W/notes.txt"
+      - name: Publish ${{ needs.meta.outputs.tag }} in lutrik-releases
+        run: |
+          pre=""; [[ "$VERSION" == *-* ]] && pre="--prerelease"
+          gh release view "$TAG" --repo "$REPO" >/dev/null 2>&1 && gh release delete "$TAG" --repo "$REPO" --yes --cleanup-tag
+          # never "latest": electron-updater and people browsing should not mistake one app's release for another's
+          gh release create "$TAG" --repo "$REPO" --title "$PRODUCT $VERSION" --notes-file "$W/notes.txt" $pre --latest=false "$W"/out/*
+      - name: Update the catalogue (apps.json in the "catalog" release)
+        env: { LUTRIK_SIGNING_KEY: '${{ secrets.LUTRIK_SIGNING_KEY }}' }
+        run: |
+          mkdir -p "$W/cat" && cd "$W/cat"
+          gh release view catalog --repo "$REPO" >/dev/null 2>&1 || gh release create catalog --repo "$REPO" --title "Catalogue" --notes "apps.json read by the Lutrik App Centre. Do not delete." --latest=false
+          gh release download catalog --repo "$REPO" --pattern apps.json --clobber || true
+          base="https://github.com/$REPO/releases/download/catalog"
+          icon="$W/$APP_DIR/public/icon-256.png"
+          iconarg=""; if [ -f "$icon" ]; then cp "$icon" "$APP_ID.png"; iconarg="--icon-url $base/$APP_ID.png"; fi
+          node "$W/LutrikAppCentre/scripts/release/update-catalog.mjs" --catalog apps.json --registry "$W/LutrikAppCentre/registry/apps.json" \
+            --id "$APP_ID" --version "$VERSION" --files "$W/out" --notes "$W/notes.txt" $iconarg
+          node "$W/LutrikAppCentre/scripts/release/sign.mjs" --file apps.json --check "$W/LutrikAppCentre/appcentre/config/signing-public.pem"
+          files="apps.json apps.json.sig"; [ -f "$APP_ID.png" ] && files="$files $APP_ID.png"
+          gh release upload catalog --repo "$REPO" --clobber $files
+      - name: Summary
+        run: |
+          echo "### $PRODUCT $VERSION" >> "$GITHUB_STEP_SUMMARY"
+          echo "https://github.com/$REPO/releases/tag/$TAG" >> "$GITHUB_STEP_SUMMARY"
+          echo '```' >> "$GITHUB_STEP_SUMMARY"; cat "$W/out/SHA256SUMS" >> "$GITHUB_STEP_SUMMARY"; echo '```' >> "$GITHUB_STEP_SUMMARY"

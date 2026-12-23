@@ -45,10 +45,14 @@ in `jezik-hub.json` in the app's user-data folder (with a `.bak` copy).
 
 ## Build
 
-Requires Node 22+.
+Requires Node 22+ and the private Lutrik SDK: `@lutrik/sdk` is linked as `file:../../LutrikAppCentre/packages/sdk`,
+so this folder must sit at `LUTRIK\Software\Jezik\Source` next to `LUTRIK\Software\LutrikAppCentre` (access to
+`mjd-pro/lutrikappcentre` needed). Only the desktop main process uses the SDK (Lutrik App Centre: heartbeat, recent
+courses, close for updates); the web build and Android don't.
 
 ```bash
 npm install
+npm run check:openspec # lutrik-openspec: the specs must pass before any dist:* build
 npm run dev            # in a browser (no sync hub)
 npm test               # unit and sync tests
 npm run desktop        # build and start the Electron app
@@ -121,9 +125,11 @@ src/core      engine (FSRS replay, session builder, streak), store, utils
 src/sync      protocol, hub core, client (shared by app and hub)
 src/ui        React screens
 src/platform  Android / desktop / web differences (TTS, HTTP, IndexedDB)
-electron/     main process, LAN hub server, headless hub CLI
+src/plugin    Lutrik App Centre manifest (desktop main process only)
+electron/     main process, LAN hub server, headless hub CLI, App Centre glue
 android/      Capacitor project
 build/        icons (generated from icon-source.svg with `npm run icons`)
 ```
 
-App id: `si.lutrik.jezik`. It uses the Lutrik design tokens and is built so it can become a Lutrik App Centre plugin later.
+App id: `si.lutrik.jeziky`. Lutrik App Centre id `jeziky` (`src/plugin/manifest.ts`, `electron/appCentre.ts`); App Centre
+releases come from tags `jeziky-v*` (`.github/workflows/release.yml`), GitHub draft releases with the APK from tags `v*`.
