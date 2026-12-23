@@ -45,7 +45,7 @@ jobs:
         run: |
           prefix="$APP_ID-v"
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            tag="$prefix${{ inputs.version }}"; publish="${{ inputs.publish }}"
+            tag="${prefix}${{ inputs.version }}"; publish="${{ inputs.publish }}"
           else
             tag="$GITHUB_REF_NAME"; publish=true
           fi
