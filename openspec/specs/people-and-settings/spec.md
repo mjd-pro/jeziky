@@ -1,0 +1,48 @@
+# people-and-settings Specification
+
+## Purpose
+
+Several people can share one installation, each with their own interface language, courses, CEFR level and daily
+targets, and each device has its own look (theme) and voice settings.
+
+## Requirements
+
+### Requirement: People with their own interface language
+The app SHALL keep a list of people, each with a name, colour and interface language (Czech, Slovenian or English),
+and SHALL show the whole interface in the active person's language.
+
+#### Scenario: Switch person
+- **WHEN** Kaja (Czech interface) hands the phone to Matic (Slovenian interface) and he selects himself
+- **THEN** the interface switches to Slovenian and shows his courses
+
+### Requirement: Course settings
+Each course SHALL have a CEFR level, new items per day, minutes per day and a weekly goal; levels without content
+SHALL not be selectable and unavailable courses SHALL be marked as coming soon.
+
+#### Scenario: Choose B1
+- **WHEN** the learner opens the level choice for cs-sl
+- **THEN** B1–C2 cannot be selected
+
+### Requirement: Theme
+The app SHALL offer light, dark and system themes; system SHALL follow the device's dark mode and update when it
+changes.
+
+#### Scenario: Device switches to dark
+- **WHEN** the theme is System and the device switches to dark mode
+- **THEN** the app turns dark without a restart
+
+### Requirement: Device voices
+The app SHALL use the text-to-speech voices installed on the device, let the learner test them in Settings, hide
+speaker buttons when there is no voice for the language and say how to install one.
+
+#### Scenario: No Slovenian voice
+- **WHEN** no Slovenian voice is installed
+- **THEN** speaker buttons are hidden and Settings explains how to add a voice on this platform
+
+### Requirement: Backup
+The desktop app SHALL let the learner export a backup file of all data; on a phone the app SHALL explain that
+backups are made on the computer, which has the same data through sync.
+
+#### Scenario: Backup on a phone
+- **WHEN** the learner opens backup on Android
+- **THEN** the app explains to export the backup on the computer

@@ -1,0 +1,30 @@
+schema: spec-driven
+skillsScope: project
+
+# Project context: constraints an agent cannot infer from the code (OpenSpec reads this for every artifact).
+context: |
+  Jeziky (formerly "Jezik") is a daily language-practice app by Matic Jelovčan (Lutrik / MJD): about 15 minutes of
+  real practice a day, light gamification only (no hearts, leagues or notifications). It is not Duolingo.
+  First user: Kaja, a Czech native speaker learning Slovenian (course cs-sl, A1–A2). Planned: en-sl, and Polish and
+  Czech courses for a Slovenian speaker.
+  Platforms: Android (Capacitor 8; android-lite WebView shell as fallback), Windows and macOS (Electron).
+  v0.2 migrates the desktop app onto the private @lutrik/sdk (2.12+), which refuses to package the app unless
+  "npx openspec validate --all --strict" passes (package.json lutrik.openspec = "required").
+  No cloud and no account: progress syncs over the home Wi-Fi; the desktop app is the hub. No analytics. Any network
+  call that leaves the LAN (e.g. Android speech recognition through Google) must be disclosed in the UI first.
+  App ID si.lutrik.jeziky must never change. Internal names jezik.local, jezik://pair, x-jezik-token, jezik-hub.json
+  stay as they are so old devices and backups keep working.
+  User-facing texts go through src/i18n (cs, sl, en) and are never hard-coded. Slovenian must be standard Slovenian,
+  Czech natural Czech; never invent false friends; leave out what is uncertain.
+  Every screen or step reports where the user is with setReportContext (for the "report a mistake" e-mail).
+  Bug and wish IDs (B-001, F-004, L-001 …) come from ../BUGS.md; name them in proposals.
+  Write artifacts in English; talk to Matic in English or Slovenian.
+
+rules:
+  proposal:
+    - Name the BUGS.md IDs the change resolves
+    - State what is out of scope
+  tasks:
+    - Add unit tests for every new piece of logic
+    - Check new screens with npm run dev at 375 px and 1280 px, light and dark
+    - End with "npm run typecheck", "npm test" and "npx openspec validate --all --strict"
