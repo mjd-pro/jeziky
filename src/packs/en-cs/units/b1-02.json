@@ -1,0 +1,1173 @@
+{
+  "id": "b1-02",
+  "level": "B1",
+  "order": 2,
+  "title": {
+    "t": "Média a zprávy",
+    "s": "Media and news"
+  },
+  "intro": "Newspapers, TV, radio and social media. You will learn the two Czech passives (byl postaven / staví se), which news texts use all the time, and how to report what other people said.",
+  "items": [
+    {
+      "id": "b1-02-001",
+      "kind": "word",
+      "t": "zprávy",
+      "s": "the news",
+      "pos": "noun",
+      "g": "pl",
+      "forms": "zprávy, zpráv",
+      "n": "Singular zpráva = a message, a report, a piece of news. Večerní zprávy = the evening news on TV.",
+      "ex": {
+        "t": "Díváš se večer na zprávy?",
+        "s": "Do you watch the news in the evening?"
+      },
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "b1-02-002",
+      "kind": "word",
+      "t": "článek",
+      "s": "article",
+      "pos": "noun",
+      "g": "m",
+      "forms": "článek, článku",
+      "ex": {
+        "t": "Četl jsem zajímavý článek o klimatu.",
+        "s": "I read an interesting article about the climate."
+      },
+      "tags": [
+        "press"
+      ]
+    },
+    {
+      "id": "b1-02-003",
+      "kind": "word",
+      "t": "noviny",
+      "s": "newspaper",
+      "pos": "noun",
+      "g": "pl",
+      "forms": "noviny, novin",
+      "n": "Always plural, even for one newspaper: Ty noviny jsou včerejší.",
+      "ex": {
+        "t": "Táta čte noviny u snídaně.",
+        "s": "Dad reads the paper at breakfast."
+      },
+      "tags": [
+        "press"
+      ]
+    },
+    {
+      "id": "b1-02-004",
+      "kind": "word",
+      "t": "časopis",
+      "s": "magazine",
+      "pos": "noun",
+      "g": "m",
+      "forms": "časopis, časopisu",
+      "ex": {
+        "t": "Odebíráme časopis o zahradě.",
+        "s": "We take a gardening magazine."
+      },
+      "tags": [
+        "press"
+      ]
+    },
+    {
+      "id": "b1-02-005",
+      "kind": "word",
+      "t": "zpravodajství",
+      "s": "news coverage, news service",
+      "pos": "noun",
+      "g": "n",
+      "forms": "zpravodajství, zpravodajství",
+      "ex": {
+        "t": "Zpravodajství sleduju hlavně na internetu.",
+        "s": "I follow the news mainly online."
+      },
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "b1-02-006",
+      "kind": "word",
+      "t": "novinář",
+      "s": "journalist",
+      "pos": "noun",
+      "g": "m",
+      "forms": "novinář, novináře",
+      "n": "Female: novinářka.",
+      "ex": {
+        "t": "Novinář se ptal starosty na nový most.",
+        "s": "The journalist asked the mayor about the new bridge."
+      },
+      "tags": [
+        "press"
+      ]
+    },
+    {
+      "id": "b1-02-007",
+      "kind": "word",
+      "t": "redakce",
+      "s": "editorial office, newsroom",
+      "pos": "noun",
+      "g": "f",
+      "forms": "redakce, redakce",
+      "n": "Also the editorial team: redakce časopisu = the magazine's editors.",
+      "ex": {
+        "t": "Redakce dostala stovky dopisů.",
+        "s": "The editors received hundreds of letters."
+      },
+      "tags": [
+        "press"
+      ]
+    },
+    {
+      "id": "b1-02-008",
+      "kind": "word",
+      "t": "titulek",
+      "s": "headline; subtitle",
+      "pos": "noun",
+      "g": "m",
+      "forms": "titulek, titulku",
+      "n": "Plural titulky also means subtitles in a film.",
+      "ex": {
+        "t": "Titulek článku byl dost přehnaný.",
+        "s": "The headline of the article was rather exaggerated."
+      },
+      "tags": [
+        "press"
+      ]
+    },
+    {
+      "id": "b1-02-009",
+      "kind": "word",
+      "t": "rozhovor",
+      "s": "interview (in the media); conversation",
+      "pos": "noun",
+      "g": "m",
+      "forms": "rozhovor, rozhovoru",
+      "n": "A job interview is pohovor.",
+      "ex": {
+        "t": "Starostka poskytla rozhovor místnímu rádiu.",
+        "s": "The mayor gave an interview to the local radio."
+      },
+      "tags": [
+        "press"
+      ]
+    },
+    {
+      "id": "b1-02-010",
+      "kind": "word",
+      "t": "zdroj",
+      "s": "source",
+      "pos": "noun",
+      "g": "m",
+      "forms": "zdroj, zdroje",
+      "ex": {
+        "t": "Z jakého zdroje ta informace pochází?",
+        "s": "What source does that information come from?"
+      },
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "b1-02-011",
+      "kind": "word",
+      "t": "informace",
+      "s": "(piece of) information",
+      "pos": "noun",
+      "g": "f",
+      "forms": "informace, informace",
+      "n": "Countable in Czech: jedna informace, dvě informace. Plural informace = information.",
+      "ex": {
+        "t": "Další informace najdete na našem webu.",
+        "s": "You'll find more information on our website."
+      },
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "b1-02-012",
+      "kind": "word",
+      "t": "televize",
+      "s": "television",
+      "pos": "noun",
+      "g": "f",
+      "forms": "televize, televize",
+      "n": "Co dávají v televizi? = What's on TV?",
+      "ex": {
+        "t": "V televizi dávali dokument o Šumavě.",
+        "s": "There was a documentary about Šumava on TV."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-013",
+      "kind": "word",
+      "t": "rozhlas",
+      "s": "radio (broadcasting)",
+      "pos": "noun",
+      "g": "m",
+      "forms": "rozhlas, rozhlasu",
+      "n": "Rozhlas is the institution and the service; rádio is the device or a station.",
+      "ex": {
+        "t": "Ráno v autě poslouchám rozhlas.",
+        "s": "In the morning I listen to the radio in the car."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-014",
+      "kind": "word",
+      "t": "pořad",
+      "s": "(TV or radio) programme",
+      "pos": "noun",
+      "g": "m",
+      "forms": "pořad, pořadu",
+      "ex": {
+        "t": "Můj oblíbený pořad začíná v osm.",
+        "s": "My favourite programme starts at eight."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-015",
+      "kind": "word",
+      "t": "reklama",
+      "s": "advertisement; advertising",
+      "pos": "noun",
+      "g": "f",
+      "forms": "reklama, reklamy",
+      "n": "A complaint about faulty goods is reklamace, a different word.",
+      "ex": {
+        "t": "Před filmem bylo deset minut reklam.",
+        "s": "There were ten minutes of adverts before the film."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-016",
+      "kind": "word",
+      "t": "sociální sítě",
+      "s": "social media",
+      "pos": "noun",
+      "g": "pl",
+      "forms": "sociální sítě, sociálních sítí",
+      "ex": {
+        "t": "Na sociálních sítích trávím moc času.",
+        "s": "I spend too much time on social media."
+      },
+      "tags": [
+        "online"
+      ]
+    },
+    {
+      "id": "b1-02-017",
+      "kind": "word",
+      "t": "příspěvek",
+      "s": "post (online); contribution",
+      "pos": "noun",
+      "g": "m",
+      "forms": "příspěvek, příspěvku",
+      "ex": {
+        "t": "Jeho příspěvek sdílely tisíce lidí.",
+        "s": "Thousands of people shared his post."
+      },
+      "tags": [
+        "online"
+      ]
+    },
+    {
+      "id": "b1-02-018",
+      "kind": "word",
+      "t": "dezinformace",
+      "s": "disinformation, false news",
+      "pos": "noun",
+      "g": "f",
+      "forms": "dezinformace, dezinformace",
+      "ex": {
+        "t": "Je důležité umět rozpoznat dezinformace.",
+        "s": "It is important to be able to recognise disinformation."
+      },
+      "tags": [
+        "online"
+      ]
+    },
+    {
+      "id": "b1-02-019",
+      "kind": "word",
+      "t": "vysílat",
+      "s": "to broadcast",
+      "pos": "verb",
+      "forms": "vysílat, vysílám",
+      "n": "Imperfective; perfective odvysílat. Vysílání = broadcasting, a broadcast.",
+      "ex": {
+        "t": "Ten pořad vysílají každou neděli.",
+        "s": "That programme is on every Sunday."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-020",
+      "kind": "word",
+      "t": "sledovat",
+      "s": "to watch, to follow",
+      "pos": "verb",
+      "forms": "sledovat, sleduji",
+      "n": "Imperfective. In speech the 1sg is sleduju. To watch a whole film = zhlédnout (pf).",
+      "ex": {
+        "t": "Sleduješ ten nový seriál?",
+        "s": "Are you watching that new series?"
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-021",
+      "kind": "word",
+      "t": "zveřejnit",
+      "s": "to publish, to make public",
+      "pos": "verb",
+      "forms": "zveřejnit, zveřejním",
+      "n": "Perfective; imperfective zveřejňovat.",
+      "ex": {
+        "t": "Výsledky zveřejní ministerstvo v pondělí.",
+        "s": "The ministry will publish the results on Monday."
+      },
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "b1-02-022",
+      "kind": "word",
+      "t": "oznámit",
+      "s": "to announce",
+      "pos": "verb",
+      "forms": "oznámit, oznámím",
+      "n": "Perfective; imperfective oznamovat. Oznámení = an announcement, a notice.",
+      "ex": {
+        "t": "Firma oznámila, že zavře továrnu.",
+        "s": "The company announced that it would close the factory."
+      },
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "b1-02-023",
+      "kind": "word",
+      "t": "tvrdit",
+      "s": "to claim",
+      "pos": "verb",
+      "forms": "tvrdit, tvrdím",
+      "n": "Imperfective, no common perfective.",
+      "ex": {
+        "t": "Svědek tvrdí, že nic neviděl.",
+        "s": "The witness claims he didn't see anything."
+      },
+      "tags": [
+        "reporting"
+      ]
+    },
+    {
+      "id": "b1-02-024",
+      "kind": "word",
+      "t": "prohlásit",
+      "s": "to declare, to state",
+      "pos": "verb",
+      "forms": "prohlásit, prohlásím",
+      "n": "Perfective; imperfective prohlašovat. Prohlášení = a statement.",
+      "ex": {
+        "t": "Ředitel prohlásil, že nikdo nepřijde o práci.",
+        "s": "The director stated that nobody would lose their job."
+      },
+      "tags": [
+        "reporting"
+      ]
+    },
+    {
+      "id": "b1-02-025",
+      "kind": "word",
+      "t": "zjistit",
+      "s": "to find out",
+      "pos": "verb",
+      "forms": "zjistit, zjistím",
+      "n": "Perfective; imperfective zjišťovat.",
+      "ex": {
+        "t": "Novináři zjistili, kdo za tím stojí.",
+        "s": "The journalists found out who was behind it."
+      },
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "b1-02-026",
+      "kind": "word",
+      "t": "ověřit",
+      "s": "to verify, to check",
+      "pos": "verb",
+      "forms": "ověřit, ověřím",
+      "n": "Perfective; imperfective ověřovat. Ověřit si = to check for yourself.",
+      "ex": {
+        "t": "Každou informaci si musíte ověřit.",
+        "s": "You have to check every piece of information."
+      },
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "b1-02-027",
+      "kind": "word",
+      "t": "sdílet",
+      "s": "to share (online)",
+      "pos": "verb",
+      "forms": "sdílet, sdílím",
+      "n": "Imperfective; in speech the perfective nasdílet is common.",
+      "ex": {
+        "t": "Nesdílej věci, které sis nepřečetl.",
+        "s": "Don't share things you haven't read."
+      },
+      "tags": [
+        "online"
+      ]
+    },
+    {
+      "id": "b1-02-028",
+      "kind": "word",
+      "t": "předplatit si",
+      "s": "to subscribe (to)",
+      "pos": "verb",
+      "forms": "předplatit si, předplatím si",
+      "n": "Perfective; imperfective předplácet si. Předplatné = a subscription.",
+      "ex": {
+        "t": "Předplatil jsem si noviny na celý rok.",
+        "s": "I've subscribed to the paper for a whole year."
+      },
+      "tags": [
+        "press"
+      ]
+    },
+    {
+      "id": "b1-02-029",
+      "kind": "word",
+      "t": "aktuální",
+      "s": "current, up-to-date",
+      "pos": "adj",
+      "forms": "aktuální, aktuální, aktuální",
+      "n": "Soft adjective, same form for all genders. It does not mean 'actual' (= skutečný).",
+      "ff": {
+        "cs": "actual",
+        "cs_means": "skutečný"
+      },
+      "ex": {
+        "t": "Aktuální zprávy najdete na našem webu.",
+        "s": "You'll find the latest news on our website."
+      },
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "b1-02-030",
+      "kind": "word",
+      "t": "nezávislý",
+      "s": "independent",
+      "pos": "adj",
+      "forms": "nezávislý, nezávislá, nezávislé",
+      "ex": {
+        "t": "Demokracie potřebuje nezávislá média.",
+        "s": "Democracy needs independent media."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-031",
+      "kind": "word",
+      "t": "spolehlivý",
+      "s": "reliable",
+      "pos": "adj",
+      "forms": "spolehlivý, spolehlivá, spolehlivé",
+      "ex": {
+        "t": "Je to spolehlivý zdroj?",
+        "s": "Is that a reliable source?"
+      },
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "b1-02-032",
+      "kind": "word",
+      "t": "podle",
+      "s": "according to",
+      "pos": "prep",
+      "n": "With the genitive: podle policie, podle mě (in my opinion).",
+      "ex": {
+        "t": "Podle policie nebyl nikdo zraněn.",
+        "s": "According to the police, nobody was injured."
+      },
+      "tags": [
+        "reporting"
+      ]
+    },
+    {
+      "id": "b1-02-033",
+      "kind": "word",
+      "t": "údajně",
+      "s": "allegedly, reportedly",
+      "pos": "adv",
+      "n": "Typical of written news.",
+      "ex": {
+        "t": "Pachatel údajně utekl do Německa.",
+        "s": "The offender allegedly fled to Germany."
+      },
+      "tags": [
+        "reporting"
+      ]
+    },
+    {
+      "id": "b1-02-034",
+      "kind": "word",
+      "t": "prý",
+      "s": "apparently, they say",
+      "pos": "part",
+      "n": "Very common in speech for things you have heard from someone else.",
+      "ex": {
+        "t": "Prý bude zítra sněžit.",
+        "s": "Apparently it's going to snow tomorrow."
+      },
+      "tags": [
+        "reporting"
+      ]
+    },
+    {
+      "id": "b1-02-035",
+      "kind": "phrase",
+      "t": "Četl jsem, že …",
+      "s": "I read that …",
+      "pos": "phrase",
+      "alt": [
+        "Četla jsem, že …"
+      ],
+      "n": "A woman says: Četla jsem.",
+      "tags": [
+        "reporting"
+      ]
+    },
+    {
+      "id": "b1-02-036",
+      "kind": "phrase",
+      "t": "Viděl jsi to ve zprávách?",
+      "s": "Did you see it on the news?",
+      "pos": "phrase",
+      "alt": [
+        "Viděla jsi to ve zprávách?"
+      ],
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "b1-02-037",
+      "kind": "phrase",
+      "t": "Podle mě to není pravda.",
+      "s": "In my opinion it isn't true.",
+      "pos": "phrase",
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "b1-02-038",
+      "kind": "phrase",
+      "t": "Odkud to máš?",
+      "s": "Where did you get that from?",
+      "pos": "phrase",
+      "n": "Asking for the source of information.",
+      "tags": [
+        "news"
+      ]
+    },
+    {
+      "id": "b1-02-039",
+      "kind": "phrase",
+      "t": "Psali o tom v novinách.",
+      "s": "It was in the papers.",
+      "pos": "phrase",
+      "n": "Literally 'They wrote about it in the newspapers'. Czech often uses 'they' (3rd plural) without a subject.",
+      "tags": [
+        "press"
+      ]
+    },
+    {
+      "id": "b1-02-040",
+      "kind": "phrase",
+      "t": "To je jen novinářská kachna.",
+      "s": "That's just a hoax (a made-up story).",
+      "pos": "phrase",
+      "n": "Novinářská kachna (literally 'journalists' duck') = a false story in the press.",
+      "tags": [
+        "news"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b1-02-g1",
+      "title": "The passive (je postaven, staví se)",
+      "body": [
+        {
+          "p": "Czech has two passives. The **compound passive** = být + passive participle: **byl postaven** (was built), **je zavřen** (is closed), **bude zveřejněn** (will be published). It is typical of news, official texts and history."
+        },
+        {
+          "p": "The participle agrees with the subject like a short adjective: most byl postaven, škola byla postaven**a**, město bylo založen**o**, domy byly postaven**y**, zloději byli zatčen**i** (masculine animate plural)."
+        },
+        {
+          "table": [
+            [
+              "infinitive",
+              "participle (m / f / n)",
+              "example"
+            ],
+            [
+              "postavit",
+              "postaven, -a, -o",
+              "Most byl postaven v roce 1900."
+            ],
+            [
+              "napsat",
+              "napsán, -a, -o",
+              "Článek byl napsán v Brně."
+            ],
+            [
+              "zavřít",
+              "zavřen, -a, -o",
+              "Obchod je zavřen."
+            ],
+            [
+              "přijmout",
+              "přijat, -a, -o",
+              "Návrh byl přijat."
+            ],
+            [
+              "zatknout",
+              "zatčen, -a, -o",
+              "Zloděj byl zatčen."
+            ],
+            [
+              "zveřejnit",
+              "zveřejněn, -a, -o",
+              "Výsledky budou zveřejněny."
+            ]
+          ]
+        },
+        {
+          "p": "The person who does the action (the agent) is in the **instrumental**, without a preposition: Článek byl napsán zkušen**ým** novinář**em**."
+        },
+        {
+          "p": "The **reflexive passive** with **se** is much more common in everyday Czech. The agent is not mentioned: **Staví se** nová silnice. (A new road is being built.) **Tady se mluví** česky. (Czech is spoken here.) **Byt se prodal.** (The flat has been sold.)"
+        },
+        {
+          "ex": [
+            [
+              "Zámek byl postaven v 16. století.",
+              "The chateau was built in the 16th century."
+            ],
+            [
+              "Na náměstí se opravuje kašna.",
+              "The fountain on the square is being repaired."
+            ],
+            [
+              "Výsledky voleb budou zveřejněny zítra.",
+              "The election results will be published tomorrow."
+            ]
+          ]
+        },
+        {
+          "tip": "The long form of the participle is an ordinary adjective: postavený dům (a built house), zavřený obchod (a closed shop). In speech, Obchod je zavřený is more usual than Obchod je zavřen."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-02-g1-d1",
+          "kind": "choice",
+          "prompt": "Most ___ v 19. století.",
+          "cs": "The bridge was built in the 19th century.",
+          "options": [
+            "byl postaven",
+            "byla postavena",
+            "bylo postaveno"
+          ],
+          "answer": 0,
+          "explain": "Most is masculine → byl postaven."
+        },
+        {
+          "id": "b1-02-g1-d2",
+          "kind": "fill",
+          "prompt": "Škola byla ___ v roce 1905.",
+          "cs": "The school was founded in 1905.",
+          "answers": [
+            "založena"
+          ],
+          "explain": "Škola is feminine → založena (from založit)."
+        },
+        {
+          "id": "b1-02-g1-d3",
+          "kind": "choice",
+          "prompt": "Tady se ___ česky.",
+          "cs": "Czech is spoken here.",
+          "options": [
+            "mluví",
+            "mluvíme",
+            "mluven"
+          ],
+          "answer": 0,
+          "explain": "Reflexive passive: se + 3rd person singular."
+        },
+        {
+          "id": "b1-02-g1-d4",
+          "kind": "fill",
+          "prompt": "Článek byl napsán známým ___.",
+          "cs": "The article was written by a well-known journalist.",
+          "answers": [
+            "novinářem"
+          ],
+          "explain": "The agent is in the instrumental: novinář → novinářem."
+        },
+        {
+          "id": "b1-02-g1-d5",
+          "kind": "choice",
+          "prompt": "Zloději byli ___ policií.",
+          "cs": "The thieves were arrested by the police.",
+          "options": [
+            "zatčen",
+            "zatčeni",
+            "zatčeny"
+          ],
+          "answer": 1,
+          "explain": "Masculine animate plural → -i: zatčeni."
+        },
+        {
+          "id": "b1-02-g1-d6",
+          "kind": "order",
+          "words": [
+            "se",
+            "Na",
+            "staví",
+            "nový",
+            "náměstí",
+            "hotel"
+          ],
+          "answer": "Na náměstí se staví nový hotel",
+          "cs": "A new hotel is being built on the square.",
+          "explain": "Reflexive passive: staví se."
+        },
+        {
+          "id": "b1-02-g1-d7",
+          "kind": "fill",
+          "prompt": "Výsledky budou ___ v pondělí.",
+          "cs": "The results will be published on Monday.",
+          "answers": [
+            "zveřejněny"
+          ],
+          "explain": "Výsledky is masculine inanimate plural → -y: zveřejněny."
+        },
+        {
+          "id": "b1-02-g1-d8",
+          "kind": "choice",
+          "prompt": "Ten byt se už ___.",
+          "cs": "That flat has already been sold.",
+          "options": [
+            "prodal",
+            "prodala",
+            "prodalo"
+          ],
+          "answer": 0,
+          "explain": "Byt is masculine → se prodal."
+        }
+      ]
+    },
+    {
+      "id": "b1-02-g2",
+      "title": "Indirect speech",
+      "body": [
+        {
+          "p": "Reported statements are introduced by **že** (that), always after a comma. The big difference from English: **Czech keeps the tense of the original sentence.** There is no backshift."
+        },
+        {
+          "table": [
+            [
+              "direct speech",
+              "indirect speech",
+              "English"
+            ],
+            [
+              "„Jsem unavený.“",
+              "Řekl, že je unavený.",
+              "He said he was tired."
+            ],
+            [
+              "„Přijdu zítra.“",
+              "Řekla, že přijde zítra.",
+              "She said she would come tomorrow."
+            ],
+            [
+              "„Byl jsem v Brně.“",
+              "Tvrdil, že byl v Brně.",
+              "He claimed he had been in Brno."
+            ]
+          ]
+        },
+        {
+          "p": "Persons and pronouns change as in English: „Mám hlad,“ řekla Eva. → Eva řekla, že **má** hlad."
+        },
+        {
+          "p": "**Commands and requests** are reported with **ať** + present, or **aby** + past form: „Zavři okno!“ → Řekl mi, **ať zavřu** okno. / Řekl mi, **abych zavřel** okno."
+        },
+        {
+          "p": "Useful reporting verbs: říct, říkat, tvrdit, oznámit, prohlásit, napsat, dodat (to add), odpovědět, zopakovat. In speech, **prý** replaces a whole reporting clause: Prý bude pršet. = They say it's going to rain."
+        },
+        {
+          "ex": [
+            [
+              "Mluvčí oznámil, že vlak má zpoždění.",
+              "The spokesman announced that the train was delayed."
+            ],
+            [
+              "Máma mi řekla, ať koupím chleba.",
+              "Mum told me to buy some bread."
+            ],
+            [
+              "Prý se bude stavět nová škola.",
+              "Apparently a new school is going to be built."
+            ]
+          ]
+        },
+        {
+          "tip": "Translate English backshift back: 'She said she was ill' → Řekla, že je nemocná (her words were Jsem nemocná)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-02-g2-d1",
+          "kind": "choice",
+          "prompt": "Petr řekl, že ___ unavený.",
+          "cs": "Petr said he was tired.",
+          "options": [
+            "je",
+            "byl",
+            "bude"
+          ],
+          "answer": 0,
+          "explain": "No backshift: he said 'Jsem unavený' → že je unavený."
+        },
+        {
+          "id": "b1-02-g2-d2",
+          "kind": "fill",
+          "prompt": "Jana řekla, že ___ v osm.",
+          "cs": "Jana said she would come at eight.",
+          "answers": [
+            "přijde"
+          ],
+          "explain": "Her words: 'Přijdu v osm.' The future stays future: přijde."
+        },
+        {
+          "id": "b1-02-g2-d3",
+          "kind": "choice",
+          "prompt": "Mluvčí oznámil, ___ vlak má zpoždění.",
+          "cs": "The spokesman announced that the train was delayed.",
+          "options": [
+            "že",
+            "jestli",
+            "ať"
+          ],
+          "answer": 0,
+          "explain": "A reported statement → že."
+        },
+        {
+          "id": "b1-02-g2-d4",
+          "kind": "choice",
+          "prompt": "Máma mi řekla, ___ koupím chleba.",
+          "cs": "Mum told me to buy bread.",
+          "options": [
+            "že",
+            "ať",
+            "jestli"
+          ],
+          "answer": 1,
+          "explain": "A reported command → ať + present (or abych koupil)."
+        },
+        {
+          "id": "b1-02-g2-d5",
+          "kind": "fill",
+          "prompt": "Tvrdil, že ___ celý večer doma.",
+          "cs": "He claimed he had been at home all evening.",
+          "answers": [
+            "byl"
+          ],
+          "explain": "His words: 'Byl jsem doma.' The past stays past: byl."
+        },
+        {
+          "id": "b1-02-g2-d6",
+          "kind": "order",
+          "words": [
+            "Prý",
+            "bude",
+            "zítra",
+            "pršet"
+          ],
+          "answer": "Prý bude zítra pršet",
+          "cs": "Apparently it's going to rain tomorrow.",
+          "explain": "Prý replaces 'they say that'."
+        },
+        {
+          "id": "b1-02-g2-d7",
+          "kind": "fill",
+          "prompt": "Ředitel prohlásil, že firma ___ nové lidi.",
+          "cs": "The director stated that the company would take on new people.",
+          "answers": [
+            "přijme"
+          ],
+          "explain": "His words: 'Firma přijme nové lidi.' Perfective present = future: přijme."
+        },
+        {
+          "id": "b1-02-g2-d8",
+          "kind": "choice",
+          "prompt": "Napsali mi, že moje žádost ___ přijata.",
+          "cs": "They wrote to me that my application had been accepted.",
+          "options": [
+            "byla",
+            "je",
+            "bude"
+          ],
+          "answer": 0,
+          "explain": "Their words: 'Vaše žádost byla přijata.' The tense stays: byla."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "b1-02-r1",
+      "title": "Knihovna v Lipové je znovu otevřena",
+      "text": "Po dvou letech oprav byla v sobotu slavnostně otevřena obecní knihovna v Lipové. Budova ze začátku 20. století byla poškozena při povodni a dlouho se nevědělo, jestli se vůbec opraví. Nakonec byly peníze získány z krajského rozpočtu a ze sbírky, do které přispěli i samotní obyvatelé.\n\nStarostka Hana Novotná při otevření řekla, že je na výsledek velmi hrdá. „Knihovna není jen místo, kde se půjčují knihy. Je to místo, kde se lidé potkávají,“ dodala. Podle knihovnice Jitky Malé bylo během prvního dne zaregistrováno přes sto nových čtenářů, z toho třicet dětí.\n\nV přízemí je nově umístěna dětská čítárna, v prvním patře byla zřízena malá klubovna, kde se budou konat přednášky a besedy. Knihovna také nabízí přístup k internetu a kurzy práce s počítačem pro seniory. Kurzy jsou zdarma, ale je nutné se předem přihlásit.\n\nPrý se už teď plánuje další projekt: obec chce opravit i starou školu, která stojí hned vedle. Podle starostky by se s pracemi mohlo začít příští rok na jaře, pokud se podaří sehnat peníze.\n\nKnihovna je otevřena v úterý a ve čtvrtek od 10 do 18 hodin a v sobotu dopoledne.",
+      "glossary": [
+        {
+          "t": "oprava",
+          "s": "repair"
+        },
+        {
+          "t": "poškodit",
+          "s": "to damage"
+        },
+        {
+          "t": "povodeň",
+          "s": "flood"
+        },
+        {
+          "t": "rozpočet",
+          "s": "budget"
+        },
+        {
+          "t": "sbírka",
+          "s": "fundraising collection"
+        },
+        {
+          "t": "přispět",
+          "s": "to contribute"
+        },
+        {
+          "t": "čítárna",
+          "s": "reading room"
+        },
+        {
+          "t": "zřídit",
+          "s": "to set up"
+        },
+        {
+          "t": "beseda",
+          "s": "talk, discussion evening"
+        },
+        {
+          "t": "sehnat",
+          "s": "to get hold of, to raise (money)"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Proč byla knihovna dva roky zavřená?",
+          "options": [
+            "Kvůli povodni a opravám",
+            "Neměla čtenáře",
+            "Obec neměla knihovnici"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kolik nových čtenářů se zaregistrovalo první den?",
+          "options": [
+            "Třicet",
+            "Přes sto",
+            "Deset"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Co je v prvním patře?",
+          "options": [
+            "Dětská čítárna",
+            "Klubovna",
+            "Kancelář starostky"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Co obec plánuje dál?",
+          "options": [
+            "Opravit starou školu",
+            "Postavit nový hotel",
+            "Zavřít knihovnu"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "After two years of repairs, the village library in Lipová was officially opened on Saturday. The building from the early 20th century was damaged in a flood, and for a long time nobody knew whether it would be repaired at all. In the end the money was obtained from the regional budget and from a collection to which the residents themselves contributed.\n\nAt the opening, mayor Hana Novotná said that she was very proud of the result. 'A library isn't just a place where books are lent. It's a place where people meet,' she added. According to librarian Jitka Malá, over a hundred new readers registered on the first day, thirty of them children.\n\nThere is now a children's reading room on the ground floor, and a small club room has been set up on the first floor, where talks and discussion evenings will be held. The library also offers internet access and computer courses for older people. The courses are free, but you need to sign up in advance.\n\nApparently another project is already being planned: the village also wants to repair the old school that stands right next door. According to the mayor, work could start next spring if they manage to raise the money.\n\nThe library is open on Tuesdays and Thursdays from 10 a.m. to 6 p.m. and on Saturday mornings."
+    },
+    {
+      "id": "b1-02-r2",
+      "title": "Je to pravda?",
+      "text": "A: Viděla jsi to video, co sdílel Martin? Prý v Praze zakážou auta v celém centru.\nB: To jsem viděla. Ale odkud to má? Kdo to říkal?\nA: Nevím, psali to na nějakém webu. Tvrdili, že to oznámil primátor.\nB: A zkoušela sis to ověřit? Já jsem ráno poslouchala zpravodajství v rádiu a nic takového tam nebylo.\nA: To mě nenapadlo. Ale vypadalo to dost věrohodně, byl tam i obrázek z magistrátu.\nB: Obrázek se dá vyrobit za pět minut. Přečetla jsem si ten článek celý a dole bylo malým písmem napsáno, že jde o satiru.\nA: Vážně? Tak to je trapné. Už to sdílelo asi dvě stě lidí.\nB: To je bohužel normální. Lidé čtou jen titulky a hned to posílají dál.\nA: Máš pravdu. Martinovi napíšu, ať to smaže. A napíšu mu taky, že to byla jen satira, aby to vysvětlil ostatním.\nB: A příště, než něco nasdílíš, se podívej, jestli o tom píšou aspoň dvě spolehlivá média.\nA: Dobře, slibuju. Jaké noviny vlastně čteš ty?\nB: Mám předplacené jedny noviny a ráno poslouchám rádio. Na sociální sítě chodím jen kvůli fotkám od kamarádů.",
+      "glossary": [
+        {
+          "t": "zakázat",
+          "s": "to ban"
+        },
+        {
+          "t": "primátor",
+          "s": "mayor (of a large city)"
+        },
+        {
+          "t": "věrohodný",
+          "s": "credible"
+        },
+        {
+          "t": "magistrát",
+          "s": "city hall, city council"
+        },
+        {
+          "t": "jde o satiru",
+          "s": "it's satire"
+        },
+        {
+          "t": "trapný",
+          "s": "embarrassing"
+        },
+        {
+          "t": "smazat",
+          "s": "to delete"
+        },
+        {
+          "t": "slíbit",
+          "s": "to promise"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Co prý chtějí v Praze udělat?",
+          "options": [
+            "Zakázat auta v centru",
+            "Postavit nové metro",
+            "Zavřít magistrát"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Jak si to ověřila B?",
+          "options": [
+            "Zeptala se Martina",
+            "Poslouchala zpravodajství v rádiu",
+            "Zavolala na magistrát"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Co bylo napsáno dole pod článkem?",
+          "options": [
+            "Jméno autora",
+            "Že je to pravda",
+            "Že jde o satiru"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Co B radí?",
+          "options": [
+            "Číst jen titulky",
+            "Ověřit si zprávu aspoň ve dvou spolehlivých médiích",
+            "Vůbec nesledovat zprávy"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "A: Did you see that video Martin shared? Apparently they're going to ban cars in the whole centre of Prague.\nB: I saw it. But where did he get it from? Who said it?\nA: I don't know, it was on some website. They claimed the mayor had announced it.\nB: And did you try to check it? I listened to the news on the radio this morning and there was nothing like that.\nA: That didn't occur to me. But it looked quite credible, there was even a picture of the city hall.\nB: You can make a picture in five minutes. I read the whole article, and at the bottom it said in small print that it was satire.\nA: Really? That's embarrassing. About two hundred people have shared it already.\nB: Unfortunately that's normal. People only read the headlines and pass it on straight away.\nA: You're right. I'll write to Martin and tell him to delete it. And I'll also tell him it was just satire, so he can explain it to the others.\nB: And next time, before you share something, check whether at least two reliable media are writing about it.\nA: OK, I promise. What paper do you actually read?\nB: I subscribe to one newspaper and listen to the radio in the morning. I only go on social media for my friends' photos."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "b1-02-s1",
+      "task": "Tell a friend about a news story you read or heard recently. Report what people said with že, ať and prý. (5–7 sentences)",
+      "useful": [
+        "Četl/a jsem, že …",
+        "Psali, že …",
+        "Podle … ",
+        "Prý …",
+        "Starosta řekl, že …"
+      ],
+      "model": "Včera jsem četla v místních novinách, že se u nás bude stavět nový bazén. Starosta prý řekl, že stavba začne na podzim. Podle novin bude bazén stát přes sto milionů korun. Někteří lidé tvrdí, že je to zbytečně drahé. Jiní napsali do redakce, že bazén ve městě chybí už dlouho. Já si myslím, že je to dobrý nápad, hlavně pro děti."
+    },
+    {
+      "id": "b1-02-s2",
+      "task": "Where do you get your news? Which sources do you trust and why? How do you check whether something is true? (5–7 sentences)",
+      "useful": [
+        "Zprávy sleduju …",
+        "Nejvíc věřím …",
+        "Podle mě …",
+        "Když si nejsem jistý/á, …",
+        "ověřit si"
+      ],
+      "model": "Zprávy sleduju hlavně na internetu a ráno poslouchám rádio. Nejvíc věřím médiím, která mají vlastní novináře a uvádějí zdroje. Na sociálních sítích jsem opatrná, protože se tam šíří spousta dezinformací. Když si nejsem jistá, ověřím si zprávu aspoň ve dvou dalších zdrojích. Podle mě je taky důležité číst celý článek, ne jen titulek."
+    },
+    {
+      "id": "b1-02-s3",
+      "task": "Describe the history of a building or place in your town. Use the passive: byl postaven, byl opraven, se staví … (5–6 sentences)",
+      "useful": [
+        "… byl/a postaven/a v roce …",
+        "… byl/a založen/a …",
+        "Později byl/a …",
+        "Dnes se tam …"
+      ],
+      "model": "Kostel na našem náměstí byl postaven ve 14. století. Po velkém požáru byl v 17. století znovu opraven. V roce 1950 byl zavřen a dlouho sloužil jako sklad. Teprve po roce 1990 byl vrácen farnosti a opraven. Dnes se tam konají mše i koncerty a věž se dá navštívit."
+    }
+  ]
+}

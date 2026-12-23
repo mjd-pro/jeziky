@@ -1,0 +1,1086 @@
+{
+  "id": "b1-07",
+  "level": "B1",
+  "order": 7,
+  "title": {
+    "t": "Kultura a tradice",
+    "s": "Culture and traditions"
+  },
+  "intro": "Christmas, Easter, carnival, balls and concerts: the Czech year and how people celebrate it. You learn aby (so that; I want you to …) and čím … tím (the more …, the more …).",
+  "items": [
+    {
+      "id": "b1-07-001",
+      "kind": "word",
+      "t": "tradice",
+      "s": "tradition",
+      "pos": "noun",
+      "g": "f",
+      "forms": "tradice, tradice",
+      "n": "Adjective: tradiční.",
+      "ex": {
+        "t": "Tuhle tradici dodržujeme každý rok.",
+        "s": "We keep up this tradition every year."
+      },
+      "tags": [
+        "traditions"
+      ]
+    },
+    {
+      "id": "b1-07-002",
+      "kind": "word",
+      "t": "zvyk",
+      "s": "custom; habit",
+      "pos": "noun",
+      "g": "m",
+      "forms": "zvyk, zvyku",
+      "n": "Both a social custom and a personal habit.",
+      "ex": {
+        "t": "Na Moravě mají jiné zvyky než v Čechách.",
+        "s": "In Moravia they have different customs from Bohemia."
+      },
+      "tags": [
+        "traditions"
+      ]
+    },
+    {
+      "id": "b1-07-004",
+      "kind": "word",
+      "t": "Vánoce",
+      "s": "Christmas",
+      "pos": "noun",
+      "g": "pl",
+      "forms": "Vánoce, Vánoc",
+      "n": "Plural only. O Vánocích = at Christmas. The main day is Štědrý den (24 December), with presents in the evening.",
+      "ex": {
+        "t": "Na Vánoce jezdíme k babičce.",
+        "s": "At Christmas we go to grandma's."
+      },
+      "tags": [
+        "holidays"
+      ]
+    },
+    {
+      "id": "b1-07-005",
+      "kind": "word",
+      "t": "Velikonoce",
+      "s": "Easter",
+      "pos": "noun",
+      "g": "pl",
+      "forms": "Velikonoce, Velikonoc",
+      "n": "Plural only. O Velikonocích = at Easter.",
+      "ex": {
+        "t": "O Velikonocích barvíme vajíčka.",
+        "s": "At Easter we dye eggs."
+      },
+      "tags": [
+        "holidays"
+      ]
+    },
+    {
+      "id": "b1-07-006",
+      "kind": "word",
+      "t": "pomlázka",
+      "s": "braided willow switch (Easter Monday custom)",
+      "pos": "noun",
+      "g": "f",
+      "forms": "pomlázka, pomlázky",
+      "n": "On Easter Monday boys and men go from house to house, lightly whip girls and women with a pomlázka and get decorated eggs or sweets.",
+      "ex": {
+        "t": "Kluci si letos upletli pomlázku sami.",
+        "s": "This year the boys plaited the willow switch themselves."
+      },
+      "tags": [
+        "holidays"
+      ]
+    },
+    {
+      "id": "b1-07-007",
+      "kind": "word",
+      "t": "kraslice",
+      "s": "decorated Easter egg",
+      "pos": "noun",
+      "g": "f",
+      "forms": "kraslice, kraslice",
+      "ex": {
+        "t": "Babička maluje kraslice voskem.",
+        "s": "Grandma decorates Easter eggs with wax."
+      },
+      "tags": [
+        "holidays"
+      ]
+    },
+    {
+      "id": "b1-07-008",
+      "kind": "word",
+      "t": "Ježíšek",
+      "s": "Baby Jesus (who brings Christmas presents)",
+      "pos": "noun",
+      "g": "m",
+      "forms": "Ježíšek, Ježíška",
+      "n": "Czech children get their presents from Ježíšek on Christmas Eve, not from Father Christmas.",
+      "ex": {
+        "t": "Co ti přinesl Ježíšek?",
+        "s": "What did Baby Jesus bring you? (= What did you get for Christmas?)"
+      },
+      "tags": [
+        "holidays"
+      ]
+    },
+    {
+      "id": "b1-07-009",
+      "kind": "word",
+      "t": "Mikuláš",
+      "s": "St Nicholas",
+      "pos": "noun",
+      "g": "m",
+      "forms": "Mikuláš, Mikuláše",
+      "n": "On the evening of 5 December Mikuláš walks around with an angel (anděl) and a devil (čert) and gives children sweets.",
+      "ex": {
+        "t": "Mikuláš přišel i do školky.",
+        "s": "St Nicholas came to the nursery too."
+      },
+      "tags": [
+        "holidays"
+      ]
+    },
+    {
+      "id": "b1-07-010",
+      "kind": "word",
+      "t": "čert",
+      "s": "devil (in folk tales and customs)",
+      "pos": "noun",
+      "g": "m",
+      "forms": "čert, čerta",
+      "n": "A friendly, hairy figure in fairy tales rather than a frightening one.",
+      "ex": {
+        "t": "Malý Tomáš se čerta vůbec nebál.",
+        "s": "Little Tomáš wasn't afraid of the devil at all."
+      },
+      "tags": [
+        "holidays"
+      ]
+    },
+    {
+      "id": "b1-07-011",
+      "kind": "word",
+      "t": "kapr",
+      "s": "carp",
+      "pos": "noun",
+      "g": "m",
+      "forms": "kapr, kapra",
+      "n": "Fried carp with potato salad is the traditional Christmas Eve dinner.",
+      "ex": {
+        "t": "Na Štědrý den máme smaženého kapra.",
+        "s": "On Christmas Eve we have fried carp."
+      },
+      "tags": [
+        "holidays"
+      ]
+    },
+    {
+      "id": "b1-07-012",
+      "kind": "word",
+      "t": "cukroví",
+      "s": "Christmas biscuits",
+      "pos": "noun",
+      "g": "n",
+      "forms": "cukroví, cukroví",
+      "n": "Many families bake several kinds before Christmas.",
+      "ex": {
+        "t": "Letos jsme napekli osm druhů cukroví.",
+        "s": "This year we baked eight kinds of Christmas biscuits."
+      },
+      "tags": [
+        "holidays"
+      ]
+    },
+    {
+      "id": "b1-07-013",
+      "kind": "word",
+      "t": "ples",
+      "s": "ball (dance)",
+      "pos": "noun",
+      "g": "m",
+      "forms": "ples, plesu",
+      "n": "The ball season (plesová sezóna) is mainly in January and February; schools, firms and clubs organise their own balls.",
+      "ex": {
+        "t": "Na ples jdeme v sobotu.",
+        "s": "We're going to the ball on Saturday."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-015",
+      "kind": "word",
+      "t": "lidový",
+      "s": "folk",
+      "pos": "adj",
+      "forms": "lidový, lidová, lidové",
+      "n": "Lidová píseň = folk song; lidová hudba = folk music.",
+      "ex": {
+        "t": "Na svatbě hrála lidová muzika.",
+        "s": "A folk band played at the wedding."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-016",
+      "kind": "word",
+      "t": "kroj",
+      "s": "folk costume",
+      "pos": "noun",
+      "g": "m",
+      "forms": "kroj, kroje",
+      "n": "Still worn at festivals, especially in Moravia.",
+      "ex": {
+        "t": "Na hody chodí mladí lidé v krojích.",
+        "s": "Young people go to the village feast in folk costume."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-017",
+      "kind": "word",
+      "t": "pouť",
+      "s": "village fair; pilgrimage",
+      "pos": "noun",
+      "g": "f",
+      "forms": "pouť, pouti",
+      "n": "A local fair with stalls and rides, held on the feast day of the local church.",
+      "ex": {
+        "t": "Na pouti jsme jeli na kolotoči.",
+        "s": "At the fair we went on the merry-go-round."
+      },
+      "tags": [
+        "traditions"
+      ]
+    },
+    {
+      "id": "b1-07-018",
+      "kind": "word",
+      "t": "masopust",
+      "s": "Shrovetide carnival",
+      "pos": "noun",
+      "g": "m",
+      "forms": "masopust, masopustu",
+      "n": "Carnival before Lent, with masked processions through villages.",
+      "ex": {
+        "t": "Na masopust se celá vesnice převlékne.",
+        "s": "For carnival the whole village dresses up."
+      },
+      "tags": [
+        "traditions"
+      ]
+    },
+    {
+      "id": "b1-07-020",
+      "kind": "word",
+      "t": "oslava",
+      "s": "celebration, party",
+      "pos": "noun",
+      "g": "f",
+      "forms": "oslava, oslavy",
+      "ex": {
+        "t": "Na oslavě bylo přes padesát lidí.",
+        "s": "There were over fifty people at the party."
+      },
+      "tags": [
+        "traditions"
+      ]
+    },
+    {
+      "id": "b1-07-021",
+      "kind": "word",
+      "t": "přát",
+      "s": "to wish",
+      "pos": "verb",
+      "forms": "přát, přeji",
+      "n": "Imperfective; perfective popřát. Spoken 1sg: přeju. Přát někomu k narozeninám / k svátku.",
+      "ex": {
+        "t": "Přeji vám krásné svátky.",
+        "s": "I wish you a lovely holiday."
+      },
+      "tags": [
+        "traditions"
+      ]
+    },
+    {
+      "id": "b1-07-022",
+      "kind": "word",
+      "t": "dodržovat",
+      "s": "to keep, to observe (a tradition, rules)",
+      "pos": "verb",
+      "forms": "dodržovat, dodržuji",
+      "n": "Imperfective; perfective dodržet.",
+      "ex": {
+        "t": "Doma dodržujeme staré zvyky.",
+        "s": "At home we keep up old customs."
+      },
+      "tags": [
+        "traditions"
+      ]
+    },
+    {
+      "id": "b1-07-023",
+      "kind": "word",
+      "t": "zachovat",
+      "s": "to preserve, to keep",
+      "pos": "verb",
+      "forms": "zachovat, zachovám",
+      "n": "Perfective; imperfective zachovávat.",
+      "ex": {
+        "t": "Chtějí zachovat tradici pro děti.",
+        "s": "They want to preserve the tradition for the children."
+      },
+      "tags": [
+        "traditions"
+      ]
+    },
+    {
+      "id": "b1-07-027",
+      "kind": "word",
+      "t": "vyprodaný",
+      "s": "sold out",
+      "pos": "adj",
+      "forms": "vyprodaný, vyprodaná, vyprodané",
+      "ex": {
+        "t": "Koncert byl za dva dny vyprodaný.",
+        "s": "The concert was sold out in two days."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-028",
+      "kind": "word",
+      "t": "obřad",
+      "s": "ceremony",
+      "pos": "noun",
+      "g": "m",
+      "forms": "obřad, obřadu",
+      "n": "Svatební obřad = wedding ceremony.",
+      "ex": {
+        "t": "Obřad se konal na zámku.",
+        "s": "The ceremony took place at the chateau."
+      },
+      "tags": [
+        "traditions"
+      ]
+    },
+    {
+      "id": "b1-07-029",
+      "kind": "word",
+      "t": "pověra",
+      "s": "superstition",
+      "pos": "noun",
+      "g": "f",
+      "forms": "pověra, pověry",
+      "ex": {
+        "t": "Věříš na pověry?",
+        "s": "Do you believe in superstitions?"
+      },
+      "tags": [
+        "traditions"
+      ]
+    },
+    {
+      "id": "b1-07-030",
+      "kind": "word",
+      "t": "dědictví",
+      "s": "heritage; inheritance",
+      "pos": "noun",
+      "g": "n",
+      "forms": "dědictví, dědictví",
+      "n": "Kulturní dědictví = cultural heritage.",
+      "ex": {
+        "t": "Lidové písně jsou naše kulturní dědictví.",
+        "s": "Folk songs are our cultural heritage."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-031",
+      "kind": "word",
+      "t": "Silvestr",
+      "s": "New Year's Eve",
+      "pos": "noun",
+      "g": "m",
+      "forms": "Silvestr, Silvestra",
+      "n": "Na Silvestra = on New Year's Eve.",
+      "ex": {
+        "t": "Na Silvestra jedeme na hory.",
+        "s": "On New Year's Eve we're going to the mountains."
+      },
+      "tags": [
+        "holidays"
+      ]
+    },
+    {
+      "id": "b1-07-032",
+      "kind": "word",
+      "t": "ohňostroj",
+      "s": "fireworks",
+      "pos": "noun",
+      "g": "m",
+      "forms": "ohňostroj, ohňostroje",
+      "n": "Singular in Czech: one display = ohňostroj.",
+      "ex": {
+        "t": "O půlnoci byl na náměstí ohňostroj.",
+        "s": "At midnight there were fireworks in the square."
+      },
+      "tags": [
+        "holidays"
+      ]
+    },
+    {
+      "id": "b1-07-033",
+      "kind": "phrase",
+      "t": "Veselé Vánoce!",
+      "s": "Merry Christmas!",
+      "pos": "phrase",
+      "n": "Often together: Veselé Vánoce a šťastný nový rok!",
+      "tags": [
+        "holidays"
+      ]
+    },
+    {
+      "id": "b1-07-034",
+      "kind": "phrase",
+      "t": "Všechno nejlepší k svátku!",
+      "s": "Happy name day!",
+      "pos": "phrase",
+      "n": "Also k narozeninám = for your birthday.",
+      "tags": [
+        "traditions"
+      ]
+    },
+    {
+      "id": "b1-07-035",
+      "kind": "phrase",
+      "t": "U nás je zvykem, že …",
+      "s": "With us it's the custom that …",
+      "pos": "phrase",
+      "n": "U nás = at our home / in our country.",
+      "ex": {
+        "t": "U nás je zvykem, že dárky otevíráme ráno.",
+        "s": "With us it's the custom to open presents in the morning."
+      },
+      "tags": [
+        "traditions"
+      ]
+    },
+    {
+      "id": "b1-07-036",
+      "kind": "phrase",
+      "t": "vidět zlaté prasátko",
+      "s": "to see the golden piglet",
+      "pos": "phrase",
+      "n": "Folk belief: whoever fasts all day on Christmas Eve will see a golden piglet in the evening.",
+      "ex": {
+        "t": "Kdo vydrží nejíst, uvidí zlaté prasátko.",
+        "s": "Whoever manages not to eat will see the golden piglet."
+      },
+      "tags": [
+        "holidays"
+      ]
+    },
+    {
+      "id": "b1-07-037",
+      "kind": "phrase",
+      "t": "pálení čarodějnic",
+      "s": "burning the witches (30 April bonfires)",
+      "pos": "phrase",
+      "n": "On the last evening of April people light bonfires and burn a straw witch.",
+      "ex": {
+        "t": "Na pálení čarodějnic jdeme k rybníku.",
+        "s": "We're going to the pond for the witch-burning bonfire."
+      },
+      "tags": [
+        "traditions"
+      ]
+    },
+    {
+      "id": "b1-07-038",
+      "kind": "phrase",
+      "t": "Mám dvě vstupenky navíc.",
+      "s": "I have two spare tickets.",
+      "pos": "phrase",
+      "n": "navíc = extra, spare.",
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-040",
+      "kind": "phrase",
+      "t": "Stojí to za to.",
+      "s": "It's worth it.",
+      "pos": "phrase",
+      "n": "Nestojí to za to = it isn't worth it.",
+      "tags": [
+        "culture"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b1-07-g1",
+      "title": "aby – so that; wanting someone to do something",
+      "body": [
+        {
+          "p": "**aby** expresses **purpose** (so that, in order to) and **wishes, requests and orders aimed at someone else** (I want you to …, tell him to …). The verb after aby is in the **past -l form**, and aby itself takes the conditional endings."
+        },
+        {
+          "table": [
+            [
+              "person",
+              "aby",
+              "example"
+            ],
+            [
+              "já",
+              "abych",
+              "abych přišel / přišla"
+            ],
+            [
+              "ty",
+              "abys",
+              "abys přišel"
+            ],
+            [
+              "on, ona, ono",
+              "aby",
+              "aby přišel"
+            ],
+            [
+              "my",
+              "abychom",
+              "abychom přišli"
+            ],
+            [
+              "vy",
+              "abyste",
+              "abyste přišli"
+            ],
+            [
+              "oni",
+              "aby",
+              "aby přišli"
+            ]
+          ]
+        },
+        {
+          "p": "**Purpose:** Jdu do obchodu, **abych koupil** kapra. = I'm going to the shop to buy a carp."
+        },
+        {
+          "p": "**Wanting / asking someone else:** English \"I want you to come\" can't be translated word for word. Czech says: **Chci, abys přišel.** The same after říct, prosit, požádat: Řekl jsem jim, **aby nezapomněli** vstupenky. But if the subject is the same, use the infinitive: **Chci jet** do Prahy (not Chci, abych jel)."
+        },
+        {
+          "ex": [
+            [
+              "Vstali jsme brzy, abychom viděli průvod.",
+              "We got up early to see the procession."
+            ],
+            [
+              "Babička chce, abychom přijeli na Vánoce.",
+              "Grandma wants us to come for Christmas."
+            ],
+            [
+              "Řekl jsem jim, aby nezapomněli vstupenky.",
+              "I told them not to forget the tickets."
+            ]
+          ]
+        },
+        {
+          "tip": "Don't confuse aby with the conditional by: šel bych = I would go; chci, abys šel = I want you to go. In speech you'll hear abysme instead of abychom, and ať + present for passed-on orders: Řekni mu, ať zavolá."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-07-g1-d1",
+          "kind": "choice",
+          "prompt": "Chci, ___ přišel na můj ples.",
+          "cs": "I want you to come to my ball.",
+          "options": [
+            "abys",
+            "abych",
+            "aby"
+          ],
+          "answer": 0,
+          "explain": "ty → abys."
+        },
+        {
+          "id": "b1-07-g1-d2",
+          "kind": "choice",
+          "prompt": "Šli jsme brzo, ___ dostali dobrá místa.",
+          "cs": "We went early to get good seats.",
+          "options": [
+            "abychom",
+            "abyste",
+            "aby"
+          ],
+          "answer": 0,
+          "explain": "my → abychom."
+        },
+        {
+          "id": "b1-07-g1-d3",
+          "kind": "fill",
+          "prompt": "Máma nás prosila, ___ jí pomohli s cukrovím.",
+          "cs": "Mum asked us to help her with the Christmas biscuits.",
+          "answers": [
+            "abychom",
+            "abysme"
+          ],
+          "explain": "my → abychom (spoken: abysme)."
+        },
+        {
+          "id": "b1-07-g1-d4",
+          "kind": "choice",
+          "prompt": "Řekni Petrovi, aby ___ vstupenky.",
+          "cs": "Tell Petr to buy the tickets.",
+          "options": [
+            "koupí",
+            "koupil",
+            "koupit"
+          ],
+          "answer": 1,
+          "explain": "After aby comes the -l form: koupil."
+        },
+        {
+          "id": "b1-07-g1-d5",
+          "kind": "fill",
+          "prompt": "Učitelka chce, ___ děti zazpívaly koledu.",
+          "cs": "The teacher wants the children to sing a carol.",
+          "answers": [
+            "aby"
+          ],
+          "explain": "oni → aby."
+        },
+        {
+          "id": "b1-07-g1-d6",
+          "kind": "choice",
+          "prompt": "Chci ___ na Silvestra do Prahy.",
+          "cs": "I want to go to Prague for New Year's Eve.",
+          "options": [
+            "jet",
+            "abych jel",
+            "abys jel"
+          ],
+          "answer": 0,
+          "explain": "Same subject → infinitive: Chci jet."
+        },
+        {
+          "id": "b1-07-g1-d7",
+          "kind": "order",
+          "words": [
+            "Pospěšte",
+            "si",
+            "abyste",
+            "nepřišli",
+            "pozdě"
+          ],
+          "answer": "Pospěšte si, abyste nepřišli pozdě",
+          "cs": "Hurry up so that you aren't late.",
+          "explain": "vy → abyste + -l form."
+        }
+      ]
+    },
+    {
+      "id": "b1-07-g2",
+      "title": "čím … tím – the more …, the more …",
+      "body": [
+        {
+          "p": "English \"the more …, the better\" is **čím …, tím …** in Czech, each followed by a **comparative**: **Čím dřív, tím líp.** = The sooner, the better."
+        },
+        {
+          "ex": [
+            [
+              "Čím víc lidí přijde, tím větší zábava.",
+              "The more people come, the more fun it is."
+            ],
+            [
+              "Čím je starší, tím víc má rád tradice.",
+              "The older he gets, the more he likes traditions."
+            ],
+            [
+              "Čím déle jsme čekali, tím delší byla fronta.",
+              "The longer we waited, the longer the queue was."
+            ]
+          ]
+        },
+        {
+          "p": "A comma separates the two halves. The comparative comes right after čím / tím, then the rest of the clause."
+        },
+        {
+          "table": [
+            [
+              "adjective / adverb",
+              "comparative"
+            ],
+            [
+              "velký",
+              "větší"
+            ],
+            [
+              "malý",
+              "menší"
+            ],
+            [
+              "starý",
+              "starší"
+            ],
+            [
+              "dobrý / dobře",
+              "lepší / lépe, líp"
+            ],
+            [
+              "špatný / špatně",
+              "horší / hůř"
+            ],
+            [
+              "dlouho",
+              "déle"
+            ],
+            [
+              "brzy",
+              "dřív"
+            ],
+            [
+              "hodně",
+              "víc, více"
+            ],
+            [
+              "málo",
+              "míň, méně"
+            ]
+          ]
+        },
+        {
+          "tip": "Víc and míň are everyday forms; více and méně are a little more formal. Both are correct. Related: čím dál + comparative = more and more: Je to čím dál dražší (It keeps getting more expensive)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-07-g2-d1",
+          "kind": "choice",
+          "prompt": "Čím dřív koupíš vstupenky, ___ levnější budou.",
+          "cs": "The sooner you buy the tickets, the cheaper they will be.",
+          "options": [
+            "tím",
+            "čím",
+            "tak"
+          ],
+          "answer": 0,
+          "explain": "čím …, tím …"
+        },
+        {
+          "id": "b1-07-g2-d2",
+          "kind": "fill",
+          "prompt": "Čím víc trénujeme, tím ___ tančíme.",
+          "cs": "The more we practise, the better we dance.",
+          "answers": [
+            "lépe",
+            "líp"
+          ],
+          "explain": "dobře → lépe / líp."
+        },
+        {
+          "id": "b1-07-g2-d3",
+          "kind": "choice",
+          "prompt": "Čím ___ je večer, tím víc lidí přichází.",
+          "cs": "The later the evening, the more people arrive.",
+          "options": [
+            "pozdě",
+            "později",
+            "pozdní"
+          ],
+          "answer": 1,
+          "explain": "Comparative: později."
+        },
+        {
+          "id": "b1-07-g2-d4",
+          "kind": "fill",
+          "prompt": "Čím ___ byla maska, tím víc se dětem líbila.",
+          "cs": "The scarier the mask was, the more the children liked it.",
+          "answers": [
+            "strašidelnější"
+          ],
+          "explain": "strašidelný → strašidelnější."
+        },
+        {
+          "id": "b1-07-g2-d5",
+          "kind": "choice",
+          "prompt": "Čím méně lidí tradici dodržuje, tím ___ se zapomíná.",
+          "cs": "The fewer people keep a tradition up, the faster it is forgotten.",
+          "options": [
+            "rychle",
+            "rychleji",
+            "rychlý"
+          ],
+          "answer": 1,
+          "explain": "Comparative adverb: rychleji."
+        },
+        {
+          "id": "b1-07-g2-d6",
+          "kind": "order",
+          "words": [
+            "Čím",
+            "víc",
+            "lidí",
+            "přijde",
+            "tím",
+            "větší",
+            "bude",
+            "zábava"
+          ],
+          "answer": "Čím víc lidí přijde, tím větší bude zábava",
+          "cs": "The more people come, the more fun it will be.",
+          "explain": "čím + comparative …, tím + comparative …"
+        },
+        {
+          "id": "b1-07-g2-d7",
+          "kind": "choice",
+          "prompt": "Vánoce jsou čím dál ___.",
+          "cs": "Christmas is getting more and more commercial.",
+          "options": [
+            "komerční",
+            "komerčnější",
+            "komerčně"
+          ],
+          "answer": 1,
+          "explain": "čím dál + comparative."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "b1-07-r1",
+      "title": "Masopust ve Vrbici",
+      "text": "V sobotu se ve Vrbici konal masopustní průvod, který tu dobrovolní hasiči organizují už mnoho let. Sešlo se přes sto masek: nechyběl medvěd, kobyla, kominík, nevěsta se ženichem ani spousta malých čertů. Průvod vyšel v deset hodin od hospody a za doprovodu muziky obcházel vesnici dům od domu. Hospodyně zvaly masky dál a nabízely jim koblihy, klobásy a něco ostřejšího na zahřátí.\n„Chodím s průvodem od dětství,“ říká pětašedesátiletý pan Doležal, který letos hrál medvěda. „Dřív nás bylo málo a mysleli jsme, že tradice zanikne. Teď je to naopak: čím víc lidí si o masopustu přečte na internetu, tím víc jich přijede i z města.“\nOrganizátoři ale chtějí, aby masopust zůstal hlavně svátkem vesnice. Proto prosí návštěvníky, aby nejezdili autem až na náves, ale parkovali u školy. Masky si každý šije sám nebo si je půjčuje od sousedů; kupovat je nikdo nemusí. Děti si letos vyráběly masky ve škole, aby mohly jít v průvodu s dospělými.\nOdpoledne se na návsi prodávaly zabijačkové speciality a večer začala masopustní zábava v sokolovně. Podle tradice se o půlnoci pochovala basa: tím masopust končí a začíná čtyřicetidenní půst před Velikonocemi.",
+      "glossary": [
+        {
+          "t": "průvod",
+          "s": "procession"
+        },
+        {
+          "t": "maska",
+          "s": "masked figure; mask"
+        },
+        {
+          "t": "kobyla",
+          "s": "mare"
+        },
+        {
+          "t": "kominík",
+          "s": "chimney sweep"
+        },
+        {
+          "t": "obcházet",
+          "s": "to go round"
+        },
+        {
+          "t": "hospodyně",
+          "s": "lady of the house"
+        },
+        {
+          "t": "na zahřátí",
+          "s": "to warm (you) up"
+        },
+        {
+          "t": "zaniknout",
+          "s": "to die out"
+        },
+        {
+          "t": "náves",
+          "s": "village green"
+        },
+        {
+          "t": "sokolovna",
+          "s": "Sokol hall (gym and community hall)"
+        },
+        {
+          "t": "pochovat basu",
+          "s": "\"to bury the double bass\" (ends the carnival)"
+        },
+        {
+          "t": "půst",
+          "s": "fast; Lent"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kdo organizuje průvod?",
+          "options": [
+            "Dobrovolní hasiči",
+            "Škola",
+            "Obecní úřad"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Co nabízely hospodyně maskám?",
+          "options": [
+            "Koblihy a klobásy",
+            "Polévku a chléb",
+            "Čaj a dort"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Proč dnes přijíždí víc lidí z města?",
+          "options": [
+            "Čtou si o masopustu na internetu",
+            "Vesnice platí autobus",
+            "Je tam velký trh"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Co se stane o půlnoci?",
+          "options": [
+            "Pochová se basa",
+            "Začne ohňostroj",
+            "Průvod vyjde znovu"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "On Saturday the carnival procession took place in Vrbice; the volunteer firefighters have been organising it here for many years. Over a hundred masked figures came: there was a bear, a mare, a chimney sweep, a bride and groom and plenty of little devils. The procession set off from the pub at ten o'clock and, accompanied by a band, went round the village house by house. The women of the houses invited the masks in and offered them doughnuts, sausages and something stronger to warm them up.\n\"I've been going with the procession since I was a child,\" says sixty-five-year-old Mr Doležal, who played the bear this year. \"There used to be only a few of us and we thought the tradition would die out. Now it's the other way round: the more people read about the carnival on the internet, the more of them come from town too.\"\nBut the organisers want the carnival to remain above all a village festival. That's why they ask visitors not to drive right up to the village green but to park by the school. Everyone sews their own mask or borrows one from the neighbours; nobody has to buy one. This year the children made their masks at school so that they could walk in the procession with the adults.\nIn the afternoon pork specialities from the pig-slaughter feast were sold on the green, and in the evening the carnival dance began in the Sokol hall. According to tradition, the double bass was \"buried\" at midnight: this ends the carnival, and the forty-day fast before Easter begins."
+    },
+    {
+      "id": "b1-07-r2",
+      "title": "Štědrý den u Jitky",
+      "text": "Tom: Jitko, co u vás doma děláte na Štědrý den?\nJitka: Ráno zdobíme stromeček a celý den skoro nic nejíme. Kdo vydrží až do večeře, uvidí prý zlaté prasátko.\nTom: Už jsi ho někdy viděla?\nJitka: Nikdy, vždycky jsem snědla aspoň jedno cukroví. Večeře je kolem šesté: rybí polévka, smažený kapr a bramborový salát.\nTom: Kapra kupujete živého?\nJitka: Táta ho kupoval, když jsme byli malí, a kapr pak den plaval ve vaně. Jednou jsme ho prosili, aby ho pustil do řeky, a on to opravdu udělal. Teď už kupujeme rovnou filé.\nTom: A kdy dostanete dárky?\nJitka: Po večeři. Děti musí počkat v pokoji, dokud nezazvoní zvoneček. Pak běží ke stromečku, protože přišel Ježíšek.\nTom: U nás v Anglii je zvykem otevírat dárky až ráno na Boží hod. Čím déle čekáš, tím je to napínavější.\nJitka: To bych nevydržela! Ještě krájíme jablka. Když má jádřinec tvar hvězdy, budeš celý rok zdravý.\nTom: A co když má tvar kříže?\nJitka: To raději nikomu neříkej a sněz ho. Je to jen pověra.\nTom: Musím to letos všechno zkusit, aby to byly opravdu české Vánoce.",
+      "glossary": [
+        {
+          "t": "Štědrý den",
+          "s": "Christmas Eve"
+        },
+        {
+          "t": "zdobit stromeček",
+          "s": "to decorate the Christmas tree"
+        },
+        {
+          "t": "vydržet",
+          "s": "to hold out, to last"
+        },
+        {
+          "t": "vana",
+          "s": "bath (tub)"
+        },
+        {
+          "t": "pustit",
+          "s": "to let go, to release"
+        },
+        {
+          "t": "filé",
+          "s": "fillet"
+        },
+        {
+          "t": "zvoneček",
+          "s": "little bell"
+        },
+        {
+          "t": "Boží hod (vánoční)",
+          "s": "Christmas Day"
+        },
+        {
+          "t": "napínavý",
+          "s": "exciting, thrilling"
+        },
+        {
+          "t": "jádřinec",
+          "s": "apple core"
+        },
+        {
+          "t": "kříž",
+          "s": "cross"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Co uvidí ten, kdo celý den nejí?",
+          "options": [
+            "Zlaté prasátko",
+            "Ježíška",
+            "Hvězdu"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Co jedí u Jitky k večeři?",
+          "options": [
+            "Rybí polévku, kapra a bramborový salát",
+            "Husu a knedlíky",
+            "Řízek a rýži"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kdy dostanou Jitčiny děti dárky?",
+          "options": [
+            "Po večeři",
+            "Ráno 25. prosince",
+            "Před večeří"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Co znamená hvězda v jablku?",
+          "options": [
+            "Zdraví na celý rok",
+            "Svatbu",
+            "Peníze"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "Tom: Jitka, what do you do at home on Christmas Eve?\nJitka: In the morning we decorate the tree and we hardly eat anything all day. Whoever holds out until dinner will supposedly see the golden piglet.\nTom: Have you ever seen it?\nJitka: Never, I always ate at least one Christmas biscuit. Dinner is at about six: fish soup, fried carp and potato salad.\nTom: Do you buy the carp alive?\nJitka: Dad used to buy it when we were small, and then the carp swam in the bath for a day. Once we begged him to let it go in the river, and he really did. Now we just buy fillets.\nTom: And when do you get your presents?\nJitka: After dinner. The children have to wait in their room until the little bell rings. Then they run to the tree, because Baby Jesus has come.\nTom: In England it's the custom to open the presents in the morning on Christmas Day. The longer you wait, the more exciting it is.\nJitka: I couldn't bear it! We also cut apples. If the core is shaped like a star, you'll be healthy all year.\nTom: And what if it's shaped like a cross?\nJitka: Then you'd better not tell anyone and eat it. It's only a superstition.\nTom: I must try it all this year, so that it's a really Czech Christmas."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "b1-07-s1",
+      "task": "Describe a tradition from your country and compare it with a Czech one. Use čím … tím once. (6 sentences)",
+      "useful": [
+        "U nás je zvykem, že …",
+        "V Česku se naopak …",
+        "Čím …, tím …",
+        "Líbí se mi, že …"
+      ],
+      "model": "U nás v Anglii je zvykem otevírat dárky ráno na Boží hod. V Česku se naopak dárky rozdávají už na Štědrý večer. Děti v Česku dostávají dárky od Ježíška, u nás od Santy. Líbí se mi, že Češi mají tolik zvyků, třeba krájení jablek. Čím víc zvyků znám, tím víc mě Vánoce baví. Letos chci vyzkoušet obojí."
+    },
+    {
+      "id": "b1-07-s2",
+      "task": "Ask a Czech friend about Easter and say what you want to try. Use aby at least twice. (5–6 sentences)",
+      "useful": [
+        "Co se u vás dělá o Velikonocích?",
+        "Chtěl/a bych, abys mi ukázal/a …",
+        "Řekni mi, …",
+        "Přijdu brzy, abych …"
+      ],
+      "model": "Co se u vás dělá o Velikonocích? Slyšel jsem o pomlázce, ale nevím, jak se plete. Chtěl bych, abys mi ukázala, jak se barví vajíčka. Řekni babičce, aby na mě počkala, přijdu v sobotu. Přijdu brzo, abych viděl všechno od začátku. Moc se na to těším."
+    },
+    {
+      "id": "b1-07-s3",
+      "task": "Invite a friend to a concert, exhibition or ball: say what, when, why it is worth it and what to wear. (5–6 sentences)",
+      "useful": [
+        "Mám dvě vstupenky navíc.",
+        "Je to v sobotu v …",
+        "Stojí to za to, protože …",
+        "Vezmi si …"
+      ],
+      "model": "Ahoj, mám dvě vstupenky navíc na ples v sobotu. Začíná v osm večer v sokolovně. Bude tam živá hudba a tombola. Stojí to za to, loni to bylo skvělé. Vezmi si smoking nebo aspoň tmavý oblek. Dej mi vědět do čtvrtka, jestli půjdeš."
+    }
+  ]
+}

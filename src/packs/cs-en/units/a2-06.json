@@ -1,0 +1,1001 @@
+{
+  "id": "a2-06",
+  "level": "A2",
+  "order": 6,
+  "title": {
+    "t": "Shops and markets",
+    "s": "V obchodě a na trhu"
+  },
+  "intro": "V této lekci se naučíš nakupovat v britském obchodě i na trhu: zeptat se na cenu, říct množství, zaplatit hotově nebo kartou a vrátit či vyměnit zboží. Z gramatiky: 2. a 3. stupeň přídavných jmen (cheaper, the cheapest) a much / many / a lot of.",
+  "items": [
+    {
+      "id": "a2-06-001",
+      "kind": "word",
+      "t": "market",
+      "s": "trh",
+      "pos": "noun",
+      "ex": {
+        "t": "There's a farmers' market in the square every Saturday.",
+        "s": "Každou sobotu je na náměstí farmářský trh."
+      },
+      "tags": [
+        "shopping",
+        "market"
+      ]
+    },
+    {
+      "id": "a2-06-002",
+      "kind": "word",
+      "t": "stall",
+      "s": "stánek",
+      "pos": "noun",
+      "ex": {
+        "t": "This stall sells local cheese.",
+        "s": "U tohoto stánku prodávají místní sýr."
+      },
+      "tags": [
+        "market"
+      ]
+    },
+    {
+      "id": "a2-06-005",
+      "kind": "word",
+      "t": "till",
+      "s": "pokladna (v obchodě)",
+      "pos": "noun",
+      "alt": [
+        "checkout"
+      ],
+      "n": "V supermarketu se říká i checkout. Pay at the till = zaplatit u pokladny.",
+      "ex": {
+        "t": "Please pay at the till.",
+        "s": "Zaplaťte prosím u pokladny."
+      },
+      "tags": [
+        "shopping",
+        "payment"
+      ]
+    },
+    {
+      "id": "a2-06-006",
+      "kind": "word",
+      "t": "queue",
+      "s": "fronta",
+      "pos": "noun",
+      "alt": [
+        "line"
+      ],
+      "n": "Britové frontu berou vážně. Americky line. Sloveso: to queue = stát ve frontě.",
+      "ex": {
+        "t": "There was a long queue at the till.",
+        "s": "U pokladny byla dlouhá fronta."
+      },
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "a2-06-007",
+      "kind": "word",
+      "t": "price",
+      "s": "cena",
+      "pos": "noun",
+      "ex": {
+        "t": "The prices at the market are higher than in the supermarket.",
+        "s": "Ceny na trhu jsou vyšší než v supermarketu."
+      },
+      "tags": [
+        "shopping",
+        "price"
+      ]
+    },
+    {
+      "id": "a2-06-008",
+      "kind": "word",
+      "t": "discount",
+      "s": "sleva",
+      "pos": "noun",
+      "ex": {
+        "t": "Students get a ten per cent discount.",
+        "s": "Studenti mají desetiprocentní slevu."
+      },
+      "tags": [
+        "shopping",
+        "price"
+      ]
+    },
+    {
+      "id": "a2-06-009",
+      "kind": "word",
+      "t": "special offer",
+      "s": "akce, akční nabídka",
+      "pos": "noun",
+      "n": "Být v akci = be on special offer (nebo jen on offer). Anglické action s nakupováním nesouvisí.",
+      "ex": {
+        "t": "Coffee is on special offer this week.",
+        "s": "Káva je tento týden v akci."
+      },
+      "tags": [
+        "shopping",
+        "price"
+      ]
+    },
+    {
+      "id": "a2-06-010",
+      "kind": "word",
+      "t": "receipt",
+      "s": "účtenka",
+      "pos": "noun",
+      "n": "Výslovnost [rɪˈsiːt], p se nevyslovuje. Recept na jídlo = recipe, recept od lékaře = prescription.",
+      "ff": {
+        "cs": "recept",
+        "cs_means": "recipe; prescription"
+      },
+      "ex": {
+        "t": "Keep the receipt if you want to return it.",
+        "s": "Schovejte si účtenku, pokud to budete chtít vrátit."
+      },
+      "tags": [
+        "shopping",
+        "payment"
+      ]
+    },
+    {
+      "id": "a2-06-011",
+      "kind": "word",
+      "t": "cash",
+      "s": "hotovost",
+      "pos": "noun",
+      "n": "pay in cash = platit hotově, pay by card = platit kartou.",
+      "ex": {
+        "t": "At the market most people pay in cash.",
+        "s": "Na trhu většina lidí platí hotově."
+      },
+      "tags": [
+        "payment"
+      ]
+    },
+    {
+      "id": "a2-06-012",
+      "kind": "word",
+      "t": "change",
+      "s": "drobné; peníze nazpět",
+      "pos": "noun",
+      "n": "Nepočitatelné: some change. Keep the change = drobné si nechte.",
+      "ex": {
+        "t": "Sorry, I haven't got any change.",
+        "s": "Promiňte, nemám drobné."
+      },
+      "tags": [
+        "payment"
+      ]
+    },
+    {
+      "id": "a2-06-013",
+      "kind": "word",
+      "t": "wallet",
+      "s": "peněženka",
+      "pos": "noun",
+      "alt": [
+        "purse"
+      ],
+      "n": "V britské angličtině je purse spíš dámská peněženka (v USA purse = kabelka).",
+      "ex": {
+        "t": "I left my wallet at home!",
+        "s": "Nechal jsem peněženku doma!"
+      },
+      "tags": [
+        "payment"
+      ]
+    },
+    {
+      "id": "a2-06-014",
+      "kind": "word",
+      "t": "pound",
+      "s": "libra",
+      "pos": "noun",
+      "n": "£1 = 100 pence (p). £3.50 se čte three pounds fifty.",
+      "ex": {
+        "t": "It costs three pounds fifty.",
+        "s": "Stojí to tři libry padesát."
+      },
+      "tags": [
+        "payment",
+        "price"
+      ]
+    },
+    {
+      "id": "a2-06-015",
+      "kind": "word",
+      "t": "pay",
+      "s": "platit, zaplatit",
+      "pos": "verb",
+      "forms": "pay, paid, paid",
+      "n": "pay for something = zaplatit za něco.",
+      "ex": {
+        "t": "I paid for the shoes by card.",
+        "s": "Boty jsem zaplatila kartou."
+      },
+      "tags": [
+        "payment"
+      ]
+    },
+    {
+      "id": "a2-06-019",
+      "kind": "word",
+      "t": "sell",
+      "s": "prodávat, prodat",
+      "pos": "verb",
+      "forms": "sell, sold, sold",
+      "ex": {
+        "t": "They sell vegetables from their own farm.",
+        "s": "Prodávají zeleninu z vlastní farmy."
+      },
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "a2-06-020",
+      "kind": "word",
+      "t": "return",
+      "s": "vrátit (zboží)",
+      "pos": "verb",
+      "forms": "return, returned, returned",
+      "alt": [
+        "take back"
+      ],
+      "ex": {
+        "t": "Can I return these shoes? They're too small.",
+        "s": "Můžu vrátit tyhle boty? Jsou mi malé."
+      },
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "a2-06-021",
+      "kind": "word",
+      "t": "exchange",
+      "s": "vyměnit",
+      "pos": "verb",
+      "forms": "exchange, exchanged, exchanged",
+      "ex": {
+        "t": "Can I exchange this for a bigger size?",
+        "s": "Můžu si to vyměnit za větší velikost?"
+      },
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "a2-06-022",
+      "kind": "word",
+      "t": "refund",
+      "s": "vrácení peněz",
+      "pos": "noun",
+      "ex": {
+        "t": "I'd like a refund, please.",
+        "s": "Chtěla bych vrátit peníze, prosím."
+      },
+      "tags": [
+        "shopping",
+        "payment"
+      ]
+    },
+    {
+      "id": "a2-06-024",
+      "kind": "word",
+      "t": "kilo",
+      "s": "kilo",
+      "pos": "noun",
+      "alt": [
+        "kilogram"
+      ],
+      "n": "Na rozdíl od češtiny je potřeba of: a kilo of apples (kilo jablek).",
+      "ex": {
+        "t": "A kilo of apples, please.",
+        "s": "Kilo jablek, prosím."
+      },
+      "tags": [
+        "market",
+        "quantity"
+      ]
+    },
+    {
+      "id": "a2-06-025",
+      "kind": "word",
+      "t": "litre",
+      "s": "litr",
+      "pos": "noun",
+      "alt": [
+        "liter"
+      ],
+      "ex": {
+        "t": "We need two litres of milk.",
+        "s": "Potřebujeme dva litry mléka."
+      },
+      "tags": [
+        "quantity"
+      ]
+    },
+    {
+      "id": "a2-06-026",
+      "kind": "word",
+      "t": "bottle",
+      "s": "láhev",
+      "pos": "noun",
+      "ex": {
+        "t": "Could I have a bottle of water?",
+        "s": "Můžu dostat láhev vody?"
+      },
+      "tags": [
+        "quantity"
+      ]
+    },
+    {
+      "id": "a2-06-027",
+      "kind": "word",
+      "t": "box",
+      "s": "krabice, krabička",
+      "pos": "noun",
+      "forms": "box, boxes",
+      "ex": {
+        "t": "She bought a box of chocolates for her mum.",
+        "s": "Koupila mamince bonboniéru."
+      },
+      "tags": [
+        "quantity"
+      ]
+    },
+    {
+      "id": "a2-06-028",
+      "kind": "word",
+      "t": "loaf",
+      "s": "bochník (chleba)",
+      "pos": "noun",
+      "forms": "loaf, loaves",
+      "ex": {
+        "t": "Two loaves of bread, please.",
+        "s": "Dva chleby, prosím."
+      },
+      "tags": [
+        "quantity",
+        "food"
+      ]
+    },
+    {
+      "id": "a2-06-029",
+      "kind": "word",
+      "t": "packet",
+      "s": "balíček",
+      "pos": "noun",
+      "alt": [
+        "pack"
+      ],
+      "ex": {
+        "t": "I'll take a packet of biscuits too.",
+        "s": "Vezmu si ještě balíček sušenek."
+      },
+      "tags": [
+        "quantity"
+      ]
+    },
+    {
+      "id": "a2-06-030",
+      "kind": "word",
+      "t": "strawberry",
+      "s": "jahoda",
+      "pos": "noun",
+      "forms": "strawberry, strawberries",
+      "ex": {
+        "t": "The strawberries are very sweet today.",
+        "s": "Jahody jsou dnes moc sladké."
+      },
+      "tags": [
+        "food",
+        "market"
+      ]
+    },
+    {
+      "id": "a2-06-031",
+      "kind": "word",
+      "t": "fresh",
+      "s": "čerstvý",
+      "pos": "adj",
+      "forms": "fresh, fresher, the freshest",
+      "ex": {
+        "t": "Is this fish fresh?",
+        "s": "Je tahle ryba čerstvá?"
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "a2-06-035",
+      "kind": "phrase",
+      "t": "How much are the strawberries?",
+      "s": "Za kolik jsou jahody?",
+      "pos": "phrase",
+      "tags": [
+        "market",
+        "price"
+      ]
+    },
+    {
+      "id": "a2-06-037",
+      "kind": "phrase",
+      "t": "That's all, thanks.",
+      "s": "To je všechno, děkuji.",
+      "pos": "phrase",
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "a2-06-038",
+      "kind": "phrase",
+      "t": "How much is that?",
+      "s": "Kolik to dělá?",
+      "pos": "phrase",
+      "alt": [
+        "How much is it?"
+      ],
+      "tags": [
+        "payment"
+      ]
+    },
+    {
+      "id": "a2-06-039",
+      "kind": "phrase",
+      "t": "Cash or card?",
+      "s": "Hotově, nebo kartou?",
+      "pos": "phrase",
+      "tags": [
+        "payment"
+      ]
+    },
+    {
+      "id": "a2-06-042",
+      "kind": "phrase",
+      "t": "Have you got this in a smaller size?",
+      "s": "Máte to v menší velikosti?",
+      "pos": "phrase",
+      "alt": [
+        "Do you have this in a smaller size?"
+      ],
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "a2-06-043",
+      "kind": "phrase",
+      "t": "Do you need a bag?",
+      "s": "Potřebujete tašku?",
+      "pos": "phrase",
+      "n": "Tašky se v britských obchodech obvykle platí, proto se prodavač ptá.",
+      "tags": [
+        "shopping"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a2-06-g1",
+      "title": "2. a 3. stupeň přídavných jmen (cheaper, the cheapest)",
+      "body": [
+        {
+          "p": "**Krátká přídavná jména** (jedna slabika a dvouslabičná na -y) dostávají **-er** a **-est**: cheap – cheaper – the cheapest. Koncové -y se mění na -i (easy – easier), krátká samohláska + souhláska zdvojuje souhlásku (big – bigger)."
+        },
+        {
+          "p": "**Delší přídavná jména** se stupňují opisně: **more** + přídavné jméno, **the most** + přídavné jméno. Několik nejčastějších je nepravidelných."
+        },
+        {
+          "table": [
+            [
+              "základní",
+              "2. stupeň",
+              "3. stupeň"
+            ],
+            [
+              "cheap",
+              "cheaper",
+              "the cheapest"
+            ],
+            [
+              "nice",
+              "nicer",
+              "the nicest"
+            ],
+            [
+              "big",
+              "bigger",
+              "the biggest"
+            ],
+            [
+              "easy",
+              "easier",
+              "the easiest"
+            ],
+            [
+              "expensive",
+              "more expensive",
+              "the most expensive"
+            ],
+            [
+              "good",
+              "better",
+              "the best"
+            ],
+            [
+              "bad",
+              "worse",
+              "the worst"
+            ],
+            [
+              "far",
+              "further",
+              "the furthest"
+            ]
+          ]
+        },
+        {
+          "p": "České **než** = **than**. Stejně … jako = **as … as**: as cheap as = stejně levný jako."
+        },
+        {
+          "ex": [
+            [
+              "These apples are cheaper than those.",
+              "Tato jablka jsou levnější než tamta."
+            ],
+            [
+              "The market is more expensive than the supermarket.",
+              "Trh je dražší než supermarket."
+            ],
+            [
+              "This is the best bakery in town.",
+              "Tohle je nejlepší pekárna ve městě."
+            ],
+            [
+              "The bread here is as good as in Prague.",
+              "Chleba je tady stejně dobrý jako v Praze."
+            ]
+          ]
+        },
+        {
+          "tip": "Před 3. stupněm stojí téměř vždy **the**: the cheapest, the best. A pozor na záměnu **than** (než) × **then** (pak) × **that** (že, který)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-06-g1-d1",
+          "kind": "choice",
+          "prompt": "These apples are ___ than those.",
+          "cs": "Tato jablka jsou levnější než tamta.",
+          "options": [
+            "cheaper",
+            "more cheap",
+            "cheapest"
+          ],
+          "answer": 0,
+          "explain": "Krátké přídavné jméno: cheap + -er."
+        },
+        {
+          "id": "a2-06-g1-d2",
+          "kind": "fill",
+          "prompt": "This is the ___ market in town. (big)",
+          "cs": "Tohle je největší trh ve městě.",
+          "answers": [
+            "biggest"
+          ],
+          "explain": "big – bigger – the biggest: zdvojení g."
+        },
+        {
+          "id": "a2-06-g1-d3",
+          "kind": "choice",
+          "prompt": "The red jacket is ___ than the blue one.",
+          "cs": "Červená bunda je dražší než modrá.",
+          "options": [
+            "expensiver",
+            "more expensive",
+            "most expensive"
+          ],
+          "answer": 1,
+          "explain": "Dlouhé přídavné jméno: more expensive."
+        },
+        {
+          "id": "a2-06-g1-d4",
+          "kind": "fill",
+          "prompt": "Your coffee is ___ than mine. (good)",
+          "cs": "Tvoje káva je lepší než moje.",
+          "answers": [
+            "better"
+          ],
+          "explain": "Nepravidelné: good – better – the best."
+        },
+        {
+          "id": "a2-06-g1-d5",
+          "kind": "choice",
+          "prompt": "The supermarket is bigger ___ the corner shop.",
+          "cs": "Supermarket je větší než obchod na rohu.",
+          "options": [
+            "that",
+            "than",
+            "then"
+          ],
+          "answer": 1,
+          "explain": "Než = than."
+        },
+        {
+          "id": "a2-06-g1-d6",
+          "kind": "order",
+          "words": [
+            "the",
+            "This",
+            "cheapest",
+            "shop",
+            "is",
+            "in",
+            "town"
+          ],
+          "answer": "This is the cheapest shop in town",
+          "cs": "Tohle je nejlevnější obchod ve městě."
+        },
+        {
+          "id": "a2-06-g1-d7",
+          "kind": "fill",
+          "prompt": "This is the ___ day of my life! (bad)",
+          "cs": "To je nejhorší den mého života!",
+          "answers": [
+            "worst"
+          ],
+          "explain": "Nepravidelné: bad – worse – the worst."
+        },
+        {
+          "id": "a2-06-g1-d8",
+          "kind": "order",
+          "words": [
+            "as",
+            "here",
+            "Bread",
+            "is",
+            "expensive",
+            "as",
+            "in",
+            "London"
+          ],
+          "answer": "Bread here is as expensive as in London",
+          "cs": "Chleba je tady stejně drahý jako v Londýně."
+        }
+      ]
+    },
+    {
+      "id": "a2-06-g2",
+      "title": "much, many, a lot of; how much, how many",
+      "body": [
+        {
+          "p": "Čeština má pro všechno **hodně** a **kolik**. Angličtina rozlišuje, jestli věc **jde spočítat** (apples, eggs, people) nebo **ne** (milk, bread, money, cheese)."
+        },
+        {
+          "table": [
+            [
+              "",
+              "počitatelné (množ. č.)",
+              "nepočitatelné"
+            ],
+            [
+              "hodně",
+              "many / a lot of",
+              "much / a lot of"
+            ],
+            [
+              "kolik?",
+              "How many …?",
+              "How much …?"
+            ],
+            [
+              "příklad",
+              "many eggs",
+              "much milk"
+            ]
+          ]
+        },
+        {
+          "p": "V **kladné větě** zní přirozeně **a lot of** (There were a lot of people). **Much** a **many** se používají hlavně v **otázkách a záporech**: We haven't got much bread. **How much is it?** = Kolik to stojí?"
+        },
+        {
+          "ex": [
+            [
+              "How many apples would you like?",
+              "Kolik jablek si přejete?"
+            ],
+            [
+              "How much cheese do we need?",
+              "Kolik sýra potřebujeme?"
+            ],
+            [
+              "There isn't much milk left.",
+              "Nezbylo moc mléka."
+            ],
+            [
+              "She bought a lot of strawberries.",
+              "Koupila hodně jahod."
+            ]
+          ]
+        },
+        {
+          "tip": "Pozor na slova, která jsou v angličtině nepočitatelná, i když v češtině ne: **money**, **bread**, **fruit**, **advice**, **information**. Proto How much money …?, ne How many money."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-06-g2-d1",
+          "kind": "choice",
+          "prompt": "How ___ apples would you like?",
+          "cs": "Kolik jablek si přejete?",
+          "options": [
+            "much",
+            "many"
+          ],
+          "answer": 1,
+          "explain": "Apples jdou spočítat: how many."
+        },
+        {
+          "id": "a2-06-g2-d2",
+          "kind": "choice",
+          "prompt": "How ___ milk do we need?",
+          "cs": "Kolik mléka potřebujeme?",
+          "options": [
+            "much",
+            "many"
+          ],
+          "answer": 0,
+          "explain": "Milk je nepočitatelné: how much."
+        },
+        {
+          "id": "a2-06-g2-d3",
+          "kind": "fill",
+          "prompt": "There isn't ___ bread left.",
+          "cs": "Nezbylo moc chleba.",
+          "answers": [
+            "much"
+          ],
+          "explain": "Bread je nepočitatelné a věta je záporná: much."
+        },
+        {
+          "id": "a2-06-g2-d4",
+          "kind": "fill",
+          "prompt": "We haven't got ___ eggs.",
+          "cs": "Nemáme moc vajec.",
+          "answers": [
+            "many"
+          ],
+          "explain": "Eggs jdou spočítat, zápor: many."
+        },
+        {
+          "id": "a2-06-g2-d5",
+          "kind": "choice",
+          "prompt": "There were ___ people at the market.",
+          "cs": "Na trhu bylo hodně lidí.",
+          "options": [
+            "a lot of",
+            "much",
+            "a lot"
+          ],
+          "answer": 0,
+          "explain": "Kladná věta + podstatné jméno: a lot of. Samotné a lot stojí bez podstatného jména."
+        },
+        {
+          "id": "a2-06-g2-d6",
+          "kind": "fill",
+          "prompt": "How ___ money did you spend?",
+          "cs": "Kolik peněz jsi utratil?",
+          "answers": [
+            "much"
+          ],
+          "explain": "Money je v angličtině nepočitatelné."
+        },
+        {
+          "id": "a2-06-g2-d7",
+          "kind": "order",
+          "words": [
+            "much",
+            "How",
+            "is",
+            "cheese",
+            "this"
+          ],
+          "answer": "How much is this cheese",
+          "cs": "Kolik stojí tenhle sýr?"
+        },
+        {
+          "id": "a2-06-g2-d8",
+          "kind": "order",
+          "words": [
+            "didn't",
+            "I",
+            "buy",
+            "many",
+            "things"
+          ],
+          "answer": "I didn't buy many things",
+          "cs": "Nekoupila jsem moc věcí."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a2-06-r1",
+      "title": "Saturday at the market",
+      "text": "Every Saturday morning, Lenka goes to the farmers' market in the town square. She is from Olomouc, but she has lived in York for three years. The market is smaller than the market in her home town, but she likes it more. The vegetables are fresher than in the supermarket, and the people at the stalls are very friendly. Lenka usually buys eggs, a loaf of bread and some cheese. Today the strawberries look wonderful. 'How much are the strawberries?' she asks. 'Three pounds a box, or two boxes for five,' says the man at the stall. Lenka takes two boxes and pays in cash. The market is not the cheapest place to shop, but for Lenka it is the best. 'In the supermarket nobody talks to you,' she says. 'Here I know everybody.'",
+      "glossary": [
+        {
+          "t": "farmers' market",
+          "s": "farmářský trh"
+        },
+        {
+          "t": "square",
+          "s": "náměstí"
+        },
+        {
+          "t": "home town",
+          "s": "rodné město"
+        },
+        {
+          "t": "look wonderful",
+          "s": "vypadat nádherně"
+        },
+        {
+          "t": "nobody talks to you",
+          "s": "nikdo s tebou nemluví"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where is Lenka from?",
+          "options": [
+            "York",
+            "Olomouc",
+            "London"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why does she like the market?",
+          "options": [
+            "It is the cheapest place.",
+            "The food is fresher and the people are friendly.",
+            "It is bigger than the market in Olomouc."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How many boxes of strawberries does she buy?",
+          "options": [
+            "one",
+            "two",
+            "three"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How much does she pay for them?",
+          "options": [
+            "£3",
+            "£5",
+            "£6"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Každou sobotu ráno chodí Lenka na farmářský trh na náměstí. Je z Olomouce, ale už tři roky žije v Yorku. Trh je menší než trh v jejím rodném městě, ale líbí se jí víc. Zelenina je čerstvější než v supermarketu a lidé u stánků jsou moc přátelští. Lenka obvykle kupuje vajíčka, bochník chleba a trochu sýra. Dnes vypadají jahody nádherně. „Za kolik jsou jahody?“ ptá se. „Tři libry za krabičku, nebo dvě krabičky za pět,“ říká muž u stánku. Lenka si vezme dvě krabičky a zaplatí hotově. Trh není nejlevnější místo na nakupování, ale pro Lenku je nejlepší. „V supermarketu s tebou nikdo nemluví,“ říká. „Tady znám všechny.“"
+    },
+    {
+      "id": "a2-06-r2",
+      "title": "A jumper that is too small",
+      "text": "A: Hello, can I help you?\nB: Yes, please. I bought this jumper here last week, but it's too small. Can I exchange it for a bigger one?\nA: Of course. Have you got the receipt?\nB: Yes, here you are.\nA: Thank you. What size do you need?\nB: Large, in green if possible.\nA: I'm sorry, we haven't got any green ones in large. We've only got grey and navy.\nB: Hmm, I don't really like grey. Could I have a refund instead?\nA: Yes, that's fine. But look, this jumper is very similar, and it's on special offer this week. It's twenty per cent off.\nB: Oh, it's even nicer than mine! And cheaper.\nA: It's a bit longer, though. Would you like to try it on?\nB: It's perfect. I'll take it. Do I need to pay anything?\nA: No, it's cheaper, so we'll give you four pounds back.\nB: Great, thank you very much!",
+      "glossary": [
+        {
+          "t": "jumper",
+          "s": "svetr"
+        },
+        {
+          "t": "navy",
+          "s": "tmavě modrý"
+        },
+        {
+          "t": "instead",
+          "s": "místo toho"
+        },
+        {
+          "t": "twenty per cent off",
+          "s": "sleva dvacet procent"
+        },
+        {
+          "t": "try it on",
+          "s": "vyzkoušet si to (oblečení)"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is wrong with the jumper?",
+          "options": [
+            "It is too small.",
+            "It is too expensive.",
+            "It is the wrong colour."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why can't B get a green jumper?",
+          "options": [
+            "The shop has no green ones in large.",
+            "Green ones are more expensive.",
+            "B hasn't got the receipt."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How big is the discount on the new jumper?",
+          "options": [
+            "10 %",
+            "20 %",
+            "30 %"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What happens at the end?",
+          "options": [
+            "B pays four pounds more.",
+            "B gets four pounds back.",
+            "B gets a full refund."
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "A: Dobrý den, můžu vám pomoct?\nB: Ano, prosím. Minulý týden jsem si tady koupila tenhle svetr, ale je mi malý. Můžu si ho vyměnit za větší?\nA: Samozřejmě. Máte účtenku?\nB: Ano, tady je.\nA: Děkuji. Jakou velikost potřebujete?\nB: L, pokud možno v zelené.\nA: Je mi líto, zelené ve velikosti L nemáme. Máme jen šedé a tmavě modré.\nB: Hm, šedá se mi moc nelíbí. Mohla bych místo toho dostat peníze zpátky?\nA: Ano, to jde. Ale podívejte, tenhle svetr je velmi podobný a tento týden je v akci. Je o dvacet procent levnější.\nB: Ó, je dokonce hezčí než můj! A levnější.\nA: Je ale trochu delší. Chcete si ho vyzkoušet?\nB: Je perfektní. Vezmu si ho. Musím něco doplatit?\nA: Ne, je levnější, takže vám vrátíme čtyři libry.\nB: Skvělé, moc děkuji!"
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a2-06-s1",
+      "task": "Jsi na sobotním trhu v Anglii. Pozdrav, zeptej se na cenu, objednej 3–4 věci i s množstvím (a kilo of, a loaf of, a box of …) a zaplať. (5–7 vět)",
+      "useful": [
+        "How much are the …?",
+        "A kilo of …, please.",
+        "I'll take …",
+        "That's all, thanks.",
+        "Can I pay by card?"
+      ],
+      "model": "Good morning! How much are the strawberries? OK, I'll take two boxes, please. And a kilo of apples and a loaf of bread. Have you got any local cheese? Then a small piece of cheddar, please. That's all, thanks. How much is that? Can I pay by card?"
+    },
+    {
+      "id": "a2-06-s2",
+      "task": "Chceš v obchodě vrátit nebo vyměnit věc, která ti nesedí. Vysvětli, co je špatně, ukaž účtenku a řekni, co chceš. (4–6 vět)",
+      "useful": [
+        "I bought this here last week.",
+        "It's too big / too small.",
+        "Here's the receipt.",
+        "Can I exchange it for …?",
+        "Could I have a refund?"
+      ],
+      "model": "Hello. I bought these trousers here on Saturday, but they're too long. Here's the receipt. Have you got them in a shorter size? No? Then could I exchange them for something else? Or I'd like a refund, please."
+    },
+    {
+      "id": "a2-06-s3",
+      "task": "Porovnej dva obchody nebo trhy ve svém městě: který je levnější, větší, lepší a kam chodíš nejraději. Použij 2. a 3. stupeň. (5–6 vět)",
+      "useful": [
+        "… is cheaper than …",
+        "… is more expensive than …",
+        "the best …",
+        "as … as",
+        "I like … more because …"
+      ],
+      "model": "In my town there is a big supermarket and a small market. The supermarket is cheaper and it is open longer. But the market is nicer, and the vegetables are fresher. The cheese at the market is the best in town. It is more expensive, but it is not as expensive as in the city centre. I like the market more because I can talk to the people."
+    }
+  ]
+}

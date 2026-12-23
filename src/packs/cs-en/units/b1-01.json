@@ -1,0 +1,1005 @@
+{
+  "id": "b1-01",
+  "level": "B1",
+  "order": 1,
+  "title": {
+    "t": "Stories and memories",
+    "s": "Příběhy a vzpomínky"
+  },
+  "intro": "Naučíš se vyprávět příběhy a vzpomínky z dětství i z nedávné minulosti. V gramatice: předminulý čas (past perfect) pro věci, které se staly ještě dřív, a used to pro to, co jsi dřív dělával(a).",
+  "items": [
+    {
+      "id": "b1-01-001",
+      "kind": "word",
+      "t": "memory",
+      "s": "vzpomínka; paměť",
+      "pos": "noun",
+      "n": "Množné číslo memories = vzpomínky. Mít dobrou paměť: have a good memory.",
+      "ex": {
+        "t": "I have very happy memories of that summer.",
+        "s": "Na to léto mám moc hezké vzpomínky."
+      },
+      "tags": [
+        "memory"
+      ]
+    },
+    {
+      "id": "b1-01-002",
+      "kind": "word",
+      "t": "remind",
+      "s": "připomenout",
+      "pos": "verb",
+      "forms": "remind, reminded, reminded",
+      "n": "Remind somebody of something = někomu něco připomínat; remind somebody to do something = připomenout někomu, ať něco udělá.",
+      "ex": {
+        "t": "This song reminds me of my first year in Dublin.",
+        "s": "Ta písnička mi připomíná můj první rok v Dublinu."
+      },
+      "tags": [
+        "memory"
+      ]
+    },
+    {
+      "id": "b1-01-003",
+      "kind": "word",
+      "t": "recall",
+      "s": "vybavit si, vzpomenout si",
+      "pos": "verb",
+      "forms": "recall, recalled, recalled",
+      "n": "Formálnější než remember.",
+      "ex": {
+        "t": "I can't recall his name, but I remember his face.",
+        "s": "Nemůžu si vybavit jeho jméno, ale pamatuju si jeho obličej."
+      },
+      "tags": [
+        "memory"
+      ]
+    },
+    {
+      "id": "b1-01-004",
+      "kind": "word",
+      "t": "childhood",
+      "s": "dětství",
+      "pos": "noun",
+      "ex": {
+        "t": "She spent her childhood in a village near Brno.",
+        "s": "Dětství prožila na vesnici u Brna."
+      },
+      "tags": [
+        "life"
+      ]
+    },
+    {
+      "id": "b1-01-005",
+      "kind": "word",
+      "t": "grow up",
+      "s": "vyrůst",
+      "pos": "verb",
+      "forms": "grow up, grew up, grown up",
+      "ex": {
+        "t": "I grew up in Plzeň, but now I live in Leeds.",
+        "s": "Vyrostl jsem v Plzni, ale teď bydlím v Leedsu."
+      },
+      "tags": [
+        "life"
+      ]
+    },
+    {
+      "id": "b1-01-006",
+      "kind": "word",
+      "t": "vivid",
+      "s": "živý, jasný (o vzpomínce, barvě)",
+      "pos": "adj",
+      "ex": {
+        "t": "I have a vivid memory of my first day at school.",
+        "s": "Na svůj první školní den si živě pamatuju."
+      },
+      "tags": [
+        "memory"
+      ]
+    },
+    {
+      "id": "b1-01-007",
+      "kind": "word",
+      "t": "nostalgic",
+      "s": "nostalgický",
+      "pos": "adj",
+      "ex": {
+        "t": "Old photos always make me feel nostalgic.",
+        "s": "Ze starých fotek mám vždycky nostalgickou náladu."
+      },
+      "tags": [
+        "feeling"
+      ]
+    },
+    {
+      "id": "b1-01-010",
+      "kind": "word",
+      "t": "realise",
+      "s": "uvědomit si",
+      "pos": "verb",
+      "forms": "realise, realised, realised",
+      "n": "Americky realize. České „realizovat“ (uskutečnit) je carry out.",
+      "ff": {
+        "cs": "realizovat",
+        "cs_means": "carry out"
+      },
+      "ex": {
+        "t": "Suddenly I realised that I had left my passport at home.",
+        "s": "Najednou jsem si uvědomil, že jsem nechal pas doma."
+      },
+      "tags": [
+        "story"
+      ]
+    },
+    {
+      "id": "b1-01-011",
+      "kind": "word",
+      "t": "turn out",
+      "s": "ukázat se (že), dopadnout",
+      "pos": "verb",
+      "forms": "turn out, turned out, turned out",
+      "ex": {
+        "t": "The stranger turned out to be my cousin's teacher.",
+        "s": "Ukázalo se, že ten cizí člověk byl učitel mé sestřenice."
+      },
+      "tags": [
+        "story"
+      ]
+    },
+    {
+      "id": "b1-01-012",
+      "kind": "word",
+      "t": "meanwhile",
+      "s": "mezitím",
+      "pos": "adv",
+      "ex": {
+        "t": "I was cooking dinner. Meanwhile, the children were playing in the garden.",
+        "s": "Vařila jsem večeři. Mezitím si děti hrály na zahradě."
+      },
+      "tags": [
+        "story"
+      ]
+    },
+    {
+      "id": "b1-01-013",
+      "kind": "word",
+      "t": "afterwards",
+      "s": "potom, později",
+      "pos": "adv",
+      "ex": {
+        "t": "We went to the concert and afterwards we had dinner by the river.",
+        "s": "Šli jsme na koncert a potom jsme večeřeli u řeky."
+      },
+      "tags": [
+        "story"
+      ]
+    },
+    {
+      "id": "b1-01-014",
+      "kind": "word",
+      "t": "embarrassing",
+      "s": "trapný",
+      "pos": "adj",
+      "n": "Embarrassed = zahanbený, v rozpacích (o člověku).",
+      "ex": {
+        "t": "It was the most embarrassing moment of my life.",
+        "s": "Byla to nejtrapnější chvíle mého života."
+      },
+      "tags": [
+        "feeling"
+      ]
+    },
+    {
+      "id": "b1-01-015",
+      "kind": "word",
+      "t": "terrified",
+      "s": "vyděšený",
+      "pos": "adj",
+      "ex": {
+        "t": "I was terrified when the plane started shaking.",
+        "s": "Byl jsem vyděšený, když se letadlo začalo třást."
+      },
+      "tags": [
+        "feeling"
+      ]
+    },
+    {
+      "id": "b1-01-017",
+      "kind": "word",
+      "t": "regret",
+      "s": "litovat",
+      "pos": "verb",
+      "forms": "regret, regretted, regretted",
+      "ex": {
+        "t": "I regret that I never learnt to play the piano.",
+        "s": "Lituju, že jsem se nikdy nenaučil hrát na klavír."
+      },
+      "tags": [
+        "feeling"
+      ]
+    },
+    {
+      "id": "b1-01-019",
+      "kind": "word",
+      "t": "ancestor",
+      "s": "předek",
+      "pos": "noun",
+      "ex": {
+        "t": "My ancestors came from a small town in Moravia.",
+        "s": "Moji předkové pocházeli z malého města na Moravě."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "b1-01-020",
+      "kind": "word",
+      "t": "generation",
+      "s": "generace",
+      "pos": "noun",
+      "ex": {
+        "t": "Three generations of our family live in the same street.",
+        "s": "Ve stejné ulici bydlí tři generace naší rodiny."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "b1-01-021",
+      "kind": "word",
+      "t": "great-grandmother",
+      "s": "prababička",
+      "pos": "noun",
+      "n": "Podobně great-grandfather = pradědeček.",
+      "ex": {
+        "t": "My great-grandmother lived to be ninety-eight.",
+        "s": "Moje prababička se dožila devadesáti osmi let."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "b1-01-023",
+      "kind": "word",
+      "t": "primary school",
+      "s": "základní škola (1. stupeň)",
+      "pos": "noun",
+      "n": "V Británii primary school do 11 let, pak secondary school.",
+      "ex": {
+        "t": "I still remember my primary school teacher.",
+        "s": "Na svou učitelku ze základky si pořád pamatuju."
+      },
+      "tags": [
+        "life"
+      ]
+    },
+    {
+      "id": "b1-01-024",
+      "kind": "word",
+      "t": "anniversary",
+      "s": "výročí",
+      "pos": "noun",
+      "n": "Narozeniny jsou birthday, ne anniversary.",
+      "ex": {
+        "t": "Yesterday was my parents' fortieth wedding anniversary.",
+        "s": "Včera bylo mým rodičům čtyřicáté výročí svatby."
+      },
+      "tags": [
+        "life"
+      ]
+    },
+    {
+      "id": "b1-01-025",
+      "kind": "word",
+      "t": "tradition",
+      "s": "tradice",
+      "pos": "noun",
+      "ex": {
+        "t": "Baking Christmas biscuits was a family tradition.",
+        "s": "Pečení vánočního cukroví byla rodinná tradice."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "b1-01-026",
+      "kind": "word",
+      "t": "by the time",
+      "s": "než, (do doby) když",
+      "pos": "conj",
+      "n": "Často s předminulým časem: By the time we arrived, the film had started.",
+      "ex": {
+        "t": "By the time I got home, everyone had gone to bed.",
+        "s": "Než jsem se dostal domů, všichni už šli spát."
+      },
+      "tags": [
+        "story"
+      ]
+    },
+    {
+      "id": "b1-01-027",
+      "kind": "phrase",
+      "t": "at first",
+      "s": "zpočátku",
+      "pos": "phrase",
+      "ex": {
+        "t": "At first I didn't understand the Scottish accent.",
+        "s": "Zpočátku jsem skotskému přízvuku nerozuměl."
+      },
+      "tags": [
+        "story"
+      ]
+    },
+    {
+      "id": "b1-01-028",
+      "kind": "phrase",
+      "t": "in the end",
+      "s": "nakonec",
+      "pos": "phrase",
+      "ex": {
+        "t": "In the end we decided to stay in Ireland.",
+        "s": "Nakonec jsme se rozhodli zůstat v Irsku."
+      },
+      "tags": [
+        "story"
+      ]
+    },
+    {
+      "id": "b1-01-029",
+      "kind": "phrase",
+      "t": "all of a sudden",
+      "s": "najednou, znenadání",
+      "pos": "phrase",
+      "ex": {
+        "t": "All of a sudden the lights went out.",
+        "s": "Najednou zhasla světla."
+      },
+      "tags": [
+        "story"
+      ]
+    },
+    {
+      "id": "b1-01-030",
+      "kind": "phrase",
+      "t": "once upon a time",
+      "s": "bylo nebylo, kdysi dávno",
+      "pos": "phrase",
+      "n": "Typický začátek pohádky.",
+      "tags": [
+        "story"
+      ]
+    },
+    {
+      "id": "b1-01-031",
+      "kind": "phrase",
+      "t": "look back on",
+      "s": "ohlížet se za, vzpomínat na",
+      "pos": "phrase",
+      "ex": {
+        "t": "I look back on my student years with a smile.",
+        "s": "Na studentská léta vzpomínám s úsměvem."
+      },
+      "tags": [
+        "memory"
+      ]
+    },
+    {
+      "id": "b1-01-032",
+      "kind": "phrase",
+      "t": "lose touch with",
+      "s": "ztratit kontakt s",
+      "pos": "phrase",
+      "n": "Opak: keep in touch = zůstat v kontaktu.",
+      "ex": {
+        "t": "We lost touch with each other after university.",
+        "s": "Po vysoké jsme ztratili kontakt."
+      },
+      "tags": [
+        "memory"
+      ]
+    },
+    {
+      "id": "b1-01-033",
+      "kind": "phrase",
+      "t": "bring back memories",
+      "s": "vyvolat vzpomínky",
+      "pos": "phrase",
+      "ex": {
+        "t": "The smell of the sea brought back so many memories.",
+        "s": "Vůně moře ve mně vyvolala spoustu vzpomínek."
+      },
+      "tags": [
+        "memory"
+      ]
+    },
+    {
+      "id": "b1-01-034",
+      "kind": "phrase",
+      "t": "make up a story",
+      "s": "vymyslet si příběh",
+      "pos": "phrase",
+      "ex": {
+        "t": "My dad used to make up stories about a brave little mouse.",
+        "s": "Táta si vymýšlel příběhy o odvážné malé myšce."
+      },
+      "tags": [
+        "story"
+      ]
+    },
+    {
+      "id": "b1-01-035",
+      "kind": "phrase",
+      "t": "It reminds me of …",
+      "s": "Připomíná mi to …",
+      "pos": "phrase",
+      "tags": [
+        "memory"
+      ]
+    },
+    {
+      "id": "b1-01-036",
+      "kind": "phrase",
+      "t": "As far as I remember, …",
+      "s": "Pokud si dobře pamatuju, …",
+      "pos": "phrase",
+      "tags": [
+        "memory"
+      ]
+    },
+    {
+      "id": "b1-01-037",
+      "kind": "phrase",
+      "t": "I'll never forget the day when …",
+      "s": "Nikdy nezapomenu na den, kdy …",
+      "pos": "phrase",
+      "tags": [
+        "memory"
+      ]
+    },
+    {
+      "id": "b1-01-038",
+      "kind": "phrase",
+      "t": "It was ages ago.",
+      "s": "Bylo to hrozně dávno.",
+      "pos": "phrase",
+      "tags": [
+        "memory"
+      ]
+    },
+    {
+      "id": "b1-01-039",
+      "kind": "phrase",
+      "t": "in those days",
+      "s": "v té době, tenkrát",
+      "pos": "phrase",
+      "ex": {
+        "t": "In those days nobody had a mobile phone.",
+        "s": "Tenkrát nikdo neměl mobil."
+      },
+      "tags": [
+        "memory"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b1-01-g1",
+      "title": "Předminulý čas (past perfect)",
+      "body": [
+        {
+          "p": "Past perfect použiješ, když vyprávíš o minulosti a potřebuješ říct, že se něco stalo **ještě dřív** než jiný minulý děj. Tvar: **had + příčestí minulé** (3. tvar slovesa) pro všechny osoby."
+        },
+        {
+          "table": [
+            [
+              "",
+              "tvar",
+              "příklad"
+            ],
+            [
+              "oznamovací",
+              "had + 3. tvar",
+              "She had left."
+            ],
+            [
+              "zápor",
+              "hadn't + 3. tvar",
+              "She hadn't left."
+            ],
+            [
+              "otázka",
+              "Had … + 3. tvar?",
+              "Had she left?"
+            ],
+            [
+              "stažený tvar",
+              "'d",
+              "She'd left."
+            ]
+          ]
+        },
+        {
+          "ex": [
+            [
+              "When we arrived, the train had already left.",
+              "Když jsme dorazili, vlak už odjel."
+            ],
+            [
+              "I had never seen the sea before I moved to Cork.",
+              "Než jsem se přestěhoval do Corku, nikdy jsem neviděl moře."
+            ],
+            [
+              "She was tired because she had worked all night.",
+              "Byla unavená, protože pracovala celou noc."
+            ]
+          ]
+        },
+        {
+          "p": "Když události jen vyjmenuješ v pořadí, jak šly za sebou, stačí obyčejný minulý čas: I opened the door, went in and sat down."
+        },
+        {
+          "tip": "Čeština předminulý čas prakticky nemá (tvar „byl jsem býval“ je zastaralý) a pořadí dějů vyjadřuje slovy už, předtím, dřív. V angličtině je ve větě s when nebo by the time rozdíl zásadní: When I arrived, she left (odešla, až jsem přišel) × When I arrived, she had left (už byla pryč)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-01-g1-d1",
+          "kind": "choice",
+          "prompt": "When we arrived at the station, the train ___.",
+          "cs": "Když jsme dorazili na nádraží, vlak už odjel.",
+          "options": [
+            "had already left",
+            "has already left",
+            "already leaves"
+          ],
+          "answer": 0,
+          "explain": "Vlak odjel dřív než naše minulé dorazili: had + left."
+        },
+        {
+          "id": "b1-01-g1-d2",
+          "kind": "fill",
+          "prompt": "She ___ never seen the sea before she moved to Ireland.",
+          "cs": "Než se přestěhovala do Irska, nikdy předtím neviděla moře.",
+          "answers": [
+            "had",
+            "'d"
+          ],
+          "explain": "Past perfect: had + seen."
+        },
+        {
+          "id": "b1-01-g1-d3",
+          "kind": "fill",
+          "prompt": "I couldn't get in because I ___ (lose) my keys.",
+          "cs": "Nemohl jsem se dostat dovnitř, protože jsem ztratil klíče.",
+          "answers": [
+            "had lost",
+            "'d lost"
+          ],
+          "explain": "Klíče jsem ztratil dřív, než jsem se snažil dostat dovnitř: had lost."
+        },
+        {
+          "id": "b1-01-g1-d4",
+          "kind": "choice",
+          "prompt": "By the time the police arrived, the thieves ___.",
+          "cs": "Než dorazila policie, zloději zmizeli.",
+          "options": [
+            "have disappeared",
+            "had disappeared",
+            "disappear"
+          ],
+          "answer": 1,
+          "explain": "By the time + minulý čas, hlavní věta v past perfect."
+        },
+        {
+          "id": "b1-01-g1-d5",
+          "kind": "order",
+          "words": [
+            "had",
+            "when",
+            "finished",
+            "we",
+            "She",
+            "arrived",
+            "already"
+          ],
+          "answer": "She had already finished when we arrived.",
+          "cs": "Když jsme přišli, už měla hotovo."
+        },
+        {
+          "id": "b1-01-g1-d6",
+          "kind": "choice",
+          "prompt": "First I made a cup of tea, then I ___ down.",
+          "cs": "Nejdřív jsem si udělal čaj, pak jsem si sedl.",
+          "options": [
+            "had sat",
+            "have sat",
+            "sat"
+          ],
+          "answer": 2,
+          "explain": "Děje jdou za sebou v pořadí (first, then), stačí minulý čas prostý: sat."
+        },
+        {
+          "id": "b1-01-g1-d7",
+          "kind": "fill",
+          "prompt": "___ you ever been abroad before you went to Leeds?",
+          "cs": "Byl jsi někdy předtím v zahraničí, než jsi odjel do Leedsu?",
+          "answers": [
+            "Had"
+          ],
+          "explain": "Otázka v past perfect: Had + podmět + 3. tvar."
+        },
+        {
+          "id": "b1-01-g1-d8",
+          "kind": "order",
+          "words": [
+            "didn't",
+            "she",
+            "He",
+            "her",
+            "had",
+            "recognise",
+            "because",
+            "changed",
+            "a",
+            "lot"
+          ],
+          "answer": "He didn't recognise her because she had changed a lot.",
+          "cs": "Nepoznal ji, protože se hodně změnila."
+        }
+      ]
+    },
+    {
+      "id": "b1-01-g2",
+      "title": "used to (dřív jsem …)",
+      "body": [
+        {
+          "p": "**Used to + infinitiv** vyjadřuje, co se v minulosti dělo pravidelně nebo jak to dřív bylo, ale **už to neplatí**. Česky často „dřív jsem …“, „kdysi“, nebo sloveso na -ávat: chodívala jsem."
+        },
+        {
+          "table": [
+            [
+              "",
+              "tvar",
+              "příklad"
+            ],
+            [
+              "oznamovací",
+              "used to + inf.",
+              "I used to live in Brno."
+            ],
+            [
+              "zápor",
+              "didn't use to + inf.",
+              "I didn't use to like tea."
+            ],
+            [
+              "otázka",
+              "Did … use to + inf.?",
+              "Did you use to walk to school?"
+            ]
+          ]
+        },
+        {
+          "ex": [
+            [
+              "We used to spend every summer at my grandparents' cottage.",
+              "Každé léto jsme trávili na chalupě u prarodičů."
+            ],
+            [
+              "There used to be a cinema in our street.",
+              "V naší ulici bývalo kino."
+            ],
+            [
+              "Did you use to play football?",
+              "Hrával jsi fotbal?"
+            ]
+          ]
+        },
+        {
+          "p": "Pro jedinou událost used to nepoužiješ: Last Saturday I went to the cinema (ne „used to go“)."
+        },
+        {
+          "tip": "Nepleť si used to do (dřív jsem dělal) a **be used to doing** (být zvyklý): I'm used to driving on the left = Jsem zvyklý jezdit vlevo. V záporu a otázce se píše use to bez -d, protože tvar minulého času nese did."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-01-g2-d1",
+          "kind": "choice",
+          "prompt": "When I was a child, I ___ in a small village.",
+          "cs": "Jako dítě jsem bydlel na malé vesnici.",
+          "options": [
+            "used to live",
+            "use to live",
+            "was used to live"
+          ],
+          "answer": 0,
+          "explain": "Minulý stav, který už neplatí: used to + infinitiv."
+        },
+        {
+          "id": "b1-01-g2-d2",
+          "kind": "fill",
+          "prompt": "I didn't ___ like vegetables, but now I love them.",
+          "cs": "Dřív jsem neměl rád zeleninu, ale teď ji miluju.",
+          "answers": [
+            "use to"
+          ],
+          "explain": "Po didn't je use to bez -d."
+        },
+        {
+          "id": "b1-01-g2-d3",
+          "kind": "fill",
+          "prompt": "___ you use to walk to school?",
+          "cs": "Chodil jsi do školy pěšky?",
+          "answers": [
+            "Did"
+          ],
+          "explain": "Otázka: Did + podmět + use to."
+        },
+        {
+          "id": "b1-01-g2-d4",
+          "kind": "choice",
+          "prompt": "My grandfather ___ smoke, but he gave up in 1990.",
+          "cs": "Dědeček dřív kouřil, ale v roce 1990 přestal.",
+          "options": [
+            "is used to",
+            "used to",
+            "uses to"
+          ],
+          "answer": 1,
+          "explain": "Minulý zvyk, který skončil: used to smoke."
+        },
+        {
+          "id": "b1-01-g2-d5",
+          "kind": "order",
+          "words": [
+            "We",
+            "used",
+            "to",
+            "spend",
+            "summers",
+            "our",
+            "in",
+            "Wales"
+          ],
+          "answer": "We used to spend our summers in Wales.",
+          "cs": "Léta jsme trávili ve Walesu."
+        },
+        {
+          "id": "b1-01-g2-d6",
+          "kind": "choice",
+          "prompt": "After two years in London, I'm ___ driving on the left.",
+          "cs": "Po dvou letech v Londýně jsem zvyklý jezdit vlevo.",
+          "options": [
+            "use to",
+            "used to",
+            "using to"
+          ],
+          "answer": 1,
+          "explain": "Be used to + -ing = být zvyklý."
+        },
+        {
+          "id": "b1-01-g2-d7",
+          "kind": "choice",
+          "prompt": "I ___ to the cinema last Saturday.",
+          "cs": "Minulou sobotu jsem byl v kině.",
+          "options": [
+            "used to go",
+            "was used to go",
+            "went"
+          ],
+          "answer": 2,
+          "explain": "Jedna konkrétní událost: minulý čas prostý went."
+        },
+        {
+          "id": "b1-01-g2-d8",
+          "kind": "order",
+          "words": [
+            "There",
+            "used",
+            "to",
+            "be",
+            "a",
+            "cinema",
+            "here"
+          ],
+          "answer": "There used to be a cinema here.",
+          "cs": "Dřív tady bývalo kino."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "b1-01-r1",
+      "title": "The girl with the green notebooks",
+      "text": "Klára was eight when her family moved from Olomouc to Cork. She still remembers her first morning at the new school. Her mother had bought her a green uniform, which she hated, and her father had taught her a few English sentences on the plane. When she walked into the classroom, everyone turned round and stared at her. She had never felt so lonely.\n\nAt first she didn't understand a word. The teacher, Mrs O'Brien, used to sit next to her at lunch and point at things: ‘apple’, ‘spoon’, ‘window’. Klára used to write the new words in a small notebook and learn them every evening. By Christmas she had filled three notebooks, and by the summer she was chatting with the other children in the playground.\n\nHer best friend in those days was a girl called Aoife. They used to spend every Saturday at Aoife's grandmother's house, where they baked scones and listened to old Irish songs. Sadly, they lost touch after Aoife's family moved to Australia.\n\nLast year Klára found one of the notebooks in a box in her parents' attic. She realised that she hadn't opened it for more than twenty years. ‘It reminded me how far I had come,’ she says. ‘I'm proud of that little girl.’",
+      "glossary": [
+        {
+          "t": "uniform",
+          "s": "školní uniforma"
+        },
+        {
+          "t": "stare at",
+          "s": "zírat na"
+        },
+        {
+          "t": "point at",
+          "s": "ukazovat na"
+        },
+        {
+          "t": "fill",
+          "s": "zaplnit"
+        },
+        {
+          "t": "playground",
+          "s": "školní hřiště, dvůr"
+        },
+        {
+          "t": "scones",
+          "s": "scones (britské pečivo k čaji)"
+        },
+        {
+          "t": "attic",
+          "s": "půda (v domě)"
+        },
+        {
+          "t": "how far I had come",
+          "s": "jak daleko jsem se dostala"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How old was Klára when her family moved to Cork?",
+          "options": [
+            "Four",
+            "Eight",
+            "Fifteen"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What did Mrs O'Brien use to do?",
+          "options": [
+            "She used to speak Czech with Klára.",
+            "She used to give Klára lessons at home.",
+            "She used to sit next to Klára at lunch and name things."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why did Klára and Aoife lose touch?",
+          "options": [
+            "Aoife's family moved to Australia.",
+            "Klára moved back to Olomouc.",
+            "They had an argument."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where did Klára find the notebook?",
+          "options": [
+            "At school",
+            "In her parents' attic",
+            "At Aoife's grandmother's house"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Kláře bylo osm, když se její rodina přestěhovala z Olomouce do Corku. Dodnes si pamatuje své první ráno v nové škole. Máma jí koupila zelenou uniformu, kterou nesnášela, a táta ji v letadle naučil pár anglických vět. Když vešla do třídy, všichni se otočili a zírali na ni. Nikdy předtím se necítila tak osamělá.\n\nZpočátku nerozuměla ani slovo. Učitelka, paní O'Brienová, si k ní při obědě sedávala a ukazovala na věci: „jablko“, „lžíce“, „okno“. Klára si nová slova zapisovala do malého sešitku a každý večer se je učila. Do Vánoc zaplnila tři sešity a do léta si už povídala s ostatními dětmi na hřišti.\n\nJejí nejlepší kamarádkou byla v té době holčička jménem Aoife. Každou sobotu trávily u Aoifiny babičky, kde pekly scones a poslouchaly staré irské písničky. Bohužel ztratily kontakt, když se Aoifina rodina odstěhovala do Austrálie.\n\nLoni Klára našla jeden ze sešitů v krabici na půdě u rodičů. Uvědomila si, že ho neotevřela víc než dvacet let. „Připomnělo mi to, jak daleko jsem se dostala,“ říká. „Jsem na tu malou holku pyšná.“"
+    },
+    {
+      "id": "b1-01-r2",
+      "title": "An e-mail to an old teacher",
+      "text": "Subject: Do you remember me?\n\nDear Mr Hughes,\n\nYou probably won't remember me, but I was one of your students at a summer language school in Brighton many years ago. I was the tall Czech boy who always sat by the window and never did his homework on time.\n\nI'm writing because last week I was clearing out my old room in Brno and I came across a photo of our class on the beach. It brought back so many memories. You used to start every lesson with a story from the newspaper, and you used to make us guess the ending before you read it to us. I didn't use to enjoy reading in English, but after those four weeks I couldn't stop.\n\nThere's something I never told you. Before I came to Brighton, I had failed my English exam at school and I had almost decided to give up. You were the first teacher who made me feel that my English was good enough.\n\nEventually I studied English at university, and now I teach it myself at a secondary school. My students sometimes ask me why I became a teacher. Now I know the answer.\n\nWith best wishes,\nTomáš Dvořák",
+      "glossary": [
+        {
+          "t": "clear out",
+          "s": "vyklidit"
+        },
+        {
+          "t": "come across",
+          "s": "narazit na, najít náhodou"
+        },
+        {
+          "t": "guess",
+          "s": "hádat, uhodnout"
+        },
+        {
+          "t": "fail an exam",
+          "s": "neudělat zkoušku"
+        },
+        {
+          "t": "give up",
+          "s": "vzdát to"
+        },
+        {
+          "t": "good enough",
+          "s": "dost dobrý"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where did Tomáš meet Mr Hughes?",
+          "options": [
+            "At a summer language school in Brighton",
+            "At a secondary school in Brno",
+            "At university"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What did Mr Hughes use to do at the start of every lesson?",
+          "options": [
+            "He used to give a test.",
+            "He used to tell a story from the newspaper.",
+            "He used to check the homework."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What had happened before Tomáš came to Brighton?",
+          "options": [
+            "He had won a prize.",
+            "He had moved to England.",
+            "He had failed his English exam."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What does Tomáš do now?",
+          "options": [
+            "He teaches English.",
+            "He works for a newspaper.",
+            "He runs a language school."
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "Předmět: Pamatujete si na mě?\n\nVážený pane Hughesi,\n\nnejspíš si na mě nebudete pamatovat, ale před mnoha lety jsem byl jedním z vašich studentů na letní jazykové škole v Brightonu. Byl jsem ten vysoký Čech, který vždycky seděl u okna a nikdy neměl úkol včas.\n\nPíšu, protože jsem minulý týden vyklízel svůj starý pokoj v Brně a narazil jsem na fotku naší třídy na pláži. Vybavilo se mi tolik vzpomínek. Každou hodinu jste začínal příběhem z novin a nechal jste nás hádat konec, než jste nám ho přečetl. Dřív mě čtení v angličtině nebavilo, ale po těch čtyřech týdnech jsem nemohl přestat.\n\nJe něco, co jsem vám nikdy neřekl. Než jsem přijel do Brightonu, neudělal jsem ve škole zkoušku z angličtiny a skoro jsem se rozhodl to vzdát. Byl jste první učitel, díky kterému jsem měl pocit, že je moje angličtina dost dobrá.\n\nNakonec jsem vystudoval angličtinu na univerzitě a teď ji sám učím na střední škole. Studenti se mě občas ptají, proč jsem se stal učitelem. Teď už tu odpověď znám.\n\nS přáním všeho dobrého\nTomáš Dvořák"
+    }
+  ],
+  "speaking": [
+    {
+      "id": "b1-01-s1",
+      "task": "Vyprávěj o svém dětství: kde jsi vyrůstal(a), co jste s rodinou nebo kamarády pravidelně dělávali a co už dnes neděláš. Použij used to. (6–8 vět)",
+      "useful": [
+        "I grew up in …",
+        "We used to …",
+        "Every summer we used to …",
+        "I didn't use to …, but now …",
+        "In those days …"
+      ],
+      "model": "I grew up in a small town near Hradec Králové. We used to live in a flat on the fourth floor, and there was a big park behind our building. Every afternoon my friends and I used to play football there until it got dark. In summer we used to go to my grandparents' cottage in the mountains. I didn't use to like reading, but my grandfather made up stories for me every evening. In those days I wanted to be a pilot. Now I work in an office, but I still love planes."
+    },
+    {
+      "id": "b1-01-s2",
+      "task": "Vyprávěj o dni, kdy se něco pokazilo (zmeškaný vlak, ztracené klíče …). Použij předminulý čas pro to, co se stalo ještě předtím. (6–8 vět)",
+      "useful": [
+        "I'll never forget the day when …",
+        "When I got to …, the … had already …",
+        "I realised that I had …",
+        "All of a sudden …",
+        "In the end …"
+      ],
+      "model": "I'll never forget the day when I flew to Edinburgh for a job interview. When I got to the airport, I realised that I had left my passport on the kitchen table. I called my flatmate, but he had already gone to work. All of a sudden I remembered that my neighbour had a spare key. She brought the passport to the airport in a taxi. By the time I got to the gate, they had already closed it. In the end I took a later flight and moved the interview to the next day."
+    },
+    {
+      "id": "b1-01-s3",
+      "task": "Porovnej, jaký(á) jsi byl(a) před deseti lety a jaký(á) jsi teď: zvyky, zájmy, názory. (5–7 vět)",
+      "useful": [
+        "Ten years ago I used to …",
+        "I didn't use to …",
+        "Now I …",
+        "I've changed a lot / not much.",
+        "Looking back, …"
+      ],
+      "model": "Ten years ago I used to stay up late every night and sleep until noon at weekends. I didn't use to cook at all; I used to eat in the canteen. Now I get up at six and I cook almost every day. I used to think that English was impossible, but now I use it at work. I've changed a lot, I think. Looking back, I'm quite proud of myself."
+    }
+  ]
+}

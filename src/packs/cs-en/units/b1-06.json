@@ -1,0 +1,1132 @@
+{
+  "id": "b1-06",
+  "level": "B1",
+  "order": 6,
+  "title": {
+    "t": "Environment",
+    "s": "Životní prostředí"
+  },
+  "intro": "Naučíš se mluvit o třídění odpadu, klimatu a o tom, co může pro přírodu udělat každý z nás. V gramatice: slovesa s pevnými předložkami (depend on, wait for) a běžná frázová slovesa (switch off, throw away).",
+  "items": [
+    {
+      "id": "b1-06-001",
+      "kind": "word",
+      "t": "environment",
+      "s": "životní prostředí",
+      "pos": "noun",
+      "n": "Ve významu „příroda kolem nás“ se používá se členem: the environment.",
+      "ex": {
+        "t": "We all need to protect the environment.",
+        "s": "Všichni musíme chránit životní prostředí."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-002",
+      "kind": "word",
+      "t": "climate change",
+      "s": "změna klimatu, klimatická změna",
+      "pos": "noun",
+      "ex": {
+        "t": "Climate change affects all of us.",
+        "s": "Změna klimatu se týká nás všech."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-003",
+      "kind": "word",
+      "t": "global warming",
+      "s": "globální oteplování",
+      "pos": "noun",
+      "ex": {
+        "t": "Global warming is melting the ice in the Arctic.",
+        "s": "Globální oteplování rozpouští led v Arktidě."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-004",
+      "kind": "word",
+      "t": "pollution",
+      "s": "znečištění",
+      "pos": "noun",
+      "n": "Nepočitatelné: much pollution, ne „pollutions“.",
+      "ex": {
+        "t": "Air pollution is a big problem in cities.",
+        "s": "Znečištění ovzduší je ve městech velký problém."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-005",
+      "kind": "word",
+      "t": "pollute",
+      "s": "znečišťovat",
+      "pos": "verb",
+      "forms": "pollute, polluted, polluted",
+      "ex": {
+        "t": "Old cars pollute the air.",
+        "s": "Stará auta znečišťují vzduch."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-006",
+      "kind": "word",
+      "t": "rubbish",
+      "s": "odpadky",
+      "pos": "noun",
+      "n": "Americky trash nebo garbage. Hovorově britsky rubbish také = nesmysl.",
+      "ex": {
+        "t": "Can you take the rubbish out, please?",
+        "s": "Můžeš prosím vynést odpadky?"
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-007",
+      "kind": "word",
+      "t": "waste",
+      "s": "odpad; plýtvání",
+      "pos": "noun",
+      "n": "Také sloveso: waste water, waste time = plýtvat vodou, ztrácet čas.",
+      "ex": {
+        "t": "We produce too much waste.",
+        "s": "Vyrábíme příliš mnoho odpadu."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-008",
+      "kind": "word",
+      "t": "recycle",
+      "s": "recyklovat, třídit (odpad)",
+      "pos": "verb",
+      "forms": "recycle, recycled, recycled",
+      "ex": {
+        "t": "We recycle paper, glass and plastic.",
+        "s": "Třídíme papír, sklo a plasty."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-010",
+      "kind": "word",
+      "t": "plastic",
+      "s": "plast; plastový",
+      "pos": "noun",
+      "ex": {
+        "t": "Many shops have stopped selling plastic bags.",
+        "s": "Mnoho obchodů přestalo prodávat igelitové tašky."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-011",
+      "kind": "word",
+      "t": "reduce",
+      "s": "snížit, omezit",
+      "pos": "verb",
+      "forms": "reduce, reduced, reduced",
+      "ex": {
+        "t": "We want to reduce our energy bills.",
+        "s": "Chceme snížit účty za energie."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-012",
+      "kind": "word",
+      "t": "reuse",
+      "s": "znovu použít",
+      "pos": "verb",
+      "forms": "reuse, reused, reused",
+      "ex": {
+        "t": "I reuse old jars for jam.",
+        "s": "Staré sklenice znovu používám na marmeládu."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-013",
+      "kind": "word",
+      "t": "protect",
+      "s": "chránit",
+      "pos": "verb",
+      "forms": "protect, protected, protected",
+      "n": "Chránit před = protect from / against.",
+      "ex": {
+        "t": "These laws protect rare birds.",
+        "s": "Tyto zákony chrání vzácné ptáky."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-014",
+      "kind": "word",
+      "t": "damage",
+      "s": "poškodit; škoda",
+      "pos": "verb",
+      "forms": "damage, damaged, damaged",
+      "n": "Podstatné jméno je nepočitatelné: cause damage = způsobit škodu.",
+      "ex": {
+        "t": "The storm damaged many trees.",
+        "s": "Bouřka poškodila mnoho stromů."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-015",
+      "kind": "word",
+      "t": "wildlife",
+      "s": "volně žijící živočichové, divoká příroda",
+      "pos": "noun",
+      "ex": {
+        "t": "There is a lot of wildlife near the river.",
+        "s": "U řeky žije spousta divokých zvířat."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-016",
+      "kind": "word",
+      "t": "species",
+      "s": "druh (živočišný, rostlinný)",
+      "pos": "noun",
+      "n": "Jednotné i množné číslo zní stejně: one species, two species.",
+      "ex": {
+        "t": "Many species are in danger.",
+        "s": "Mnoho druhů je v ohrožení."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-017",
+      "kind": "word",
+      "t": "endangered",
+      "s": "ohrožený (vyhynutím)",
+      "pos": "adj",
+      "ex": {
+        "t": "Tigers are an endangered species.",
+        "s": "Tygři jsou ohrožený druh."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-018",
+      "kind": "word",
+      "t": "flood",
+      "s": "povodeň, záplava",
+      "pos": "noun",
+      "n": "Také sloveso: The river flooded the village. = Řeka zaplavila vesnici.",
+      "ex": {
+        "t": "The flood damaged hundreds of homes.",
+        "s": "Povodeň poškodila stovky domů."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-019",
+      "kind": "word",
+      "t": "drought",
+      "s": "sucho",
+      "pos": "noun",
+      "n": "Vyslovuje se [draʊt].",
+      "ex": {
+        "t": "The farmers lost half their crops in the drought.",
+        "s": "Farmáři přišli v suchu o polovinu úrody."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-020",
+      "kind": "word",
+      "t": "renewable energy",
+      "s": "obnovitelná energie",
+      "pos": "noun",
+      "ex": {
+        "t": "The town wants to use more renewable energy.",
+        "s": "Město chce využívat víc obnovitelné energie."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-021",
+      "kind": "word",
+      "t": "solar panel",
+      "s": "solární panel",
+      "pos": "noun",
+      "ex": {
+        "t": "We put solar panels on the roof last year.",
+        "s": "Loni jsme si dali na střechu solární panely."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-022",
+      "kind": "word",
+      "t": "wind farm",
+      "s": "větrný park, větrné elektrárny",
+      "pos": "noun",
+      "ex": {
+        "t": "You can see a wind farm from the beach.",
+        "s": "Z pláže je vidět větrný park."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-023",
+      "kind": "word",
+      "t": "fossil fuels",
+      "s": "fosilní paliva",
+      "pos": "noun",
+      "ex": {
+        "t": "Coal and oil are fossil fuels.",
+        "s": "Uhlí a ropa jsou fosilní paliva."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-024",
+      "kind": "word",
+      "t": "carbon footprint",
+      "s": "uhlíková stopa",
+      "pos": "noun",
+      "ex": {
+        "t": "Flying increases your carbon footprint.",
+        "s": "Létání zvětšuje tvou uhlíkovou stopu."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-025",
+      "kind": "word",
+      "t": "emissions",
+      "s": "emise",
+      "pos": "noun",
+      "ex": {
+        "t": "The city wants to cut emissions from traffic.",
+        "s": "Město chce snížit emise z dopravy."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-026",
+      "kind": "word",
+      "t": "sustainable",
+      "s": "udržitelný",
+      "pos": "adj",
+      "ex": {
+        "t": "We need a more sustainable way of life.",
+        "s": "Potřebujeme udržitelnější způsob života."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-027",
+      "kind": "word",
+      "t": "eco-friendly",
+      "s": "ekologický, šetrný k přírodě",
+      "pos": "adj",
+      "alt": [
+        "environmentally friendly"
+      ],
+      "n": "Česky „ekologický výrobek“ = eco-friendly product. Ecological se týká hlavně vědy (ecological research).",
+      "ex": {
+        "t": "These cleaning products are eco-friendly.",
+        "s": "Tyto čisticí prostředky jsou šetrné k přírodě."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-028",
+      "kind": "word",
+      "t": "litter",
+      "s": "pohozené odpadky",
+      "pos": "noun",
+      "n": "Litter = odpadky na zemi, na ulici. Drop litter = odhazovat odpadky.",
+      "ex": {
+        "t": "There was so much litter on the beach.",
+        "s": "Na pláži bylo tolik pohozených odpadků."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-029",
+      "kind": "word",
+      "t": "compost",
+      "s": "kompost",
+      "pos": "noun",
+      "ex": {
+        "t": "We put vegetable peelings on the compost.",
+        "s": "Slupky od zeleniny dáváme na kompost."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-030",
+      "kind": "word",
+      "t": "public transport",
+      "s": "veřejná doprava, MHD",
+      "pos": "noun",
+      "ex": {
+        "t": "I go to work by public transport.",
+        "s": "Do práce jezdím veřejnou dopravou."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-032",
+      "kind": "word",
+      "t": "switch off",
+      "s": "vypnout, zhasnout",
+      "pos": "verb",
+      "forms": "switch off, switched off, switched off",
+      "alt": [
+        "turn off"
+      ],
+      "ex": {
+        "t": "Switch off the lights when you leave.",
+        "s": "Když odcházíš, zhasni."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-033",
+      "kind": "word",
+      "t": "throw away",
+      "s": "vyhodit",
+      "pos": "verb",
+      "forms": "throw away, threw away, thrown away",
+      "ex": {
+        "t": "Don't throw away that box – we can reuse it.",
+        "s": "Tu krabici nevyhazuj – můžeme ji znovu použít."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-034",
+      "kind": "word",
+      "t": "run out of",
+      "s": "dojít (komu co)",
+      "pos": "verb",
+      "forms": "run out of, ran out of, run out of",
+      "ex": {
+        "t": "One day we'll run out of oil.",
+        "s": "Jednou nám dojde ropa."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-036",
+      "kind": "phrase",
+      "t": "It's a waste of energy.",
+      "s": "To je plýtvání energií.",
+      "pos": "phrase",
+      "alt": [
+        "It is a waste of energy."
+      ],
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-037",
+      "kind": "phrase",
+      "t": "Every little helps.",
+      "s": "Každá maličkost pomůže.",
+      "pos": "phrase",
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-038",
+      "kind": "phrase",
+      "t": "I'm worried about the environment.",
+      "s": "Dělám si starosti o životní prostředí.",
+      "pos": "phrase",
+      "alt": [
+        "I am worried about the environment."
+      ],
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-039",
+      "kind": "phrase",
+      "t": "What can we do about it?",
+      "s": "Co s tím můžeme dělat?",
+      "pos": "phrase",
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-040",
+      "kind": "phrase",
+      "t": "It makes a difference.",
+      "s": "Má to smysl., Něco to změní.",
+      "pos": "phrase",
+      "n": "It doesn't make any difference. = Nic to nezmění., Je to jedno.",
+      "tags": [
+        "environment"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b1-06-g1",
+      "title": "Slovesa s předložkami (verb + preposition)",
+      "body": [
+        {
+          "p": "Mnoho anglických sloves má **pevnou předložku**. Často je jiná než v češtině, nebo čeština předložku vůbec nemá. Nejlepší je učit se sloveso i s předložkou: **depend on**, ne jen „depend“."
+        },
+        {
+          "table": [
+            [
+              "angličtina",
+              "čeština",
+              "pozor"
+            ],
+            [
+              "depend on",
+              "záviset na",
+              ""
+            ],
+            [
+              "wait for",
+              "čekat na",
+              "ne „wait on“"
+            ],
+            [
+              "listen to",
+              "poslouchat (koho, co)",
+              "česky bez předložky"
+            ],
+            [
+              "look for",
+              "hledat",
+              "česky bez předložky"
+            ],
+            [
+              "worry about",
+              "dělat si starosti o, kvůli",
+              ""
+            ],
+            [
+              "agree with",
+              "souhlasit s",
+              "agree with someone"
+            ],
+            [
+              "believe in",
+              "věřit v",
+              ""
+            ],
+            [
+              "suffer from",
+              "trpět (čím)",
+              ""
+            ],
+            [
+              "protect from",
+              "chránit před",
+              "také against"
+            ],
+            [
+              "consist of",
+              "skládat se z",
+              ""
+            ]
+          ]
+        },
+        {
+          "p": "Naopak některá slovesa mají předložku v češtině, ale v angličtině ne: **discuss** something (diskutovat o něčem), **enter** a room (vstoupit do místnosti), **answer** a question (odpovědět na otázku)."
+        },
+        {
+          "p": "V otázce zůstává předložka **na konci**: **What are you waiting for?** = Na co čekáš? **Who did you talk to?** = S kým jsi mluvil/a?"
+        },
+        {
+          "ex": [
+            [
+              "It depends on the weather.",
+              "Záleží na počasí."
+            ],
+            [
+              "I'm looking for a recycling bin.",
+              "Hledám popelnici na tříděný odpad."
+            ],
+            [
+              "What are you worried about?",
+              "Čeho se bojíš?, Z čeho máš obavy?"
+            ],
+            [
+              "We discussed the problem.",
+              "Diskutovali jsme o tom problému."
+            ]
+          ]
+        },
+        {
+          "tip": "Po předložce následuje sloveso ve tvaru -ing: I'm thinking about buying an electric bike. = Přemýšlím, že si koupím elektrokolo."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-06-g1-d1",
+          "kind": "choice",
+          "prompt": "It depends ___ the weather.",
+          "cs": "Záleží na počasí.",
+          "options": [
+            "on",
+            "of",
+            "from"
+          ],
+          "answer": 0,
+          "explain": "depend on = záviset na."
+        },
+        {
+          "id": "b1-06-g1-d2",
+          "kind": "choice",
+          "prompt": "We're waiting ___ the bus.",
+          "cs": "Čekáme na autobus.",
+          "options": [
+            "on",
+            "for",
+            "to"
+          ],
+          "answer": 1,
+          "explain": "wait for = čekat na."
+        },
+        {
+          "id": "b1-06-g1-d3",
+          "kind": "fill",
+          "prompt": "Are you listening ___ me?",
+          "cs": "Posloucháš mě?",
+          "answers": [
+            "to"
+          ],
+          "explain": "listen to – v češtině bez předložky, v angličtině s to."
+        },
+        {
+          "id": "b1-06-g1-d4",
+          "kind": "choice",
+          "prompt": "Many people worry ___ climate change.",
+          "cs": "Hodně lidí má obavy ze změny klimatu.",
+          "options": [
+            "about",
+            "for",
+            "of"
+          ],
+          "answer": 0,
+          "explain": "worry about = dělat si starosti o, kvůli."
+        },
+        {
+          "id": "b1-06-g1-d5",
+          "kind": "choice",
+          "prompt": "We discussed ___ plan at the meeting.",
+          "cs": "Na schůzce jsme diskutovali o tom plánu.",
+          "options": [
+            "the",
+            "about the",
+            "on the"
+          ],
+          "answer": 0,
+          "explain": "discuss je bez předložky: discuss something."
+        },
+        {
+          "id": "b1-06-g1-d6",
+          "kind": "fill",
+          "prompt": "These trees protect the village ___ strong winds.",
+          "cs": "Tyto stromy chrání vesnici před silným větrem.",
+          "answers": [
+            "from",
+            "against"
+          ],
+          "explain": "protect from / against = chránit před."
+        },
+        {
+          "id": "b1-06-g1-d7",
+          "kind": "order",
+          "words": [
+            "looking",
+            "are",
+            "for",
+            "you",
+            "What"
+          ],
+          "answer": "What are you looking for?",
+          "cs": "Co hledáš?"
+        },
+        {
+          "id": "b1-06-g1-d8",
+          "kind": "order",
+          "words": [
+            "agree",
+            "I",
+            "plan",
+            "with",
+            "don't",
+            "your"
+          ],
+          "answer": "I don't agree with your plan.",
+          "cs": "S tvým plánem nesouhlasím."
+        }
+      ]
+    },
+    {
+      "id": "b1-06-g2",
+      "title": "Frázová slovesa (phrasal verbs)",
+      "body": [
+        {
+          "p": "Frázové sloveso = sloveso + částice (**up, down, on, off, out, away …**). Význam často nejde odhadnout ze slov: **give up** = přestat, vzdát se; **find out** = zjistit."
+        },
+        {
+          "table": [
+            [
+              "frázové sloveso",
+              "význam",
+              "příklad"
+            ],
+            [
+              "switch on / off",
+              "zapnout / vypnout",
+              "Switch off the TV."
+            ],
+            [
+              "turn up / down",
+              "zesílit / ztlumit",
+              "Turn the heating down."
+            ],
+            [
+              "throw away",
+              "vyhodit",
+              "Don't throw it away."
+            ],
+            [
+              "pick up",
+              "sebrat, zvednout; vyzvednout",
+              "Pick up your litter."
+            ],
+            [
+              "give up",
+              "přestat, vzdát (se)",
+              "I gave up flying."
+            ],
+            [
+              "find out",
+              "zjistit",
+              "Find out more online."
+            ],
+            [
+              "run out of",
+              "dojít (komu co)",
+              "We've run out of milk."
+            ],
+            [
+              "cut down on",
+              "omezit",
+              "Cut down on plastic."
+            ],
+            [
+              "look after",
+              "starat se o",
+              "She looks after the garden."
+            ]
+          ]
+        },
+        {
+          "p": "U mnoha frázových sloves může předmět stát **za částicí i před ní**: switch off the light = switch the light off. **Zájmeno** (it, them, him …) ale musí jít **doprostřed**: **switch it off**, ne „switch off it“."
+        },
+        {
+          "p": "Slovesa se dvěma částicemi (run out of, cut down on) a slovesa jako look after se nerozdělují: look after **them**, ne „look them after“."
+        },
+        {
+          "ex": [
+            [
+              "Can you switch the light off?",
+              "Můžeš zhasnout?"
+            ],
+            [
+              "Don't throw them away!",
+              "Nevyhazuj je!"
+            ],
+            [
+              "We've run out of bags.",
+              "Došly nám tašky."
+            ]
+          ]
+        },
+        {
+          "tip": "V mluvené angličtině jsou frázová slovesa běžnější než jednoslovná synonyma: find out místo discover, put off místo postpone, carry on místo continue."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-06-g2-d1",
+          "kind": "choice",
+          "prompt": "Please switch the lights ___ when you leave.",
+          "cs": "Prosím zhasni, když odcházíš.",
+          "options": [
+            "off",
+            "out",
+            "down"
+          ],
+          "answer": 0,
+          "explain": "switch off = vypnout, zhasnout."
+        },
+        {
+          "id": "b1-06-g2-d2",
+          "kind": "choice",
+          "prompt": "Don't throw ___! We can recycle it.",
+          "cs": "Nevyhazuj to! Můžeme to recyklovat.",
+          "options": [
+            "it away",
+            "away it",
+            "it out"
+          ],
+          "answer": 0,
+          "explain": "Zájmeno jde doprostřed: throw it away."
+        },
+        {
+          "id": "b1-06-g2-d3",
+          "kind": "fill",
+          "prompt": "We've run out ___ bags.",
+          "cs": "Došly nám tašky.",
+          "answers": [
+            "of"
+          ],
+          "explain": "run out of = dojít (čeho)."
+        },
+        {
+          "id": "b1-06-g2-d4",
+          "kind": "choice",
+          "prompt": "Can you turn the heating ___? It's too hot.",
+          "cs": "Můžeš ztlumit topení? Je moc horko.",
+          "options": [
+            "up",
+            "down",
+            "off"
+          ],
+          "answer": 1,
+          "explain": "turn down = ztlumit, snížit."
+        },
+        {
+          "id": "b1-06-g2-d5",
+          "kind": "fill",
+          "prompt": "I want to find ___ more about solar panels.",
+          "cs": "Chci zjistit víc o solárních panelech.",
+          "answers": [
+            "out"
+          ],
+          "explain": "find out = zjistit."
+        },
+        {
+          "id": "b1-06-g2-d6",
+          "kind": "choice",
+          "prompt": "My neighbour looks ___ my plants when I'm away.",
+          "cs": "Soused se mi stará o květiny, když jsem pryč.",
+          "options": [
+            "after",
+            "for",
+            "at"
+          ],
+          "answer": 0,
+          "explain": "look after = starat se o; look for = hledat; look at = dívat se na."
+        },
+        {
+          "id": "b1-06-g2-d7",
+          "kind": "order",
+          "words": [
+            "last",
+            "eating",
+            "gave",
+            "year",
+            "meat",
+            "up",
+            "She"
+          ],
+          "answer": "She gave up eating meat last year.",
+          "cs": "Loni přestala jíst maso."
+        },
+        {
+          "id": "b1-06-g2-d8",
+          "kind": "order",
+          "words": [
+            "pick",
+            "Could",
+            "please",
+            "it",
+            "you",
+            "up"
+          ],
+          "answer": "Could you pick it up, please?",
+          "cs": "Mohl bys to prosím zvednout?"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "b1-06-r1",
+      "title": "Hana's plastic-free month",
+      "text": "Hana Dvořáková moved from Olomouc to Leeds three years ago. Last spring she read an article about plastic in the oceans and decided to try something new: a month without plastic. ‘At first I thought it would be easy,’ she says. ‘Then I looked around my kitchen. Almost everything was wrapped in plastic – the cheese, the bread, even the bananas.’\nHana didn't give up. She started taking her own bags and boxes to the shops and bought vegetables at the market instead of the supermarket. She found out that a small shop near her flat sells rice, pasta and washing-up liquid by weight, so she could fill her own jars. She also cut down on takeaway coffee and carried a metal cup everywhere.\nNot everything worked. Some things, like medicine, she simply couldn't buy without plastic, and the market was more expensive than the supermarket. ‘I didn't manage it completely,’ she admits, ‘but I threw away much less rubbish than usual. At the end of the month our bin was almost empty.’\nNow Hana often talks about the experiment at work, and two of her colleagues have joined her. ‘You don't have to be perfect,’ she says. ‘Every little helps. If everyone reduces their waste a bit, it really makes a difference.’",
+      "glossary": [
+        {
+          "t": "wrapped",
+          "s": "zabalený"
+        },
+        {
+          "t": "instead of",
+          "s": "místo (čeho)"
+        },
+        {
+          "t": "by weight",
+          "s": "na váhu"
+        },
+        {
+          "t": "washing-up liquid",
+          "s": "prostředek na nádobí"
+        },
+        {
+          "t": "jar",
+          "s": "sklenice (zavařovací)"
+        },
+        {
+          "t": "takeaway coffee",
+          "s": "káva s sebou"
+        },
+        {
+          "t": "admit",
+          "s": "přiznat"
+        },
+        {
+          "t": "join",
+          "s": "přidat se (k někomu)"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why did Hana decide to try a month without plastic?",
+          "options": [
+            "She read an article about plastic in the oceans.",
+            "Her colleagues asked her to.",
+            "Plastic was too expensive."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where could she buy rice and pasta without plastic?",
+          "options": [
+            "At the supermarket",
+            "In a small shop near her flat",
+            "At work"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What was one problem?",
+          "options": [
+            "The market was more expensive.",
+            "The small shop closed.",
+            "Her bin was too full."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does Hana think now?",
+          "options": [
+            "Only perfect people can help.",
+            "Small changes make a difference.",
+            "The experiment was a waste of time."
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Hana Dvořáková se před třemi lety přestěhovala z Olomouce do Leedsu. Loni na jaře si přečetla článek o plastech v oceánech a rozhodla se vyzkoušet něco nového: měsíc bez plastů. „Nejdřív jsem si myslela, že to bude snadné,“ říká. „Pak jsem se rozhlédla po kuchyni. Skoro všechno bylo zabalené v plastu – sýr, chleba, dokonce i banány.“\nHana to nevzdala. Začala nosit do obchodů vlastní tašky a krabičky a zeleninu kupovala na trhu místo v supermarketu. Zjistila, že malý obchod kousek od jejího bytu prodává rýži, těstoviny a prostředek na nádobí na váhu, takže si mohla naplnit vlastní sklenice. Také omezila kávu s sebou a všude nosila kovový hrnek.\nNe všechno se povedlo. Některé věci, třeba léky, bez plastu prostě koupit nemohla, a trh byl dražší než supermarket. „Úplně se mi to nepodařilo,“ přiznává, „ale vyhodila jsem mnohem méně odpadků než obvykle. Na konci měsíce byla naše popelnice skoro prázdná.“\nTeď Hana o svém pokusu často mluví v práci a dvě kolegyně se k ní přidaly. „Nemusíte být dokonalí,“ říká. „Každá maličkost pomůže. Když každý trochu sníží svůj odpad, opravdu to něco změní.“"
+    },
+    {
+      "id": "b1-06-r2",
+      "title": "Notice to residents",
+      "text": "RIVERSIDE COURT – NOTICE TO ALL RESIDENTS\nNew recycling rules from 1 April\nDear residents,\nThe council is changing the way it collects rubbish in our area, so please read this notice carefully.\nFrom 1 April every flat will have three bins: a green bin for glass, cans and plastic bottles, a blue bin for paper and cardboard, and a small brown bin for food waste. Black bags with general rubbish will be picked up only once every two weeks, not every week.\nPlease rinse bottles and cans before you put them in the green bin, and flatten cardboard boxes so that they don't take up too much space. Food waste must go in the brown bin, not down the sink. If you aren't sure where something goes, look at the poster next to the lift or ask the caretaker.\nBins will be collected on Tuesday mornings, so please put them out on Monday evening and take them back in after the collection. Bins that are left on the pavement for days block the path for wheelchairs and prams.\nWe know that change takes time, but these rules will help us to reduce waste and keep our building clean. Thank you for your help.\nMark Doyle\nChair, Riverside Court Residents' Association",
+      "glossary": [
+        {
+          "t": "notice",
+          "s": "oznámení, vyhláška"
+        },
+        {
+          "t": "council",
+          "s": "obecní / městský úřad"
+        },
+        {
+          "t": "cardboard",
+          "s": "lepenka, kartón"
+        },
+        {
+          "t": "rinse",
+          "s": "vypláchnout"
+        },
+        {
+          "t": "flatten",
+          "s": "rozložit, zploštit"
+        },
+        {
+          "t": "take up space",
+          "s": "zabírat místo"
+        },
+        {
+          "t": "caretaker",
+          "s": "správce domu, domovník"
+        },
+        {
+          "t": "pavement",
+          "s": "chodník"
+        },
+        {
+          "t": "pram",
+          "s": "kočárek"
+        }
+      ],
+      "questions": [
+        {
+          "q": "How many bins will each flat have?",
+          "options": [
+            "Two",
+            "Three",
+            "Four"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where should food waste go?",
+          "options": [
+            "Down the sink",
+            "In the brown bin",
+            "In a black bag"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How often will general rubbish be collected?",
+          "options": [
+            "Every week",
+            "Every two weeks",
+            "Every Monday evening"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why shouldn't bins stay on the pavement?",
+          "options": [
+            "They block the path.",
+            "The caretaker doesn't like them.",
+            "The council will take them away."
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "RIVERSIDE COURT – OZNÁMENÍ VŠEM OBYVATELŮM\nNová pravidla třídění od 1. dubna\nVážení obyvatelé,\nměstský úřad mění způsob, jakým se v naší oblasti sváží odpad, přečtěte si proto prosím toto oznámení pozorně.\nOd 1. dubna bude mít každý byt tři popelnice: zelenou na sklo, plechovky a plastové lahve, modrou na papír a kartón a malou hnědou na zbytky jídla. Černé pytle se směsným odpadem se budou odvážet jen jednou za dva týdny, ne každý týden.\nLahve a plechovky prosím před vhozením do zelené popelnice vypláchněte a krabice z kartónu rozložte, aby nezabíraly příliš mnoho místa. Zbytky jídla patří do hnědé popelnice, ne do dřezu. Pokud si nejste jistí, kam co patří, podívejte se na plakát vedle výtahu nebo se zeptejte správce domu.\nPopelnice se budou vyvážet v úterý dopoledne, takže je prosím vystavte v pondělí večer a po vyvezení je zase uklidte. Popelnice, které zůstávají na chodníku celé dny, blokují cestu vozíčkářům a kočárkům.\nVíme, že změna chce čas, ale tato pravidla nám pomohou snížit množství odpadu a udržet náš dům čistý. Děkujeme za pomoc.\nMark Doyle\npředseda sdružení obyvatel Riverside Court"
+    }
+  ],
+  "speaking": [
+    {
+      "id": "b1-06-s1",
+      "task": "Co děláš pro životní prostředí ty a tvoje rodina? Co byste mohli dělat lépe? (6–8 vět)",
+      "useful": [
+        "We recycle …",
+        "I'm trying to cut down on …",
+        "I always switch off …",
+        "I'm worried about …"
+      ],
+      "model": "In our family we recycle paper, glass and plastic, and we've got a compost heap in the garden. I always switch off the lights when I leave a room. I go to work by public transport, but at the weekend we often use the car. I'm trying to cut down on meat and takeaway food. I'm worried about climate change, especially about floods and droughts. We could fly less and buy fewer new clothes. Every little helps."
+    },
+    {
+      "id": "b1-06-s2",
+      "task": "Napiš sousedovi krátkou zprávu: nechává popelnici na chodníku a netřídí odpad. Buď zdvořilý/á. (5–7 vět)",
+      "useful": [
+        "I hope you don't mind me asking …",
+        "Could you take the bin back in …?",
+        "The green bin is for …",
+        "Thanks a lot."
+      ],
+      "model": "Hi Tom, I hope you don't mind me asking, but could you take your bin back in after the collection? It's been on the pavement since Tuesday and people with prams can't get past. Also, just so you know, the green bin is for glass, cans and plastic bottles, and food waste goes in the brown one. There's a poster next to the lift if you need it. Thanks a lot! Jana (flat 4)"
+    },
+    {
+      "id": "b1-06-s3",
+      "task": "Vyjádři názor: Měla by města zakázat auta v centru? Použij aspoň tři slovesa s předložkou (depend on, agree with, worry about …). (6–8 vět)",
+      "useful": [
+        "It depends on …",
+        "I agree with people who …",
+        "Some people worry about …",
+        "In my opinion …"
+      ],
+      "model": "In my opinion, cities should reduce traffic in the centre, but I don't think a total ban is a good idea. It depends on the city and on public transport. I agree with people who say that the air in the centre is terrible. On the other hand, some people worry about older people and families with small children. Shop owners also depend on customers who come by car. Maybe cities could start with car-free Sundays and cheaper buses."
+    }
+  ]
+}

@@ -1,0 +1,1070 @@
+{
+  "id": "a2-10",
+  "level": "A2",
+  "order": 10,
+  "title": {
+    "t": "Na úřadě",
+    "s": "Offices and forms"
+  },
+  "intro": "In this unit you learn to deal with an office: take a number, explain what you need, fill in and sign a form, and ask the clerk to repeat or explain. Grammar: formal address (vykání) and politeness, and někdo / nikdo / nic with double negation.",
+  "items": [
+    {
+      "id": "a2-10-001",
+      "kind": "word",
+      "t": "úřad",
+      "s": "(public) office, authority",
+      "pos": "noun",
+      "g": "m",
+      "forms": "úřad, úřadu",
+      "n": "Masculine inanimate. Na úřadě = at the office.",
+      "ex": {
+        "t": "Zítra musím jít na úřad.",
+        "s": "Tomorrow I have to go to the office."
+      },
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "id": "a2-10-002",
+      "kind": "word",
+      "t": "úředník",
+      "s": "clerk, official",
+      "pos": "noun",
+      "g": "m",
+      "forms": "úředník, úředníka",
+      "n": "Masculine animate. A woman is úřednice.",
+      "ex": {
+        "t": "Úředník mi dal formulář.",
+        "s": "The clerk gave me a form."
+      },
+      "tags": [
+        "office",
+        "people"
+      ]
+    },
+    {
+      "id": "a2-10-003",
+      "kind": "word",
+      "t": "přepážka",
+      "s": "counter, window (in an office)",
+      "pos": "noun",
+      "g": "f",
+      "forms": "přepážka, přepážky",
+      "ex": {
+        "t": "Jděte prosím k přepážce číslo tři.",
+        "s": "Please go to counter number three."
+      },
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "id": "a2-10-004",
+      "kind": "word",
+      "t": "formulář",
+      "s": "form",
+      "pos": "noun",
+      "g": "m",
+      "forms": "formulář, formuláře",
+      "ex": {
+        "t": "Vyplňte prosím tento formulář.",
+        "s": "Please fill in this form."
+      },
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "id": "a2-10-005",
+      "kind": "word",
+      "t": "žádost",
+      "s": "application, request",
+      "pos": "noun",
+      "g": "f",
+      "forms": "žádost, žádosti",
+      "n": "Podat žádost = to submit an application.",
+      "ex": {
+        "t": "Žádost můžete podat i online.",
+        "s": "You can also submit the application online."
+      },
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "id": "a2-10-006",
+      "kind": "word",
+      "t": "doklad",
+      "s": "document, ID; proof",
+      "pos": "noun",
+      "g": "m",
+      "forms": "doklad, dokladu",
+      "n": "Doklad totožnosti = proof of identity. Doklady = papers, documents.",
+      "ex": {
+        "t": "Máte u sebe nějaký doklad?",
+        "s": "Do you have any ID on you?"
+      },
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "id": "a2-10-008",
+      "kind": "word",
+      "t": "pas",
+      "s": "passport",
+      "pos": "noun",
+      "g": "m",
+      "forms": "pas, pasu",
+      "ex": {
+        "t": "Zapomněl jsem doma pas.",
+        "s": "I left my passport at home."
+      },
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "id": "a2-10-009",
+      "kind": "word",
+      "t": "podpis",
+      "s": "signature",
+      "pos": "noun",
+      "g": "m",
+      "forms": "podpis, podpisu",
+      "ex": {
+        "t": "Tady chybí váš podpis.",
+        "s": "Your signature is missing here."
+      },
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "id": "a2-10-010",
+      "kind": "word",
+      "t": "razítko",
+      "s": "stamp",
+      "pos": "noun",
+      "g": "n",
+      "forms": "razítko, razítka",
+      "ex": {
+        "t": "Na formuláři musí být razítko.",
+        "s": "The form has to have a stamp on it."
+      },
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "id": "a2-10-011",
+      "kind": "word",
+      "t": "kopie",
+      "s": "copy",
+      "pos": "noun",
+      "g": "f",
+      "forms": "kopie, kopie",
+      "ex": {
+        "t": "Potřebujeme kopii vašeho pasu.",
+        "s": "We need a copy of your passport."
+      },
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "id": "a2-10-012",
+      "kind": "word",
+      "t": "poplatek",
+      "s": "fee, charge",
+      "pos": "noun",
+      "g": "m",
+      "forms": "poplatek, poplatku",
+      "ex": {
+        "t": "Poplatek zaplatíte u pokladny.",
+        "s": "You pay the fee at the cash desk."
+      },
+      "tags": [
+        "office",
+        "money"
+      ]
+    },
+    {
+      "id": "a2-10-013",
+      "kind": "word",
+      "t": "lhůta",
+      "s": "deadline, time limit",
+      "pos": "noun",
+      "g": "f",
+      "forms": "lhůta, lhůty",
+      "ex": {
+        "t": "Lhůta končí v pátek.",
+        "s": "The deadline is Friday."
+      },
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "id": "a2-10-015",
+      "kind": "word",
+      "t": "příjmení",
+      "s": "surname",
+      "pos": "noun",
+      "g": "n",
+      "forms": "příjmení, příjmení",
+      "n": "Jméno = first name (or name in general).",
+      "ex": {
+        "t": "Jak se píše vaše příjmení?",
+        "s": "How do you spell your surname?"
+      },
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "id": "a2-10-016",
+      "kind": "word",
+      "t": "datum narození",
+      "s": "date of birth",
+      "pos": "noun",
+      "g": "n",
+      "forms": "datum narození, data narození",
+      "ex": {
+        "t": "Sem napište datum narození.",
+        "s": "Write your date of birth here."
+      },
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "id": "a2-10-017",
+      "kind": "word",
+      "t": "adresa",
+      "s": "address",
+      "pos": "noun",
+      "g": "f",
+      "forms": "adresa, adresy",
+      "ex": {
+        "t": "Změnila se vám adresa?",
+        "s": "Has your address changed?"
+      },
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "id": "a2-10-018",
+      "kind": "word",
+      "t": "trvalý pobyt",
+      "s": "permanent residence; registered address",
+      "pos": "noun",
+      "g": "m",
+      "forms": "trvalý pobyt, trvalého pobytu",
+      "ex": {
+        "t": "Kde máte trvalý pobyt?",
+        "s": "Where is your registered address?"
+      },
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "id": "a2-10-019",
+      "kind": "word",
+      "t": "potvrzení",
+      "s": "confirmation, certificate",
+      "pos": "noun",
+      "g": "n",
+      "forms": "potvrzení, potvrzení",
+      "ex": {
+        "t": "Potřebuju potvrzení od zaměstnavatele.",
+        "s": "I need a certificate from my employer."
+      },
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "id": "a2-10-020",
+      "kind": "word",
+      "t": "vyplnit",
+      "s": "to fill in",
+      "pos": "verb",
+      "forms": "vyplnit, vyplním",
+      "n": "Perfective. Imperfective: vyplňovat.",
+      "ex": {
+        "t": "Vyplňte to hůlkovým písmem.",
+        "s": "Fill it in in block capitals."
+      },
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "id": "a2-10-021",
+      "kind": "word",
+      "t": "podepsat",
+      "s": "to sign",
+      "pos": "verb",
+      "forms": "podepsat, podepíšu",
+      "n": "Perfective. Formal 1sg: podepíši. Podepsat se = to sign (your name).",
+      "ex": {
+        "t": "Podepište se prosím tady dole.",
+        "s": "Please sign here at the bottom."
+      },
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "id": "a2-10-022",
+      "kind": "word",
+      "t": "podat",
+      "s": "to submit, to hand in",
+      "pos": "verb",
+      "forms": "podat, podám",
+      "n": "Perfective. Also 'to pass': Podej mi sůl.",
+      "ex": {
+        "t": "Kde můžu podat žádost?",
+        "s": "Where can I submit the application?"
+      },
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "id": "a2-10-023",
+      "kind": "word",
+      "t": "vyřídit",
+      "s": "to deal with, to sort out",
+      "pos": "verb",
+      "forms": "vyřídit, vyřídím",
+      "n": "Perfective. Very common for paperwork: vyřídit žádost.",
+      "ex": {
+        "t": "Úřednice to vyřídila za pět minut.",
+        "s": "The clerk sorted it out in five minutes."
+      },
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "id": "a2-10-024",
+      "kind": "word",
+      "t": "platný",
+      "s": "valid",
+      "pos": "adj",
+      "forms": "platný, platná, platné",
+      "ex": {
+        "t": "Váš pas už není platný.",
+        "s": "Your passport is no longer valid."
+      },
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "id": "a2-10-025",
+      "kind": "word",
+      "t": "povinný",
+      "s": "compulsory, required",
+      "pos": "adj",
+      "forms": "povinný, povinná, povinné",
+      "ex": {
+        "t": "Toto pole je povinné.",
+        "s": "This field is required."
+      },
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "id": "a2-10-026",
+      "kind": "word",
+      "t": "pořadové číslo",
+      "s": "queue number, ticket number",
+      "pos": "noun",
+      "g": "n",
+      "forms": "pořadové číslo, pořadového čísla",
+      "n": "Many offices have a machine that gives you a number; then you wait until it appears on the screen.",
+      "ex": {
+        "t": "Vezměte si prosím pořadové číslo.",
+        "s": "Please take a number."
+      },
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "id": "a2-10-027",
+      "kind": "phrase",
+      "t": "Kdo je na řadě?",
+      "s": "Who's next?",
+      "pos": "phrase",
+      "n": "Být na řadě = to be next, to be your turn.",
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "id": "a2-10-028",
+      "kind": "phrase",
+      "t": "Promiňte, že ruším.",
+      "s": "Sorry to bother you.",
+      "pos": "phrase",
+      "tags": [
+        "politeness"
+      ]
+    },
+    {
+      "id": "a2-10-029",
+      "kind": "phrase",
+      "t": "Mohl byste mi pomoct s tímhle formulářem?",
+      "s": "Could you help me with this form?",
+      "pos": "phrase",
+      "n": "To a woman: Mohla byste …?",
+      "tags": [
+        "office",
+        "politeness"
+      ]
+    },
+    {
+      "id": "a2-10-030",
+      "kind": "phrase",
+      "t": "Můžete to zopakovat, prosím?",
+      "s": "Could you repeat that, please?",
+      "pos": "phrase",
+      "tags": [
+        "politeness"
+      ]
+    },
+    {
+      "id": "a2-10-031",
+      "kind": "phrase",
+      "t": "Mluvte prosím pomaleji.",
+      "s": "Please speak more slowly.",
+      "pos": "phrase",
+      "tags": [
+        "politeness"
+      ]
+    },
+    {
+      "id": "a2-10-032",
+      "kind": "phrase",
+      "t": "Nerozumím tomu.",
+      "s": "I don't understand (it).",
+      "pos": "phrase",
+      "tags": [
+        "politeness"
+      ]
+    },
+    {
+      "id": "a2-10-033",
+      "kind": "phrase",
+      "t": "Co mám vyplnit tady?",
+      "s": "What should I fill in here?",
+      "pos": "phrase",
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "id": "a2-10-034",
+      "kind": "phrase",
+      "t": "Kde se mám podepsat?",
+      "s": "Where should I sign?",
+      "pos": "phrase",
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "id": "a2-10-035",
+      "kind": "phrase",
+      "t": "Je to všechno?",
+      "s": "Is that everything?",
+      "pos": "phrase",
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "id": "a2-10-036",
+      "kind": "phrase",
+      "t": "Kdy to bude hotové?",
+      "s": "When will it be ready?",
+      "pos": "phrase",
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "id": "a2-10-037",
+      "kind": "phrase",
+      "t": "Přijďte prosím zítra.",
+      "s": "Please come back tomorrow.",
+      "pos": "phrase",
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "id": "a2-10-038",
+      "kind": "phrase",
+      "t": "Bohužel to nejde.",
+      "s": "Unfortunately that's not possible.",
+      "pos": "phrase",
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "id": "a2-10-039",
+      "kind": "phrase",
+      "t": "Ještě chybí razítko.",
+      "s": "A stamp is still missing.",
+      "pos": "phrase",
+      "tags": [
+        "office"
+      ]
+    },
+    {
+      "id": "a2-10-040",
+      "kind": "phrase",
+      "t": "Můžeme si tykat?",
+      "s": "Shall we use 'ty'? (Shall we be less formal?)",
+      "pos": "phrase",
+      "n": "Tykat = to say ty to someone; vykat = to say vy.",
+      "tags": [
+        "politeness"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a2-10-g1",
+      "title": "Vykání and politeness",
+      "body": [
+        {
+          "p": "Czech has two words for 'you'. **ty** is for family, friends, children and people who offered it to you. **vy** is for everyone else, and always in offices, shops and with strangers. This is called **vykání** (using vy); using ty is **tykání**."
+        },
+        {
+          "p": "With vy you use the 2nd person plural verb: **Máte** čas? But when you speak to **one** person, the -l form and adjectives stay **singular** and show that person's gender: **Byl jste** tam? (to a man), **Byla jste** tam? (to a woman); **Mohl byste / Mohla byste** …?"
+        },
+        {
+          "table": [
+            [
+              "",
+              "ty",
+              "vy (formal, one person)"
+            ],
+            [
+              "present",
+              "Máš čas?",
+              "Máte čas?"
+            ],
+            [
+              "past",
+              "Byl jsi tam?",
+              "Byl jste tam? / Byla jste tam?"
+            ],
+            [
+              "conditional",
+              "Mohl bys …?",
+              "Mohl byste …? / Mohla byste …?"
+            ],
+            [
+              "imperative",
+              "Podepiš to.",
+              "Podepište to."
+            ],
+            [
+              "possessive",
+              "tvůj pas",
+              "váš pas"
+            ]
+          ]
+        },
+        {
+          "p": "To address someone, use **pane** + surname in the vocative for a man (pane Nováku, pane Svobodo) and **paní** + surname for a woman (paní Nováková). With titles: pane doktore, paní doktorko."
+        },
+        {
+          "ex": [
+            [
+              "Dobrý den, paní Malá. Máte chvilku?",
+              "Good morning, Mrs Malá. Do you have a moment?"
+            ],
+            [
+              "Promiňte, mohla byste mi pomoct?",
+              "Excuse me, could you help me? (to a woman)"
+            ],
+            [
+              "Vyplnil jste už ten formulář?",
+              "Have you filled in the form yet? (to a man)"
+            ],
+            [
+              "Chtěla bych podat žádost.",
+              "I'd like to submit an application. (a woman speaking)"
+            ]
+          ]
+        },
+        {
+          "tip": "Don't switch to ty until it is offered: **Můžeme si tykat?** Usually the older person or the one in the higher position offers it. Polite softeners: **prosím, promiňte, chtěl/a bych, mohl/a byste**."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-10-g1-d1",
+          "kind": "choice",
+          "prompt": "Paní Malá, ___ byste mi pomoct?",
+          "cs": "Mrs Malá, could you help me?",
+          "options": [
+            "mohla",
+            "mohl",
+            "mohli"
+          ],
+          "answer": 0,
+          "explain": "Formal to one woman: mohla byste."
+        },
+        {
+          "id": "a2-10-g1-d2",
+          "kind": "fill",
+          "prompt": "Pane Svobodo, ___ jste už ten formulář? (vyplnit)",
+          "cs": "Mr Svoboda, have you filled in the form yet?",
+          "answers": [
+            "vyplnil"
+          ],
+          "explain": "Formal to one man: singular -l form + jste: vyplnil jste."
+        },
+        {
+          "id": "a2-10-g1-d3",
+          "kind": "choice",
+          "prompt": "Dobrý den, ___ chvilku čas?",
+          "cs": "Hello, do you have a moment? (formal)",
+          "options": [
+            "máte",
+            "máš",
+            "mají"
+          ],
+          "answer": 0,
+          "explain": "Vy + 2nd person plural: máte."
+        },
+        {
+          "id": "a2-10-g1-d4",
+          "kind": "fill",
+          "prompt": "___ se prosím tady dole. (podepsat, formal)",
+          "cs": "Please sign here at the bottom.",
+          "answers": [
+            "podepište",
+            "Podepište"
+          ],
+          "explain": "Formal imperative: podepište."
+        },
+        {
+          "id": "a2-10-g1-d5",
+          "kind": "order",
+          "words": [
+            "byste",
+            "Mohl",
+            "to",
+            "zopakovat",
+            "prosím"
+          ],
+          "answer": "Mohl byste to zopakovat, prosím?",
+          "cs": "Could you repeat that, please?"
+        },
+        {
+          "id": "a2-10-g1-d6",
+          "kind": "choice",
+          "prompt": "Dobrý den, ___ Nováku.",
+          "cs": "Good morning, Mr Novák.",
+          "options": [
+            "pane",
+            "pan",
+            "paní"
+          ],
+          "answer": 0,
+          "explain": "Addressing a man: vocative pane + vocative surname (Nováku)."
+        },
+        {
+          "id": "a2-10-g1-d7",
+          "kind": "order",
+          "words": [
+            "Chtěla",
+            "bych",
+            "žádost",
+            "podat"
+          ],
+          "answer": "Chtěla bych podat žádost.",
+          "cs": "I'd like to submit an application."
+        },
+        {
+          "id": "a2-10-g1-d8",
+          "kind": "fill",
+          "prompt": "Kde máte ___ pas? (your, formal)",
+          "cs": "Where is your passport?",
+          "answers": [
+            "váš"
+          ],
+          "explain": "Formal 'your': váš (tvůj is informal)."
+        }
+      ]
+    },
+    {
+      "id": "a2-10-g2",
+      "title": "někdo / nikdo / nic and double negation",
+      "body": [
+        {
+          "p": "Words with **ně-** mean 'some-' (and 'any-' in questions). Words with **ni-** mean 'no-'. For 'every-' Czech uses separate words."
+        },
+        {
+          "table": [
+            [
+              "",
+              "some- / any- (?)",
+              "no- (+ ne- verb)",
+              "every-"
+            ],
+            [
+              "person",
+              "někdo",
+              "nikdo",
+              "každý, všichni"
+            ],
+            [
+              "thing",
+              "něco",
+              "nic",
+              "všechno"
+            ],
+            [
+              "place",
+              "někde",
+              "nikde",
+              "všude"
+            ],
+            [
+              "time",
+              "někdy",
+              "nikdy",
+              "vždycky"
+            ],
+            [
+              "kind",
+              "nějaký",
+              "žádný",
+              "každý"
+            ]
+          ]
+        },
+        {
+          "p": "**Double negation:** a ni- word always needs a **negative verb** too. 'Nobody came' is **Nikdo nepřišel** (literally 'nobody didn't come'). 'I know nothing' is **Nic nevím**. Several ni- words can stand together: **Nikdo nikdy nic neřekl.** = Nobody ever said anything."
+        },
+        {
+          "ex": [
+            [
+              "Je tu někdo?",
+              "Is anybody here?"
+            ],
+            [
+              "Nikdo tu nic neví.",
+              "Nobody here knows anything."
+            ],
+            [
+              "Nikdy jsem tu nebyl.",
+              "I've never been here."
+            ],
+            [
+              "Nemám žádný doklad.",
+              "I don't have any ID."
+            ],
+            [
+              "Všichni čekají už hodinu.",
+              "Everybody has been waiting for an hour."
+            ]
+          ]
+        },
+        {
+          "tip": "In English two negatives cancel out; in Czech they don't, they add up. 'I don't have anything' and 'I have nothing' are both **Nemám nic**."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-10-g2-d1",
+          "kind": "choice",
+          "prompt": "Na úřadě ___ nebyl.",
+          "cs": "There was nobody at the office.",
+          "options": [
+            "nikdo",
+            "někdo",
+            "každý"
+          ],
+          "answer": 0,
+          "explain": "Nobody = nikdo, with a negative verb (nebyl)."
+        },
+        {
+          "id": "a2-10-g2-d2",
+          "kind": "fill",
+          "prompt": "Nic ___. (vědět, I)",
+          "cs": "I don't know anything.",
+          "answers": [
+            "nevím"
+          ],
+          "explain": "Double negation: nic + nevím."
+        },
+        {
+          "id": "a2-10-g2-d3",
+          "kind": "choice",
+          "prompt": "Máte ještě ___ dotaz?",
+          "cs": "Do you have any other question?",
+          "options": [
+            "nějaký",
+            "žádný",
+            "nic"
+          ],
+          "answer": 0,
+          "explain": "'Any' in a question = ně-: nějaký."
+        },
+        {
+          "id": "a2-10-g2-d4",
+          "kind": "fill",
+          "prompt": "Nikdy jsem ___ na tomhle úřadě. (být)",
+          "cs": "I've never been to this office.",
+          "answers": [
+            "nebyl",
+            "nebyla"
+          ],
+          "explain": "Nikdy + negative verb: nebyl / nebyla."
+        },
+        {
+          "id": "a2-10-g2-d5",
+          "kind": "order",
+          "words": [
+            "Nemám",
+            "doklad",
+            "žádný"
+          ],
+          "answer": "Nemám žádný doklad.",
+          "cs": "I don't have any ID."
+        },
+        {
+          "id": "a2-10-g2-d6",
+          "kind": "choice",
+          "prompt": "___ tu čekají už dvě hodiny.",
+          "cs": "Everybody has been waiting here for two hours.",
+          "options": [
+            "Všichni",
+            "Nikdo",
+            "Někdo"
+          ],
+          "answer": 0,
+          "explain": "Everybody = všichni (plural verb: čekají)."
+        },
+        {
+          "id": "a2-10-g2-d7",
+          "kind": "order",
+          "words": [
+            "Nikdo",
+            "mi",
+            "nic",
+            "neřekl"
+          ],
+          "answer": "Nikdo mi nic neřekl.",
+          "cs": "Nobody told me anything."
+        },
+        {
+          "id": "a2-10-g2-d8",
+          "kind": "fill",
+          "prompt": "Nezapomněl jste ___?",
+          "cs": "Haven't you forgotten something?",
+          "answers": [
+            "něco"
+          ],
+          "explain": "Something = něco."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a2-10-r1",
+      "title": "Změna adresy",
+      "text": "A: Číslo dvacet tři, prosím. Dobrý den, to jste vy?\nB: Ano, to jsem já.\nA: Pojďte dál. Co potřebujete?\nB: Dobrý den. Před měsícem jsem se přestěhoval a potřebuju změnit adresu.\nA: Dobře. Máte s sebou doklad totožnosti a nájemní smlouvu?\nB: Ano, tady jsou.\nA: Děkuju. Vyplňte prosím tento formulář. Pište hůlkovým písmem.\nB: Promiňte, nerozumím. Co je hůlkové písmo?\nA: Velká tiskací písmena, takhle. A tady dole se podepište.\nB: Aha, už rozumím. Musím něco zaplatit?\nA: Ano, poplatek zaplatíte u pokladny vedle.\nB: A kdy to bude hotové?\nA: Hned. Tady máte potvrzení. Nic dalšího nepotřebujete.\nB: Výborně. Děkuju moc, na shledanou.",
+      "glossary": [
+        {
+          "t": "pojďte dál",
+          "s": "come in"
+        },
+        {
+          "t": "přestěhovat se",
+          "s": "to move (house)"
+        },
+        {
+          "t": "nájemní smlouva",
+          "s": "rental agreement, lease"
+        },
+        {
+          "t": "hůlkové písmo",
+          "s": "block capitals"
+        },
+        {
+          "t": "tiskací písmena",
+          "s": "printed letters"
+        },
+        {
+          "t": "hned",
+          "s": "right away"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Proč je B na úřadě?",
+          "options": [
+            "Potřebuje nový pas",
+            "Potřebuje změnit adresu",
+            "Chce se oženit"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Čemu B nerozumí?",
+          "options": [
+            "Co je hůlkové písmo",
+            "Kde je pokladna",
+            "Co je pas"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kde zaplatí poplatek?",
+          "options": [
+            "U pokladny vedle",
+            "Na poště",
+            "Nikde"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Co dostane na konci?",
+          "options": [
+            "Potvrzení",
+            "Nový pas",
+            "Pořadové číslo"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "A: Number twenty-three, please. Hello, is that you?\nB: Yes, that's me.\nA: Come in. What do you need?\nB: Hello. I moved a month ago and I need to change my address.\nA: All right. Do you have proof of identity and your rental agreement with you?\nB: Yes, here they are.\nA: Thank you. Please fill in this form. Write in block capitals.\nB: Sorry, I don't understand. What are block capitals?\nA: Big printed letters, like this. And sign here at the bottom.\nB: Oh, now I understand. Do I have to pay anything?\nA: Yes, you pay the fee at the cash desk next door.\nB: And when will it be ready?\nA: Right away. Here is your confirmation. You don't need anything else.\nB: Great. Thank you very much, goodbye."
+    },
+    {
+      "id": "a2-10-r2",
+      "title": "Špatné číslo",
+      "text": "Ben je z Irska a pracuje v Ostravě. Minulý týden musel jít na úřad kvůli jednomu potvrzení. Ráno si vzal pořadové číslo a sedl si do čekárny. Před ním bylo dvacet lidí. Čekal skoro hodinu, ale jeho číslo se na obrazovce pořád neukazovalo. Nakonec se zeptal paní, která seděla vedle: „Promiňte, nevíte, proč nikdo nevolá moje číslo?“ Paní se podívala na jeho lístek a usmála se: „Máte číslo pro jinou přepážku. Tady všichni čekáme na pasy.“ Ben byl naštvaný, protože mu to nikdo neřekl. Musel si vzít nové číslo a čekat znovu. Úřednice byla ale moc milá a všechno vyřídila za pět minut. „Příště si nejdřív přečtu, co je na lístku,“ říká Ben se smíchem.",
+      "glossary": [
+        {
+          "t": "kvůli",
+          "s": "because of, for"
+        },
+        {
+          "t": "obrazovka",
+          "s": "screen"
+        },
+        {
+          "t": "ukazovat se",
+          "s": "to appear, to show"
+        },
+        {
+          "t": "lístek",
+          "s": "ticket, slip"
+        },
+        {
+          "t": "znovu",
+          "s": "again"
+        },
+        {
+          "t": "se smíchem",
+          "s": "laughing"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kde pracuje Ben?",
+          "options": [
+            "V Ostravě",
+            "V Praze",
+            "V Irsku"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Proč jeho číslo nikdo nevolal?",
+          "options": [
+            "Bylo pro jinou přepážku",
+            "Úřad byl zavřený",
+            "Ztratil lístek"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Jak dlouho to úřednici trvalo?",
+          "options": [
+            "Hodinu",
+            "Pět minut",
+            "Celý den"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Co udělá Ben příště?",
+          "options": [
+            "Nejdřív si přečte, co je na lístku",
+            "Půjde na poštu",
+            "Nepůjde na úřad"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "Ben is from Ireland and works in Ostrava. Last week he had to go to the office for a certificate. In the morning he took a number and sat down in the waiting room. There were twenty people in front of him. He waited almost an hour, but his number still didn't appear on the screen. In the end he asked the woman sitting next to him: \"Excuse me, do you know why nobody is calling my number?\" The woman looked at his ticket and smiled: \"You have a number for a different counter. Here we're all waiting for passports.\" Ben was annoyed because nobody had told him. He had to take a new number and wait again. But the clerk was very nice and sorted everything out in five minutes. \"Next time I'll read what's on the ticket first,\" says Ben, laughing."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a2-10-s1",
+      "task": "At an office counter: greet the clerk politely, say what you need and ask what you have to fill in and sign. Use vy. (4–5 sentences)",
+      "useful": [
+        "Dobrý den, chtěl/a bych …",
+        "Potřebuju …",
+        "Co mám vyplnit?",
+        "Kde se mám podepsat?",
+        "Musím něco zaplatit?"
+      ],
+      "model": "Dobrý den. Chtěla bych podat žádost o potvrzení. Tady je můj pas. Co mám vyplnit? A kde se mám podepsat? Kdy to bude hotové?"
+    },
+    {
+      "id": "a2-10-s2",
+      "task": "You don't understand the clerk. Politely ask them to repeat, to speak more slowly and to explain one word. (3–4 sentences)",
+      "useful": [
+        "Promiňte, nerozumím.",
+        "Můžete to zopakovat, prosím?",
+        "Mluvte prosím pomaleji.",
+        "Co znamená …?"
+      ],
+      "model": "Promiňte, nerozumím. Můžete to prosím zopakovat? Mluvte prosím trochu pomaleji, česky se teprve učím. A co znamená slovo „lhůta“?"
+    },
+    {
+      "id": "a2-10-s3",
+      "task": "Tell about a time when something went wrong with paperwork or at an office. Use nikdo, nic, nikdy. (4–5 sentences)",
+      "useful": [
+        "Musel/a jsem jít na …",
+        "Nikdo mi neřekl, že …",
+        "Neměl/a jsem žádný …",
+        "Nikdy jsem …",
+        "Nakonec …"
+      ],
+      "model": "Loni jsem musel jít na úřad kvůli adrese. Čekal jsem dvě hodiny, ale nikdo mi nic nevysvětlil. Pak mi úřednice řekla, že nemám žádné potvrzení. Nikdo mi neřekl, že ho potřebuju. Nakonec jsem musel přijít znovu."
+    }
+  ]
+}

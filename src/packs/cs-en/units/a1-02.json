@@ -1,0 +1,1164 @@
+{
+  "id": "a1-02",
+  "level": "A1",
+  "order": 2,
+  "title": {
+    "t": "Numbers, time and the calendar",
+    "s": "Čísla, čas a kalendář"
+  },
+  "intro": "Naučíš se čísla, říct, kolik je hodin, a dny v týdnu. Pozor na anglické „půl“ – počítá se od minulé hodiny, ne od příští jako v češtině.",
+  "items": [
+    {
+      "id": "a1-02-001",
+      "kind": "word",
+      "t": "zero",
+      "s": "nula",
+      "pos": "num",
+      "n": "V telefonních číslech se 0 často čte jako oh [əʊ].",
+      "ex": {
+        "t": "Zero plus five is five.",
+        "s": "Nula plus pět je pět."
+      },
+      "tags": [
+        "number"
+      ]
+    },
+    {
+      "id": "a1-02-002",
+      "kind": "word",
+      "t": "one",
+      "s": "jeden, jedna, jedno",
+      "pos": "num",
+      "ex": {
+        "t": "One coffee, please.",
+        "s": "Jednu kávu, prosím."
+      },
+      "tags": [
+        "number"
+      ]
+    },
+    {
+      "id": "a1-02-003",
+      "kind": "word",
+      "t": "two",
+      "s": "dva, dvě",
+      "pos": "num",
+      "ex": {
+        "t": "Two teas, please.",
+        "s": "Dva čaje, prosím."
+      },
+      "tags": [
+        "number"
+      ]
+    },
+    {
+      "id": "a1-02-004",
+      "kind": "word",
+      "t": "three",
+      "s": "tři",
+      "pos": "num",
+      "n": "th [θ]: špička jazyka mezi zuby – ne [f] ani [t].",
+      "ex": {
+        "t": "It's three o'clock.",
+        "s": "Jsou tři hodiny."
+      },
+      "tags": [
+        "number"
+      ]
+    },
+    {
+      "id": "a1-02-005",
+      "kind": "word",
+      "t": "four",
+      "s": "čtyři",
+      "pos": "num",
+      "ex": {
+        "t": "I work four days a week.",
+        "s": "Pracuji čtyři dny v týdnu."
+      },
+      "tags": [
+        "number"
+      ]
+    },
+    {
+      "id": "a1-02-006",
+      "kind": "word",
+      "t": "five",
+      "s": "pět",
+      "pos": "num",
+      "ex": {
+        "t": "Five minutes, please!",
+        "s": "Pět minut, prosím!"
+      },
+      "tags": [
+        "number"
+      ]
+    },
+    {
+      "id": "a1-02-007",
+      "kind": "word",
+      "t": "six",
+      "s": "šest",
+      "pos": "num",
+      "ex": {
+        "t": "The shop is open until six.",
+        "s": "Obchod má otevřeno do šesti."
+      },
+      "tags": [
+        "number"
+      ]
+    },
+    {
+      "id": "a1-02-008",
+      "kind": "word",
+      "t": "seven",
+      "s": "sedm",
+      "pos": "num",
+      "ex": {
+        "t": "The train is at seven.",
+        "s": "Vlak jede v sedm."
+      },
+      "tags": [
+        "number"
+      ]
+    },
+    {
+      "id": "a1-02-009",
+      "kind": "word",
+      "t": "eight",
+      "s": "osm",
+      "pos": "num",
+      "n": "Vyslovuje se [eɪt], gh se nečte.",
+      "ex": {
+        "t": "I'm at work at eight.",
+        "s": "V osm jsem v práci."
+      },
+      "tags": [
+        "number"
+      ]
+    },
+    {
+      "id": "a1-02-010",
+      "kind": "word",
+      "t": "nine",
+      "s": "devět",
+      "pos": "num",
+      "ex": {
+        "t": "Bus number nine, please.",
+        "s": "Autobus číslo devět, prosím."
+      },
+      "tags": [
+        "number"
+      ]
+    },
+    {
+      "id": "a1-02-011",
+      "kind": "word",
+      "t": "ten",
+      "s": "deset",
+      "pos": "num",
+      "ex": {
+        "t": "It's ten pounds.",
+        "s": "Stojí to deset liber."
+      },
+      "tags": [
+        "number"
+      ]
+    },
+    {
+      "id": "a1-02-012",
+      "kind": "word",
+      "t": "eleven",
+      "s": "jedenáct",
+      "pos": "num",
+      "ex": {
+        "t": "It's eleven o'clock.",
+        "s": "Je jedenáct hodin."
+      },
+      "tags": [
+        "number"
+      ]
+    },
+    {
+      "id": "a1-02-013",
+      "kind": "word",
+      "t": "twelve",
+      "s": "dvanáct",
+      "pos": "num",
+      "ex": {
+        "t": "Twelve eggs, please.",
+        "s": "Dvanáct vajec, prosím."
+      },
+      "tags": [
+        "number"
+      ]
+    },
+    {
+      "id": "a1-02-014",
+      "kind": "word",
+      "t": "fifteen",
+      "s": "patnáct",
+      "pos": "num",
+      "n": "Přízvuk: fifTEEN (15) × FIFty (50). Při poslechu cen a časů na to dej pozor.",
+      "ex": {
+        "t": "The bus is fifteen minutes late.",
+        "s": "Autobus má patnáct minut zpoždění."
+      },
+      "tags": [
+        "number"
+      ]
+    },
+    {
+      "id": "a1-02-015",
+      "kind": "word",
+      "t": "twenty",
+      "s": "dvacet",
+      "pos": "num",
+      "ex": {
+        "t": "Twenty pounds, please.",
+        "s": "Dvacet liber, prosím."
+      },
+      "tags": [
+        "number"
+      ]
+    },
+    {
+      "id": "a1-02-016",
+      "kind": "word",
+      "t": "twenty-one",
+      "s": "dvacet jedna, jednadvacet",
+      "pos": "num",
+      "alt": [
+        "twenty one"
+      ],
+      "n": "Vždy nejdřív desítky, pak jednotky, spojené pomlčkou – nikdy „one-and-twenty“.",
+      "ex": {
+        "t": "Bus twenty-one goes to the city centre.",
+        "s": "Autobus jednadvacet jede do centra."
+      },
+      "tags": [
+        "number"
+      ]
+    },
+    {
+      "id": "a1-02-017",
+      "kind": "word",
+      "t": "fifty",
+      "s": "padesát",
+      "pos": "num",
+      "ex": {
+        "t": "It's fifty pence.",
+        "s": "Stojí to padesát pencí."
+      },
+      "tags": [
+        "number"
+      ]
+    },
+    {
+      "id": "a1-02-018",
+      "kind": "word",
+      "t": "a hundred",
+      "s": "sto",
+      "pos": "num",
+      "alt": [
+        "one hundred",
+        "hundred"
+      ],
+      "n": "Vždy s a nebo one. 120 = a hundred and twenty – britská angličtina vkládá and.",
+      "ex": {
+        "t": "A hundred pounds? That's expensive!",
+        "s": "Sto liber? To je drahé!"
+      },
+      "tags": [
+        "number"
+      ]
+    },
+    {
+      "id": "a1-02-019",
+      "kind": "phrase",
+      "t": "What time is it?",
+      "s": "Kolik je hodin?",
+      "pos": "phrase",
+      "alt": [
+        "What's the time?",
+        "What is the time?"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-02-020",
+      "kind": "phrase",
+      "t": "It's five o'clock.",
+      "s": "Je pět hodin.",
+      "pos": "phrase",
+      "alt": [
+        "It is five o'clock.",
+        "It's five."
+      ],
+      "n": "O'clock jen u celých hodin: It's five o'clock, ale It's five twenty.",
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-02-021",
+      "kind": "phrase",
+      "t": "half past",
+      "s": "půl (… hodiny)",
+      "pos": "phrase",
+      "n": "Pozor: half past two = 2:30, tedy česky půl třetí! Angličtina počítá od minulé hodiny.",
+      "ex": {
+        "t": "It's half past seven.",
+        "s": "Je půl osmé."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-02-022",
+      "kind": "word",
+      "t": "quarter",
+      "s": "čtvrt, čtvrtina",
+      "pos": "noun",
+      "n": "A quarter past six = 6:15 (čtvrt na sedm), a quarter to six = 5:45 (tři čtvrtě na šest).",
+      "ex": {
+        "t": "It's a quarter past nine.",
+        "s": "Je čtvrt na deset."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-02-023",
+      "kind": "word",
+      "t": "hour",
+      "s": "hodina (60 minut)",
+      "pos": "noun",
+      "n": "H se nevyslovuje: an hour [aʊə]. Hodiny na stěně jsou clock, na ruce watch.",
+      "ex": {
+        "t": "The film is two hours long.",
+        "s": "Film trvá dvě hodiny."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-02-024",
+      "kind": "word",
+      "t": "minute",
+      "s": "minuta",
+      "pos": "noun",
+      "ex": {
+        "t": "Wait a minute, please.",
+        "s": "Počkejte minutku, prosím."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-02-025",
+      "kind": "phrase",
+      "t": "What time is the train?",
+      "s": "V kolik jede vlak?",
+      "pos": "phrase",
+      "alt": [
+        "When is the train?"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-02-026",
+      "kind": "phrase",
+      "t": "When does the shop close?",
+      "s": "Kdy zavírá obchod?",
+      "pos": "phrase",
+      "alt": [
+        "What time does the shop close?"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-02-027",
+      "kind": "word",
+      "t": "Monday",
+      "s": "pondělí",
+      "pos": "noun",
+      "n": "Dny v týdnu se píšou s velkým písmenem.",
+      "ex": {
+        "t": "See you on Monday!",
+        "s": "Uvidíme se v pondělí!"
+      },
+      "tags": [
+        "day"
+      ]
+    },
+    {
+      "id": "a1-02-028",
+      "kind": "word",
+      "t": "Tuesday",
+      "s": "úterý",
+      "pos": "noun",
+      "ex": {
+        "t": "My English class is on Tuesday.",
+        "s": "Kurz angličtiny mám v úterý."
+      },
+      "tags": [
+        "day"
+      ]
+    },
+    {
+      "id": "a1-02-029",
+      "kind": "word",
+      "t": "Wednesday",
+      "s": "středa",
+      "pos": "noun",
+      "n": "Vyslovuje se [ˈwenzdeɪ] – první d se nečte.",
+      "ex": {
+        "t": "Today is Wednesday.",
+        "s": "Dnes je středa."
+      },
+      "tags": [
+        "day"
+      ]
+    },
+    {
+      "id": "a1-02-030",
+      "kind": "word",
+      "t": "Thursday",
+      "s": "čtvrtek",
+      "pos": "noun",
+      "ex": {
+        "t": "The market is on Thursday.",
+        "s": "Trh je ve čtvrtek."
+      },
+      "tags": [
+        "day"
+      ]
+    },
+    {
+      "id": "a1-02-031",
+      "kind": "word",
+      "t": "Friday",
+      "s": "pátek",
+      "pos": "noun",
+      "ex": {
+        "t": "On Friday I'm at home.",
+        "s": "V pátek jsem doma."
+      },
+      "tags": [
+        "day"
+      ]
+    },
+    {
+      "id": "a1-02-032",
+      "kind": "word",
+      "t": "Saturday",
+      "s": "sobota",
+      "pos": "noun",
+      "ex": {
+        "t": "Are you free on Saturday?",
+        "s": "Máš v sobotu čas?"
+      },
+      "tags": [
+        "day"
+      ]
+    },
+    {
+      "id": "a1-02-033",
+      "kind": "word",
+      "t": "Sunday",
+      "s": "neděle",
+      "pos": "noun",
+      "ex": {
+        "t": "The shop is closed on Sunday.",
+        "s": "V neděli je obchod zavřený."
+      },
+      "tags": [
+        "day"
+      ]
+    },
+    {
+      "id": "a1-02-034",
+      "kind": "word",
+      "t": "day",
+      "s": "den",
+      "pos": "noun",
+      "ex": {
+        "t": "Have a nice day!",
+        "s": "Hezký den!"
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-02-035",
+      "kind": "word",
+      "t": "week",
+      "s": "týden",
+      "pos": "noun",
+      "ex": {
+        "t": "I'm in London for a week.",
+        "s": "Jsem v Londýně na týden."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-02-036",
+      "kind": "word",
+      "t": "weekend",
+      "s": "víkend",
+      "pos": "noun",
+      "n": "Britsky at the weekend, americky on the weekend.",
+      "ex": {
+        "t": "What are your plans for the weekend?",
+        "s": "Jaké máš plány na víkend?"
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-02-037",
+      "kind": "word",
+      "t": "month",
+      "s": "měsíc",
+      "pos": "noun",
+      "n": "Na konci th [θ]. Měsíc na obloze je moon.",
+      "ex": {
+        "t": "I'm here for a month.",
+        "s": "Jsem tu na měsíc."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-02-038",
+      "kind": "word",
+      "t": "year",
+      "s": "rok",
+      "pos": "noun",
+      "ex": {
+        "t": "Happy New Year!",
+        "s": "Šťastný nový rok!"
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-02-039",
+      "kind": "word",
+      "t": "today",
+      "s": "dnes",
+      "pos": "adv",
+      "ex": {
+        "t": "I'm at home today.",
+        "s": "Dnes jsem doma."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-02-040",
+      "kind": "word",
+      "t": "tomorrow",
+      "s": "zítra",
+      "pos": "adv",
+      "ex": {
+        "t": "See you tomorrow!",
+        "s": "Uvidíme se zítra!"
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-02-041",
+      "kind": "word",
+      "t": "yesterday",
+      "s": "včera",
+      "pos": "adv",
+      "ex": {
+        "t": "Yesterday was Sunday.",
+        "s": "Včera byla neděle."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-02-042",
+      "kind": "phrase",
+      "t": "What day is it today?",
+      "s": "Jaký je dnes den?",
+      "pos": "phrase",
+      "alt": [
+        "What day is today?"
+      ],
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a1-02-043",
+      "kind": "phrase",
+      "t": "every day",
+      "s": "každý den",
+      "pos": "phrase",
+      "ex": {
+        "t": "I speak English every day.",
+        "s": "Mluvím anglicky každý den."
+      },
+      "tags": [
+        "time"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a1-02-g1",
+      "title": "Množné číslo podstatných jmen",
+      "body": [
+        {
+          "p": "Většina anglických podstatných jmen tvoří množné číslo koncovkou **-s**: a day → two days, a week → three weeks. Na rozdíl od češtiny se podstatné jméno po číslovce nemění podle počtu: **two pounds, five pounds, twenty pounds** (žádné „dvě libry / pět liber“)."
+        },
+        {
+          "table": [
+            [
+              "pravidlo",
+              "příklad"
+            ],
+            [
+              "většina slov: -s",
+              "minute → minutes, day → days"
+            ],
+            [
+              "po s, x, ch, sh: -es",
+              "bus → buses, watch → watches"
+            ],
+            [
+              "souhláska + y: -ies",
+              "city → cities (ale day → days)"
+            ],
+            [
+              "nepravidelná",
+              "man → men, woman → women, child → children, person → people"
+            ],
+            [
+              "beze změny",
+              "fish → fish, sheep → sheep"
+            ]
+          ]
+        },
+        {
+          "p": "Koncovka -s se čte trojím způsobem: [s] po neznělé souhlásce (weeks), [z] po znělé hlásce (days, pounds) a [ɪz] po sykavkách (buses, watches)."
+        },
+        {
+          "ex": [
+            [
+              "three days",
+              "tři dny"
+            ],
+            [
+              "five children",
+              "pět dětí"
+            ],
+            [
+              "two buses",
+              "dva autobusy"
+            ]
+          ]
+        },
+        {
+          "tip": "People už je množné číslo („lidé“) – nikdy „peoples“ ani „persons“ v běžné řeči. A children je samo o sobě množné, nepřidávej další -s."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-02-g1-d1",
+          "kind": "choice",
+          "prompt": "two ___",
+          "cs": "dva týdny",
+          "options": [
+            "week",
+            "weeks",
+            "weekes"
+          ],
+          "answer": 1,
+          "explain": "Běžné slovo: jen -s."
+        },
+        {
+          "id": "a1-02-g1-d2",
+          "kind": "fill",
+          "prompt": "three ___",
+          "cs": "tři autobusy",
+          "answers": [
+            "buses"
+          ],
+          "explain": "Po -s přidáváme -es: buses."
+        },
+        {
+          "id": "a1-02-g1-d3",
+          "kind": "choice",
+          "prompt": "five ___",
+          "cs": "pět dětí",
+          "options": [
+            "childs",
+            "children",
+            "childrens"
+          ],
+          "answer": 1,
+          "explain": "Nepravidelné: child → children."
+        },
+        {
+          "id": "a1-02-g1-d4",
+          "kind": "fill",
+          "prompt": "two ___",
+          "cs": "dva dny",
+          "answers": [
+            "days"
+          ],
+          "explain": "Samohláska + y: jen -s (days). Souhláska + y → -ies (city → cities)."
+        },
+        {
+          "id": "a1-02-g1-d5",
+          "kind": "choice",
+          "prompt": "ten ___",
+          "cs": "deset lidí",
+          "options": [
+            "persons",
+            "peoples",
+            "people"
+          ],
+          "answer": 2,
+          "explain": "Person → people."
+        },
+        {
+          "id": "a1-02-g1-d6",
+          "kind": "fill",
+          "prompt": "two ___",
+          "cs": "dvě města",
+          "answers": [
+            "cities"
+          ],
+          "explain": "Souhláska + y → -ies: cities."
+        },
+        {
+          "id": "a1-02-g1-d7",
+          "kind": "choice",
+          "prompt": "three ___",
+          "cs": "tři ženy",
+          "options": [
+            "womans",
+            "women",
+            "woman"
+          ],
+          "answer": 1,
+          "explain": "Woman → women [ˈwɪmɪn]."
+        },
+        {
+          "id": "a1-02-g1-d8",
+          "kind": "order",
+          "words": [
+            "please",
+            "two",
+            "coffees",
+            "Three",
+            "and",
+            "teas,"
+          ],
+          "answer": "Three coffees and two teas, please.",
+          "cs": "Tři kávy a dva čaje, prosím."
+        }
+      ]
+    },
+    {
+      "id": "a1-02-g2",
+      "title": "Tázací slova; at / on / in s časem",
+      "body": [
+        {
+          "p": "Otázka s tázacím slovem má pořadí **tázací slovo + sloveso + podmět**: Where **is the station**? When **is the bus**?"
+        },
+        {
+          "table": [
+            [
+              "angličtina",
+              "čeština"
+            ],
+            [
+              "what",
+              "co, jaký"
+            ],
+            [
+              "who",
+              "kdo"
+            ],
+            [
+              "where",
+              "kde"
+            ],
+            [
+              "when",
+              "kdy"
+            ],
+            [
+              "what time",
+              "v kolik (hodin)"
+            ],
+            [
+              "how",
+              "jak"
+            ],
+            [
+              "how much",
+              "kolik (cena, nepočitatelné)"
+            ],
+            [
+              "how many",
+              "kolik (počitatelné)"
+            ],
+            [
+              "why",
+              "proč"
+            ]
+          ]
+        },
+        {
+          "p": "Česká předložka **v** se u času překládá třemi způsoby:"
+        },
+        {
+          "table": [
+            [
+              "předložka",
+              "kdy",
+              "příklady"
+            ],
+            [
+              "at",
+              "hodiny, noc, víkend",
+              "at five o'clock, at night, at the weekend"
+            ],
+            [
+              "on",
+              "dny a data",
+              "on Monday, on 5 May"
+            ],
+            [
+              "in",
+              "měsíce, roky, části dne",
+              "in May, in 2026, in the morning, in the evening"
+            ]
+          ]
+        },
+        {
+          "ex": [
+            [
+              "The class is on Tuesday at six.",
+              "Kurz je v úterý v šest."
+            ],
+            [
+              "I'm at home in the evening.",
+              "Večer jsem doma."
+            ],
+            [
+              "When is the bus? – At half past eight.",
+              "Kdy jede autobus? – V půl deváté."
+            ]
+          ]
+        },
+        {
+          "tip": "Na rozdíl od češtiny: „ráno, večer“ potřebuje předložku – in the morning, in the evening; ale at night (v noci). A today, tomorrow, every day jsou bez předložky."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-02-g2-d1",
+          "kind": "choice",
+          "prompt": "The class is ___ Monday.",
+          "cs": "Kurz je v pondělí.",
+          "options": [
+            "at",
+            "on",
+            "in"
+          ],
+          "answer": 1,
+          "explain": "Dny: on."
+        },
+        {
+          "id": "a1-02-g2-d2",
+          "kind": "choice",
+          "prompt": "The train is ___ seven o'clock.",
+          "cs": "Vlak jede v sedm hodin.",
+          "options": [
+            "at",
+            "on",
+            "in"
+          ],
+          "answer": 0,
+          "explain": "Hodiny: at."
+        },
+        {
+          "id": "a1-02-g2-d3",
+          "kind": "fill",
+          "prompt": "My birthday is ___ May.",
+          "cs": "Narozeniny mám v květnu.",
+          "answers": [
+            "in"
+          ],
+          "explain": "Měsíce: in."
+        },
+        {
+          "id": "a1-02-g2-d4",
+          "kind": "choice",
+          "prompt": "___ is the bus? – At half past eight.",
+          "cs": "Kdy jede autobus? – V půl deváté.",
+          "options": [
+            "Where",
+            "When",
+            "Who"
+          ],
+          "answer": 1,
+          "explain": "Kdy = when."
+        },
+        {
+          "id": "a1-02-g2-d5",
+          "kind": "fill",
+          "prompt": "___ is the ticket? – Five pounds.",
+          "cs": "Kolik stojí lístek? – Pět liber.",
+          "answers": [
+            "How much",
+            "how much"
+          ],
+          "explain": "Na cenu se ptáme how much."
+        },
+        {
+          "id": "a1-02-g2-d6",
+          "kind": "choice",
+          "prompt": "We're at home ___ the evening.",
+          "cs": "Večer jsme doma.",
+          "options": [
+            "at",
+            "on",
+            "in"
+          ],
+          "answer": 2,
+          "explain": "Části dne: in the morning, in the evening."
+        },
+        {
+          "id": "a1-02-g2-d7",
+          "kind": "choice",
+          "prompt": "___ is your teacher? – Mrs Green.",
+          "cs": "Kdo je tvůj učitel? – Paní Greenová.",
+          "options": [
+            "Who",
+            "What",
+            "Where"
+          ],
+          "answer": 0,
+          "explain": "Kdo = who."
+        },
+        {
+          "id": "a1-02-g2-d8",
+          "kind": "order",
+          "words": [
+            "to",
+            "the",
+            "time",
+            "What",
+            "is",
+            "train",
+            "York"
+          ],
+          "answer": "What time is the train to York?",
+          "cs": "V kolik jede vlak do Yorku?"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a1-02-r1",
+      "title": "At the bus station in Manchester",
+      "text": "A: Excuse me, when is the bus to Liverpool?\nB: At nine o'clock and at half past ten.\nA: What time is it now?\nB: It's ten to nine.\nA: Thank you. How much is a ticket?\nB: A ticket to Liverpool is eight pounds fifty.\nA: And when is the bus back?\nB: Every hour, until eight in the evening.\nA: Great, thanks!\nB: You're welcome.",
+      "glossary": [
+        {
+          "t": "ticket",
+          "s": "jízdenka, lístek"
+        },
+        {
+          "t": "ten to nine",
+          "s": "za deset minut devět"
+        },
+        {
+          "t": "back",
+          "s": "zpátky"
+        },
+        {
+          "t": "every hour",
+          "s": "každou hodinu"
+        },
+        {
+          "t": "until",
+          "s": "až do"
+        },
+        {
+          "t": "pound",
+          "s": "libra"
+        }
+      ],
+      "questions": [
+        {
+          "q": "When is the first bus to Liverpool?",
+          "options": [
+            "At half past ten",
+            "At nine o'clock",
+            "At eight o'clock"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How much is a ticket?",
+          "options": [
+            "£8.50",
+            "£5.80",
+            "£18.50"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "When is the last bus back?",
+          "options": [
+            "At eight in the evening",
+            "At nine in the morning",
+            "At half past ten"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "A: Promiňte, kdy jede autobus do Liverpoolu?\nB: V devět hodin a v půl jedenácté.\nA: Kolik je teď hodin?\nB: Je za deset minut devět.\nA: Děkuji. Kolik stojí jízdenka?\nB: Jízdenka do Liverpoolu stojí osm liber padesát.\nA: A kdy jede autobus zpátky?\nB: Každou hodinu, až do osmi večer.\nA: Výborně, díky!\nB: Není zač."
+    },
+    {
+      "id": "a1-02-r2",
+      "title": "Jana's week",
+      "text": "Jana lives in Leeds. On Monday, Wednesday and Friday she works in an office in the city centre. She gets up at six o'clock because her bus is at seven. On Tuesday and Thursday she works at home. At five in the afternoon she has an English class. On Saturday she goes to the market. On Sunday she doesn't work: she and her friend go to York. Today is Thursday. Tomorrow is Friday, so Jana is in the office again.",
+      "glossary": [
+        {
+          "t": "office",
+          "s": "kancelář"
+        },
+        {
+          "t": "city centre",
+          "s": "centrum města"
+        },
+        {
+          "t": "gets up",
+          "s": "vstává"
+        },
+        {
+          "t": "because",
+          "s": "protože"
+        },
+        {
+          "t": "market",
+          "s": "trh"
+        },
+        {
+          "t": "so",
+          "s": "takže"
+        },
+        {
+          "t": "again",
+          "s": "zase"
+        }
+      ],
+      "questions": [
+        {
+          "q": "When is Jana's English class?",
+          "options": [
+            "At seven in the morning",
+            "At five in the afternoon",
+            "On Saturday"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What day is it today?",
+          "options": [
+            "Thursday",
+            "Friday",
+            "Sunday"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Where is Jana on Sunday?",
+          "options": [
+            "In the office",
+            "In York",
+            "At the market"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What time is Jana's bus?",
+          "options": [
+            "At six",
+            "At seven",
+            "At five"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Jana bydlí v Leedsu. V pondělí, ve středu a v pátek pracuje v kanceláři v centru města. Vstává v šest hodin, protože autobus jí jede v sedm. V úterý a ve čtvrtek pracuje doma. V pět odpoledne má kurz angličtiny. V sobotu chodí na trh. V neděli nepracuje: s kamarádkou jezdí do Yorku. Dnes je čtvrtek. Zítra je pátek, takže Jana je zase v kanceláři."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a1-02-s1",
+      "task": "Popiš svůj týden: co děláš v jednotlivé dny a v kolik hodin. (5–6 vět)",
+      "useful": [
+        "On Monday I …",
+        "At seven o'clock …",
+        "In the evening …",
+        "At the weekend …"
+      ],
+      "model": "On Monday I work in an office. I get up at half past six. On Tuesday and Thursday I'm at home. In the evening I have an English class. At the weekend I go to the park."
+    },
+    {
+      "id": "a1-02-s2",
+      "task": "Jsi na nádraží v Yorku. Zeptej se, kdy jede vlak do Londýna, kolik je teď hodin a kolik stojí jízdenka.",
+      "useful": [
+        "Excuse me, what time is the train to …?",
+        "What time is it now?",
+        "How much is a ticket?"
+      ],
+      "model": "Excuse me, what time is the train to London? And what time is it now? How much is a ticket, please? Thank you."
+    },
+    {
+      "id": "a1-02-s3",
+      "task": "Nadiktuj své telefonní číslo po číslicích a řekni, kdy jsi k zastižení (dny a hodiny). Britové čtou 0 často jako „oh“ a dvě stejné číslice jako „double …“.",
+      "useful": [
+        "My number is …",
+        "oh, double seven …",
+        "You can call me on …",
+        "from … to …"
+      ],
+      "model": "My number is oh-double-seven, double-oh, nine-double-oh, four-five-six. You can call me on Monday and Wednesday, from nine to five."
+    }
+  ]
+}

@@ -1,0 +1,1065 @@
+{
+  "id": "b1-07",
+  "level": "B1",
+  "order": 7,
+  "title": {
+    "t": "Kultura in običaji",
+    "s": "Kultura a tradice"
+  },
+  "intro": "Svátky, zvyky a kulturní dědictví Slovinska – od potice a kraslic po kozolce a masopust. Z gramatiky se naučíš tvořit slova příponami -ost, -nik a -ica a zvládneš nepravidelné tvary 2. pádu množného čísla (ljudi, oči, ušes, otrok).",
+  "items": [
+    {
+      "id": "b1-07-001",
+      "kind": "word",
+      "t": "običaj",
+      "s": "zvyk, obyčej (společenský)",
+      "pos": "noun",
+      "g": "m",
+      "forms": "običaj, običaja",
+      "ex": {
+        "t": "Pri nas je običaj, da za veliko noč barvamo pirhe.",
+        "s": "U nás je zvykem, že na Velikonoce barvíme vajíčka."
+      },
+      "tags": [
+        "tradition"
+      ]
+    },
+    {
+      "id": "b1-07-002",
+      "kind": "word",
+      "t": "navada",
+      "s": "zvyk (osobní), návyk",
+      "pos": "noun",
+      "g": "f",
+      "forms": "navada, navade",
+      "n": "običaj = zvyk celé společnosti; navada = osobní zvyk.",
+      "ex": {
+        "t": "Imam navado, da zjutraj najprej preberem novice.",
+        "s": "Mám ve zvyku ráno nejdřív přečíst zprávy."
+      },
+      "tags": [
+        "tradition"
+      ]
+    },
+    {
+      "id": "b1-07-005",
+      "kind": "word",
+      "t": "pirh",
+      "s": "kraslice, obarvené velikonoční vejce",
+      "pos": "noun",
+      "g": "m",
+      "forms": "pirh, pirha",
+      "ex": {
+        "t": "Otroci so barvali pirhe s čebulnimi olupki.",
+        "s": "Děti barvily vajíčka cibulovými slupkami."
+      },
+      "tags": [
+        "holiday",
+        "food"
+      ]
+    },
+    {
+      "id": "b1-07-007",
+      "kind": "word",
+      "t": "pust",
+      "s": "masopust, masopustní maska",
+      "pos": "noun",
+      "g": "m",
+      "forms": "pust, pusta",
+      "n": "za pusta = o masopustu. Tradiční masopustní maska z okolí Ptuje je kurent.",
+      "ex": {
+        "t": "Za pusta so se otroci našemili v gasilce.",
+        "s": "O masopustu se děti převlékly za hasiče."
+      },
+      "tags": [
+        "holiday",
+        "tradition"
+      ]
+    },
+    {
+      "id": "b1-07-008",
+      "kind": "word",
+      "t": "našemiti se",
+      "s": "převléknout se za masku",
+      "pos": "verb",
+      "forms": "našemiti se, našemim se",
+      "ex": {
+        "t": "Letos se bom našemila v čarovnico.",
+        "s": "Letos se převléknu za čarodějnici."
+      },
+      "tags": [
+        "holiday"
+      ]
+    },
+    {
+      "id": "b1-07-009",
+      "kind": "word",
+      "t": "jaslice",
+      "s": "betlém, jesličky",
+      "pos": "noun",
+      "g": "pl",
+      "forms": "jaslice, jaslic",
+      "ex": {
+        "t": "V cerkvi so postavili velike jaslice.",
+        "s": "V kostele postavili velký betlém."
+      },
+      "tags": [
+        "holiday"
+      ]
+    },
+    {
+      "id": "b1-07-010",
+      "kind": "word",
+      "t": "polnočnica",
+      "s": "půlnoční mše",
+      "pos": "noun",
+      "g": "f",
+      "forms": "polnočnica, polnočnice",
+      "ex": {
+        "t": "Na sveti večer gremo k polnočnici.",
+        "s": "Na Štědrý večer jdeme na půlnoční."
+      },
+      "tags": [
+        "holiday"
+      ]
+    },
+    {
+      "id": "b1-07-011",
+      "kind": "phrase",
+      "t": "sveti večer",
+      "s": "Štědrý večer",
+      "pos": "phrase",
+      "ex": {
+        "t": "Na sveti večer je vsa družina skupaj.",
+        "s": "Na Štědrý večer je celá rodina pohromadě."
+      },
+      "tags": [
+        "holiday"
+      ]
+    },
+    {
+      "id": "b1-07-012",
+      "kind": "word",
+      "t": "kres",
+      "s": "vatra, velký oheň (o svátcích)",
+      "pos": "noun",
+      "g": "m",
+      "forms": "kres, kresa",
+      "n": "kresovanje = pálení vater, hlavně v předvečer 1. máje.",
+      "ex": {
+        "t": "Na predvečer prvega maja smo zakurili kres.",
+        "s": "V předvečer prvního máje jsme zapálili vatru."
+      },
+      "tags": [
+        "tradition"
+      ]
+    },
+    {
+      "id": "b1-07-013",
+      "kind": "phrase",
+      "t": "ljudsko izročilo",
+      "s": "lidová tradice, folklor",
+      "pos": "phrase",
+      "ex": {
+        "t": "Zgodba o Kralju Matjažu je del ljudskega izročila.",
+        "s": "Příběh o králi Matyášovi je součástí lidové tradice."
+      },
+      "tags": [
+        "tradition"
+      ]
+    },
+    {
+      "id": "b1-07-014",
+      "kind": "phrase",
+      "t": "narodna noša",
+      "s": "kroj",
+      "pos": "phrase",
+      "ex": {
+        "t": "Plesalci so nastopili v narodnih nošah.",
+        "s": "Tanečníci vystoupili v krojích."
+      },
+      "tags": [
+        "tradition"
+      ]
+    },
+    {
+      "id": "b1-07-017",
+      "kind": "word",
+      "t": "čipka",
+      "s": "krajka",
+      "pos": "noun",
+      "g": "f",
+      "forms": "čipka, čipke",
+      "n": "Známé jsou idrijske čipke (krajky z Idrije).",
+      "ex": {
+        "t": "Babica je klekljala čipke vse življenje.",
+        "s": "Babička celý život paličkovala krajky."
+      },
+      "tags": [
+        "culture",
+        "craft"
+      ]
+    },
+    {
+      "id": "b1-07-018",
+      "kind": "word",
+      "t": "uprizoritev",
+      "s": "inscenace, uvedení (hry)",
+      "pos": "noun",
+      "g": "f",
+      "forms": "uprizoritev, uprizoritve",
+      "ex": {
+        "t": "Uprizoritev je režiral mlad režiser.",
+        "s": "Inscenaci režíroval mladý režisér."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-019",
+      "kind": "word",
+      "t": "pesnik",
+      "s": "básník",
+      "pos": "noun",
+      "g": "m",
+      "forms": "pesnik, pesnika",
+      "n": "Ženský tvar: pesnica.",
+      "alt": [
+        "pesnica"
+      ],
+      "ex": {
+        "t": "Prešeren je najbolj znan slovenski pesnik.",
+        "s": "Prešeren je nejznámější slovinský básník."
+      },
+      "tags": [
+        "culture",
+        "people"
+      ]
+    },
+    {
+      "id": "b1-07-020",
+      "kind": "word",
+      "t": "pisatelj",
+      "s": "spisovatel",
+      "pos": "noun",
+      "g": "m",
+      "forms": "pisatelj, pisatelja",
+      "n": "Ženský tvar: pisateljica.",
+      "alt": [
+        "pisateljica"
+      ],
+      "ex": {
+        "t": "Pisateljica je v knjižnici brala odlomke iz nove knjige.",
+        "s": "Spisovatelka v knihovně četla úryvky z nové knihy."
+      },
+      "tags": [
+        "culture",
+        "people"
+      ]
+    },
+    {
+      "id": "b1-07-021",
+      "kind": "word",
+      "t": "dediščina",
+      "s": "dědictví",
+      "pos": "noun",
+      "g": "f",
+      "forms": "dediščina, dediščine",
+      "n": "kulturna dediščina = kulturní dědictví",
+      "ex": {
+        "t": "Kozolci so del slovenske kulturne dediščine.",
+        "s": "Kozolce jsou součástí slovinského kulturního dědictví."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-022",
+      "kind": "word",
+      "t": "kozolec",
+      "s": "kozolec (dřevěný sušák na seno)",
+      "pos": "noun",
+      "g": "m",
+      "forms": "kozolec, kozolca",
+      "n": "Dvojitý kozolec se střechou je toplar.",
+      "ex": {
+        "t": "Ob cesti stoji star kozolec.",
+        "s": "U silnice stojí starý kozolec."
+      },
+      "tags": [
+        "culture",
+        "countryside"
+      ]
+    },
+    {
+      "id": "b1-07-023",
+      "kind": "word",
+      "t": "čebelnjak",
+      "s": "včelín",
+      "pos": "noun",
+      "g": "m",
+      "forms": "čebelnjak, čebelnjaka",
+      "n": "panj = úl; panjske končnice = malovaná čela úlů.",
+      "ex": {
+        "t": "Dedek ima v čebelnjaku dvajset panjev.",
+        "s": "Děda má ve včelíně dvacet úlů."
+      },
+      "tags": [
+        "culture",
+        "countryside"
+      ]
+    },
+    {
+      "id": "b1-07-024",
+      "kind": "word",
+      "t": "sejem",
+      "s": "trh, jarmark; veletrh",
+      "pos": "noun",
+      "g": "m",
+      "forms": "sejem, sejma",
+      "ex": {
+        "t": "Na jesenskem sejmu smo kupili med in sir.",
+        "s": "Na podzimním jarmarku jsme koupili med a sýr."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-025",
+      "kind": "word",
+      "t": "obrt",
+      "s": "řemeslo; živnost",
+      "pos": "noun",
+      "g": "f",
+      "forms": "obrt, obrti",
+      "ex": {
+        "t": "Lončarstvo je stara domača obrt.",
+        "s": "Hrnčířství je staré domácí řemeslo."
+      },
+      "tags": [
+        "craft"
+      ]
+    },
+    {
+      "id": "b1-07-026",
+      "kind": "word",
+      "t": "rokodelec",
+      "s": "řemeslník (lidová řemesla)",
+      "pos": "noun",
+      "g": "m",
+      "forms": "rokodelec, rokodelca",
+      "ex": {
+        "t": "Rokodelci so pokazali, kako pletejo košare.",
+        "s": "Řemeslníci ukázali, jak pletou košíky."
+      },
+      "tags": [
+        "craft",
+        "people"
+      ]
+    },
+    {
+      "id": "b1-07-027",
+      "kind": "word",
+      "t": "izvirati",
+      "s": "pocházet, pramenit",
+      "pos": "verb",
+      "forms": "izvirati, izviram",
+      "ex": {
+        "t": "Ta običaj izvira iz časov, ko so ljudje živeli od zemlje.",
+        "s": "Tento zvyk pochází z dob, kdy lidé žili z půdy."
+      },
+      "tags": [
+        "tradition"
+      ]
+    },
+    {
+      "id": "b1-07-028",
+      "kind": "word",
+      "t": "ohraniti",
+      "s": "zachovat",
+      "pos": "verb",
+      "forms": "ohraniti, ohranim",
+      "ex": {
+        "t": "Vaščani so ohranili stare pesmi.",
+        "s": "Vesničané zachovali staré písně."
+      },
+      "tags": [
+        "tradition"
+      ]
+    },
+    {
+      "id": "b1-07-029",
+      "kind": "word",
+      "t": "vrednota",
+      "s": "hodnota (morální)",
+      "pos": "noun",
+      "g": "f",
+      "forms": "vrednota, vrednote",
+      "ex": {
+        "t": "Družina je zanje največja vrednota.",
+        "s": "Rodina je pro ně největší hodnota."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-031",
+      "kind": "word",
+      "t": "zavod",
+      "s": "ústav, instituce, organizace",
+      "pos": "noun",
+      "g": "m",
+      "forms": "zavod, zavoda",
+      "n": "České „závod“ je slovinsky tekma (sportovní) nebo tovarna, obrat (podnik).",
+      "ex": {
+        "t": "Prireditev organizira zavod za kulturo.",
+        "s": "Akci pořádá kulturní organizace (instituce)."
+      },
+      "ff": {
+        "cs": "závod",
+        "cs_means": "tekma; tovarna"
+      },
+      "tags": [
+        "culture",
+        "false-friend"
+      ]
+    },
+    {
+      "id": "b1-07-032",
+      "kind": "word",
+      "t": "sprevod",
+      "s": "průvod",
+      "pos": "noun",
+      "g": "m",
+      "forms": "sprevod, sprevoda",
+      "ex": {
+        "t": "Pustni sprevod je šel skozi vse mesto.",
+        "s": "Masopustní průvod prošel celým městem."
+      },
+      "tags": [
+        "tradition"
+      ]
+    },
+    {
+      "id": "b1-07-035",
+      "kind": "word",
+      "t": "nastopiti",
+      "s": "vystoupit (na pódiu)",
+      "pos": "verb",
+      "forms": "nastopiti, nastopim",
+      "ex": {
+        "t": "Na prireditvi je nastopil pevski zbor.",
+        "s": "Na akci vystoupil pěvecký sbor."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-036",
+      "kind": "word",
+      "t": "zbor",
+      "s": "sbor",
+      "pos": "noun",
+      "g": "m",
+      "forms": "zbor, zbora",
+      "ex": {
+        "t": "Mama že dvajset let poje v cerkvenem zboru.",
+        "s": "Máma už dvacet let zpívá v kostelním sboru."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-037",
+      "kind": "phrase",
+      "t": "po starem običaju",
+      "s": "podle starého zvyku",
+      "pos": "phrase",
+      "ex": {
+        "t": "Po starem običaju smo na sveti večer blagoslovili hišo.",
+        "s": "Podle starého zvyku jsme na Štědrý večer požehnali dům."
+      },
+      "tags": [
+        "tradition"
+      ]
+    },
+    {
+      "id": "b1-07-038",
+      "kind": "phrase",
+      "t": "iz roda v rod",
+      "s": "z generace na generaci",
+      "pos": "phrase",
+      "ex": {
+        "t": "Recept za potico se v naši družini prenaša iz roda v rod.",
+        "s": "Recept na poticu se v naší rodině předává z generace na generaci."
+      },
+      "tags": [
+        "tradition"
+      ]
+    },
+    {
+      "id": "b1-07-039",
+      "kind": "phrase",
+      "t": "ni ga čez …",
+      "s": "nad … není, nic se nevyrovná …",
+      "pos": "phrase",
+      "ex": {
+        "t": "Ni ga čez mamino potico!",
+        "s": "Nad mámin poticu není!"
+      },
+      "tags": [
+        "food"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b1-07-g1",
+      "title": "Tvoření slov: -ost, -nik, -ica",
+      "body": [
+        {
+          "p": "Slovinské přípony fungují podobně jako české, a proto ti umožní rychle rozšířit slovní zásobu. Pozor ale na drobné rozdíly ve významu i v tvaru."
+        },
+        {
+          "table": [
+            [
+              "přípona",
+              "význam",
+              "příklady",
+              "česky"
+            ],
+            [
+              "-ost (ž. r.)",
+              "vlastnost, abstraktní pojem",
+              "mlad → mladost, možen → možnost, hiter → hitrost, nevaren → nevarnost",
+              "mládí, možnost, rychlost, nebezpečí"
+            ],
+            [
+              "-nik (m. r.)",
+              "osoba",
+              "pesem → pesnik, sodišče → sodnik, dolg → dolžnik",
+              "básník, soudce, dlužník"
+            ],
+            [
+              "-nik (m. r.)",
+              "přístroj, předmět",
+              "hladilnik, budilnik, sesalnik",
+              "lednice, budík, vysavač"
+            ],
+            [
+              "-nica (ž. r.)",
+              "žena / místo",
+              "pesnica, sodnica; knjižnica, čakalnica, bolnišnica",
+              "básnířka, soudkyně; knihovna, čekárna, nemocnice"
+            ],
+            [
+              "-ica (ž. r.)",
+              "zdrobnělina",
+              "hiša → hišica, miza → mizica",
+              "domeček, stoleček"
+            ]
+          ]
+        },
+        {
+          "p": "Podstatná jména na **-ost** jsou vždy ženského rodu a skloňují se jako kost: mladost, 2. p. mladosti; z mladostjo."
+        },
+        {
+          "p": "**Na rozdíl od češtiny** má slovinština příponu **-nik** i u mnoha přístrojů, kde čeština používá jiné přípony: hladilnik (lednice), sesalnik (vysavač)."
+        },
+        {
+          "ex": [
+            [
+              "Mladost je najlepši čas življenja.",
+              "Mládí je nejkrásnější období života."
+            ],
+            [
+              "Mleko je v hladilniku.",
+              "Mléko je v lednici."
+            ],
+            [
+              "Knjige si izposojam v knjižnici.",
+              "Knihy si půjčuji v knihovně."
+            ]
+          ]
+        },
+        {
+          "tip": "Pozor na starost: slovinsky znamená „věk“ (v kateri starosti = v jakém věku). České „starost“ je slovinsky skrb."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-07-g1-d1",
+          "kind": "choice",
+          "prompt": "Na tej cesti je ___ omejena na 50 km/h.",
+          "cs": "Na této silnici je rychlost omezená na 50 km/h.",
+          "options": [
+            "hitrost",
+            "hitrica",
+            "hitrnik"
+          ],
+          "answer": 0,
+          "explain": "Vlastnost z přídavného jména hiter: hitrost."
+        },
+        {
+          "id": "b1-07-g1-d2",
+          "kind": "choice",
+          "prompt": "Mleko je v ___ .",
+          "cs": "Mléko je v lednici.",
+          "options": [
+            "hladilniku",
+            "hladilnici",
+            "hladnosti"
+          ],
+          "answer": 0,
+          "explain": "Přístroj s příponou -nik: hladilnik, 6. p. v hladilniku."
+        },
+        {
+          "id": "b1-07-g1-d3",
+          "kind": "fill",
+          "prompt": "Pesem je napisala znana ___ .",
+          "cs": "Báseň napsala známá básnířka.",
+          "answers": [
+            "pesnica"
+          ],
+          "explain": "Ženský tvar k pesnik: pesnica."
+        },
+        {
+          "id": "b1-07-g1-d4",
+          "kind": "fill",
+          "prompt": "Jutri imamo ___ , da gremo v muzej. (možen)",
+          "cs": "Zítra máme možnost jít do muzea.",
+          "answers": [
+            "možnost"
+          ],
+          "explain": "možen → možnost."
+        },
+        {
+          "id": "b1-07-g1-d5",
+          "kind": "fill",
+          "prompt": "Knjige si izposojam v ___ .",
+          "cs": "Knihy si půjčuji v knihovně.",
+          "answers": [
+            "knjižnici"
+          ],
+          "explain": "Místo s příponou -nica: knjižnica, 6. p. v knjižnici."
+        },
+        {
+          "id": "b1-07-g1-d6",
+          "kind": "choice",
+          "prompt": "Moja mama je ___ na okrožnem sodišču.",
+          "cs": "Moje máma je soudkyně u okresního soudu.",
+          "options": [
+            "sodnica",
+            "sodnik",
+            "sodnost"
+          ],
+          "answer": 0,
+          "explain": "Žena: sodnica."
+        },
+        {
+          "id": "b1-07-g1-d7",
+          "kind": "order",
+          "words": [
+            "Mladost",
+            "je",
+            "najlepši",
+            "čas",
+            "življenja."
+          ],
+          "answer": "Mladost je najlepši čas življenja.",
+          "cs": "Mládí je nejkrásnější období života."
+        },
+        {
+          "id": "b1-07-g1-d8",
+          "kind": "order",
+          "words": [
+            "V",
+            "čakalnici",
+            "je",
+            "bilo",
+            "pet",
+            "ljudi."
+          ],
+          "answer": "V čakalnici je bilo pet ljudi.",
+          "cs": "V čekárně bylo pět lidí."
+        }
+      ]
+    },
+    {
+      "id": "b1-07-g2",
+      "title": "Zvláštní tvary 2. pádu množného čísla",
+      "body": [
+        {
+          "p": "2. pád množného čísla potřebuješ po číslovkách od pěti výš, po koliko, veliko, malo, več a v záporu. Většina slov je pravidelná (kozolec → kozolcev, hiša → hiš, mesto → mest), několik častých slov má ale zvláštní tvary."
+        },
+        {
+          "table": [
+            [
+              "1. p. j. č.",
+              "1. p. mn. č.",
+              "2. p. mn. č.",
+              "česky"
+            ],
+            [
+              "človek",
+              "ljudje",
+              "ljudi",
+              "lidé – lidí"
+            ],
+            [
+              "otrok",
+              "otroci",
+              "otrok",
+              "děti – dětí"
+            ],
+            [
+              "oko",
+              "oči",
+              "oči",
+              "oči – očí"
+            ],
+            [
+              "uho",
+              "ušesa",
+              "ušes",
+              "uši – uší"
+            ],
+            [
+              "dan",
+              "dnevi",
+              "dni / dnevov",
+              "dny – dnů"
+            ],
+            [
+              "zob",
+              "zobje",
+              "zob",
+              "zuby – zubů"
+            ],
+            [
+              "las",
+              "lasje",
+              "las",
+              "vlasy – vlasů"
+            ],
+            [
+              "mož",
+              "možje",
+              "mož",
+              "muži – mužů"
+            ]
+          ]
+        },
+        {
+          "p": "U ženského a středního rodu bývá v 2. p. mn. č. vkladné **e**, podobně jako v češtině: sestra → sester, igra → iger, okno → oken, pismo → pisem."
+        },
+        {
+          "ex": [
+            [
+              "Na sprevodu je bilo na tisoče ljudi.",
+              "Na průvodu byly tisíce lidí."
+            ],
+            [
+              "V razredu je dvajset otrok.",
+              "Ve třídě je dvacet dětí."
+            ],
+            [
+              "Ostali smo pet dni.",
+              "Zůstali jsme pět dní."
+            ]
+          ]
+        },
+        {
+          "tip": "Po koliko, veliko, malo a číslovkách od pěti stojí sloveso v jednotném čísle středního rodu: Na prireditvi je bilo sto ljudi. (Na akci bylo sto lidí.)"
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-07-g2-d1",
+          "kind": "choice",
+          "prompt": "Na pustnem sprevodu je bilo veliko ___ .",
+          "cs": "Na masopustním průvodu bylo hodně lidí.",
+          "options": [
+            "ljudi",
+            "ljudje",
+            "človekov"
+          ],
+          "answer": 0,
+          "explain": "Po veliko 2. p. mn. č.: ljudi."
+        },
+        {
+          "id": "b1-07-g2-d2",
+          "kind": "choice",
+          "prompt": "Dojenček ima že pet ___ .",
+          "cs": "Miminko má už pět zubů.",
+          "options": [
+            "zob",
+            "zobov",
+            "zobje"
+          ],
+          "answer": 0,
+          "explain": "zob – 2. p. mn. č. je zob (bez koncovky)."
+        },
+        {
+          "id": "b1-07-g2-d3",
+          "kind": "fill",
+          "prompt": "Na proslavi je nastopilo dvajset ___ . (otrok)",
+          "cs": "Na oslavě vystoupilo dvacet dětí.",
+          "answers": [
+            "otrok"
+          ],
+          "explain": "otroci → 2. p. mn. č. otrok."
+        },
+        {
+          "id": "b1-07-g2-d4",
+          "kind": "fill",
+          "prompt": "Na Bledu smo ostali pet ___ . (dan)",
+          "cs": "Na Bledu jsme zůstali pět dní.",
+          "answers": [
+            "dni",
+            "dnevov"
+          ],
+          "explain": "dan → 2. p. mn. č. dni nebo dnevov."
+        },
+        {
+          "id": "b1-07-g2-d5",
+          "kind": "choice",
+          "prompt": "Dedek nima več veliko ___ .",
+          "cs": "Děda už nemá moc vlasů.",
+          "options": [
+            "las",
+            "lasov",
+            "lasje"
+          ],
+          "answer": 0,
+          "explain": "las → lasje → 2. p. mn. č. las."
+        },
+        {
+          "id": "b1-07-g2-d6",
+          "kind": "fill",
+          "prompt": "V vasi je bilo nekoč deset ___ . (kozolec)",
+          "cs": "Ve vsi bylo kdysi deset kozolců.",
+          "answers": [
+            "kozolcev"
+          ],
+          "explain": "Pravidelný mužský rod po c: -ev → kozolcev."
+        },
+        {
+          "id": "b1-07-g2-d7",
+          "kind": "choice",
+          "prompt": "V tej vasi ni več starih ___ .",
+          "cs": "V této vesnici už nejsou staré domy.",
+          "options": [
+            "hiš",
+            "hiše",
+            "hišev"
+          ],
+          "answer": 0,
+          "explain": "Zápor + 2. p. mn. č. ženského rodu: hiš."
+        },
+        {
+          "id": "b1-07-g2-d8",
+          "kind": "order",
+          "words": [
+            "Koliko",
+            "ljudi",
+            "pride",
+            "na",
+            "prireditev?"
+          ],
+          "answer": "Koliko ljudi pride na prireditev?",
+          "cs": "Kolik lidí přijde na akci?"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "b1-07-r1",
+      "title": "Prazniki pri Markovih starših",
+      "text": "Draga Lucie,\n\nhvala za fotografije z božičnega sejma v Brnu! Tukaj na Gorenjskem so bili prazniki letos zelo snežni. Na sveti večer smo bili pri Markovih starših v Škofji Loki. Njegova mama je cel teden pekla: spekla je tri potice, orehovo, pehtranovo in eno z rozinami, pa še več vrst piškotov. Pri njih je običaj, da na sveti večer blagoslovijo hišo. Oče je s kadilom šel skozi vse prostore, mi pa smo šli za njim in molili. Takega običaja pri nas doma nismo imeli, zato me je zelo zanimal.\n\nOb polnoči smo šli k polnočnici. Cerkev je bila polna ljudi, pred oltarjem pa so stale velike jaslice, ki jih vsako leto postavijo fantje iz vasi. Markov dedek mi je povedal, da so nekatere figure stare več kot sto let.\n\nSlovenci imajo tudi lep običaj za veliko noč: v soboto nesejo v cerkev košaro s hrano, v kateri so šunka, hren, pirhi in potica, da jo duhovnik blagoslovi. Marko pravi, da bom letos košaro nesla jaz, ker sem zdaj del družine. Malo me je strah, ker ne vem, kaj vse mora biti notri.\n\nKaj pa vi? Ali še pečete vánočko? Pošlji mi recept, da jo spečem za Markove starše!\n\nObjem,\nKlára",
+      "glossary": [
+        {
+          "t": "pehtran",
+          "s": "estragon"
+        },
+        {
+          "t": "kadilo",
+          "s": "kadidlo"
+        },
+        {
+          "t": "oltar",
+          "s": "oltář"
+        },
+        {
+          "t": "hren",
+          "s": "křen"
+        },
+        {
+          "t": "blagosloviti",
+          "s": "požehnat, posvětit"
+        },
+        {
+          "t": "objem",
+          "s": "objetí"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kje je Klára preživela sveti večer?",
+          "options": [
+            "Pri Markovih starših v Škofji Loki",
+            "Doma v Brnu",
+            "Pri prijateljici Lucie"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Koliko potic je spekla Markova mama?",
+          "options": [
+            "Eno",
+            "Tri",
+            "Pet"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kdo vsako leto postavi jaslice?",
+          "options": [
+            "Duhovnik",
+            "Fantje iz vasi",
+            "Markov dedek"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Zakaj bo Klára letos nesla košaro k blagoslovu?",
+          "options": [
+            "Ker je zdaj del družine",
+            "Ker Marka ne bo doma",
+            "Ker zna peči potico"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "Milá Lucie,\n\ndíky za fotky z vánočních trhů v Brně! Tady na Gorenjsku byly svátky letos hodně zasněžené. Na Štědrý večer jsme byli u Markových rodičů ve Škofje Loce. Jeho máma celý týden pekla: upekla tři potice, ořechovou, estragonovou a jednu s rozinkami, a k tomu několik druhů cukroví. U nich je zvykem, že na Štědrý večer žehnají dům. Otec prošel s kadidlem všechny místnosti a my jsme šli za ním a modlili se. Takový zvyk jsme u nás doma neměli, proto mě moc zaujal.\n\nO půlnoci jsme šli na půlnoční. Kostel byl plný lidí a před oltářem stál velký betlém, který každý rok staví kluci z vesnice. Markův děda mi řekl, že některé figurky jsou starší než sto let.\n\nSlovinci mají i krásný velikonoční zvyk: v sobotu nesou do kostela košík s jídlem, ve kterém je šunka, křen, vajíčka a potica, aby ho kněz požehnal. Marko říká, že letos ponesu košík já, protože teď patřím do rodiny. Trochu se bojím, protože nevím, co všechno v něm musí být.\n\nA co vy? Pečete ještě vánočku? Pošli mi recept, ať ji upeču pro Markovy rodiče!\n\nObjímám,\nKlára"
+    },
+    {
+      "id": "b1-07-r2",
+      "title": "Kozolec, ki še živi",
+      "text": "Kdor se vozi po Gorenjski, jih ne more spregledati: ob poljih in na robu vasi stojijo lesene stavbe z letvami, na katere so kmetje nekoč obešali seno in žito, da se je posušilo. Kozolci so posebnost slovenske pokrajine in pomemben del kulturne dediščine.\n\nNajpreprostejši je enojni kozolec, ki je le ena stena s streho. Toplar je dvojni kozolec: med dvema stenama je prostor pod streho, kjer so kmetje hranili vozove in orodje.\n\nJanez Pogačnik iz vasi pri Radovljici je pred tremi leti podedoval dedkov toplar. »Streha je puščala, nekaj tramov je bilo gnilih in sosedje so mi svetovali, naj ga podrem,« pripoveduje. »Ampak v tem kozolcu sem kot otrok preživel na stotine poletnih dni. Ne bi si odpustil, ko bi ga podrl.«\n\nPopravilo je trajalo dve poletji. Pomagali so mu prijatelji in starejši tesar, ki še zna delati po starem. Danes v toplarju ni več sena, ampak pod streho prirejajo koncerte, poletni kino in delavnice za otroke. Na zadnji prireditvi se je zbralo več kot sto ljudi.\n\n»Mladi pogosto mislijo, da je dediščina nekaj, kar spada v muzej,« pravi Janez. »Zame pa je dediščina tisto, kar še živi. Kozolec, v katerem se ljudje družijo, ima prihodnost.«",
+      "glossary": [
+        {
+          "t": "spregledati",
+          "s": "přehlédnout"
+        },
+        {
+          "t": "letev",
+          "s": "lať, latě"
+        },
+        {
+          "t": "podedovati",
+          "s": "zdědit"
+        },
+        {
+          "t": "puščati",
+          "s": "téct, propouštět (vodu)"
+        },
+        {
+          "t": "tram",
+          "s": "trám"
+        },
+        {
+          "t": "tesar",
+          "s": "tesař"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Čemu so nekoč služili kozolci?",
+          "options": [
+            "Za sušenje sena in žita",
+            "Za stanovanje",
+            "Za čebele"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kaj je toplar?",
+          "options": [
+            "Enojni kozolec",
+            "Dvojni kozolec s prostorom pod streho",
+            "Stara kmečka hiša"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kaj so Janezu svetovali sosedje?",
+          "options": [
+            "Naj kozolec proda",
+            "Naj ga podre",
+            "Naj v njem prireja koncerte"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kaj je za Janeza dediščina?",
+          "options": [
+            "Nekaj, kar spada v muzej",
+            "Tisto, kar še živi",
+            "Samo stare stavbe"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Kdo jezdí po Gorenjsku, nemůže je přehlédnout: u polí a na okrajích vesnic stojí dřevěné stavby s latěmi, na které zemědělci kdysi věšeli seno a obilí, aby uschlo. Kozolce jsou zvláštností slovinské krajiny a důležitou součástí kulturního dědictví.\n\nNejjednodušší je jednoduchý kozolec, což je jen jedna stěna se stříškou. Toplar je dvojitý kozolec: mezi dvěma stěnami je prostor pod střechou, kde zemědělci uchovávali vozy a nářadí.\n\nJanez Pogačnik z vesnice u Radovljice před třemi lety zdědil dědečkův toplar. „Střecha zatékala, několik trámů bylo shnilých a sousedé mi radili, ať ho zbourám,“ vypráví. „Jenže v tom kozolci jsem jako dítě strávil stovky letních dní. Neodpustil bych si, kdybych ho zbořil.“\n\nOprava trvala dvě léta. Pomáhali mu přátelé a starší tesař, který ještě umí pracovat postaru. Dnes už v toplaru není seno, ale pod střechou se pořádají koncerty, letní kino a dílny pro děti. Na poslední akci se sešlo přes sto lidí.\n\n„Mladí si často myslí, že dědictví je něco, co patří do muzea,“ říká Janez. „Pro mě je ale dědictví to, co ještě žije. Kozolec, ve kterém se lidé scházejí, má budoucnost.“"
+    }
+  ],
+  "speaking": [
+    {
+      "id": "b1-07-s1",
+      "task": "Popiš slovinskému kamarádovi, jak se u vás v Česku slaví Vánoce nebo Velikonoce: co se jí, jaké jsou zvyky a co máš nejraději. (7–9 vět)",
+      "useful": [
+        "Pri nas je običaj, da …",
+        "Na sveti večer …",
+        "Za veliko noč …",
+        "Jemo …",
+        "Najraje imam …",
+        "po starem običaju"
+      ],
+      "model": "Pri nas na Češkem je sveti večer najpomembnejši del božiča. Za večerjo jemo krapa in krompirjevo solato, pred tem pa ves dan postimo. Stari običaj pravi, da bo tisti, ki zdrži do večera, videl zlatega pujska. Po večerji odpremo darila, ki jih prinese Jezušček. Ženske pečejo veliko vrst piškotov in vánočko. Za veliko noč moški in fantje s šibami obiščejo dekleta, ki jim dajo pirhe. Najraje imam božič, ker je vsa družina skupaj."
+    },
+    {
+      "id": "b1-07-s2",
+      "task": "Porovnej jeden slovinský a jeden český zvyk nebo svátek. V čem se liší a v čem jsou podobné? Použij aspoň tři slova s příponou -ost, -nik nebo -nica. (6–8 vět)",
+      "useful": [
+        "Na Slovenskem …, na Češkem pa …",
+        "Podobno je, da …",
+        "Razlika je v tem, da …",
+        "možnost",
+        "praznik",
+        "posebnost"
+      ],
+      "model": "Na Slovenskem za pusta hodijo po vaseh kurenti, na Češkem pa imamo masopust z maskami in godbo. Podobno je, da se ljudje našemijo in z hrupom preganjajo zimo. Razlika je v tem, da so kurenti posebnost Štajerske, masopust pa praznujejo v mnogih čeških vaseh. Pri obeh običajih imajo veliko vlogo mladost in veselje. Na pustni torek jemo krofe na obeh straneh. Zdi se mi lepo, da imajo otroci možnost, da sodelujejo v sprevodu."
+    },
+    {
+      "id": "b1-07-s3",
+      "task": "Napiš e-mail kamarádce a pozvi ji na kulturní akci (koncert, výstavu, jarmark). Uveď, kdy a kde to je, co tam bude a kolik lidí čekáš. (6–8 vět)",
+      "useful": [
+        "Draga …,",
+        "V soboto bo v … prireditev …",
+        "Nastopil bo …",
+        "Vstopnice …",
+        "Lani je prišlo veliko ljudi.",
+        "Ali greš z mano?"
+      ],
+      "model": "Draga Petra,\n\nv soboto bo v Radovljici jesenski sejem domačih obrti. Rokodelci bodo pokazali, kako pletejo košare in klekljajo čipke. Popoldne bo nastopil tudi pevski zbor iz Lesc. Vstop je prost, za delavnice pa je treba vstopnice kupiti prej. Lani je prišlo na stotine ljudi, zato pojdiva raje zjutraj. Ali greš z mano? Pokličem te v petek.\n\nObjem,\nKlára"
+    }
+  ]
+}

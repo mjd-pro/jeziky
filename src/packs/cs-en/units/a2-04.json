@@ -1,0 +1,1055 @@
+{
+  "id": "a2-04",
+  "level": "A2",
+  "order": 4,
+  "title": {
+    "t": "Work and school",
+    "s": "Práce a škola"
+  },
+  "intro": "Zaměstnání, kancelář, kurzy a zkoušky. Naučíš se předpřítomný čas pro životní zkušenosti (Have you ever …? I've never …) a členy a / the / bez členu – tedy to, co čeština vůbec nemá a co Čechům v angličtině nejčastěji chybí.",
+  "items": [
+    {
+      "id": "a2-04-001",
+      "kind": "word",
+      "t": "job",
+      "s": "práce, zaměstnání (místo)",
+      "pos": "noun",
+      "n": "job = konkrétní pracovní místo, počitatelné (a job, two jobs); work = práce obecně, nepočitatelné.",
+      "ex": {
+        "t": "I've got a new job.",
+        "s": "Mám novou práci."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-002",
+      "kind": "word",
+      "t": "work",
+      "s": "práce (obecně)",
+      "pos": "noun",
+      "n": "Nepočitatelné: ne *a work. go to work, at work – bez členu.",
+      "ex": {
+        "t": "I'm still at work.",
+        "s": "Jsem ještě v práci."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-004",
+      "kind": "word",
+      "t": "employed",
+      "s": "zaměstnaný",
+      "pos": "adj",
+      "ex": {
+        "t": "Are you employed or self-employed?",
+        "s": "Jste zaměstnanec, nebo podnikáte?"
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-005",
+      "kind": "word",
+      "t": "unemployed",
+      "s": "nezaměstnaný",
+      "pos": "adj",
+      "ex": {
+        "t": "He was unemployed for six months.",
+        "s": "Půl roku byl nezaměstnaný."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-006",
+      "kind": "word",
+      "t": "occupation",
+      "s": "povolání (ve formulářích)",
+      "pos": "noun",
+      "n": "V hovoru spíš job: What's your job?",
+      "ex": {
+        "t": "Please write your occupation on the form.",
+        "s": "Do formuláře prosím napište své povolání."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-007",
+      "kind": "word",
+      "t": "colleague",
+      "s": "kolega, kolegyně",
+      "pos": "noun",
+      "ex": {
+        "t": "My colleagues are very friendly.",
+        "s": "Moji kolegové jsou velmi přátelští."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-008",
+      "kind": "word",
+      "t": "boss",
+      "s": "šéf, šéfová",
+      "pos": "noun",
+      "n": "Formálněji manager = vedoucí.",
+      "alt": [
+        "manager"
+      ],
+      "ex": {
+        "t": "My boss is on holiday this week.",
+        "s": "Můj šéf je tento týden na dovolené."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-009",
+      "kind": "word",
+      "t": "chef",
+      "s": "kuchař, šéfkuchař (v restauraci)",
+      "pos": "noun",
+      "n": "Pozor: chef není šéf. Šéf = boss.",
+      "ff": {
+        "cs": "šéf",
+        "cs_means": "boss"
+      },
+      "ex": {
+        "t": "He works as a chef in a hotel restaurant.",
+        "s": "Pracuje jako kuchař v hotelové restauraci."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-010",
+      "kind": "word",
+      "t": "company",
+      "s": "firma, společnost",
+      "pos": "noun",
+      "alt": [
+        "firm"
+      ],
+      "ex": {
+        "t": "She works for a small IT company.",
+        "s": "Pracuje pro malou IT firmu."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-011",
+      "kind": "word",
+      "t": "office",
+      "s": "kancelář",
+      "pos": "noun",
+      "ex": {
+        "t": "Our office is on the second floor.",
+        "s": "Naše kancelář je ve druhém patře."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-012",
+      "kind": "word",
+      "t": "printer",
+      "s": "tiskárna",
+      "pos": "noun",
+      "ex": {
+        "t": "The printer isn't working again.",
+        "s": "Tiskárna zase nefunguje."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-013",
+      "kind": "word",
+      "t": "meeting",
+      "s": "porada, schůzka",
+      "pos": "noun",
+      "ex": {
+        "t": "We have a team meeting every Monday.",
+        "s": "Každé pondělí máme poradu týmu."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-014",
+      "kind": "word",
+      "t": "customer",
+      "s": "zákazník",
+      "pos": "noun",
+      "n": "client = klient (advokáta, banky, agentury).",
+      "ex": {
+        "t": "The customer wants to speak to the manager.",
+        "s": "Zákazník chce mluvit s vedoucím."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-015",
+      "kind": "word",
+      "t": "salary",
+      "s": "plat",
+      "pos": "noun",
+      "n": "salary = měsíční nebo roční plat; wage = mzda (hodinová, týdenní).",
+      "ex": {
+        "t": "The salary is good, but the hours are long.",
+        "s": "Plat je dobrý, ale pracovní doba je dlouhá."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-016",
+      "kind": "word",
+      "t": "earn",
+      "s": "vydělat, vydělávat",
+      "pos": "verb",
+      "forms": "earn, earned, earned",
+      "ex": {
+        "t": "She earns more than her husband.",
+        "s": "Vydělává víc než manžel."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-017",
+      "kind": "phrase",
+      "t": "working hours",
+      "s": "pracovní doba",
+      "pos": "phrase",
+      "ex": {
+        "t": "My working hours are from nine to five.",
+        "s": "Pracovní dobu mám od devíti do pěti."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-018",
+      "kind": "word",
+      "t": "deadline",
+      "s": "termín (uzávěrka), konečná lhůta",
+      "pos": "noun",
+      "ex": {
+        "t": "The deadline is next Friday.",
+        "s": "Termín je příští pátek."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-020",
+      "kind": "word",
+      "t": "pension",
+      "s": "důchod, penze",
+      "pos": "noun",
+      "ex": {
+        "t": "My grandmother gets a small pension.",
+        "s": "Babička pobírá malý důchod."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-021",
+      "kind": "word",
+      "t": "CV",
+      "s": "životopis",
+      "pos": "noun",
+      "alt": [
+        "résumé",
+        "resume"
+      ],
+      "n": "Britsky CV, americky résumé.",
+      "ex": {
+        "t": "Send your CV by e-mail.",
+        "s": "Pošlete svůj životopis e-mailem."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-022",
+      "kind": "phrase",
+      "t": "job interview",
+      "s": "pracovní pohovor",
+      "pos": "phrase",
+      "ex": {
+        "t": "I've got a job interview on Thursday.",
+        "s": "Ve čtvrtek mám pracovní pohovor."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "a2-04-023",
+      "kind": "word",
+      "t": "pupil",
+      "s": "žák",
+      "pos": "noun",
+      "alt": [
+        "student"
+      ],
+      "n": "Britsky pupil pro děti ve škole; americky i o dětech student.",
+      "ex": {
+        "t": "There are twenty-five pupils in the class.",
+        "s": "Ve třídě je dvacet pět žáků."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "a2-04-024",
+      "kind": "phrase",
+      "t": "secondary school",
+      "s": "střední škola (v Británii od 11 let)",
+      "pos": "phrase",
+      "n": "České gymnázium odpovídá zhruba britské grammar school. Anglické gymnasium znamená tělocvičnu.",
+      "ex": {
+        "t": "My daughter starts secondary school in September.",
+        "s": "Dcera v září začíná chodit na střední školu."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "a2-04-025",
+      "kind": "word",
+      "t": "university",
+      "s": "vysoká škola, univerzita",
+      "pos": "noun",
+      "n": "go to university, be at university – bez členu.",
+      "ex": {
+        "t": "My son is at university in Glasgow.",
+        "s": "Syn studuje vysokou školu v Glasgow."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "a2-04-026",
+      "kind": "word",
+      "t": "study",
+      "s": "studovat; učit se (na zkoušku)",
+      "pos": "verb",
+      "forms": "study, studied, studied",
+      "ex": {
+        "t": "She studied economics in Prague.",
+        "s": "Studovala ekonomii v Praze."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "a2-04-027",
+      "kind": "word",
+      "t": "learn",
+      "s": "učit se, naučit se",
+      "pos": "verb",
+      "forms": "learn, learnt / learned, learnt / learned",
+      "n": "learn = sám se učím; teach = učím někoho jiného. Ne *He learns me – He teaches me.",
+      "ex": {
+        "t": "I'm learning to drive.",
+        "s": "Učím se řídit."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "a2-04-028",
+      "kind": "word",
+      "t": "teach",
+      "s": "učit (někoho)",
+      "pos": "verb",
+      "forms": "teach, taught, taught",
+      "ex": {
+        "t": "She teaches maths at a primary school.",
+        "s": "Učí matematiku na základní škole."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "a2-04-029",
+      "kind": "word",
+      "t": "course",
+      "s": "kurz",
+      "pos": "noun",
+      "ex": {
+        "t": "I'm doing an English course twice a week.",
+        "s": "Dvakrát týdně chodím na kurz angličtiny."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "a2-04-030",
+      "kind": "word",
+      "t": "exam",
+      "s": "zkouška",
+      "pos": "noun",
+      "ex": {
+        "t": "The exam is in June.",
+        "s": "Zkouška je v červnu."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "a2-04-031",
+      "kind": "phrase",
+      "t": "pass an exam",
+      "s": "složit (udělat) zkoušku",
+      "pos": "phrase",
+      "n": "Pozor: pass = úspěšně složit. Jít na zkoušku = take an exam; neudělat = fail.",
+      "ex": {
+        "t": "I passed my driving test!",
+        "s": "Udělal jsem řidičák!"
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "a2-04-032",
+      "kind": "word",
+      "t": "term",
+      "s": "pololetí, trimestr (školní)",
+      "pos": "noun",
+      "n": "Britský školní rok má tři terms. České slovo termín = date, deadline nebo appointment.",
+      "ff": {
+        "cs": "termín",
+        "cs_means": "date, deadline"
+      },
+      "ex": {
+        "t": "The new term starts in September.",
+        "s": "Nový trimestr začíná v září."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "a2-04-033",
+      "kind": "word",
+      "t": "break",
+      "s": "přestávka",
+      "pos": "noun",
+      "ex": {
+        "t": "We have a lunch break at one.",
+        "s": "V jednu máme polední přestávku."
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "a2-04-034",
+      "kind": "word",
+      "t": "homework",
+      "s": "domácí úkol, úkoly",
+      "pos": "noun",
+      "n": "Nepočitatelné: ne *a homework, ne *homeworks. Do your homework!",
+      "ex": {
+        "t": "Have you done your homework?",
+        "s": "Udělal sis úkoly?"
+      },
+      "tags": [
+        "school"
+      ]
+    },
+    {
+      "id": "a2-04-035",
+      "kind": "phrase",
+      "t": "Where do you work?",
+      "s": "Kde pracuješ?",
+      "pos": "phrase",
+      "tags": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "a2-04-037",
+      "kind": "phrase",
+      "t": "I work from home.",
+      "s": "Pracuji z domova.",
+      "pos": "phrase",
+      "tags": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "a2-04-038",
+      "kind": "phrase",
+      "t": "I've got a lot of work.",
+      "s": "Mám hodně práce.",
+      "pos": "phrase",
+      "alt": [
+        "I have a lot of work."
+      ],
+      "tags": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "a2-04-039",
+      "kind": "phrase",
+      "t": "I'm on holiday.",
+      "s": "Jsem na dovolené.",
+      "pos": "phrase",
+      "alt": [
+        "I am on holiday.",
+        "I'm on vacation."
+      ],
+      "tags": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "a2-04-040",
+      "kind": "phrase",
+      "t": "I'm off to work.",
+      "s": "Jdu do práce.",
+      "pos": "phrase",
+      "alt": [
+        "I'm going to work."
+      ],
+      "tags": [
+        "conversation"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a2-04-g1",
+      "title": "Předpřítomný čas: ever / never",
+      "body": [
+        {
+          "p": "**Předpřítomný čas** (present perfect) = **have / has + příčestí minulé** (3. tvar slovesa: worked, been, taught). Jedno z hlavních použití: **životní zkušenost bez určení kdy** – Have you ever worked in a shop? = Pracoval jsi někdy v obchodě?"
+        },
+        {
+          "table": [
+            [
+              "",
+              "kladná věta",
+              "zápor",
+              "otázka"
+            ],
+            [
+              "I / you / we / they",
+              "I've worked",
+              "I haven't worked / I've never worked",
+              "Have you ever worked …?"
+            ],
+            [
+              "he / she / it",
+              "she's worked",
+              "she hasn't worked / she's never worked",
+              "Has she ever worked …?"
+            ]
+          ]
+        },
+        {
+          "p": "**ever** = někdy (v otázce), **never** = nikdy. Krátké odpovědi: **Yes, I have. / No, I haven't.** Pozor na rozdíl: I've **been** to London = byl jsem tam (a vrátil se); she's **gone** to London = odjela do Londýna (a ještě tam je)."
+        },
+        {
+          "ex": [
+            [
+              "Have you ever had a job interview in English?",
+              "Měl jsi někdy pracovní pohovor v angličtině?"
+            ],
+            [
+              "I've never worked in an office.",
+              "Nikdy jsem nepracovala v kanceláři."
+            ],
+            [
+              "She's been to Scotland three times.",
+              "Byla ve Skotsku třikrát."
+            ],
+            [
+              "Have you ever failed an exam? – No, I haven't.",
+              "Neudělal jsi někdy zkoušku? – Ne."
+            ]
+          ]
+        },
+        {
+          "tip": "Čeština má pro obojí minulý čas. Angličtina: jakmile řekneš **kdy** (yesterday, in 2019, two years ago), použij minulý čas prostý: I've worked in a hotel. – When? – I worked there in 2019. Po never nedávej další zápor: I've never seen it (ne *I haven't never)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-04-g1-d1",
+          "kind": "choice",
+          "prompt": "Have you ever ___ in a restaurant?",
+          "cs": "Pracoval jsi někdy v restauraci?",
+          "options": [
+            "worked",
+            "work",
+            "working"
+          ],
+          "answer": 0,
+          "explain": "have + příčestí minulé (worked)."
+        },
+        {
+          "id": "a2-04-g1-d2",
+          "kind": "choice",
+          "prompt": "She ___ never been to Ireland.",
+          "cs": "Nikdy nebyla v Irsku.",
+          "options": [
+            "has",
+            "have",
+            "is"
+          ],
+          "answer": 0,
+          "explain": "she → has."
+        },
+        {
+          "id": "a2-04-g1-d3",
+          "kind": "fill",
+          "prompt": "I've ___ had a job interview in English.",
+          "cs": "Nikdy jsem neměl pracovní pohovor v angličtině.",
+          "answers": [
+            "never"
+          ],
+          "explain": "nikdy = never; sloveso zůstává kladné."
+        },
+        {
+          "id": "a2-04-g1-d4",
+          "kind": "fill",
+          "prompt": "Have you ever ___ (teach) children?",
+          "cs": "Učila jsi někdy děti?",
+          "answers": [
+            "taught"
+          ],
+          "explain": "teach – taught – taught."
+        },
+        {
+          "id": "a2-04-g1-d5",
+          "kind": "choice",
+          "prompt": "Have you ever been to Edinburgh? – Yes, I ___.",
+          "cs": "Byl jsi někdy v Edinburghu? – Ano.",
+          "options": [
+            "have",
+            "did",
+            "am"
+          ],
+          "answer": 0,
+          "explain": "Krátká odpověď opakuje pomocné sloveso have."
+        },
+        {
+          "id": "a2-04-g1-d6",
+          "kind": "order",
+          "words": [
+            "ever",
+            "Have",
+            "failed",
+            "you",
+            "exam",
+            "an"
+          ],
+          "answer": "Have you ever failed an exam?",
+          "cs": "Neudělal jsi někdy zkoušku?"
+        },
+        {
+          "id": "a2-04-g1-d7",
+          "kind": "choice",
+          "prompt": "I ___ to London in 2019.",
+          "cs": "V roce 2019 jsem byl v Londýně.",
+          "options": [
+            "went",
+            "have been",
+            "have gone"
+          ],
+          "answer": 0,
+          "explain": "Je řečeno kdy (in 2019) → minulý čas prostý."
+        },
+        {
+          "id": "a2-04-g1-d8",
+          "kind": "order",
+          "words": [
+            "never",
+            "He's",
+            "CV",
+            "a",
+            "written"
+          ],
+          "answer": "He's never written a CV.",
+          "cs": "Nikdy nepsal životopis."
+        }
+      ]
+    },
+    {
+      "id": "a2-04-g2",
+      "title": "Členy: a / an, the, bez členu",
+      "body": [
+        {
+          "p": "Čeština členy nemá, angličtina je potřebuje skoro u každého podstatného jména v jednotném čísle."
+        },
+        {
+          "table": [
+            [
+              "člen",
+              "kdy",
+              "příklad"
+            ],
+            [
+              "a / an",
+              "jeden z mnoha, poprvé zmíněný; povolání",
+              "I've got an interview. She's a teacher."
+            ],
+            [
+              "the",
+              "konkrétní, už známý, jediný",
+              "The interview is at ten. Where's the boss?"
+            ],
+            [
+              "bez členu",
+              "množné číslo a nepočitatelná jména obecně",
+              "Teachers work hard. I like music."
+            ],
+            [
+              "bez členu",
+              "ustálená spojení",
+              "go to work, at school, at university, at home"
+            ]
+          ]
+        },
+        {
+          "p": "**an** před samohláskovým zvukem: an office, an engineer, an hour (h se nevyslovuje). Ale **a** university (vyslovuje se /juː/)."
+        },
+        {
+          "ex": [
+            [
+              "My brother is an engineer.",
+              "Můj bratr je inženýr."
+            ],
+            [
+              "She works in an office in Leeds. The office is very modern.",
+              "Pracuje v jedné kanceláři v Leedsu. Ta kancelář je velmi moderní."
+            ],
+            [
+              "Can you close the door, please?",
+              "Můžeš prosím zavřít dveře?"
+            ],
+            [
+              "I go to work by bus.",
+              "Do práce jezdím autobusem."
+            ]
+          ]
+        },
+        {
+          "tip": "U povolání je člen povinný: I'm a nurse, ne *I'm nurse. Pomůcka: the často odpovídá českému „ten“ (ta kancelář, o které mluvíme), a/an českému „nějaký, jeden“."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-04-g2-d1",
+          "kind": "choice",
+          "prompt": "My sister is ___ nurse.",
+          "cs": "Moje sestra je zdravotní sestra.",
+          "options": [
+            "a",
+            "the",
+            "–"
+          ],
+          "answer": 0,
+          "explain": "Povolání vždy s a/an."
+        },
+        {
+          "id": "a2-04-g2-d2",
+          "kind": "choice",
+          "prompt": "I've got ___ interview tomorrow.",
+          "cs": "Zítra mám pohovor.",
+          "options": [
+            "an",
+            "a",
+            "the"
+          ],
+          "answer": 0,
+          "explain": "interview začíná samohláskou → an."
+        },
+        {
+          "id": "a2-04-g2-d3",
+          "kind": "fill",
+          "prompt": "Can you close ___ door, please?",
+          "cs": "Můžeš prosím zavřít dveře?",
+          "answers": [
+            "the"
+          ],
+          "explain": "Konkrétní dveře, které oba vidíme → the."
+        },
+        {
+          "id": "a2-04-g2-d4",
+          "kind": "choice",
+          "prompt": "I go to ___ work by bus.",
+          "cs": "Do práce jezdím autobusem.",
+          "options": [
+            "–",
+            "the",
+            "a"
+          ],
+          "answer": 0,
+          "explain": "Ustálené spojení go to work – bez členu."
+        },
+        {
+          "id": "a2-04-g2-d5",
+          "kind": "fill",
+          "prompt": "She works in an office in Leeds. ___ office is very modern.",
+          "cs": "Pracuje v jedné kanceláři v Leedsu. Ta kancelář je velmi moderní.",
+          "answers": [
+            "the"
+          ],
+          "explain": "Podruhé zmíněná, už známá kancelář → the."
+        },
+        {
+          "id": "a2-04-g2-d6",
+          "kind": "choice",
+          "prompt": "___ teachers have long holidays.",
+          "cs": "Učitelé mají dlouhé prázdniny.",
+          "options": [
+            "–",
+            "The",
+            "A"
+          ],
+          "answer": 0,
+          "explain": "Obecně o všech učitelích (množné číslo) → bez členu."
+        },
+        {
+          "id": "a2-04-g2-d7",
+          "kind": "order",
+          "words": [
+            "is",
+            "My",
+            "an",
+            "engineer",
+            "brother"
+          ],
+          "answer": "My brother is an engineer.",
+          "cs": "Můj bratr je inženýr."
+        },
+        {
+          "id": "a2-04-g2-d8",
+          "kind": "order",
+          "words": [
+            "the",
+            "boss",
+            "is",
+            "Where"
+          ],
+          "answer": "Where is the boss?",
+          "cs": "Kde je šéf?"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a2-04-r1",
+      "title": "A new job in Manchester",
+      "text": "Tereza is from Plzeň. She moved to Manchester five years ago. At first she worked as a waitress in a café, but last month she got a new job. Now she works in the office of a small company that organises trips for tourists. Her boss is friendly and her colleagues are very helpful. On her first day a colleague showed her the office, the kitchen and the printer. Tereza has never worked in an office before, so everything is new for her. She answers e-mails from customers and makes bookings. Her working hours are from nine to five, and on Fridays she works from home. The salary is better than in the café. \"I've got a lot of work,\" she says, \"but I love it.\"",
+      "glossary": [
+        {
+          "t": "waitress",
+          "s": "servírka"
+        },
+        {
+          "t": "organise",
+          "s": "organizovat, pořádat"
+        },
+        {
+          "t": "helpful",
+          "s": "ochotný, nápomocný"
+        },
+        {
+          "t": "show (showed)",
+          "s": "ukázat"
+        },
+        {
+          "t": "make a booking",
+          "s": "udělat rezervaci"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What was Tereza's first job in Manchester?",
+          "options": [
+            "She was a waitress.",
+            "She was a teacher.",
+            "She was a chef."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does her new company do?",
+          "options": [
+            "It sells computers.",
+            "It organises trips for tourists.",
+            "It runs a café."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Has Tereza worked in an office before?",
+          "options": [
+            "Yes, in Plzeň.",
+            "Yes, many times.",
+            "No, never."
+          ],
+          "answer": 2
+        },
+        {
+          "q": "When does she work from home?",
+          "options": [
+            "On Mondays",
+            "On Fridays",
+            "Every day"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Tereza je z Plzně. Před pěti lety se přestěhovala do Manchesteru. Nejdřív pracovala jako servírka v kavárně, ale minulý měsíc dostala novou práci. Teď pracuje v kanceláři malé firmy, která pořádá výlety pro turisty. Její šéf je přátelský a kolegové jsou velmi ochotní. První den jí jedna kolegyně ukázala kancelář, kuchyňku a tiskárnu. Tereza ještě nikdy v kanceláři nepracovala, takže je pro ni všechno nové. Odpovídá na e-maily od zákazníků a dělá rezervace. Pracovní dobu má od devíti do pěti a v pátek pracuje z domova. Plat je lepší než v kavárně. „Mám hodně práce,“ říká, „ale moc mě to baví.“"
+    },
+    {
+      "id": "a2-04-r2",
+      "title": "An evening course",
+      "text": "A: Hi Pavel! Where are you going?\nB: Hi Sarah! To my evening course at the college. I'm doing an IT course.\nA: Really? How often do you go?\nB: Twice a week, on Tuesdays and Thursdays, from six to eight.\nA: Is it a big group?\nB: No, there are only ten of us. The teacher is very good.\nA: Have you ever done a course like this before?\nB: No, never. It's hard, but it's very useful for my job.\nA: Is there an exam at the end?\nB: Yes, in June. I hope I'll pass it!\nA: I'm sure you will. Good luck!",
+      "glossary": [
+        {
+          "t": "college",
+          "s": "vyšší odborná škola, škola pro dospělé"
+        },
+        {
+          "t": "How often …?",
+          "s": "Jak často …?"
+        },
+        {
+          "t": "useful",
+          "s": "užitečný"
+        },
+        {
+          "t": "at the end",
+          "s": "na konci"
+        },
+        {
+          "t": "Good luck!",
+          "s": "Hodně štěstí!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What kind of course is Pavel doing?",
+          "options": [
+            "An English course",
+            "An IT course",
+            "A cooking course"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How many people are in the group?",
+          "options": [
+            "Six",
+            "Eight",
+            "Ten"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Has Pavel done a course like this before?",
+          "options": [
+            "Yes, once.",
+            "No, never.",
+            "Yes, many times."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "When is the exam?",
+          "options": [
+            "In June",
+            "In July",
+            "There is no exam."
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "A: Ahoj Pavle! Kam jdeš?\nB: Ahoj Sarah! Na večerní kurz do školy. Dělám kurz IT.\nA: Opravdu? Jak často tam chodíš?\nB: Dvakrát týdně, v úterý a ve čtvrtek, od šesti do osmi.\nA: Je to velká skupina?\nB: Ne, je nás jen deset. Učitel je moc dobrý.\nA: Dělal jsi už někdy podobný kurz?\nB: Ne, nikdy. Je to těžké, ale pro moji práci je to velmi užitečné.\nA: Je na konci zkouška?\nB: Ano, v červnu. Doufám, že ji udělám!\nA: Určitě ano. Hodně štěstí!"
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a2-04-s1",
+      "task": "Představ svou práci nebo školu: co děláš, kde, s kým, jakou máš pracovní dobu a co tě baví. (5–6 vět)",
+      "useful": [
+        "I work as a … / I'm a …",
+        "I work for a … company.",
+        "My working hours are …",
+        "My colleagues are …",
+        "I like … but …"
+      ],
+      "model": "I'm an accountant. I work for a small company in the centre of Leeds. My working hours are from half past eight to five. My colleagues are very nice and my boss is OK. I like my job, but sometimes I've got too much work."
+    },
+    {
+      "id": "a2-04-s2",
+      "task": "Pracovní pohovor: odpověz na otázky o svých zkušenostech. Řekni, co jsi už dělal a co ještě nikdy. (5 vět)",
+      "useful": [
+        "I've worked as …",
+        "I've never …",
+        "I've been to …",
+        "In 2020 I worked …",
+        "I've done a course in …"
+      ],
+      "model": "I've worked as a receptionist in two hotels. I worked in a hotel in Prague from 2018 to 2021. I've never worked in an office, but I've done a computer course. I've been to England many times. I can speak Czech, English and some German."
+    },
+    {
+      "id": "a2-04-s3",
+      "task": "Zeptej se kolegy na jeho zkušenosti. Napiš aspoň 5 otázek s Have you ever …?",
+      "useful": [
+        "Have you ever worked …?",
+        "Have you ever been …?",
+        "Have you ever had …?",
+        "Have you ever lost …?",
+        "Have you ever met …?"
+      ],
+      "model": "Have you ever worked at night? Have you ever been late for work? Have you ever had a job interview in English? Have you ever lost a job? Have you ever met a famous person at work?"
+    }
+  ]
+}

@@ -1,0 +1,1066 @@
+{
+  "id": "b1-07",
+  "level": "B1",
+  "order": 7,
+  "title": {
+    "t": "Culture and traditions",
+    "s": "Kultura a tradice"
+  },
+  "intro": "Naučíš se mluvit o svátcích, zvycích a kulturních akcích a porovnat české a britské tradice. V gramatice: so / such, too / enough a slovesa, která mění význam podle toho, jestli po nich následuje -ing, nebo to.",
+  "items": [
+    {
+      "id": "b1-07-002",
+      "kind": "word",
+      "t": "custom",
+      "s": "zvyk, obyčej",
+      "pos": "noun",
+      "n": "Customs (množné číslo) = také celnice, clo.",
+      "ex": {
+        "t": "Every country has its own customs.",
+        "s": "Každá země má své zvyky."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-004",
+      "kind": "word",
+      "t": "celebration",
+      "s": "oslava",
+      "pos": "noun",
+      "ex": {
+        "t": "The New Year celebrations went on all night.",
+        "s": "Novoroční oslavy trvaly celou noc."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-005",
+      "kind": "word",
+      "t": "festival",
+      "s": "festival; slavnost",
+      "pos": "noun",
+      "ex": {
+        "t": "The village holds a music festival every summer.",
+        "s": "Vesnice pořádá každé léto hudební festival."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-006",
+      "kind": "word",
+      "t": "bank holiday",
+      "s": "státní svátek (volný den)",
+      "pos": "noun",
+      "n": "V Británii se volným dnům říká bank holidays, protože mají zavřeno i banky.",
+      "ex": {
+        "t": "We're having a barbecue on the bank holiday Monday.",
+        "s": "Na svátek v pondělí máme grilovačku."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-007",
+      "kind": "word",
+      "t": "Christmas Eve",
+      "s": "Štědrý den, Štědrý večer",
+      "pos": "noun",
+      "n": "V Británii se dárky obvykle rozbalují až ráno na Christmas Day (25. prosince).",
+      "ex": {
+        "t": "In the Czech Republic we open presents on Christmas Eve.",
+        "s": "V Česku rozbalujeme dárky na Štědrý večer."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-008",
+      "kind": "word",
+      "t": "Boxing Day",
+      "s": "26. prosinec (svátek sv. Štěpána)",
+      "pos": "noun",
+      "ex": {
+        "t": "On Boxing Day we usually go for a long walk.",
+        "s": "Na Štěpána obvykle chodíme na dlouhou procházku."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-009",
+      "kind": "word",
+      "t": "Easter",
+      "s": "Velikonoce",
+      "pos": "noun",
+      "n": "V angličtině jednotné číslo: Easter is …; Happy Easter!",
+      "ex": {
+        "t": "Easter is early this year.",
+        "s": "Velikonoce jsou letos brzy."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-010",
+      "kind": "word",
+      "t": "bonfire",
+      "s": "oheň (venku), táborák",
+      "pos": "noun",
+      "n": "Bonfire Night (5. listopadu) se v Británii slaví ohni a ohňostroji.",
+      "ex": {
+        "t": "We built a bonfire at the end of the garden.",
+        "s": "Na konci zahrady jsme rozdělali oheň."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-011",
+      "kind": "word",
+      "t": "fireworks",
+      "s": "ohňostroj",
+      "pos": "noun",
+      "ex": {
+        "t": "We watched the fireworks from the hill.",
+        "s": "Na ohňostroj jsme se dívali z kopce."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-012",
+      "kind": "word",
+      "t": "costume",
+      "s": "kostým; kroj",
+      "pos": "noun",
+      "n": "Kroj = traditional / folk costume.",
+      "ex": {
+        "t": "The dancers wore traditional costumes.",
+        "s": "Tanečníci měli na sobě kroje."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-013",
+      "kind": "word",
+      "t": "folk music",
+      "s": "lidová hudba",
+      "pos": "noun",
+      "ex": {
+        "t": "My grandad loves Irish folk music.",
+        "s": "Děda miluje irskou lidovou hudbu."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-014",
+      "kind": "word",
+      "t": "heritage",
+      "s": "dědictví (kulturní)",
+      "pos": "noun",
+      "ex": {
+        "t": "The old town is part of our national heritage.",
+        "s": "Staré město je součástí našeho národního dědictví."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-015",
+      "kind": "word",
+      "t": "religion",
+      "s": "náboženství",
+      "pos": "noun",
+      "ex": {
+        "t": "People of many religions live in London.",
+        "s": "V Londýně žijí lidé mnoha náboženství."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-016",
+      "kind": "word",
+      "t": "religious",
+      "s": "náboženský; věřící",
+      "pos": "adj",
+      "ex": {
+        "t": "My grandparents were very religious.",
+        "s": "Moji prarodiče byli hodně věřící."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-018",
+      "kind": "word",
+      "t": "decorate",
+      "s": "zdobit, vyzdobit",
+      "pos": "verb",
+      "forms": "decorate, decorated, decorated",
+      "n": "Také = vymalovat (byt).",
+      "ex": {
+        "t": "We decorate the tree on Christmas Eve.",
+        "s": "Stromek zdobíme na Štědrý den."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-020",
+      "kind": "word",
+      "t": "gallery",
+      "s": "galerie",
+      "pos": "noun",
+      "ex": {
+        "t": "The gallery is closed on Mondays.",
+        "s": "Galerie má v pondělí zavřeno."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-021",
+      "kind": "word",
+      "t": "performance",
+      "s": "představení, vystoupení; výkon",
+      "pos": "noun",
+      "ex": {
+        "t": "The performance starts at half past seven.",
+        "s": "Představení začíná v půl osmé."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-024",
+      "kind": "word",
+      "t": "novel",
+      "s": "román",
+      "pos": "noun",
+      "n": "Česká novela = novella (kratší próza) nebo amendment (změna zákona).",
+      "ex": {
+        "t": "I'm reading a novel by a Czech author.",
+        "s": "Čtu román od českého autora."
+      },
+      "ff": {
+        "cs": "novela",
+        "cs_means": "novella; amendment"
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-025",
+      "kind": "word",
+      "t": "preservative",
+      "s": "konzervant",
+      "pos": "noun",
+      "ex": {
+        "t": "My grandmother's jam has no preservatives.",
+        "s": "Babiččina marmeláda nemá žádné konzervanty."
+      },
+      "ff": {
+        "cs": "prezervativ",
+        "cs_means": "condom"
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-026",
+      "kind": "word",
+      "t": "recipe",
+      "s": "recept (kuchařský)",
+      "pos": "noun",
+      "n": "Recept od lékaře = prescription.",
+      "ex": {
+        "t": "This cake is made from an old family recipe.",
+        "s": "Tenhle koláč je podle starého rodinného receptu."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-027",
+      "kind": "word",
+      "t": "traditional",
+      "s": "tradiční",
+      "pos": "adj",
+      "ex": {
+        "t": "We had a traditional Sunday roast.",
+        "s": "Měli jsme tradiční nedělní pečeni."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-028",
+      "kind": "word",
+      "t": "local",
+      "s": "místní",
+      "pos": "adj",
+      "ex": {
+        "t": "We always try the local food.",
+        "s": "Vždycky ochutnáváme místní jídlo."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-029",
+      "kind": "word",
+      "t": "national",
+      "s": "národní",
+      "pos": "adj",
+      "ex": {
+        "t": "The national anthem was played before the match.",
+        "s": "Před zápasem zazněla národní hymna."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-030",
+      "kind": "word",
+      "t": "take place",
+      "s": "konat se",
+      "pos": "verb",
+      "forms": "take place, took place, taken place",
+      "ex": {
+        "t": "The festival takes place every August.",
+        "s": "Festival se koná každý srpen."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-031",
+      "kind": "word",
+      "t": "dress up",
+      "s": "převléct se, obléct se do kostýmu",
+      "pos": "verb",
+      "forms": "dress up, dressed up, dressed up",
+      "ex": {
+        "t": "Children dress up as witches and ghosts at Halloween.",
+        "s": "Na Halloween se děti převlékají za čarodějnice a duchy."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-032",
+      "kind": "word",
+      "t": "look forward to",
+      "s": "těšit se na",
+      "pos": "verb",
+      "forms": "look forward to, looked forward to, looked forward to",
+      "n": "To je tu předložka, proto sloveso v -ing: I'm looking forward to seeing you.",
+      "ex": {
+        "t": "I'm really looking forward to Christmas.",
+        "s": "Na Vánoce se moc těším."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-033",
+      "kind": "word",
+      "t": "worth",
+      "s": "stojící za to",
+      "pos": "adj",
+      "n": "Be worth + -ing: It's worth seeing. = Stojí to za vidění.",
+      "ex": {
+        "t": "The museum is worth a visit.",
+        "s": "To muzeum stojí za návštěvu."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-034",
+      "kind": "word",
+      "t": "crowded",
+      "s": "přeplněný, plný lidí",
+      "pos": "adj",
+      "ex": {
+        "t": "The streets were so crowded that we could hardly move.",
+        "s": "Ulice byly tak plné lidí, že jsme se skoro nemohli hnout."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-035",
+      "kind": "word",
+      "t": "Christmas cracker",
+      "s": "vánoční krekr (papírová trubička s překvapením)",
+      "pos": "noun",
+      "n": "Britský vánoční zvyk: dva lidé tahají za konce, ozve se prasknutí a vypadne papírová koruna, vtip a drobnost.",
+      "ex": {
+        "t": "Everyone pulled a Christmas cracker before lunch.",
+        "s": "Před obědem si každý roztrhl vánoční krekr."
+      },
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-036",
+      "kind": "phrase",
+      "t": "Happy Christmas!",
+      "s": "Veselé Vánoce!",
+      "pos": "phrase",
+      "alt": [
+        "Merry Christmas!"
+      ],
+      "n": "V Británii se říká obojí.",
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-037",
+      "kind": "phrase",
+      "t": "Happy New Year!",
+      "s": "Šťastný nový rok!",
+      "pos": "phrase",
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-039",
+      "kind": "phrase",
+      "t": "What do you usually do at Christmas?",
+      "s": "Co obvykle děláte o Vánocích?",
+      "pos": "phrase",
+      "tags": [
+        "culture"
+      ]
+    },
+    {
+      "id": "b1-07-040",
+      "kind": "phrase",
+      "t": "It's a tradition in our family.",
+      "s": "U nás v rodině je to tradice.",
+      "pos": "phrase",
+      "alt": [
+        "It is a tradition in our family."
+      ],
+      "tags": [
+        "culture"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b1-07-g1",
+      "title": "so / such, too / enough",
+      "body": [
+        {
+          "p": "**So** i **such** znamenají česky „tak, takový“ a zesilují. Liší se tím, co následuje: **so** + přídavné jméno nebo příslovce, **such (a)** + (přídavné jméno) + podstatné jméno."
+        },
+        {
+          "table": [
+            [
+              "",
+              "použití",
+              "příklad"
+            ],
+            [
+              "so",
+              "so + adj / adv",
+              "The concert was so good!"
+            ],
+            [
+              "such a",
+              "such a + adj + počitatelné j. č.",
+              "It's such a nice tradition."
+            ],
+            [
+              "such",
+              "such + adj + množné č. / nepočitatelné",
+              "They are such friendly people."
+            ],
+            [
+              "so … that",
+              "tak …, že",
+              "It was so cold that we went home."
+            ],
+            [
+              "too",
+              "too + adj = příliš (a proto ne)",
+              "The tickets were too expensive."
+            ],
+            [
+              "enough",
+              "adj + enough = dost",
+              "He isn't old enough."
+            ],
+            [
+              "enough",
+              "enough + noun = dost (čeho)",
+              "We didn't have enough time."
+            ]
+          ]
+        },
+        {
+          "p": "**Too** a **enough** se často pojí s **to + infinitiv** nebo **for + osoba**: It's too cold **to swim**. = Je moc zima na koupání. The film isn't suitable **for children**."
+        },
+        {
+          "ex": [
+            [
+              "It was such a beautiful wedding!",
+              "Byla to tak krásná svatba!"
+            ],
+            [
+              "The museum was so crowded that we left.",
+              "V muzeu bylo tolik lidí, že jsme odešli."
+            ],
+            [
+              "The play was too long for the children.",
+              "Hra byla pro děti moc dlouhá."
+            ],
+            [
+              "We didn't have enough money for the tickets.",
+              "Neměli jsme dost peněz na lístky."
+            ]
+          ]
+        },
+        {
+          "tip": "Pozor na slovosled: enough stojí ZA přídavným jménem (warm enough), ale PŘED podstatným jménem (enough chairs). A too neznamená „velmi“ – I'm too happy zní jako stížnost. Velmi = very."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-07-g1-d1",
+          "kind": "choice",
+          "prompt": "The festival was ___ crowded that we couldn't move.",
+          "cs": "Na festivalu bylo tolik lidí, že jsme se nemohli hnout.",
+          "options": [
+            "so",
+            "such",
+            "too"
+          ],
+          "answer": 0,
+          "explain": "so + přídavné jméno (… that)."
+        },
+        {
+          "id": "b1-07-g1-d2",
+          "kind": "choice",
+          "prompt": "It was ___ a lovely evening!",
+          "cs": "Byl to tak krásný večer!",
+          "options": [
+            "so",
+            "such",
+            "too"
+          ],
+          "answer": 1,
+          "explain": "such a + přídavné jméno + podstatné jméno."
+        },
+        {
+          "id": "b1-07-g1-d3",
+          "kind": "choice",
+          "prompt": "They are ___ friendly people.",
+          "cs": "Jsou to tak přátelští lidé.",
+          "options": [
+            "so",
+            "such",
+            "such a"
+          ],
+          "answer": 1,
+          "explain": "Množné číslo: such bez a."
+        },
+        {
+          "id": "b1-07-g1-d4",
+          "kind": "fill",
+          "prompt": "The tickets were ___ expensive, so we didn't go.",
+          "cs": "Lístky byly moc drahé, tak jsme nešli.",
+          "answers": [
+            "too"
+          ],
+          "explain": "too = příliš (a proto ne)."
+        },
+        {
+          "id": "b1-07-g1-d5",
+          "kind": "choice",
+          "prompt": "He isn't old ___ to drink alcohol.",
+          "cs": "Není dost starý na to, aby pil alkohol.",
+          "options": [
+            "enough",
+            "too",
+            "so"
+          ],
+          "answer": 0,
+          "explain": "enough stojí za přídavným jménem: old enough."
+        },
+        {
+          "id": "b1-07-g1-d6",
+          "kind": "choice",
+          "prompt": "We didn't have ___ to see the whole exhibition.",
+          "cs": "Neměli jsme dost času, abychom viděli celou výstavu.",
+          "options": [
+            "enough time",
+            "time enough",
+            "too time"
+          ],
+          "answer": 0,
+          "explain": "enough stojí před podstatným jménem: enough time."
+        },
+        {
+          "id": "b1-07-g1-d7",
+          "kind": "order",
+          "words": [
+            "for",
+            "too",
+            "play",
+            "the",
+            "long",
+            "was",
+            "children",
+            "The"
+          ],
+          "answer": "The play was too long for the children.",
+          "cs": "Hra byla pro děti moc dlouhá."
+        },
+        {
+          "id": "b1-07-g1-d8",
+          "kind": "order",
+          "words": [
+            "such",
+            "we",
+            "It",
+            "concert",
+            "the",
+            "a",
+            "stayed",
+            "was",
+            "that",
+            "end",
+            "good",
+            "until"
+          ],
+          "answer": "It was such a good concert that we stayed until the end.",
+          "cs": "Byl to tak dobrý koncert, že jsme zůstali až do konce."
+        }
+      ]
+    },
+    {
+      "id": "b1-07-g2",
+      "title": "Slovesa s -ing a s to (pokročilé)",
+      "body": [
+        {
+          "p": "Už víš, že po některých slovesech následuje **-ing** (enjoy, avoid, mind, suggest, keep) a po jiných **to + infinitiv** (want, decide, hope, plan, agree). U několika sloves se ale **mění význam** podle toho, co po nich následuje."
+        },
+        {
+          "table": [
+            [
+              "sloveso",
+              "+ -ing",
+              "+ to"
+            ],
+            [
+              "remember",
+              "pamatovat si, že jsem něco udělal",
+              "nezapomenout něco udělat"
+            ],
+            [
+              "forget",
+              "(I'll never) forget = nezapomenu na zážitek",
+              "zapomenout něco udělat"
+            ],
+            [
+              "stop",
+              "přestat (dělat)",
+              "zastavit se, abych …"
+            ],
+            [
+              "try",
+              "zkusit (jako pokus)",
+              "snažit se (je to těžké)"
+            ],
+            [
+              "regret",
+              "litovat toho, co jsem udělal",
+              "s lítostí oznamovat (formálně)"
+            ]
+          ]
+        },
+        {
+          "p": "Česká věta s **aby** se často překládá **sloveso + osoba + to**: I want **you to come**. = Chci, **abys** přišel. They asked **us to bring** some food. = Požádali nás, abychom přinesli nějaké jídlo. Podobně tell, expect, would like."
+        },
+        {
+          "p": "Po **make** (přinutit) a **let** (nechat, dovolit) je infinitiv **bez to**: My mum **made me wear** a costume. They **let us stay** up late."
+        },
+        {
+          "ex": [
+            [
+              "I remember dancing at my cousin's wedding.",
+              "Pamatuju si, jak jsem tancoval/a na sestřenčině svatbě."
+            ],
+            [
+              "Remember to buy some candles!",
+              "Nezapomeň koupit svíčky!"
+            ],
+            [
+              "We stopped to look at the castle.",
+              "Zastavili jsme se, abychom se podívali na hrad."
+            ],
+            [
+              "My parents want me to come home for Easter.",
+              "Rodiče chtějí, abych přijel/a na Velikonoce domů."
+            ]
+          ]
+        },
+        {
+          "tip": "Nikdy neříkej „I want that you come“. Anglicky: I want you to come."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-07-g2-d1",
+          "kind": "choice",
+          "prompt": "I'll never forget ___ the fireworks in Edinburgh.",
+          "cs": "Nikdy nezapomenu, jak jsem viděl/a ohňostroj v Edinburghu.",
+          "options": [
+            "seeing",
+            "to see",
+            "see"
+          ],
+          "answer": 0,
+          "explain": "forget + -ing = vzpomínka na něco, co se stalo."
+        },
+        {
+          "id": "b1-07-g2-d2",
+          "kind": "choice",
+          "prompt": "Don't forget ___ the tickets!",
+          "cs": "Nezapomeň koupit lístky!",
+          "options": [
+            "buying",
+            "to buy",
+            "buy"
+          ],
+          "answer": 1,
+          "explain": "forget to = zapomenout něco udělat."
+        },
+        {
+          "id": "b1-07-g2-d3",
+          "kind": "choice",
+          "prompt": "We stopped ___ a photo of the castle.",
+          "cs": "Zastavili jsme se, abychom si vyfotili hrad.",
+          "options": [
+            "taking",
+            "to take",
+            "take"
+          ],
+          "answer": 1,
+          "explain": "stop to = zastavit se, abych něco udělal."
+        },
+        {
+          "id": "b1-07-g2-d4",
+          "kind": "fill",
+          "prompt": "My grandad stopped ___ to church when he was eighty. (go)",
+          "cs": "Děda přestal chodit do kostela, když mu bylo osmdesát.",
+          "answers": [
+            "going"
+          ],
+          "explain": "stop + -ing = přestat něco dělat."
+        },
+        {
+          "id": "b1-07-g2-d5",
+          "kind": "choice",
+          "prompt": "My parents want me ___ home for Christmas.",
+          "cs": "Rodiče chtějí, abych přijel/a na Vánoce domů.",
+          "options": [
+            "to come",
+            "coming",
+            "that I come"
+          ],
+          "answer": 0,
+          "explain": "want + osoba + to = chtít, aby někdo …"
+        },
+        {
+          "id": "b1-07-g2-d6",
+          "kind": "choice",
+          "prompt": "Our teacher made us ___ a folk song.",
+          "cs": "Učitelka nás přinutila zazpívat lidovou píseň.",
+          "options": [
+            "sing",
+            "to sing",
+            "singing"
+          ],
+          "answer": 0,
+          "explain": "make + osoba + infinitiv bez to."
+        },
+        {
+          "id": "b1-07-g2-d7",
+          "kind": "fill",
+          "prompt": "Try ___ a bit more sugar – it might taste better. (add)",
+          "cs": "Zkus přidat trochu víc cukru – možná to bude chutnat líp.",
+          "answers": [
+            "adding"
+          ],
+          "explain": "try + -ing = zkusit (jako pokus, jestli to pomůže)."
+        },
+        {
+          "id": "b1-07-g2-d8",
+          "kind": "order",
+          "words": [
+            "us",
+            "They",
+            "until",
+            "stay",
+            "let",
+            "midnight",
+            "up"
+          ],
+          "answer": "They let us stay up until midnight.",
+          "cs": "Dovolili nám zůstat vzhůru až do půlnoci."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "b1-07-r1",
+      "title": "Two Christmases",
+      "text": "When Lucie Horáková spent her first Christmas in Manchester with her boyfriend's family, almost everything surprised her. ‘In the Czech Republic the most important day is Christmas Eve,’ she explains. ‘We have fried carp and potato salad for dinner, and then we open the presents. Here the 24th was such a normal day that I felt a bit lost. People were still at work or doing their last shopping.’\nOn Christmas morning, Sam's little nieces woke everyone up at six o'clock because they wanted to open their stockings. Then the whole family spent hours cooking a huge lunch: turkey, roast potatoes, Brussels sprouts and gravy. Before they started eating, everyone pulled crackers and put on paper crowns. ‘I didn't expect to see serious adults wearing silly hats,’ Lucie laughs, ‘but I loved it.’\nThe next day, Boxing Day, they went for a long walk and ate the leftovers. Lucie tried Christmas pudding for the first time, but she found it too heavy and too sweet.\nSince then, Lucie and Sam have started their own tradition. On the 24th they cook a Czech dinner for his family, and Lucie bakes vanilla biscuits from her grandmother's recipe. On the 25th they join the British celebrations. ‘It's a lot of food,’ Sam says, ‘but it's worth it. Two Christmases are better than one.’",
+      "glossary": [
+        {
+          "t": "surprise",
+          "s": "překvapit"
+        },
+        {
+          "t": "carp",
+          "s": "kapr"
+        },
+        {
+          "t": "stocking",
+          "s": "punčocha (na dárky)"
+        },
+        {
+          "t": "Brussels sprouts",
+          "s": "růžičková kapusta"
+        },
+        {
+          "t": "gravy",
+          "s": "omáčka z výpeku"
+        },
+        {
+          "t": "paper crown",
+          "s": "papírová koruna"
+        },
+        {
+          "t": "silly",
+          "s": "hloupý, legrační"
+        },
+        {
+          "t": "leftovers",
+          "s": "zbytky (jídla)"
+        },
+        {
+          "t": "Christmas pudding",
+          "s": "vánoční pudink (hutný moučník se sušeným ovocem)"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What surprised Lucie on 24 December in Manchester?",
+          "options": [
+            "It was a normal working day for many people.",
+            "Everyone ate carp.",
+            "The shops were closed."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "When did the children open their stockings?",
+          "options": [
+            "On Christmas Eve",
+            "Early on Christmas morning",
+            "On Boxing Day"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What did Lucie think of Christmas pudding?",
+          "options": [
+            "It was delicious.",
+            "It was too heavy and sweet.",
+            "It was like vanilla biscuits."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is Lucie and Sam's new tradition?",
+          "options": [
+            "They celebrate only the British way.",
+            "They spend Christmas in the Czech Republic.",
+            "They celebrate both Czech and British Christmas."
+          ],
+          "answer": 2
+        }
+      ],
+      "translation": "Když Lucie Horáková trávila první Vánoce v Manchesteru s rodinou svého přítele, překvapilo ji skoro všechno. „V Česku je nejdůležitější den Štědrý den,“ vysvětluje. „K večeři máme smaženého kapra s bramborovým salátem a potom rozbalujeme dárky. Tady byl 24. prosinec tak obyčejný den, že jsem se cítila trochu ztracená. Lidé byli ještě v práci nebo dělali poslední nákupy.“\nNa Boží hod ráno vzbudily Samovy malé neteře všechny už v šest, protože chtěly rozbalit své punčochy s dárky. Pak celá rodina strávila hodiny vařením obrovského oběda: krocan, pečené brambory, růžičková kapusta a omáčka. Než se začalo jíst, každý roztrhl vánoční krekr a nasadil si papírovou korunu. „Nečekala jsem, že uvidím vážné dospělé v legračních čepicích,“ směje se Lucie, „ale moc se mi to líbilo.“\nDruhý den, na Štěpána, šli na dlouhou procházku a dojedli zbytky. Lucie poprvé ochutnala vánoční pudink, ale připadal jí moc těžký a moc sladký.\nOd té doby si Lucie a Sam vytvořili vlastní tradici. Čtyřiadvacátého uvaří pro jeho rodinu českou večeři a Lucie upeče vanilkové rohlíčky podle babiččina receptu. Pětadvacátého se přidají k britským oslavám. „Je to spousta jídla,“ říká Sam, „ale stojí to za to. Dvoje Vánoce jsou lepší než jedny.“"
+    },
+    {
+      "id": "b1-07-r2",
+      "title": "A Czech at a Burns supper",
+      "text": "Every year on or around 25 January, people all over Scotland celebrate Burns Night. It is the birthday of Robert Burns, Scotland's most famous poet, and many families, clubs and pubs hold a special dinner called a Burns supper. Jakub Svoboda, a student from Brno who is studying in Edinburgh, went to one for the first time this year.\n‘My flatmate Ewan invited me, and I was too curious to say no,’ Jakub says. ‘I had heard about haggis, but I wasn't brave enough to try it until that evening.’ Haggis is a traditional Scottish dish made from sheep's heart, liver and lungs mixed with oats, onion and spices. It is usually served with ‘neeps and tatties’ – mashed swede and potatoes.\nBefore the meal, a man in a kilt carried the haggis into the room while another guest played the bagpipes. Then Ewan's uncle stood up and read a poem by Burns to the haggis. ‘I didn't understand a single word,’ Jakub admits. ‘It's written in old Scots, and he read it so fast!’\nAfter dinner there were more poems, speeches and quite a lot of whisky. At the end of the night everyone stood in a circle, held hands and sang ‘Auld Lang Syne’.\nAnd the haggis? ‘It was delicious,’ says Jakub. ‘It reminded me a bit of the jitrnice my grandparents make in the village. I'm definitely going again next year.’",
+      "glossary": [
+        {
+          "t": "poet",
+          "s": "básník"
+        },
+        {
+          "t": "hold a dinner",
+          "s": "pořádat večeři"
+        },
+        {
+          "t": "flatmate",
+          "s": "spolubydlící"
+        },
+        {
+          "t": "curious",
+          "s": "zvědavý"
+        },
+        {
+          "t": "brave",
+          "s": "odvážný"
+        },
+        {
+          "t": "liver",
+          "s": "játra"
+        },
+        {
+          "t": "lungs",
+          "s": "plíce"
+        },
+        {
+          "t": "oats",
+          "s": "ovesné vločky, oves"
+        },
+        {
+          "t": "swede",
+          "s": "tuřín"
+        },
+        {
+          "t": "bagpipes",
+          "s": "dudy"
+        },
+        {
+          "t": "remind of",
+          "s": "připomínat (co)"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why do Scottish people celebrate Burns Night?",
+          "options": [
+            "It is the birthday of a famous poet.",
+            "It is the start of spring.",
+            "It is a religious holiday."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why did Jakub go to the Burns supper?",
+          "options": [
+            "His teacher told him to.",
+            "His flatmate invited him.",
+            "He wanted to play the bagpipes."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why didn't Jakub understand the poem?",
+          "options": [
+            "It was in old Scots and read very fast.",
+            "The music was too loud.",
+            "He arrived too late."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What did Jakub think of the haggis?",
+          "options": [
+            "It was too spicy.",
+            "He liked it very much.",
+            "He didn't try it."
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Každý rok 25. ledna nebo kolem tohoto data slaví lidé po celém Skotsku Burnsovu noc. Jsou to narozeniny Roberta Burnse, nejslavnějšího skotského básníka, a mnoho rodin, klubů a hospod pořádá zvláštní večeři, které se říká Burnsova večeře. Jakub Svoboda, student z Brna, který studuje v Edinburghu, na ni letos šel poprvé.\n„Pozval mě spolubydlící Ewan a já byl tak zvědavý, že jsem nemohl odmítnout,“ říká Jakub. „O haggisu jsem už slyšel, ale až do toho večera jsem neměl dost odvahy ho ochutnat.“ Haggis je tradiční skotské jídlo z ovčího srdce, jater a plic smíchaných s ovesnými vločkami, cibulí a kořením. Obvykle se podává s „neeps and tatties“ – tuřínovou a bramborovou kaší.\nPřed jídlem přinesl muž v kiltu haggis do místnosti, zatímco jiný host hrál na dudy. Potom vstal Ewanův strýc a přednesl haggisu Burnsovu báseň. „Nerozuměl jsem ani slovo,“ přiznává Jakub. „Je napsaná ve staré skotštině a on ji četl tak rychle!“\nPo večeři byly další básně, proslovy a docela dost whisky. Na konci večera se všichni postavili do kruhu, chytili se za ruce a zazpívali „Auld Lang Syne“.\nA haggis? „Byl výborný,“ říká Jakub. „Trochu mi připomínal jitrnice, které dělají moji prarodiče na vesnici. Příští rok jdu určitě znovu.“"
+    }
+  ],
+  "speaking": [
+    {
+      "id": "b1-07-s1",
+      "task": "Popiš někomu z Británie oblíbený český svátek nebo tradici: kdy je, co se dělá, co se jí a proč to máš rád/a. (7–9 vět)",
+      "useful": [
+        "In the Czech Republic we celebrate …",
+        "It takes place in …",
+        "It's such a … tradition that …",
+        "I'm always looking forward to …"
+      ],
+      "model": "My favourite Czech tradition is Easter Monday. It takes place in spring, and in many villages boys go from house to house with a whip made of willow. They sing a short rhyme and the girls give them painted eggs or sweets. Some people think it's a strange custom, and I understand why. But in my village it's such a friendly tradition that everyone enjoys it. We also bake a lamb-shaped cake. I'm always looking forward to it, because the whole family gets together."
+    },
+    {
+      "id": "b1-07-s2",
+      "task": "Byl/a jsi na koncertě, výstavě nebo festivalu. Napiš kamarádovi krátkou recenzi. Použij so, such, too a enough. (6–8 vět)",
+      "useful": [
+        "It was such a … that …",
+        "The … was so …",
+        "It was too … for …",
+        "There weren't enough …"
+      ],
+      "model": "Last Saturday I went to a folk music festival in the park. It was such a sunny day that we sat on the grass all afternoon. The bands were so good! My favourite was a young Irish group with a fiddle and a flute. The only problem was the food: it was too expensive, and there weren't enough toilets for so many people. But the performance at the end was worth waiting for. I'd definitely go again next year."
+    },
+    {
+      "id": "b1-07-s3",
+      "task": "Porovnej, jak se slaví Vánoce nebo Velikonoce u vás a v Británii či Irsku. Použij aspoň dvě slovesa z gramatiky (remember, stop, try, want someone to …). (6–8 vět)",
+      "useful": [
+        "I remember …-ing …",
+        "My family wants me to …",
+        "I tried …-ing …",
+        "In Britain people usually …"
+      ],
+      "model": "I remember decorating the Christmas tree with my grandad when I was little. In the Czech Republic we open presents on Christmas Eve, but in Britain people usually open them on Christmas morning. My British friends wanted me to try Christmas pudding. I tried eating it with cream, but it was still too sweet for me. Every year my mum wants me to come home for Christmas, so I usually fly to Prague on the 23rd. I think I'll keep both traditions."
+    }
+  ]
+}

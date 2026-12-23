@@ -1,0 +1,158 @@
+{
+  "id": "a2-05",
+  "level": "A2",
+  "order": 5,
+  "title": { "t": "Volný čas", "s": "Free time" },
+  "intro": "Hobbies, sport, culture and parties. You'll learn the dative case (to whom?) and the Czech way of saying you like something: líbí se mi, chutná mi, hodí se mi.",
+  "items": [
+    { "id": "a2-05-001", "kind": "word", "t": "volný čas", "s": "free time, spare time", "pos": "noun", "g": "m", "forms": "volný čas, volného času", "ex": { "t": "Ve volném čase rád čtu.", "s": "In my spare time I like reading." }, "tags": ["leisure"] },
+    { "id": "a2-05-002", "kind": "word", "t": "koníček", "s": "hobby", "pos": "noun", "g": "m", "forms": "koníček, koníčku", "n": "Literally 'little horse'. Also used: hobby (neuter, does not decline).", "ex": { "t": "Fotografování je můj velký koníček.", "s": "Photography is my big hobby." }, "tags": ["leisure"] },
+    { "id": "a2-05-003", "kind": "word", "t": "věnovat se", "s": "do, be into, spend time on", "pos": "verb", "forms": "věnovat se, věnuji se", "n": "věnovat se + dative. In everyday speech: věnuju se.", "ex": { "t": "Věnuji se hlavně sportu.", "s": "I'm mainly into sport." }, "tags": ["leisure"] },
+    { "id": "a2-05-004", "kind": "word", "t": "sport", "s": "sport", "pos": "noun", "g": "m", "forms": "sport, sportu", "ex": { "t": "Jaký sport děláš?", "s": "What sport do you do?" }, "tags": ["sport"] },
+    { "id": "a2-05-005", "kind": "phrase", "t": "chodit na hory", "s": "go hiking in the mountains", "pos": "phrase", "ex": { "t": "V létě chodíme na hory do Krkonoš.", "s": "In summer we go hiking in the Krkonoše mountains." }, "tags": ["sport"] },
+    { "id": "a2-05-006", "kind": "phrase", "t": "jezdit na kole", "s": "cycle, ride a bike", "pos": "phrase", "ex": { "t": "Do práce jezdím na kole.", "s": "I cycle to work." }, "tags": ["sport"] },
+    { "id": "a2-05-007", "kind": "word", "t": "kolo", "s": "bike; wheel", "pos": "noun", "g": "n", "forms": "kolo, kola", "ex": { "t": "Koupil jsem si nové kolo.", "s": "I've bought a new bike." }, "tags": ["sport"] },
+    { "id": "a2-05-008", "kind": "word", "t": "plavat", "s": "swim", "pos": "verb", "forms": "plavat, plavu", "ex": { "t": "Každou středu plavu v bazénu.", "s": "I swim in the pool every Wednesday." }, "tags": ["sport"] },
+    { "id": "a2-05-009", "kind": "word", "t": "lyžovat", "s": "ski", "pos": "verb", "forms": "lyžovat, lyžuji", "n": "In everyday speech: lyžuju.", "ex": { "t": "V zimě lyžujeme na horách.", "s": "In winter we ski in the mountains." }, "tags": ["sport"] },
+    { "id": "a2-05-010", "kind": "word", "t": "běhat", "s": "run, go running, jog", "pos": "verb", "forms": "běhat, běhám", "n": "Regular running as a habit; one run in progress is běžet, běžím.", "ex": { "t": "Běhám třikrát týdně.", "s": "I go running three times a week." }, "tags": ["sport"] },
+    { "id": "a2-05-011", "kind": "word", "t": "hrát", "s": "play", "pos": "verb", "forms": "hrát, hraji", "n": "Games: hrát tenis, hrát karty (accusative). Instruments: hrát na kytaru (na + accusative). In everyday speech: hraju.", "ex": { "t": "Hraješ na nějaký nástroj?", "s": "Do you play an instrument?" }, "tags": ["leisure"] },
+    { "id": "a2-05-012", "kind": "word", "t": "zápas", "s": "match, game", "pos": "noun", "g": "m", "forms": "zápas, zápasu", "ex": { "t": "Včera jsme se dívali na hokejový zápas.", "s": "Yesterday we watched an ice hockey match." }, "tags": ["sport"] },
+    { "id": "a2-05-013", "kind": "word", "t": "divadlo", "s": "theatre", "pos": "noun", "g": "n", "forms": "divadlo, divadla", "ex": { "t": "V sobotu jdeme do divadla.", "s": "We're going to the theatre on Saturday." }, "tags": ["culture"] },
+    { "id": "a2-05-014", "kind": "word", "t": "představení", "s": "performance, show", "pos": "noun", "g": "n", "forms": "představení, představení", "ex": { "t": "Představení začíná v sedm.", "s": "The show starts at seven." }, "tags": ["culture"] },
+    { "id": "a2-05-015", "kind": "word", "t": "výstava", "s": "exhibition", "pos": "noun", "g": "f", "forms": "výstava, výstavy", "ex": { "t": "Byla jsi už na té výstavě?", "s": "Have you been to that exhibition yet?" }, "tags": ["culture"] },
+    { "id": "a2-05-016", "kind": "word", "t": "vstupenka", "s": "ticket (for an event)", "pos": "noun", "g": "f", "forms": "vstupenka, vstupenky", "n": "In everyday speech often lístek; a ticket for transport is jízdenka.", "ex": { "t": "Koupila jsem dvě vstupenky na koncert.", "s": "I bought two tickets for the concert." }, "tags": ["culture"] },
+    { "id": "a2-05-017", "kind": "word", "t": "koncert", "s": "concert", "pos": "noun", "g": "m", "forms": "koncert, koncertu", "ex": { "t": "Ten koncert byl skvělý.", "s": "That concert was great." }, "tags": ["culture"] },
+    { "id": "a2-05-018", "kind": "word", "t": "večírek", "s": "party", "pos": "noun", "g": "m", "forms": "večírek, večírku", "n": "Also common: párty (feminine, does not decline), oslava (celebration).", "ex": { "t": "V pátek pořádáme večírek.", "s": "We're having a party on Friday." }, "tags": ["events"] },
+    { "id": "a2-05-019", "kind": "word", "t": "slavit", "s": "celebrate", "pos": "verb", "forms": "slavit, slavím", "n": "Imperfective; perfective partner: oslavit.", "ex": { "t": "Narozeniny budeme slavit v restauraci.", "s": "We'll celebrate the birthday at a restaurant." }, "tags": ["events"] },
+    { "id": "a2-05-020", "kind": "word", "t": "pozvánka", "s": "invitation (card, message)", "pos": "noun", "g": "f", "forms": "pozvánka, pozvánky", "n": "The act of inviting: pozvání (Děkuji za pozvání.).", "ex": { "t": "Dostal jsem pozvánku na svatbu.", "s": "I've got an invitation to a wedding." }, "tags": ["events"] },
+    { "id": "a2-05-021", "kind": "word", "t": "pozvat", "s": "invite", "pos": "verb", "forms": "pozvat, pozvu", "n": "Perfective; imperfective partner: zvát.", "ex": { "t": "Pozvali nás na večeři.", "s": "They invited us to dinner." }, "tags": ["events"] },
+    { "id": "a2-05-022", "kind": "word", "t": "sejít se", "s": "meet (up)", "pos": "verb", "forms": "sejít se, sejdu se", "n": "Perfective; past: sešel se. Imperfective partner: scházet se.", "ex": { "t": "Sejdeme se v šest před kinem.", "s": "Let's meet at six outside the cinema." }, "tags": ["events"] },
+    { "id": "a2-05-023", "kind": "word", "t": "tancovat", "s": "dance", "pos": "verb", "forms": "tancovat, tancuji", "n": "In everyday speech: tancuju.", "ex": { "t": "Moc ráda tancuji.", "s": "I love dancing. (woman)" }, "tags": ["leisure"] },
+    { "id": "a2-05-024", "kind": "word", "t": "zajímavý", "s": "interesting", "pos": "adj", "forms": "zajímavý, zajímavá, zajímavé", "ex": { "t": "To byla zajímavá kniha.", "s": "That was an interesting book." }, "tags": ["opinion"] },
+    { "id": "a2-05-025", "kind": "word", "t": "nudný", "s": "boring", "pos": "adj", "forms": "nudný, nudná, nudné", "ex": { "t": "Ten film byl nudný.", "s": "That film was boring." }, "tags": ["opinion"] },
+    { "id": "a2-05-026", "kind": "word", "t": "knihovna", "s": "library; bookcase", "pos": "noun", "g": "f", "forms": "knihovna, knihovny", "ex": { "t": "Knihy si půjčuji v knihovně.", "s": "I borrow books from the library." }, "tags": ["culture"] },
+    { "id": "a2-05-027", "kind": "word", "t": "fandit", "s": "support, cheer for (a team)", "pos": "verb", "forms": "fandit, fandím", "n": "fandit + dative: Komu fandíš? (Who do you support?)", "ex": { "t": "Fandím našemu týmu.", "s": "I support our team." }, "tags": ["sport"] },
+    { "id": "a2-05-028", "kind": "word", "t": "posilovna", "s": "gym (fitness centre)", "pos": "noun", "g": "f", "forms": "posilovna, posilovny", "ex": { "t": "Po práci chodím do posilovny.", "s": "I go to the gym after work." }, "tags": ["sport"] },
+    { "id": "a2-05-029", "kind": "word", "t": "hudba", "s": "music", "pos": "noun", "g": "f", "forms": "hudba, hudby", "ex": { "t": "Jakou hudbu posloucháš?", "s": "What kind of music do you listen to?" }, "tags": ["culture"] },
+    { "id": "a2-05-030", "kind": "word", "t": "poslouchat", "s": "listen (to)", "pos": "verb", "forms": "poslouchat, poslouchám", "n": "Takes a direct object, no preposition: poslouchat rádio.", "ex": { "t": "Rád poslouchám jazz.", "s": "I like listening to jazz." }, "tags": ["culture"] },
+    { "id": "a2-05-031", "kind": "word", "t": "kytara", "s": "guitar", "pos": "noun", "g": "f", "forms": "kytara, kytary", "ex": { "t": "Můj syn hraje na kytaru.", "s": "My son plays the guitar." }, "tags": ["culture"] },
+    { "id": "a2-05-032", "kind": "phrase", "t": "Co rád děláš ve volném čase?", "s": "What do you like doing in your free time?", "pos": "phrase", "n": "To a woman: Co ráda děláš ve volném čase?", "tags": ["question"] },
+    { "id": "a2-05-033", "kind": "phrase", "t": "Máš čas v pátek večer?", "s": "Are you free on Friday evening?", "pos": "phrase", "tags": ["question"] },
+    { "id": "a2-05-034", "kind": "phrase", "t": "Půjdeš se mnou do kina?", "s": "Will you come to the cinema with me?", "pos": "phrase", "tags": ["invitation"] },
+    { "id": "a2-05-035", "kind": "phrase", "t": "Nudím se.", "s": "I'm bored.", "pos": "phrase", "tags": ["reaction"] },
+    { "id": "a2-05-036", "kind": "phrase", "t": "Tak zatím!", "s": "See you! Bye for now!", "pos": "phrase", "n": "Informal. Also: Uvidíme se!", "tags": ["greeting"] },
+    { "id": "a2-05-037", "kind": "phrase", "t": "Jaké to bylo na koncertě?", "s": "How was the concert?", "pos": "phrase", "tags": ["question"] },
+    { "id": "a2-05-038", "kind": "phrase", "t": "Líbí se mi to.", "s": "I like it.", "pos": "phrase", "tags": ["opinion"] },
+    { "id": "a2-05-039", "kind": "phrase", "t": "Chutná ti to?", "s": "Do you like it? (food, drink)", "pos": "phrase", "tags": ["opinion"] },
+    { "id": "a2-05-040", "kind": "phrase", "t": "To se mi nehodí.", "s": "That doesn't suit me.", "pos": "phrase", "tags": ["opinion"] }
+  ],
+  "grammar": [
+    {
+      "id": "a2-05-g1",
+      "title": "Dative (komu? čemu?)",
+      "body": [
+        { "p": "The **dative** answers **komu? čemu?** (to whom? to what?). It marks the person who receives or benefits: **Dám to mámě.** (I'll give it to Mum.) It also follows the preposition **k / ke** (towards, to someone's place): **k doktorovi** (to the doctor's), **k babičce** (to grandma's)." },
+        { "table": [["", "nominative", "dative", "ending"], ["masculine animate", "bratr, kolega", "bratrovi (bratru), kolegovi", "-ovi, -u"], ["masculine inanimate", "obchod", "obchodu", "-u"], ["feminine -a", "máma, sestra, kamarádka", "mámě, sestře, kamarádce", "-ě / -e"], ["feminine -e / consonant", "kolegyně, kancelář", "kolegyni, kanceláři", "-i"], ["neuter", "město, nádraží", "městu, nádraží", "-u, -í"]] },
+        { "p": "Watch the consonant changes in feminine -a nouns: sest**r**a → sest**ř**e, kamarád**k**a → kamarád**c**e, Pra**h**a → Pra**z**e." },
+        { "table": [["já", "ty", "on / ono", "ona", "my", "vy", "oni"], ["mi (mně)", "ti (tobě)", "mu (jemu)", "jí", "nám", "vám", "jim"]] },
+        { "p": "Several common verbs take the dative where English has a plain object: **pomáhat / pomoct** (help), **volat / zavolat** (call, phone), **rozumět** (understand), **děkovat** (thank), **věřit** (believe), **fandit** (support)." },
+        { "ex": [["Večer zavolám mámě.", "I'll call Mum tonight."], ["Pomáhám bratrovi s úkolem.", "I'm helping my brother with his homework."], ["Rozumíš mi?", "Do you understand me?"], ["Děkuji vám za pozvání.", "Thank you for the invitation."], ["Zítra jdu k doktorovi.", "I'm going to the doctor's tomorrow."]] },
+        { "tip": "The short forms **mi, ti, mu** are unstressed and go in second position. Use the long forms **mně, tobě, jemu** for emphasis or after a preposition: Dej to **mně**, ne jemu! – Přijď **ke mně**." }
+      ],
+      "drills": [
+        { "id": "a2-05-g1-d1", "kind": "choice", "prompt": "Večer zavolám ___.", "cs": "I'll call Mum tonight.", "options": ["mámě", "mámu", "máma"], "answer": 0, "explain": "zavolat + dative; máma → mámě." },
+        { "id": "a2-05-g1-d2", "kind": "fill", "prompt": "Pomáhám ___ s úkolem. (bratr)", "cs": "I'm helping my brother with his homework.", "answers": ["bratrovi", "bratru"], "explain": "pomáhat + dative; masculine animate -ovi (or -u)." },
+        { "id": "a2-05-g1-d3", "kind": "choice", "prompt": "Rozumíš ___?", "cs": "Do you understand me?", "options": ["mi", "mě", "já"], "answer": 0, "explain": "rozumět + dative: mi (unstressed)." },
+        { "id": "a2-05-g1-d4", "kind": "fill", "prompt": "Dáme ten dárek ___. (kamarádka)", "cs": "We'll give the present to our friend.", "answers": ["kamarádce"], "explain": "Feminine -ka → -ce in the dative." },
+        { "id": "a2-05-g1-d5", "kind": "choice", "prompt": "Zítra jdu k ___.", "cs": "I'm going to the doctor's tomorrow.", "options": ["doktorovi", "doktora", "doktor"], "answer": 0, "explain": "k + dative; masculine animate -ovi." },
+        { "id": "a2-05-g1-d6", "kind": "fill", "prompt": "Děkuji ___ za pozvání. (vy)", "cs": "Thank you for the invitation.", "answers": ["vám"], "explain": "děkovat + dative; vy → vám." },
+        { "id": "a2-05-g1-d7", "kind": "order", "words": ["mu", "jsem", "Napsal", "e-mail"], "answer": "Napsal jsem mu e-mail", "cs": "I wrote him an email." },
+        { "id": "a2-05-g1-d8", "kind": "order", "words": ["sestře", "Pomůžu", "zítra"], "answer": "Zítra pomůžu sestře", "cs": "I'll help my sister tomorrow." }
+      ]
+    },
+    {
+      "id": "a2-05-g2",
+      "title": "líbit se, chutnat, hodit se",
+      "body": [
+        { "p": "Where English says 'I like it', Czech often turns the sentence round: the thing you like is the **subject**, and you are in the **dative**. **Líbí se mi ten film.** = literally 'The film pleases me.'" },
+        { "p": "**líbit se** – for things you see or experience: places, films, clothes, people. **chutnat** – for food and drink. **hodit se** – suit, be convenient (times, dates, things)." },
+        { "table": [["", "present", "past"], ["líbit se", "Líbí se mi Praha.", "Praha se mi líbila."], ["chutnat", "Chutná mi to pivo.", "To pivo mi chutnalo."], ["hodit se", "Hodí se ti to v pátek?", "To se mi nehodilo."]] },
+        { "p": "The verb agrees with the thing, not with the person: Ten film se mi **líbil**. Ta výstava se nám **líbila**. Ty knedlíky mi **chutnaly**. A general 'it' is neuter: **Líbilo se mi to.**" },
+        { "p": "For general likes Czech also uses **mít rád** + accusative (Mám rád kávu. = I like coffee.) and **rád** + verb (Rád čtu. = I like reading.). Líbit se is more about an impression: Líbí se mi tady. (I like it here.)" },
+        { "ex": [["Ten film se mi líbil.", "I liked that film."], ["Chutná ti ta polévka?", "Do you like the soup?"], ["Manželovi nechutná česká kuchyně.", "My husband doesn't like Czech food."], ["Hodí se vám to v sobotu?", "Does Saturday suit you?"]] },
+        { "tip": "Word order: **se** comes before **mi / ti / mu**, both in second position: Ten film **se mi** líbil. – Líbil **se mi** ten film." }
+      ],
+      "drills": [
+        { "id": "a2-05-g2-d1", "kind": "choice", "prompt": "Ten film se mi ___.", "cs": "I liked that film.", "options": ["líbil", "líbila", "líbilo"], "answer": 0, "explain": "film is masculine, so the verb is líbil." },
+        { "id": "a2-05-g2-d2", "kind": "fill", "prompt": "___ ti ta polévka? (chutnat)", "cs": "Do you like the soup?", "answers": ["Chutná", "chutná"], "explain": "The soup is the subject, 3rd person singular: chutná." },
+        { "id": "a2-05-g2-d3", "kind": "choice", "prompt": "Praha se ___ moc líbí.", "cs": "She likes Prague a lot.", "options": ["jí", "ji", "ona"], "answer": 0, "explain": "The person liking is in the dative: ona → jí." },
+        { "id": "a2-05-g2-d4", "kind": "choice", "prompt": "Hodí se ___ to v sobotu?", "cs": "Does Saturday suit you? (formal)", "options": ["vám", "vás", "vy"], "answer": 0, "explain": "hodit se + dative: vy → vám." },
+        { "id": "a2-05-g2-d5", "kind": "fill", "prompt": "Ta výstava se nám ___. (líbit, past)", "cs": "We liked the exhibition.", "answers": ["líbila"], "explain": "výstava is feminine → líbila." },
+        { "id": "a2-05-g2-d6", "kind": "choice", "prompt": "___ nechutná česká kuchyně.", "cs": "My husband doesn't like Czech food.", "options": ["Manželovi", "Manžel", "Manžela"], "answer": 0, "explain": "The person is in the dative: manžel → manželovi." },
+        { "id": "a2-05-g2-d7", "kind": "order", "words": ["se", "Líbí", "mi", "tady"], "answer": "Líbí se mi tady", "cs": "I like it here." },
+        { "id": "a2-05-g2-d8", "kind": "order", "words": ["mi", "To", "nehodí", "se"], "answer": "To se mi nehodí", "cs": "That doesn't suit me." }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a2-05-r1",
+      "title": "Volný čas v Táboře",
+      "text": "Jmenuji se Ondřej a bydlím v Táboře. Ve volném čase se věnuji hlavně sportu. Třikrát týdně běhám, většinou ráno před prací kolem rybníka. V zimě jezdíme s rodinou lyžovat na Šumavu a v létě chodíme na hory. Moje žena Alena má jiné koníčky. Ráda čte a chodí do knihovny, kde si půjčuje hlavně detektivky. Taky zpívá ve sboru. Naše dcera Klára hraje na kytaru. Syn Matěj hraje hokej a já mu každou sobotu chodím fandit. Občas jdeme všichni do kina nebo do divadla. Minulý měsíc jsme byli na představení pro děti a moc se nám líbilo. Nudit se u nás opravdu nikdo nemusí.",
+      "glossary": [
+        { "t": "rybník", "s": "(fish) pond" },
+        { "t": "půjčovat si", "s": "borrow" },
+        { "t": "sbor", "s": "choir" },
+        { "t": "občas", "s": "sometimes, now and then" },
+        { "t": "nudit se", "s": "be bored" }
+      ],
+      "questions": [
+        { "q": "Kdy Ondřej obvykle běhá?", "options": ["Ráno před prací", "Večer", "V sobotu"], "answer": 0 },
+        { "q": "Co si Alena půjčuje v knihovně?", "options": ["Kuchařky", "Detektivky", "Časopisy"], "answer": 1 },
+        { "q": "Na co hraje Klára?", "options": ["Na klavír", "Na kytaru", "Na housle"], "answer": 1 },
+        { "q": "Kam šli minulý měsíc?", "options": ["Na koncert", "Na představení pro děti", "Na výstavu"], "answer": 1 }
+      ],
+      "translation": "My name is Ondřej and I live in Tábor. In my free time I'm mainly into sport. I go running three times a week, usually in the morning before work, around the pond. In winter we go skiing in Šumava as a family, and in summer we go hiking in the mountains. My wife Alena has different hobbies. She likes reading and goes to the library, where she mostly borrows detective novels. She also sings in a choir. Our daughter Klára plays the guitar. Our son Matěj plays ice hockey and every Saturday I go and cheer him on. Now and then we all go to the cinema or the theatre. Last month we went to a children's show and we really enjoyed it. Nobody has to be bored in our house."
+    },
+    {
+      "id": "a2-05-r2",
+      "title": "Pozvánka na oslavu",
+      "text": "Ahoj všichni!\nV sobotu 14. června slavím třicáté narozeniny a chci vás pozvat na večírek. Sejdeme se v sedm večer u nás na zahradě v Kolíně. Budeme grilovat a tancovat a kamarád Jirka bude hrát na kytaru. Jídla a pití bude dost, stačí přinést dobrou náladu. Dárky nejsou nutné! Napište mi prosím do středy, jestli přijdete. Jestli bude pršet, budeme slavit uvnitř. Těším se na vás!\nHanka\n\nPetr: Ahoj Hanko, děkuji za pozvání! Moc rád přijdu. Přinesu dort.\n\nZuzana: Ahoj, to je škoda, v sobotu se mi to vůbec nehodí. Jedu k rodičům do Brna. Ale můžeme se sejít příští týden na kafe. Užij si to!",
+      "glossary": [
+        { "t": "stačí", "s": "it's enough, all you need is" },
+        { "t": "nálada", "s": "mood" },
+        { "t": "nutný", "s": "necessary" },
+        { "t": "uvnitř", "s": "inside" },
+        { "t": "To je škoda.", "s": "That's a pity." },
+        { "t": "užít si", "s": "enjoy" }
+      ],
+      "questions": [
+        { "q": "Proč Hanka slaví?", "options": ["Má narozeniny", "Má svatbu", "Má novou práci"], "answer": 0 },
+        { "q": "Kdo bude hrát na kytaru?", "options": ["Petr", "Jirka", "Hanka"], "answer": 1 },
+        { "q": "Co přinese Petr?", "options": ["Víno", "Dort", "Kytaru"], "answer": 1 },
+        { "q": "Proč Zuzana nepřijde?", "options": ["Je nemocná", "Jede k rodičům", "Má práci"], "answer": 1 }
+      ],
+      "translation": "Hi everyone!\nOn Saturday 14 June I'm celebrating my thirtieth birthday and I'd like to invite you to a party. We'll meet at seven in the evening in our garden in Kolín. We'll have a barbecue and dance, and my friend Jirka will play the guitar. There'll be plenty of food and drink; just bring a good mood. No presents needed! Please let me know by Wednesday whether you're coming. If it rains, we'll celebrate inside. Looking forward to seeing you!\nHanka\n\nPetr: Hi Hanka, thanks for the invitation! I'd love to come. I'll bring a cake.\n\nZuzana: Hi, what a pity, Saturday doesn't suit me at all. I'm going to my parents' in Brno. But we could meet for a coffee next week. Have fun!"
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a2-05-s1",
+      "task": "Talk about your free time: what you do, how often, who with and what you don't enjoy. (5–6 sentences)",
+      "useful": ["Ve volném čase …", "Věnuji se …", "… třikrát týdně.", "Rád / ráda …", "Nebaví mě … / … se mi nelíbí."],
+      "model": "Ve volném čase se věnuji hlavně hudbě. Hraji na kytaru a dvakrát týdně zpívám ve sboru. O víkendu rád jezdím na kole. V zimě chodím s kamarády do posilovny. Fotbal se mi nelíbí, je pro mě nudný."
+    },
+    {
+      "id": "a2-05-s2",
+      "task": "Invite a friend to a concert or a party. Say when and where. Then write their reply: one accepting and one declining politely.",
+      "useful": ["Půjdeš se mnou na …?", "Sejdeme se v … před …", "Děkuji za pozvání!", "Moc rád / ráda přijdu.", "To se mi bohužel nehodí."],
+      "model": "A: Ahoj, v pátek je v klubu koncert. Půjdeš se mnou? Sejdeme se v osm před klubem.\nB: Děkuji za pozvání! Moc ráda přijdu.\nC: To je škoda, v pátek se mi to bohužel nehodí. Mám návštěvu. Tak zatím!"
+    },
+    {
+      "id": "a2-05-s3",
+      "task": "Tell a friend about a film, a trip or a restaurant: what you liked and what you didn't. Use líbit se and chutnat. (4–5 sentences)",
+      "useful": ["Moc se mi líbil / líbila / líbilo …", "… se mi nelíbil / nelíbila …", "Jídlo mi chutnalo.", "Bylo to zajímavé / nudné."],
+      "model": "Včera jsme byli v nové restauraci na náměstí. Moc se mi líbila, je hezká a moderní. Polévka mi chutnala, ale maso bylo studené. Hudba se mi nelíbila, byla moc hlasitá. Ale celkově to bylo hezké."
+    }
+  ]
+}

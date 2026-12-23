@@ -11,6 +11,7 @@ import { Session } from './Session';
 import { Library } from './Library';
 import { SyncScreen } from './SyncScreen';
 import { Settings } from './Settings';
+import { ToolsScreen } from './Tools';
 import { Stats } from './Stats';
 import { ReportFooter } from './common';
 import { setReportContext } from '../core/report';
@@ -105,7 +106,7 @@ export function App({ store, syncer }: { store: Store; syncer: Syncer }) {
   };
 
   // a person disappeared (deleted on another device) → back to the list
-  const needsPerson = ['home', 'session', 'library', 'stats'].includes(screen.name);
+  const needsPerson = ['home', 'session', 'library', 'stats', 'tools'].includes(screen.name);
   const view =
     needsPerson && (!person || !course) ? (
       <People />
@@ -123,6 +124,8 @@ export function App({ store, syncer }: { store: Store; syncer: Syncer }) {
       <SyncScreen />
     ) : screen.name === 'settings' ? (
       <Settings />
+    ) : screen.name === 'tools' ? (
+      <ToolsScreen />
     ) : (
       <Stats />
     );

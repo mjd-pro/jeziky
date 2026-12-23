@@ -1,0 +1,155 @@
+{
+  "id": "a2-01",
+  "level": "A2",
+  "order": 1,
+  "title": { "t": "Co jsi včera dělal?", "s": "Yesterday" },
+  "intro": "This unit takes you into the past: what you did yesterday, last weekend or last year. You'll learn the Czech past tense, which is simpler than it looks, and how to say what you didn't do and ask what others did.",
+  "items": [
+    { "id": "a2-01-001", "kind": "word", "t": "předevčírem", "s": "the day before yesterday", "pos": "adv", "ex": { "t": "Předevčírem sněžilo.", "s": "It snowed the day before yesterday." }, "tags": ["time"] },
+    { "id": "a2-01-002", "kind": "word", "t": "loni", "s": "last year", "pos": "adv", "ex": { "t": "Loni jsme byli u moře v Chorvatsku.", "s": "Last year we went to the seaside in Croatia." }, "tags": ["time"] },
+    { "id": "a2-01-003", "kind": "word", "t": "minulý", "s": "last, past", "pos": "adj", "forms": "minulý, minulá, minulé", "ex": { "t": "Minulý týden jsem byl nemocný.", "s": "I was ill last week." }, "tags": ["time"] },
+    { "id": "a2-01-004", "kind": "word", "t": "víkend", "s": "weekend", "pos": "noun", "g": "m", "forms": "víkend, víkendu", "ex": { "t": "O víkendu jsme byli na chatě.", "s": "At the weekend we were at the cottage." }, "tags": ["time"] },
+    { "id": "a2-01-005", "kind": "word", "t": "výlet", "s": "trip, outing", "pos": "noun", "g": "m", "forms": "výlet, výletu", "ex": { "t": "V sobotu jsme jeli na výlet do Českého Krumlova.", "s": "On Saturday we went on a trip to Český Krumlov." }, "tags": ["leisure"] },
+    { "id": "a2-01-006", "kind": "word", "t": "procházka", "s": "walk", "pos": "noun", "g": "f", "forms": "procházka, procházky", "ex": { "t": "Večer jsme šli na procházku do parku.", "s": "In the evening we went for a walk in the park." }, "tags": ["leisure"] },
+    { "id": "a2-01-007", "kind": "word", "t": "návštěva", "s": "visit; visitors", "pos": "noun", "g": "f", "forms": "návštěva, návštěvy", "n": "Also means the people who visit you: Máme návštěvu. = We've got visitors.", "ex": { "t": "V neděli k nám přišla návštěva.", "s": "On Sunday we had visitors." }, "tags": ["people"] },
+    { "id": "a2-01-008", "kind": "word", "t": "navštívit", "s": "visit", "pos": "verb", "forms": "navštívit, navštívím", "n": "Perfective; imperfective partner: navštěvovat.", "ex": { "t": "Včera jsem navštívil babičku.", "s": "Yesterday I visited my grandma." }, "tags": ["people"] },
+    { "id": "a2-01-009", "kind": "word", "t": "potkat", "s": "meet (by chance), run into", "pos": "verb", "forms": "potkat, potkám", "n": "Perfective; imperfective partner: potkávat.", "ex": { "t": "Na náměstí jsem potkala kamarádku.", "s": "I ran into a friend in the square." }, "tags": ["people"] },
+    { "id": "a2-01-010", "kind": "word", "t": "přijít", "s": "come, arrive (on foot)", "pos": "verb", "forms": "přijít, přijdu", "n": "Perfective; past: přišel, přišla. Imperfective partner: přicházet.", "ex": { "t": "Domů jsem přišel pozdě.", "s": "I came home late." }, "tags": ["movement"] },
+    { "id": "a2-01-011", "kind": "word", "t": "vidět", "s": "see", "pos": "verb", "forms": "vidět, vidím", "ex": { "t": "Viděli jste ten nový film?", "s": "Have you seen that new film?" }, "tags": ["verbs"] },
+    { "id": "a2-01-012", "kind": "word", "t": "uklidit", "s": "tidy up, clean", "pos": "verb", "forms": "uklidit, uklidím", "n": "Perfective; imperfective partner: uklízet.", "ex": { "t": "V sobotu jsem uklidila celý byt.", "s": "On Saturday I cleaned the whole flat." }, "tags": ["home"] },
+    { "id": "a2-01-013", "kind": "word", "t": "narozeniny", "s": "birthday", "pos": "noun", "g": "pl", "forms": "narozeniny, narozenin", "n": "Plural only, like 'trousers' in English.", "ex": { "t": "Včera měl Petr narozeniny.", "s": "Yesterday was Petr's birthday." }, "tags": ["events"] },
+    { "id": "a2-01-014", "kind": "word", "t": "celý", "s": "whole, entire", "pos": "adj", "forms": "celý, celá, celé", "ex": { "t": "Celý den pršelo.", "s": "It rained all day." }, "tags": ["time"] },
+    { "id": "a2-01-015", "kind": "word", "t": "konečně", "s": "finally, at last", "pos": "adv", "ex": { "t": "Konečně jsem dočetl tu knihu.", "s": "I've finally finished reading that book." }, "tags": ["time"] },
+    { "id": "a2-01-016", "kind": "word", "t": "nejdřív", "s": "first, first of all", "pos": "adv", "n": "More formal: nejprve.", "ex": { "t": "Nejdřív jsme snídali, potom jsme šli ven.", "s": "First we had breakfast, then we went out." }, "tags": ["time"] },
+    { "id": "a2-01-017", "kind": "word", "t": "potom", "s": "then, afterwards", "pos": "adv", "alt": ["pak"], "ex": { "t": "Potom jsme se dívali na televizi.", "s": "Afterwards we watched TV." }, "tags": ["time"] },
+    { "id": "a2-01-018", "kind": "word", "t": "strávit", "s": "spend (time)", "pos": "verb", "forms": "strávit, strávím", "n": "Perfective; imperfective partner: trávit. Only for time, not money (money = utratit).", "ex": { "t": "Víkend jsme strávili na horách.", "s": "We spent the weekend in the mountains." }, "tags": ["time"] },
+    { "id": "a2-01-019", "kind": "word", "t": "zapomenout", "s": "forget", "pos": "verb", "forms": "zapomenout, zapomenu", "n": "Perfective; past: zapomněl, zapomněla. Imperfective partner: zapomínat.", "ex": { "t": "Zapomněl jsem si doma klíče.", "s": "I left my keys at home." }, "tags": ["verbs"] },
+    { "id": "a2-01-020", "kind": "word", "t": "ztratit", "s": "lose", "pos": "verb", "forms": "ztratit, ztratím", "n": "Perfective; imperfective partner: ztrácet.", "ex": { "t": "Ztratila jsem telefon.", "s": "I've lost my phone." }, "tags": ["verbs"] },
+    { "id": "a2-01-021", "kind": "word", "t": "dostat", "s": "get, receive", "pos": "verb", "forms": "dostat, dostanu", "n": "Perfective; imperfective partner: dostávat.", "ex": { "t": "K narozeninám jsem dostal knihu.", "s": "I got a book for my birthday." }, "tags": ["verbs"] },
+    { "id": "a2-01-022", "kind": "word", "t": "rozhodnout se", "s": "decide", "pos": "verb", "forms": "rozhodnout se, rozhodnu se", "n": "Perfective; past: rozhodl se. Imperfective partner: rozhodovat se.", "ex": { "t": "Rozhodli jsme se, že pojedeme vlakem.", "s": "We decided to go by train." }, "tags": ["verbs"] },
+    { "id": "a2-01-023", "kind": "word", "t": "povídat si", "s": "chat, talk", "pos": "verb", "forms": "povídat si, povídám si", "ex": { "t": "Celý večer jsme si povídali.", "s": "We chatted all evening." }, "tags": ["people"] },
+    { "id": "a2-01-024", "kind": "word", "t": "usnout", "s": "fall asleep", "pos": "verb", "forms": "usnout, usnu", "n": "Perfective; past: usnul, usnula. Imperfective partner: usínat.", "ex": { "t": "Včera jsem usnul u televize.", "s": "Yesterday I fell asleep in front of the TV." }, "tags": ["daily"] },
+    { "id": "a2-01-025", "kind": "word", "t": "vstát", "s": "get up", "pos": "verb", "forms": "vstát, vstanu", "n": "Perfective; past: vstal, vstala. Imperfective partner: vstávat.", "ex": { "t": "Dnes jsem vstal už v šest.", "s": "Today I got up as early as six." }, "tags": ["daily"] },
+    { "id": "a2-01-026", "kind": "word", "t": "vrátit se", "s": "come back, return", "pos": "verb", "forms": "vrátit se, vrátím se", "n": "Perfective; imperfective partner: vracet se.", "ex": { "t": "Domů jsme se vrátili v neděli večer.", "s": "We got back home on Sunday evening." }, "tags": ["movement"] },
+    { "id": "a2-01-027", "kind": "word", "t": "nedávno", "s": "recently", "pos": "adv", "ex": { "t": "Nedávno jsem byl v Brně.", "s": "I was in Brno recently." }, "tags": ["time"] },
+    { "id": "a2-01-028", "kind": "word", "t": "naposledy", "s": "(for the) last time", "pos": "adv", "ex": { "t": "Kdy jsi byl naposledy u lékaře?", "s": "When did you last see a doctor?" }, "tags": ["time"] },
+    { "id": "a2-01-029", "kind": "word", "t": "teprve", "s": "only, not until", "pos": "part", "n": "Stresses that something happened late: teprve o půlnoci = not until midnight.", "ex": { "t": "Domů jsem přišel teprve o půlnoci.", "s": "I didn't get home until midnight." }, "tags": ["time"] },
+    { "id": "a2-01-030", "kind": "word", "t": "hned", "s": "immediately, right away", "pos": "adv", "ex": { "t": "Hned jsem jí zavolal.", "s": "I called her right away." }, "tags": ["time"] },
+    { "id": "a2-01-031", "kind": "phrase", "t": "včera večer", "s": "last night, yesterday evening", "pos": "phrase", "ex": { "t": "Včera večer jsme byli v kině.", "s": "We were at the cinema last night." }, "tags": ["time"] },
+    { "id": "a2-01-032", "kind": "phrase", "t": "před týdnem", "s": "a week ago", "pos": "phrase", "n": "'Ago' = před + instrumental, placed before the time: před rokem (a year ago), před dvěma dny (two days ago).", "ex": { "t": "Před týdnem jsem začal nový kurz.", "s": "A week ago I started a new course." }, "tags": ["time"] },
+    { "id": "a2-01-033", "kind": "phrase", "t": "Co jsi včera dělal?", "s": "What did you do yesterday?", "pos": "phrase", "n": "To a woman: Co jsi včera dělala?", "tags": ["question"] },
+    { "id": "a2-01-034", "kind": "phrase", "t": "Jaké to bylo?", "s": "What was it like? How was it?", "pos": "phrase", "tags": ["question"] },
+    { "id": "a2-01-035", "kind": "phrase", "t": "Bylo to skvělé.", "s": "It was great.", "pos": "phrase", "tags": ["reaction"] },
+    { "id": "a2-01-036", "kind": "phrase", "t": "Jak jsi strávil víkend?", "s": "How did you spend the weekend?", "pos": "phrase", "n": "To a woman: Jak jsi strávila víkend?", "tags": ["question"] },
+    { "id": "a2-01-037", "kind": "phrase", "t": "Neměl jsem čas.", "s": "I didn't have time.", "pos": "phrase", "n": "A woman says: Neměla jsem čas.", "tags": ["reaction"] },
+    { "id": "a2-01-038", "kind": "phrase", "t": "Co se stalo?", "s": "What happened?", "pos": "phrase", "tags": ["question"] },
+    { "id": "a2-01-039", "kind": "phrase", "t": "Nic zvláštního.", "s": "Nothing special.", "pos": "phrase", "tags": ["reaction"] },
+    { "id": "a2-01-040", "kind": "phrase", "t": "To jsem nevěděl.", "s": "I didn't know that.", "pos": "phrase", "n": "A woman says: To jsem nevěděla.", "tags": ["reaction"] }
+  ],
+  "grammar": [
+    {
+      "id": "a2-01-g1",
+      "title": "Past tense (byl jsem, dělal)",
+      "body": [
+        { "p": "The Czech past tense has one form for 'I did', 'I was doing' and 'I have done'. You build it from the **l-participle** plus the present tense of **být** – but only in the 1st and 2nd person. In the 3rd person there is **no auxiliary**: **dělal jsem** (I did), but **on dělal** (he did)." },
+        { "p": "To make the l-participle, take the infinitive, drop **-t** and add **-l**: dělat → **dělal**, pracovat → **pracoval**, mít → **měl**, být → **byl**. The ending shows the gender of the subject: **-l** (he), **-la** (she), **-lo** (it); in the plural **-li** (a group with at least one man) and **-ly** (only women, or masculine inanimate things)." },
+        { "table": [["", "singular", "plural"], ["1.", "(já) dělal / dělala jsem", "(my) dělali / dělaly jsme"], ["2.", "(ty) dělal / dělala jsi", "(vy) dělali / dělaly jste"], ["3.", "(on / ona / ono) dělal / dělala / dělalo", "(oni / ony) dělali / dělaly"]] },
+        { "p": "Common irregular participles: jít → **šel, šla, šli**; přijít → **přišel**; jíst → **jedl**; číst → **četl**; moct → **mohl**; chtít → **chtěl**; pít → **pil**; spát → **spal**." },
+        { "ex": [["Včera jsem byl doma.", "I was at home yesterday. (man)"], ["Petra pracovala celý den.", "Petra worked all day."], ["Kde jsi byla?", "Where were you? (to a woman)"], ["Kluci hráli fotbal.", "The boys played football."], ["Holky šly do kina.", "The girls went to the cinema."]] },
+        { "tip": "**jsem / jsi / jsme / jste** never start the sentence; they sit in second position: Včera **jsem** byl doma. / Byl **jsem** doma. With a reflexive verb, jsi + se usually becomes **ses**: Kdy ses vrátil? (When did you come back?)" }
+      ],
+      "drills": [
+        { "id": "a2-01-g1-d1", "kind": "choice", "prompt": "Včera ___ byl v Praze.", "cs": "I was in Prague yesterday.", "options": ["jsem", "jsi", "je"], "answer": 0, "explain": "1st person singular: participle + jsem." },
+        { "id": "a2-01-g1-d2", "kind": "choice", "prompt": "Martin ___ doma.", "cs": "Martin was at home.", "options": ["byl", "byla", "je byl"], "answer": 0, "explain": "3rd person has no auxiliary; Martin is a man, so -l." },
+        { "id": "a2-01-g1-d3", "kind": "fill", "prompt": "Jana ___ celý den. (pracovat)", "cs": "Jana worked all day.", "answers": ["pracovala"], "explain": "Feminine singular: pracova- + -la." },
+        { "id": "a2-01-g1-d4", "kind": "fill", "prompt": "Co jste ___ o víkendu? (dělat)", "cs": "What did you (all) do at the weekend?", "answers": ["dělali", "dělaly"], "explain": "Plural: dělali (mixed group or men), dělaly (only women)." },
+        { "id": "a2-01-g1-d5", "kind": "choice", "prompt": "Kluci ___ fotbal.", "cs": "The boys played football.", "options": ["hráli", "hrály", "hrálo"], "answer": 0, "explain": "A group of men or boys: -li." },
+        { "id": "a2-01-g1-d6", "kind": "fill", "prompt": "Včera jsem ___ do kina. (jít, a man speaking)", "cs": "I went to the cinema yesterday.", "answers": ["šel"], "explain": "jít has an irregular participle: šel, šla, šli." },
+        { "id": "a2-01-g1-d7", "kind": "order", "words": ["jsme", "Loni", "byli", "v", "Brně"], "answer": "Loni jsme byli v Brně", "cs": "Last year we were in Brno." },
+        { "id": "a2-01-g1-d8", "kind": "order", "words": ["Kde", "jsi", "byla", "včera"], "answer": "Kde jsi včera byla", "cs": "Where were you yesterday? (to a woman)" }
+      ]
+    },
+    {
+      "id": "a2-01-g2",
+      "title": "Negation and questions in the past",
+      "body": [
+        { "p": "To say you **didn't** do something, add **ne-** to the participle, written as one word. The auxiliary stays as it is: **Nebyl jsem** doma. (I wasn't at home.) **Nedělala jsem** nic. (I didn't do anything.) Never negate the auxiliary: *nejsem byl* is wrong." },
+        { "p": "Czech has no helper like English 'did'. A yes/no question is just the statement with rising intonation, and the participle often comes first: **Viděl jsi** ten film? (Did you see that film?) **Byli jste** už v Olomouci? (Have you been to Olomouc?)" },
+        { "p": "With question words, the auxiliary comes right after the question word: Kde **jsi** byl? Kdy **jste** přijeli? In the 3rd person there is still no auxiliary: Kdo to udělal? Co se stalo?" },
+        { "table": [["", "statement", "negative", "question"], ["já (man)", "Byl jsem tam.", "Nebyl jsem tam.", "Byl jsem tam?"], ["ty (woman)", "Viděla jsi to.", "Neviděla jsi to.", "Viděla jsi to?"], ["on", "Přišel.", "Nepřišel.", "Přišel?"], ["my", "Volali jsme.", "Nevolali jsme.", "Volali jsme?"]] },
+        { "ex": [["Petra nepřišla na večírek.", "Petra didn't come to the party."], ["Proč jsi nezavolal?", "Why didn't you call?"], ["Byl jsi včera v práci? – Ne, nebyl.", "Were you at work yesterday? – No, I wasn't."], ["Nikdo nic neviděl.", "Nobody saw anything."]] },
+        { "tip": "Short answers just repeat the verb: Viděl jsi to? – **Viděl.** / **Neviděl.** (Yes, I did. / No, I didn't.) Words like nic, nikdo, nikdy always need ne- on the verb too: Nic jsem **ne**dělal." }
+      ],
+      "drills": [
+        { "id": "a2-01-g2-d1", "kind": "choice", "prompt": "___ jsem doma, byl jsem v práci.", "cs": "I wasn't at home, I was at work.", "options": ["Nebyl", "Nejsem byl", "Ne byl"], "answer": 0, "explain": "ne- joins the participle as one word; the auxiliary stays positive." },
+        { "id": "a2-01-g2-d2", "kind": "fill", "prompt": "Petra ___ na večírek. (přijít, negative)", "cs": "Petra didn't come to the party.", "answers": ["nepřišla"], "explain": "ne + přišla; no auxiliary in the 3rd person." },
+        { "id": "a2-01-g2-d3", "kind": "choice", "prompt": "___ jsi ten film?", "cs": "Did you see that film? (to a man)", "options": ["Viděl", "Vidíš", "Vidět"], "answer": 0, "explain": "No 'did' in Czech: just the past tense with question intonation." },
+        { "id": "a2-01-g2-d4", "kind": "fill", "prompt": "Kdy ___ přijeli?", "cs": "When did you (all) arrive?", "answers": ["jste"], "explain": "vy → jste, right after the question word." },
+        { "id": "a2-01-g2-d5", "kind": "choice", "prompt": "Kdo to ___?", "cs": "Who did it?", "options": ["udělal", "je udělal", "jsem udělal"], "answer": 0, "explain": "kdo is 3rd person singular masculine: no auxiliary." },
+        { "id": "a2-01-g2-d6", "kind": "fill", "prompt": "Byl jsi včera v práci? – Ne, ___.", "cs": "Were you at work yesterday? – No, I wasn't.", "answers": ["nebyl", "nebyl jsem"], "explain": "Short answer: repeat the negative participle." },
+        { "id": "a2-01-g2-d7", "kind": "order", "words": ["Proč", "jsi", "nezavolal"], "answer": "Proč jsi nezavolal", "cs": "Why didn't you call?" },
+        { "id": "a2-01-g2-d8", "kind": "order", "words": ["jsme", "Nic", "nedělali"], "answer": "Nic jsme nedělali", "cs": "We didn't do anything." }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a2-01-r1",
+      "title": "Sobota v Olomouci",
+      "text": "V sobotu ráno jsme se s manželem Tomášem probudili brzy. Bylo krásně, a tak jsme se rozhodli, že pojedeme na výlet. Vlakem jsme jeli z Prostějova do Olomouce. Cesta trvala jen dvacet minut. Nejdřív jsme se prošli po Horním náměstí a viděli jsme orloj. Potom jsme šli do parku a v malé kavárně jsme si dali kávu a dort. Odpoledne začalo pršet, tak jsme se vrátili domů. Večer k nám přišli kamarádi z Brna. Společně jsme vařili, povídali jsme si a dívali jsme se na film. Spát jsme šli až o půlnoci. V neděli jsem nedělala nic, jen jsem četla a odpočívala.",
+      "glossary": [
+        { "t": "probudit se", "s": "wake up" },
+        { "t": "projít se", "s": "take a walk" },
+        { "t": "orloj", "s": "astronomical clock" },
+        { "t": "dát si (kávu)", "s": "have (a coffee)" },
+        { "t": "odpočívat", "s": "rest" }
+      ],
+      "questions": [
+        { "q": "Kam jeli v sobotu?", "options": ["Do Olomouce", "Do Brna", "Do Prahy"], "answer": 0 },
+        { "q": "Jak tam jeli?", "options": ["Autem", "Vlakem", "Na kole"], "answer": 1 },
+        { "q": "Proč se vrátili domů?", "options": ["Byli unavení", "Začalo pršet", "Kavárna byla zavřená"], "answer": 1 },
+        { "q": "Co dělala vypravěčka v neděli?", "options": ["Uklízela", "Četla a odpočívala", "Byla v práci"], "answer": 1 }
+      ],
+      "translation": "On Saturday morning my husband Tomáš and I woke up early. It was a beautiful day, so we decided to go on a trip. We took the train from Prostějov to Olomouc. The journey took only twenty minutes. First we walked around Horní náměstí (Upper Square) and saw the astronomical clock. Then we went to the park and had coffee and cake in a small café. In the afternoon it started to rain, so we went back home. In the evening some friends from Brno came round. We cooked together, chatted and watched a film. We didn't go to bed until midnight. On Sunday I didn't do anything, I just read and rested."
+    },
+    {
+      "id": "a2-01-r2",
+      "title": "Pondělí v kanceláři",
+      "text": "A: Ahoj, Martine! Jak jsi strávil víkend?\nB: Ahoj, Lenko. Ani se neptej. V sobotu jsem byl nemocný a celý den jsem ležel v posteli.\nA: To je mi líto. A v neděli?\nB: V neděli mi už bylo líp. Odpoledne jsem šel se psem na procházku. A ty? Co jsi dělala?\nA: Byla jsem u sestry v Plzni. Měla narozeniny.\nB: Opravdu? A jaké to bylo?\nA: Bylo to skvělé. Uvařila jsem večeři a potom jsme si dlouho povídaly. Domů jsem se vrátila teprve v neděli večer.\nB: A nejsi unavená?\nA: Trochu. Ráno jsem skoro zaspala!",
+      "glossary": [
+        { "t": "Ani se neptej.", "s": "Don't even ask." },
+        { "t": "To je mi líto.", "s": "I'm sorry to hear that." },
+        { "t": "bylo mi líp", "s": "I felt better" },
+        { "t": "ležet", "s": "lie (in bed)" },
+        { "t": "zaspat", "s": "oversleep" }
+      ],
+      "questions": [
+        { "q": "Co dělal Martin v sobotu?", "options": ["Byl u sestry", "Ležel v posteli", "Šel na procházku"], "answer": 1 },
+        { "q": "Kde byla Lenka o víkendu?", "options": ["V Plzni", "V Brně", "Doma"], "answer": 0 },
+        { "q": "Proč tam byla?", "options": ["Sestra byla nemocná", "Sestra měla narozeniny", "Měla tam práci"], "answer": 1 },
+        { "q": "Kdy se Lenka vrátila domů?", "options": ["V sobotu ráno", "V neděli večer", "V pondělí ráno"], "answer": 1 }
+      ],
+      "translation": "A: Hi, Martin! How did you spend the weekend?\nB: Hi, Lenka. Don't even ask. On Saturday I was ill and lay in bed all day.\nA: I'm sorry to hear that. And on Sunday?\nB: On Sunday I was feeling better. In the afternoon I took the dog for a walk. And you? What did you do?\nA: I was at my sister's in Plzeň. It was her birthday.\nB: Really? And how was it?\nA: It was great. I cooked dinner and then we chatted for a long time. I didn't get back home until Sunday evening.\nB: And aren't you tired?\nA: A bit. I nearly overslept this morning!"
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a2-01-s1",
+      "task": "Describe your last weekend: what you did on Saturday and Sunday, who with, and what it was like. (5–6 sentences)",
+      "useful": ["V sobotu jsem …", "Nejdřív … potom …", "S kamarádem jsme …", "Bylo to skvělé.", "V neděli jsem nic nedělal / nedělala."],
+      "model": "V sobotu jsem vstal brzy a šel jsem na trh. Odpoledne jsme s kamarádem jeli na kole k řece. Večer jsme byli v hospodě a povídali jsme si. V neděli jsem nic nedělal, jen jsem četl a odpočíval. Bylo to moc hezké."
+    },
+    {
+      "id": "a2-01-s2",
+      "task": "A colleague is back from a weekend away. Ask them at least four questions about it.",
+      "useful": ["Kde jsi byl / byla?", "S kým jsi tam byl / byla?", "Co jste dělali?", "Jaké to bylo?", "Kdy jste se vrátili?"],
+      "model": "Ahoj! Kde jsi byla o víkendu? S kým jsi tam jela? Co jste tam dělali? Bylo hezky? A kdy jste se vrátili domů?"
+    },
+    {
+      "id": "a2-01-s3",
+      "task": "Tell a friend about a bad day: what went wrong? (forgot, lost, missed, overslept …) (4–5 sentences)",
+      "useful": ["Zaspal / zaspala jsem.", "Zapomněl / zapomněla jsem …", "Ztratil / ztratila jsem …", "Přišel / přišla jsem pozdě.", "Co se stalo?"],
+      "model": "Včera jsem měla hrozný den. Ráno jsem zaspala a přišla jsem pozdě do práce. Zapomněla jsem si doma oběd. Odpoledne jsem ztratila klíče. Večer jsem konečně usnula u televize."
+    }
+  ]
+}

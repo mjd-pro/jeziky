@@ -1,0 +1,1093 @@
+{
+  "id": "b1-03",
+  "level": "B1",
+  "order": 3,
+  "title": {
+    "t": "Delo in iskanje zaposlitve",
+    "s": "Práce a hledání zaměstnání"
+  },
+  "intro": "Naučíš se psát žádost o místo, mluvit na pohovoru a popsat své zkušenosti a dovednosti. Z gramatiky si probereš přechodníky a podstatná jména slovesná (branje, iskanje) a slovinský supinum – grem spat, šla je kupit.",
+  "items": [
+    {
+      "id": "b1-03-002",
+      "kind": "word",
+      "t": "zaposliti",
+      "s": "zaměstnat",
+      "pos": "verb",
+      "forms": "zaposliti, zaposlim",
+      "n": "zaposliti se = zaměstnat se, najít si práci.",
+      "ex": {
+        "t": "Podjetje bo letos zaposlilo deset novih delavcev.",
+        "s": "Firma letos zaměstná deset nových pracovníků."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-005",
+      "kind": "word",
+      "t": "delodajalec",
+      "s": "zaměstnavatel",
+      "pos": "noun",
+      "g": "m",
+      "forms": "delodajalec, delodajalca",
+      "ex": {
+        "t": "Moj delodajalec mi plača tečaj slovenščine.",
+        "s": "Můj zaměstnavatel mi platí kurz slovinštiny."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-006",
+      "kind": "phrase",
+      "t": "prosto delovno mesto",
+      "s": "volné pracovní místo",
+      "pos": "phrase",
+      "ex": {
+        "t": "V vrtcu imajo prosto delovno mesto za vzgojiteljico.",
+        "s": "Ve školce mají volné místo pro učitelku."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-007",
+      "kind": "word",
+      "t": "razpis",
+      "s": "výběrové řízení, vypsání (konkurzu)",
+      "pos": "noun",
+      "g": "m",
+      "forms": "razpis, razpisa",
+      "ex": {
+        "t": "Na razpis se je prijavilo trideset kandidatov.",
+        "s": "Do výběrového řízení se přihlásilo třicet uchazečů."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-008",
+      "kind": "word",
+      "t": "kandidat",
+      "s": "uchazeč, kandidát",
+      "pos": "noun",
+      "g": "m",
+      "forms": "kandidat, kandidata",
+      "n": "Ženský tvar: kandidatka.",
+      "alt": [
+        "kandidatka"
+      ],
+      "ex": {
+        "t": "Izbrali so kandidatko z največ izkušnjami.",
+        "s": "Vybrali uchazečku s největšími zkušenostmi."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-009",
+      "kind": "word",
+      "t": "prijava",
+      "s": "přihláška, žádost (o místo)",
+      "pos": "noun",
+      "g": "f",
+      "forms": "prijava, prijave",
+      "ex": {
+        "t": "Prijave zbiramo do konca meseca.",
+        "s": "Přihlášky přijímáme do konce měsíce."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-011",
+      "kind": "phrase",
+      "t": "motivacijsko pismo",
+      "s": "motivační dopis",
+      "pos": "phrase",
+      "ex": {
+        "t": "V motivacijskem pismu napišite, zakaj vas delo zanima.",
+        "s": "V motivačním dopise napište, proč vás ta práce zajímá."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-012",
+      "kind": "word",
+      "t": "razgovor",
+      "s": "pohovor",
+      "pos": "noun",
+      "g": "m",
+      "forms": "razgovor, razgovora",
+      "n": "zaposlitveni razgovor = pracovní pohovor. Běžný „rozhovor“ je pogovor.",
+      "ex": {
+        "t": "Jutri imam razgovor v banki.",
+        "s": "Zítra mám pohovor v bance."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-013",
+      "kind": "word",
+      "t": "izkušnja",
+      "s": "zkušenost",
+      "pos": "noun",
+      "g": "f",
+      "forms": "izkušnja, izkušnje",
+      "n": "2. pád množného čísla: izkušenj.",
+      "ex": {
+        "t": "Imam pet let delovnih izkušenj.",
+        "s": "Mám pět let pracovních zkušeností."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-014",
+      "kind": "word",
+      "t": "izobrazba",
+      "s": "vzdělání",
+      "pos": "noun",
+      "g": "f",
+      "forms": "izobrazba, izobrazbe",
+      "ex": {
+        "t": "Za to delo potrebujete vsaj srednješolsko izobrazbo.",
+        "s": "Na tuto práci potřebujete aspoň středoškolské vzdělání."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-015",
+      "kind": "word",
+      "t": "znanje",
+      "s": "znalosti, vědomosti",
+      "pos": "noun",
+      "g": "n",
+      "forms": "znanje, znanja",
+      "ex": {
+        "t": "Zahtevano je znanje angleškega jezika.",
+        "s": "Vyžaduje se znalost angličtiny."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-016",
+      "kind": "word",
+      "t": "spretnost",
+      "s": "dovednost, zručnost",
+      "pos": "noun",
+      "g": "f",
+      "forms": "spretnost, spretnosti",
+      "ex": {
+        "t": "Za to delo so pomembne komunikacijske spretnosti.",
+        "s": "Pro tuto práci jsou důležité komunikační dovednosti."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-017",
+      "kind": "word",
+      "t": "obvladati",
+      "s": "ovládat, zvládat",
+      "pos": "verb",
+      "forms": "obvladati, obvladam",
+      "ex": {
+        "t": "Obvladam delo z računalnikom.",
+        "s": "Ovládám práci s počítačem."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-018",
+      "kind": "word",
+      "t": "zahteva",
+      "s": "požadavek",
+      "pos": "noun",
+      "g": "f",
+      "forms": "zahteva, zahteve",
+      "ex": {
+        "t": "Izpolnjujem vse zahteve iz oglasa.",
+        "s": "Splňuji všechny požadavky z inzerátu."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-019",
+      "kind": "word",
+      "t": "ponudba",
+      "s": "nabídka",
+      "pos": "noun",
+      "g": "f",
+      "forms": "ponudba, ponudbe",
+      "ex": {
+        "t": "Sprejela sem ponudbo za delo v Kranju.",
+        "s": "Přijala jsem nabídku práce v Kranji."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-020",
+      "kind": "phrase",
+      "t": "za določen čas",
+      "s": "na dobu určitou",
+      "pos": "phrase",
+      "n": "Opak: za nedoločen čas = na dobu neurčitou.",
+      "ex": {
+        "t": "Pogodbo imam samo za določen čas, za eno leto.",
+        "s": "Smlouvu mám jen na dobu určitou, na jeden rok."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-021",
+      "kind": "phrase",
+      "t": "poskusno delo",
+      "s": "zkušební doba",
+      "pos": "phrase",
+      "ex": {
+        "t": "Med poskusnim delom sem se veliko naučila.",
+        "s": "Během zkušební doby jsem se hodně naučila."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-022",
+      "kind": "word",
+      "t": "napredovati",
+      "s": "postoupit (v kariéře), být povýšen",
+      "pos": "verb",
+      "forms": "napredovati, napredujem",
+      "ex": {
+        "t": "Po dveh letih je napredovala v vodjo oddelka.",
+        "s": "Po dvou letech postoupila na vedoucí oddělení."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-023",
+      "kind": "word",
+      "t": "odpoved",
+      "s": "výpověď; zrušení",
+      "pos": "noun",
+      "g": "f",
+      "forms": "odpoved, odpovedi",
+      "n": "dati odpoved = dát výpověď; odpoved naročnine = zrušení předplatného.",
+      "ex": {
+        "t": "Včeraj sem dala odpoved.",
+        "s": "Včera jsem dala výpověď."
+      },
+      "ff": {
+        "cs": "odpověď",
+        "cs_means": "odgovor"
+      },
+      "tags": [
+        "work",
+        "false-friend"
+      ]
+    },
+    {
+      "id": "b1-03-024",
+      "kind": "word",
+      "t": "odpustiti",
+      "s": "propustit (z práce); odpustit",
+      "pos": "verb",
+      "forms": "odpustiti, odpustim",
+      "n": "Obojí význam: odpustiti delavca = propustit dělníka; odpustiti komu = odpustit někomu.",
+      "ex": {
+        "t": "Podjetje je odpustilo dvajset delavcev.",
+        "s": "Firma propustila dvacet dělníků."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-025",
+      "kind": "word",
+      "t": "nadrejeni",
+      "s": "nadřízený",
+      "pos": "noun",
+      "g": "m",
+      "forms": "nadrejeni, nadrejenega",
+      "n": "Skloňuje se jako přídavné jméno. Ženský tvar: nadrejena.",
+      "alt": [
+        "nadrejena"
+      ],
+      "ex": {
+        "t": "O dopustu se moram dogovoriti z nadrejenim.",
+        "s": "O dovolené se musím domluvit s nadřízeným."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-026",
+      "kind": "word",
+      "t": "izmena",
+      "s": "směna",
+      "pos": "noun",
+      "g": "f",
+      "forms": "izmena, izmene",
+      "ex": {
+        "t": "Ta teden delam v nočni izmeni.",
+        "s": "Tento týden dělám noční směnu."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-027",
+      "kind": "word",
+      "t": "nadure",
+      "s": "přesčasy",
+      "pos": "noun",
+      "g": "pl",
+      "forms": "nadure, nadur",
+      "ex": {
+        "t": "Prejšnji mesec sem naredila dvajset nadur.",
+        "s": "Minulý měsíc jsem odpracovala dvacet hodin přesčasů."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-028",
+      "kind": "word",
+      "t": "samostojen",
+      "s": "samostatný",
+      "pos": "adj",
+      "forms": "samostojen, samostojna, samostojno",
+      "ex": {
+        "t": "Iščemo samostojno in komunikativno osebo.",
+        "s": "Hledáme samostatného a komunikativního člověka."
+      },
+      "tags": [
+        "work",
+        "qualities"
+      ]
+    },
+    {
+      "id": "b1-03-029",
+      "kind": "word",
+      "t": "odgovoren",
+      "s": "zodpovědný",
+      "pos": "adj",
+      "forms": "odgovoren, odgovorna, odgovorno",
+      "ex": {
+        "t": "Bila sem odgovorna za stike s strankami.",
+        "s": "Byla jsem zodpovědná za kontakt se zákazníky."
+      },
+      "tags": [
+        "work",
+        "qualities"
+      ]
+    },
+    {
+      "id": "b1-03-030",
+      "kind": "word",
+      "t": "prilagodljiv",
+      "s": "přizpůsobivý, flexibilní",
+      "pos": "adj",
+      "forms": "prilagodljiv, prilagodljiva, prilagodljivo",
+      "ex": {
+        "t": "Pri delovnem času sem zelo prilagodljiva.",
+        "s": "Co se pracovní doby týče, jsem velmi flexibilní."
+      },
+      "tags": [
+        "work",
+        "qualities"
+      ]
+    },
+    {
+      "id": "b1-03-031",
+      "kind": "word",
+      "t": "natančen",
+      "s": "přesný, pečlivý",
+      "pos": "adj",
+      "forms": "natančen, natančna, natančno",
+      "ex": {
+        "t": "Pri delu z dokumenti moraš biti natančen.",
+        "s": "Při práci s dokumenty musíš být pečlivý."
+      },
+      "tags": [
+        "work",
+        "qualities"
+      ]
+    },
+    {
+      "id": "b1-03-032",
+      "kind": "phrase",
+      "t": "zavod za zaposlovanje",
+      "s": "úřad práce",
+      "pos": "phrase",
+      "ex": {
+        "t": "Po odpovedi sem se prijavila na zavod za zaposlovanje.",
+        "s": "Po výpovědi jsem se přihlásila na úřad práce."
+      },
+      "tags": [
+        "work",
+        "office"
+      ]
+    },
+    {
+      "id": "b1-03-033",
+      "kind": "word",
+      "t": "usposabljanje",
+      "s": "školení, zaškolení",
+      "pos": "noun",
+      "g": "n",
+      "forms": "usposabljanje, usposabljanja",
+      "ex": {
+        "t": "Novi delavci najprej opravijo dvotedensko usposabljanje.",
+        "s": "Noví pracovníci nejdřív absolvují dvoutýdenní školení."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-034",
+      "kind": "word",
+      "t": "praksa",
+      "s": "praxe, stáž",
+      "pos": "noun",
+      "g": "f",
+      "forms": "praksa, prakse",
+      "ex": {
+        "t": "Študentka je na praksi v našem podjetju.",
+        "s": "Studentka je u nás ve firmě na praxi."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-035",
+      "kind": "phrase",
+      "t": "študentsko delo",
+      "s": "brigáda (pro studenty)",
+      "pos": "phrase",
+      "ex": {
+        "t": "Med študijem sem prek študentskega dela pomagala v trgovini.",
+        "s": "Během studia jsem na brigádě vypomáhala v obchodě."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-036",
+      "kind": "phrase",
+      "t": "samostojni podnikatelj (s. p.)",
+      "s": "OSVČ, živnostník",
+      "pos": "phrase",
+      "n": "Ženský tvar: samostojna podjetnica. Zkratka s. p. se píše za jménem firmy.",
+      "ex": {
+        "t": "Brat je samostojni podnikatelj, ima svojo delavnico.",
+        "s": "Bratr je živnostník, má vlastní dílnu."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-037",
+      "kind": "word",
+      "t": "priporočilo",
+      "s": "doporučení",
+      "pos": "noun",
+      "g": "n",
+      "forms": "priporočilo, priporočila",
+      "ex": {
+        "t": "Nekdanja šefica mi je napisala priporočilo.",
+        "s": "Bývalá šéfová mi napsala doporučení."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-038",
+      "kind": "phrase",
+      "t": "Prijavljam se na prosto delovno mesto …",
+      "s": "Hlásím se na volné pracovní místo …",
+      "pos": "phrase",
+      "tags": [
+        "work",
+        "writing"
+      ]
+    },
+    {
+      "id": "b1-03-039",
+      "kind": "phrase",
+      "t": "Kje se vidite čez pet let?",
+      "s": "Kde se vidíte za pět let?",
+      "pos": "phrase",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-040",
+      "kind": "phrase",
+      "t": "Kdaj lahko začnete?",
+      "s": "Kdy můžete nastoupit?",
+      "pos": "phrase",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-041",
+      "kind": "phrase",
+      "t": "Veselim se vašega odgovora.",
+      "s": "Těším se na vaši odpověď.",
+      "pos": "phrase",
+      "n": "Formální závěr e-mailu nebo dopisu.",
+      "tags": [
+        "work",
+        "writing"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b1-03-g1",
+      "title": "Přechodníky, příčestí a podstatná jména slovesná",
+      "body": [
+        {
+          "p": "**Podstatná jména slovesná** (glagolniki) odpovídají českým jménům na -ní/-tí. Slovinsky končí na **-nje** nebo **-tje**: brati → **branje** (čtení), iskati → **iskanje** (hledání), piti → **pitje** (pití). Od dokonavých sloves se často tvoří jména na **-tev**: zaposliti → **zaposlitev**, odločiti se → **odločitev**, rešiti → **rešitev**."
+        },
+        {
+          "table": [
+            [
+              "sloveso",
+              "slovinsky",
+              "česky"
+            ],
+            [
+              "kaditi",
+              "kajenje",
+              "kouření"
+            ],
+            [
+              "učiti se",
+              "učenje",
+              "učení"
+            ],
+            [
+              "zaposlovati",
+              "zaposlovanje",
+              "zaměstnávání"
+            ],
+            [
+              "zaposliti",
+              "zaposlitev",
+              "zaměstnání"
+            ],
+            [
+              "odločiti se",
+              "odločitev",
+              "rozhodnutí"
+            ]
+          ]
+        },
+        {
+          "p": "**Činné příčestí přítomné** končí na **-oč / -eč / -ač** (česky -oucí, -ící): teči → **tekoč** (tekoucí), stati → **stoječ** (stojící), sedeti → **sedeč** (sedící). Používá se hlavně jako přídavné jméno: tekoča voda, bodoči delodajalec (budoucí zaměstnavatel)."
+        },
+        {
+          "p": "**Přechodníky** (deležja) jako **molče** (mlčky), **stoje** (vestoje), **sede** (vsedě) nebo **rekoč** (řka) a příčestí na **-ši** jako **bivši** (bývalý) jsou dnes hlavně ustálené výrazy. Stačí je poznat."
+        },
+        {
+          "ex": [
+            [
+              "Kajenje prepovedano!",
+              "Kouření zakázáno!"
+            ],
+            [
+              "Iskanje zaposlitve je trajalo pol leta.",
+              "Hledání zaměstnání trvalo půl roku."
+            ],
+            [
+              "V koči ni bilo tekoče vode.",
+              "Na chatě nebyla tekoucí voda."
+            ],
+            [
+              "Poslušal je molče.",
+              "Poslouchal mlčky."
+            ]
+          ]
+        },
+        {
+          "tip": "Slovinština používá příčestí méně než čeština. Místo „pracovník sedící u okna“ řekni raději vztažnou větou: *delavec, ki sedi pri oknu*. Místo bivši je ve spisovném jazyce lepší **nekdanji**."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-03-g1-d1",
+          "kind": "choice",
+          "prompt": "___ prepovedano!",
+          "cs": "Kouření zakázáno!",
+          "options": [
+            "Kajenje",
+            "Kaditi",
+            "Kadi"
+          ],
+          "answer": 0,
+          "explain": "Podstatné jméno slovesné od kaditi: kajenje (d → j)."
+        },
+        {
+          "id": "b1-03-g1-d2",
+          "kind": "fill",
+          "prompt": "Iskanje ___ je trajalo pol leta. (zaposlitev)",
+          "cs": "Hledání zaměstnání trvalo půl roku.",
+          "answers": [
+            "zaposlitve"
+          ],
+          "explain": "Iskanje česa? → 2. pád: zaposlitve."
+        },
+        {
+          "id": "b1-03-g1-d3",
+          "kind": "choice",
+          "prompt": "V koči ni bilo ___ vode.",
+          "cs": "Na chatě nebyla tekoucí voda.",
+          "options": [
+            "tekoče",
+            "tekoča",
+            "teči"
+          ],
+          "answer": 0,
+          "explain": "Zápor ni bilo → 2. pád; příčestí tekoč se skloňuje jako přídavné jméno: tekoče vode."
+        },
+        {
+          "id": "b1-03-g1-d4",
+          "kind": "fill",
+          "prompt": "Sprejela sem ___, da zamenjam službo. (odločiti se)",
+          "cs": "Rozhodla jsem se změnit práci. (Učinila jsem rozhodnutí …)",
+          "answers": [
+            "odločitev"
+          ],
+          "explain": "Od dokonavého odločiti se → odločitev (sprejeti odločitev = rozhodnout se)."
+        },
+        {
+          "id": "b1-03-g1-d5",
+          "kind": "choice",
+          "prompt": "Moj ___ šef mi je napisal priporočilo.",
+          "cs": "Můj bývalý šéf mi napsal doporučení.",
+          "options": [
+            "nekdanji",
+            "bivajoč",
+            "bodoči"
+          ],
+          "answer": 0,
+          "explain": "Bývalý = nekdanji (hovorově i bivši). Bodoči = budoucí, bivajoč = bydlící."
+        },
+        {
+          "id": "b1-03-g1-d6",
+          "kind": "fill",
+          "prompt": "Za ___ potrebujem očala. (brati)",
+          "cs": "Na čtení potřebuji brýle.",
+          "answers": [
+            "branje"
+          ],
+          "explain": "brati → branje (čtení); za + 4. pád."
+        },
+        {
+          "id": "b1-03-g1-d7",
+          "kind": "order",
+          "words": [
+            "časa",
+            "Učenje",
+            "veliko",
+            "vzame",
+            "mi",
+            "jezikov"
+          ],
+          "answer": "Učenje jezikov mi vzame veliko časa.",
+          "cs": "Učení jazyků mi zabere hodně času."
+        }
+      ]
+    },
+    {
+      "id": "b1-03-g2",
+      "title": "Supinum (grem spat)",
+      "body": [
+        {
+          "p": "Po slovesech pohybu (**iti, priti, oditi, hoditi, peljati se** …) stojí ve spisovné slovinštině místo infinitivu **namenilnik** (supinum). Tvoří se jednoduše: infinitiv **bez koncového -i**."
+        },
+        {
+          "table": [
+            [
+              "infinitiv",
+              "supinum",
+              "příklad"
+            ],
+            [
+              "spati",
+              "spat",
+              "Grem spat. (Jdu spát.)"
+            ],
+            [
+              "kupiti",
+              "kupit",
+              "Šla je kupit kruh. (Šla koupit chleba.)"
+            ],
+            [
+              "plavati",
+              "plavat",
+              "Gremo plavat. (Jdeme plavat.)"
+            ],
+            [
+              "gledati",
+              "gledat",
+              "Prišel je gledat tekmo. (Přišel se dívat na zápas.)"
+            ],
+            [
+              "vprašati",
+              "vprašat",
+              "Šla sem vprašat šefa. (Šla jsem se zeptat šéfa.)"
+            ]
+          ]
+        },
+        {
+          "p": "**Na rozdíl od češtiny**, která má po slovesech pohybu normální infinitiv (jdu spát), slovinština tu infinitiv nepoužívá. Po ostatních slovesech (moči, morati, hoteti, želeti, znati, začeti …) ale zůstává plný **infinitiv na -ti**: *Moram delati. Rada bi spala.*"
+        },
+        {
+          "ex": [
+            [
+              "Utrujena sem, grem spat.",
+              "Jsem unavená, jdu spát."
+            ],
+            [
+              "Po službi gremo na Bled plavat.",
+              "Po práci jedeme na Bled plavat."
+            ],
+            [
+              "Moram delati do šestih.",
+              "Musím pracovat do šesti."
+            ],
+            [
+              "Pojdi kupit kruh, prosim.",
+              "Dojdi prosím koupit chleba."
+            ]
+          ]
+        },
+        {
+          "tip": "Místo supina můžeš často použít **po + 4. pád**: *Grem po kruh.* = Jdu pro chleba. V hovorové řeči uslyšíš i „grem spati“, ve spisovném jazyce ale piš **grem spat**."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-03-g2-d1",
+          "kind": "choice",
+          "prompt": "Utrujena sem, grem ___.",
+          "cs": "Jsem unavená, jdu spát.",
+          "options": [
+            "spat",
+            "spati",
+            "spim"
+          ],
+          "answer": 0,
+          "explain": "Po slovesu pohybu (grem) → supinum spat."
+        },
+        {
+          "id": "b1-03-g2-d2",
+          "kind": "choice",
+          "prompt": "Danes moram dolgo ___.",
+          "cs": "Dnes musím dlouho pracovat.",
+          "options": [
+            "delati",
+            "delat",
+            "delam"
+          ],
+          "answer": 0,
+          "explain": "Po morati stojí plný infinitiv: delati."
+        },
+        {
+          "id": "b1-03-g2-d3",
+          "kind": "fill",
+          "prompt": "Jutri gremo ___ na Bled. (plavati)",
+          "cs": "Zítra jedeme plavat na Bled.",
+          "answers": [
+            "plavat"
+          ],
+          "explain": "Iti + supinum: plavat."
+        },
+        {
+          "id": "b1-03-g2-d4",
+          "kind": "fill",
+          "prompt": "Šla sem ___ šefa za dopust. (vprašati)",
+          "cs": "Šla jsem se zeptat šéfa na dovolenou.",
+          "answers": [
+            "vprašat"
+          ],
+          "explain": "Iti + supinum: vprašat."
+        },
+        {
+          "id": "b1-03-g2-d5",
+          "kind": "fill",
+          "prompt": "Pojdi ___ kruh, prosim. (kupiti)",
+          "cs": "Dojdi prosím koupit chleba.",
+          "answers": [
+            "kupit"
+          ],
+          "explain": "Rozkaz pojdi + supinum: kupit."
+        },
+        {
+          "id": "b1-03-g2-d6",
+          "kind": "choice",
+          "prompt": "Rada bi se naučila ___.",
+          "cs": "Ráda bych se naučila lyžovat.",
+          "options": [
+            "smučati",
+            "smučat",
+            "smučam"
+          ],
+          "answer": 0,
+          "explain": "Naučiti se není sloveso pohybu → plný infinitiv smučati."
+        },
+        {
+          "id": "b1-03-g2-d7",
+          "kind": "choice",
+          "prompt": "Zvečer je šel s prijatelji ___.",
+          "cs": "Večer šel s přáteli slavit.",
+          "options": [
+            "praznovat",
+            "praznovati",
+            "praznuje"
+          ],
+          "answer": 0,
+          "explain": "Iti + supinum: praznovat."
+        },
+        {
+          "id": "b1-03-g2-d8",
+          "kind": "order",
+          "words": [
+            "tekmo",
+            "V",
+            "gledat",
+            "gremo",
+            "soboto"
+          ],
+          "answer": "V soboto gremo gledat tekmo.",
+          "cs": "V sobotu jdeme na zápas."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "b1-03-r1",
+      "title": "Prijava na delovno mesto",
+      "text": "Zadeva: Prijava na delovno mesto administratorke\n\nSpoštovani,\n\nv sobotnem časniku sem prebrala vaš oglas za prosto delovno mesto administratorke v vašem podjetju v Kranju in se nanj z veseljem prijavljam.\n\nSem Lucie Dvořáková, po izobrazbi ekonomistka. Na Češkem sem pet let delala v računovodstvu srednje velikega podjetja, kjer sem bila odgovorna za izdajanje računov, komunikacijo s strankami in naročanje pisarniškega materiala. Pred dvema letoma sem se s partnerjem preselila v Slovenijo. Od takrat delam v turistični agenciji v Radovljici, vendar le za določen čas, zato iščem stalnejšo zaposlitev.\n\nV sedanji službi sem se naučila veliko o delu s strankami. Vsak dan odgovarjam na več deset e-poštnih sporočil, pripravljam ponudbe in urejam rezervacije. Delo mi je všeč, a bi rada svoje znanje uporabila tudi na področju računovodstva, kjer sem se najbolje počutila.\n\nSlovensko govorim tekoče, obvladam pa tudi angleščino, nemščino in delo z računalnikom. Sem natančna, samostojna in prilagodljiva, rada pa delam tudi v skupini. Menim, da bi vam lahko moje izkušnje koristile.\n\nV priponki vam pošiljam življenjepis in priporočilo nekdanjega delodajalca. Z delom lahko začnem s prvim dnem naslednjega meseca.\n\nVeselim se vašega odgovora in morebitnega razgovora.\n\nLep pozdrav,\nLucie Dvořáková",
+      "glossary": [
+        {
+          "t": "računovodstvo",
+          "s": "účetnictví"
+        },
+        {
+          "t": "izdajanje računov",
+          "s": "vystavování faktur"
+        },
+        {
+          "t": "pisarniški material",
+          "s": "kancelářské potřeby"
+        },
+        {
+          "t": "tekoče",
+          "s": "plynně"
+        },
+        {
+          "t": "koristiti",
+          "s": "být k užitku"
+        },
+        {
+          "t": "morebiten",
+          "s": "případný"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kje je Lucie prebrala oglas?",
+          "options": [
+            "Na spletu",
+            "V sobotnem časniku",
+            "Na zavodu za zaposlovanje"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kaj je delala na Češkem?",
+          "options": [
+            "Delala je v računovodstvu",
+            "Delala je v turistični agenciji",
+            "Bila je učiteljica"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Zakaj išče novo službo?",
+          "options": [
+            "Ker ima pogodbo samo za določen čas",
+            "Ker ji delo ni všeč",
+            "Ker se seli v Ljubljano"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kaj je priložila e-pošti?",
+          "options": [
+            "Diplomo",
+            "Življenjepis in priporočilo",
+            "Fotografijo"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Předmět: Žádost o místo administrativní pracovnice\n\nVážení,\n\nv sobotních novinách jsem si přečetla váš inzerát na volné místo administrativní pracovnice ve vaší firmě v Kranji a s radostí se na něj hlásím.\n\nJmenuji se Lucie Dvořáková, vzděláním jsem ekonomka. V Česku jsem pět let pracovala v účetnictví středně velké firmy, kde jsem odpovídala za vystavování faktur, komunikaci se zákazníky a objednávání kancelářských potřeb. Před dvěma lety jsem se s partnerem přestěhovala do Slovinska. Od té doby pracuji v cestovní kanceláři v Radovljici, ale jen na dobu určitou, a proto hledám stálejší zaměstnání.\n\nV současném zaměstnání jsem se naučila hodně o práci se zákazníky. Každý den odpovídám na desítky e-mailů, připravuji nabídky a vyřizuji rezervace. Práce mě baví, ale své znalosti bych ráda využila i v oblasti účetnictví, kde jsem se cítila nejlépe.\n\nSlovinsky mluvím plynně, ovládám také angličtinu, němčinu a práci s počítačem. Jsem pečlivá, samostatná a flexibilní a ráda pracuji i v týmu. Myslím, že by vám moje zkušenosti mohly být užitečné.\n\nV příloze vám posílám životopis a doporučení od bývalého zaměstnavatele. Nastoupit mohu prvním dnem příštího měsíce.\n\nTěším se na vaši odpověď a případný pohovor.\n\nS pozdravem\nLucie Dvořáková"
+    },
+    {
+      "id": "b1-03-r2",
+      "title": "Razgovor v delavnici",
+      "text": "Jure je bil pol leta brezposeln. Vsako jutro je pregledal nove oglase, pisal prijave in čakal. Največkrat ni dobil niti odgovora. Potem ga je nekega dne poklicala gospa iz manjšega podjetja v Škofji Loki, ki izdeluje lesene igrače, in ga povabila na razgovor.\n\nJure se je dobro pripravil. Na spletu je prebral vse o podjetju, oblekel je srajco in se na pot odpravil pol ure prej. Ko je prišel, ga je direktorica peljala v delavnico. Najprej sta se pogovarjala o njegovih izkušnjah. Jure je povedal, da je pet let delal v mizarstvu, potem pa je delavnica propadla. Direktorica ga je vprašala, kje se vidi čez pet let. To vprašanje ga je presenetilo, a odgovoril je iskreno: rad bi se naučil še oblikovanja in nekoč morda vodil manjšo ekipo.\n\nNa koncu mu je dala kos lesa in ga prosila, naj iz njega izreže preprosto igračo. Jure je delal počasi in natančno. Direktorica ga je opazovala, ne da bi kaj rekla.\n\nČez tri dni je zazvonil telefon. Dobil je službo – najprej za določen čas, s šestmesečnim poskusnim delom. Zvečer je šel s prijatelji praznovat.",
+      "glossary": [
+        {
+          "t": "izdelovati",
+          "s": "vyrábět"
+        },
+        {
+          "t": "odpraviti se na pot",
+          "s": "vydat se na cestu"
+        },
+        {
+          "t": "mizarstvo",
+          "s": "truhlářství"
+        },
+        {
+          "t": "propasti",
+          "s": "zkrachovat"
+        },
+        {
+          "t": "oblikovanje",
+          "s": "design, navrhování"
+        },
+        {
+          "t": "izrezati",
+          "s": "vyřezat"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Koliko časa je bil Jure brezposeln?",
+          "options": [
+            "Pol leta",
+            "Dve leti",
+            "En mesec"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kaj izdeluje podjetje?",
+          "options": [
+            "Pohištvo",
+            "Lesene igrače",
+            "Okna"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kaj je moral Jure narediti na koncu razgovora?",
+          "options": [
+            "Napisati test",
+            "Izrezati preprosto igračo",
+            "Pokazati diplomo"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kakšno pogodbo je dobil?",
+          "options": [
+            "Za nedoločen čas",
+            "Za določen čas s poskusnim delom",
+            "Za študentsko delo"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Jure byl půl roku nezaměstnaný. Každé ráno si prošel nové inzeráty, psal žádosti a čekal. Většinou nedostal ani odpověď. Pak mu jednoho dne zavolala paní z menší firmy ve Škofje Loce, která vyrábí dřevěné hračky, a pozvala ho na pohovor.\n\nJure se dobře připravil. Na internetu si přečetl všechno o firmě, oblékl si košili a vyrazil o půl hodiny dřív. Když přišel, ředitelka ho zavedla do dílny. Nejdřív mluvili o jeho zkušenostech. Jure řekl, že pět let pracoval v truhlářství, ale pak dílna zkrachovala. Ředitelka se ho zeptala, kde se vidí za pět let. Ta otázka ho překvapila, ale odpověděl upřímně: rád by se ještě naučil navrhovat a jednou možná vedl menší tým.\n\nNakonec mu dala kus dřeva a požádala ho, aby z něj vyřezal jednoduchou hračku. Jure pracoval pomalu a pečlivě. Ředitelka ho pozorovala, aniž by něco řekla.\n\nZa tři dny zazvonil telefon. Dostal tu práci – zatím na dobu určitou, se šestiměsíční zkušební dobou. Večer šel s přáteli slavit."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "b1-03-s1",
+      "task": "Napiš krátký e-mail, ve kterém se hlásíš na volné místo: kde jsi inzerát viděl(a), jaké máš vzdělání a zkušenosti a kdy můžeš nastoupit. (6–8 vět)",
+      "useful": [
+        "Zadeva: Prijava na delovno mesto …",
+        "Spoštovani,",
+        "Prijavljam se na prosto delovno mesto …",
+        "Po izobrazbi sem …",
+        "Imam … let izkušenj z …",
+        "V priponki vam pošiljam življenjepis.",
+        "Veselim se vašega odgovora."
+      ],
+      "model": "Zadeva: Prijava na delovno mesto prodajalke\n\nSpoštovani,\n\nna vaši spletni strani sem videla oglas za prosto delovno mesto prodajalke in se nanj prijavljam. Po izobrazbi sem trgovka, v trgovini z oblačili imam tri leta izkušenj. Sem prijazna, natančna in prilagodljiva, delam lahko tudi v izmenah. Slovensko govorim dobro, znam tudi angleško. V priponki vam pošiljam življenjepis. Z delom lahko začnem takoj.\n\nVeselim se vašega odgovora.\n\nLep pozdrav,\nKlára Svobodová"
+    },
+    {
+      "id": "b1-03-s2",
+      "task": "Odpověz na typické otázky z pohovoru: Proč chcete tuto práci? Jaké jsou vaše silné stránky? Kde se vidíte za pět let? (5–7 vět)",
+      "useful": [
+        "To delo me zanima, ker …",
+        "Moje močne strani so …",
+        "Sem samostojen/samostojna in …",
+        "Čez pet let bi rad/rada …",
+        "Rad/Rada bi se naučil/naučila …"
+      ],
+      "model": "To delo me zanima, ker rada delam z ljudmi in ker je vaše podjetje znano po dobrem odnosu do zaposlenih. Moje močne strani so natančnost in zanesljivost. Sem samostojna, a rada delam tudi v skupini. Čez pet let bi rada imela več odgovornosti, mogoče bi vodila manjšo ekipo. Rada bi se naučila tudi kaj novega, na primer delati z novimi programi."
+    },
+    {
+      "id": "b1-03-s3",
+      "task": "Popiš svůj typický pracovní den a co děláš po práci. Použij supinum po slovesech pohybu (grem …, šla sem …). (5–6 vět)",
+      "useful": [
+        "Zjutraj grem …",
+        "Med odmorom gremo jest …",
+        "Po službi grem …",
+        "Ob petkih gremo …",
+        "Zvečer grem zgodaj spat."
+      ],
+      "model": "Zjutraj se z vlakom peljem v Ljubljano. Delo začnem ob osmih. Med odmorom gremo s sodelavci jest v bližnjo restavracijo. Po službi grem po otroka v vrtec, potem pa greva skupaj na igrišče. Ob petkih gremo s prijatelji plavat. Zvečer grem zgodaj spat, ker vstajam ob šestih."
+    }
+  ]
+}

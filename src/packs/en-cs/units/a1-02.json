@@ -1,0 +1,148 @@
+{
+  "id": "a1-02",
+  "level": "A1",
+  "order": 2,
+  "title": { "t": "Čísla, čas a kalendář", "s": "Numbers, time and the calendar" },
+  "intro": "Numbers, prices, the time and the days of the week. You will also see something new for English speakers: after a number the noun changes its ending (1 koruna, 2 koruny, 5 korun).",
+  "items": [
+    { "id": "a1-02-001", "kind": "word", "t": "nula", "s": "zero", "pos": "num", "ex": { "t": "Moje číslo začíná nulou.", "s": "My number starts with a zero." }, "tags": ["numbers"] },
+    { "id": "a1-02-002", "kind": "word", "t": "jeden", "s": "one", "pos": "num", "forms": "jeden, jedna, jedno", "n": "One has three genders: jeden rohlík (m), jedna káva (f), jedno pivo (n). When counting, Czechs say jedna.", "ex": { "t": "Jedno pivo, prosím.", "s": "One beer, please." }, "tags": ["numbers"] },
+    { "id": "a1-02-003", "kind": "word", "t": "dva", "s": "two", "pos": "num", "forms": "dva, dvě", "n": "Dva with masculine nouns, dvě with feminine and neuter: dva rohlíky, dvě kávy, dvě piva.", "ex": { "t": "Dvě kávy, prosím.", "s": "Two coffees, please." }, "tags": ["numbers"] },
+    { "id": "a1-02-004", "kind": "word", "t": "tři", "s": "three", "pos": "num", "n": "Ř again! Try 'tr' + 'zh' together.", "ex": { "t": "Jsou tři hodiny.", "s": "It's three o'clock." }, "tags": ["numbers"] },
+    { "id": "a1-02-005", "kind": "word", "t": "čtyři", "s": "four", "pos": "num", "ex": { "t": "Máme čtyři děti.", "s": "We have four children." }, "tags": ["numbers"] },
+    { "id": "a1-02-006", "kind": "word", "t": "pět", "s": "five", "pos": "num", "n": "From five upwards the noun takes a special plural form: pět korun, pět hodin.", "ex": { "t": "Je pět hodin.", "s": "It's five o'clock." }, "tags": ["numbers"] },
+    { "id": "a1-02-007", "kind": "word", "t": "šest", "s": "six", "pos": "num", "ex": { "t": "Kurz začíná v šest hodin.", "s": "The course starts at six." }, "tags": ["numbers"] },
+    { "id": "a1-02-008", "kind": "word", "t": "sedm", "s": "seven", "pos": "num", "n": "Pronounced 'sedum'.", "ex": { "t": "Týden má sedm dní.", "s": "A week has seven days." }, "tags": ["numbers"] },
+    { "id": "a1-02-009", "kind": "word", "t": "osm", "s": "eight", "pos": "num", "n": "Pronounced 'osum'.", "ex": { "t": "Vstávám v osm hodin.", "s": "I get up at eight o'clock." }, "tags": ["numbers"] },
+    { "id": "a1-02-010", "kind": "word", "t": "devět", "s": "nine", "pos": "num", "ex": { "t": "Obchod je otevřený od devíti.", "s": "The shop is open from nine." }, "tags": ["numbers"] },
+    { "id": "a1-02-011", "kind": "word", "t": "deset", "s": "ten", "pos": "num", "ex": { "t": "To stojí deset korun.", "s": "That costs ten crowns." }, "tags": ["numbers"] },
+    { "id": "a1-02-012", "kind": "word", "t": "dvacet", "s": "twenty", "pos": "num", "n": "Numbers 21–99 can be said in two ways: dvacet jedna or jednadvacet. The first one is easier.", "ex": { "t": "Rohlík stojí dvacet korun? To je drahé!", "s": "A roll costs twenty crowns? That's expensive!" }, "tags": ["numbers"] },
+    { "id": "a1-02-013", "kind": "word", "t": "třicet", "s": "thirty", "pos": "num", "ex": { "t": "Je mi třicet let.", "s": "I'm thirty years old." }, "tags": ["numbers"] },
+    { "id": "a1-02-014", "kind": "word", "t": "sto", "s": "a hundred", "pos": "num", "ex": { "t": "Vstupenka stojí sto korun.", "s": "The ticket costs a hundred crowns." }, "tags": ["numbers"] },
+    { "id": "a1-02-015", "kind": "word", "t": "koruna", "s": "crown (Czech currency)", "pos": "noun", "g": "f", "forms": "koruna, koruny", "n": "Written Kč: 50 Kč = padesát korun. 1 koruna, 2–4 koruny, 5+ korun.", "ex": { "t": "To stojí pět korun.", "s": "That costs five crowns." }, "tags": ["money"] },
+    { "id": "a1-02-016", "kind": "word", "t": "hodina", "s": "hour; o'clock; lesson", "pos": "noun", "g": "f", "forms": "hodina, hodiny", "ex": { "t": "Hodina češtiny začíná v deset.", "s": "The Czech lesson starts at ten." }, "tags": ["time"] },
+    { "id": "a1-02-017", "kind": "phrase", "t": "Kolik je hodin?", "s": "What time is it?", "pos": "phrase", "n": "Literally 'How many hours is it?'.", "tags": ["time"] },
+    { "id": "a1-02-018", "kind": "phrase", "t": "Je jedna hodina.", "s": "It's one o'clock.", "pos": "phrase", "n": "1: je jedna hodina; 2–4: jsou dvě / tři / čtyři hodiny; 5+: je pět hodin.", "tags": ["time"] },
+    { "id": "a1-02-019", "kind": "phrase", "t": "Je pět hodin.", "s": "It's five o'clock.", "pos": "phrase", "n": "With 5 and more the verb is singular (je), not plural.", "tags": ["time"] },
+    { "id": "a1-02-020", "kind": "word", "t": "půl", "s": "half", "pos": "num", "n": "Careful: půl třetí means 'half (on the way to) three' = 2:30, not 3:30.", "ex": { "t": "Je půl třetí.", "s": "It's half past two." }, "tags": ["time"] },
+    { "id": "a1-02-021", "kind": "word", "t": "minuta", "s": "minute", "pos": "noun", "g": "f", "forms": "minuta, minuty", "ex": { "t": "Autobus jede za deset minut.", "s": "The bus leaves in ten minutes." }, "tags": ["time"] },
+    { "id": "a1-02-022", "kind": "phrase", "t": "V kolik hodin?", "s": "At what time?", "pos": "phrase", "n": "The answer also uses v: v osm hodin (at eight), v půl deváté (at half past eight).", "tags": ["time"] },
+    { "id": "a1-02-023", "kind": "word", "t": "pondělí", "s": "Monday", "pos": "noun", "g": "n", "forms": "pondělí, pondělí", "n": "Days have small letters. 'On Monday' = v pondělí.", "ex": { "t": "V pondělí pracuji.", "s": "On Monday I work." }, "tags": ["days"] },
+    { "id": "a1-02-024", "kind": "word", "t": "úterý", "s": "Tuesday", "pos": "noun", "g": "n", "forms": "úterý, úterý", "ex": { "t": "V úterý mám kurz.", "s": "On Tuesday I have a course." }, "tags": ["days"] },
+    { "id": "a1-02-025", "kind": "word", "t": "středa", "s": "Wednesday", "pos": "noun", "g": "f", "forms": "středa, středy", "n": "Středa is also 'the middle'. 'On Wednesday' = ve středu.", "ex": { "t": "Ve středu jsem doma.", "s": "On Wednesday I'm at home." }, "tags": ["days"] },
+    { "id": "a1-02-026", "kind": "word", "t": "čtvrtek", "s": "Thursday", "pos": "noun", "g": "m", "forms": "čtvrtek, čtvrtka", "n": "From čtvrtý (fourth). 'On Thursday' = ve čtvrtek.", "ex": { "t": "Ve čtvrtek je trh.", "s": "On Thursday there is a market." }, "tags": ["days"] },
+    { "id": "a1-02-027", "kind": "word", "t": "pátek", "s": "Friday", "pos": "noun", "g": "m", "forms": "pátek, pátku", "ex": { "t": "V pátek nepracuji.", "s": "I don't work on Friday." }, "tags": ["days"] },
+    { "id": "a1-02-028", "kind": "word", "t": "sobota", "s": "Saturday", "pos": "noun", "g": "f", "forms": "sobota, soboty", "n": "'On Saturday' = v sobotu.", "ex": { "t": "V sobotu jsme v Brně.", "s": "On Saturday we are in Brno." }, "tags": ["days"] },
+    { "id": "a1-02-029", "kind": "word", "t": "neděle", "s": "Sunday", "pos": "noun", "g": "f", "forms": "neděle, neděle", "n": "'On Sunday' = v neděli.", "ex": { "t": "V neděli máme zavřeno.", "s": "We are closed on Sunday." }, "tags": ["days"] },
+    { "id": "a1-02-030", "kind": "word", "t": "týden", "s": "week", "pos": "noun", "g": "m", "forms": "týden, týdne", "ex": { "t": "Týden má sedm dní.", "s": "A week has seven days." }, "tags": ["calendar"] },
+    { "id": "a1-02-031", "kind": "word", "t": "den", "s": "day", "pos": "noun", "g": "m", "forms": "den, dne", "n": "Irregular: dva dny, pět dní (or dnů).", "ex": { "t": "Dobrý den!", "s": "Hello! (literally: Good day!)" }, "tags": ["calendar"] },
+    { "id": "a1-02-032", "kind": "word", "t": "měsíc", "s": "month; moon", "pos": "noun", "g": "m", "forms": "měsíc, měsíce", "ex": { "t": "Nájem platím každý měsíc.", "s": "I pay the rent every month." }, "tags": ["calendar"] },
+    { "id": "a1-02-033", "kind": "word", "t": "rok", "s": "year", "pos": "noun", "g": "m", "forms": "rok, roku", "n": "After 5+ Czech uses a different word: jeden rok, dva roky, but pět let.", "ex": { "t": "Bydlím tady jeden rok.", "s": "I have lived here for a year." }, "tags": ["calendar"] },
+    { "id": "a1-02-034", "kind": "word", "t": "dnes", "s": "today", "pos": "adv", "alt": ["dneska"], "n": "Dneska is the everyday spoken form.", "ex": { "t": "Dnes je pondělí.", "s": "Today is Monday." }, "tags": ["calendar"] },
+    { "id": "a1-02-035", "kind": "word", "t": "zítra", "s": "tomorrow", "pos": "adv", "ex": { "t": "Zítra je sobota.", "s": "Tomorrow is Saturday." }, "tags": ["calendar"] },
+    { "id": "a1-02-036", "kind": "word", "t": "ráno", "s": "morning; in the morning", "pos": "adv", "n": "Also a neuter noun: to ráno (the morning).", "ex": { "t": "Ráno piju kávu.", "s": "In the morning I drink coffee." }, "tags": ["time"] },
+    { "id": "a1-02-037", "kind": "word", "t": "večer", "s": "evening; in the evening", "pos": "adv", "n": "Also a masculine noun: ten večer (the evening).", "ex": { "t": "Večer jsem doma.", "s": "In the evening I'm at home." }, "tags": ["time"] },
+    { "id": "a1-02-038", "kind": "word", "t": "kdy", "s": "when", "pos": "adv", "ex": { "t": "Kdy máš čas?", "s": "When do you have time?" }, "tags": ["questions"] },
+    { "id": "a1-02-039", "kind": "word", "t": "kolik", "s": "how much, how many", "pos": "adv", "ex": { "t": "Kolik to stojí?", "s": "How much does it cost?" }, "tags": ["questions", "money"] },
+    { "id": "a1-02-040", "kind": "phrase", "t": "Kolik to stojí?", "s": "How much is it?", "pos": "phrase", "tags": ["money"] },
+    { "id": "a1-02-041", "kind": "phrase", "t": "Do kdy máte otevřeno?", "s": "Until when are you open?", "pos": "phrase", "n": "Otevřeno = open, zavřeno = closed. Typical answer: Do šesti (until six).", "tags": ["time"] },
+    { "id": "a1-02-042", "kind": "phrase", "t": "Jaký je dnes den?", "s": "What day is it today?", "pos": "phrase", "tags": ["calendar"] }
+  ],
+  "grammar": [
+    {
+      "id": "a1-02-g1",
+      "title": "Numbers and noun forms (1 koruna, 2 koruny, 5 korun)",
+      "body": [
+        { "p": "In English you just add -s after any number above one. Czech has **three** patterns: one form after **1**, another after **2, 3, 4**, and a third after **5 and more** (and after kolik, how many)." },
+        { "table": [["", "1", "2, 3, 4", "5 and more"], ["koruna (crown)", "jedna koruna", "dvě koruny", "pět korun"], ["hodina (hour)", "jedna hodina", "dvě hodiny", "pět hodin"], ["minuta (minute)", "jedna minuta", "tři minuty", "deset minut"], ["rohlík (roll)", "jeden rohlík", "dva rohlíky", "šest rohlíků"], ["rok (year)", "jeden rok", "dva roky", "pět let"]] },
+        { "p": "After 5+ the noun is in the **genitive plural** (the 'of' form). For now just learn the common ones above as chunks. Watch the special one: **rok → pět let**." },
+        { "p": "**Jeden** and **dva** also change with gender: **jeden** rohlík (m), **jedna** koruna (f), **jedno** pivo (n); **dva** rohlíky (m), but **dvě** koruny (f), **dvě** piva (n)." },
+        { "p": "The verb follows the same idea: **je** jedna hodina, **jsou** dvě hodiny, but **je** pět hodin (5+ takes a singular verb)." },
+        { "ex": [["To stojí dvě koruny.", "That costs two crowns."], ["Jsou čtyři hodiny.", "It's four o'clock."], ["Je mi dvacet let.", "I'm twenty years old."]] },
+        { "tip": "Kolik (how many) works like 5+: Kolik je hodin? Kolik korun to stojí?" }
+      ],
+      "drills": [
+        { "id": "a1-02-g1-d1", "kind": "choice", "prompt": "To stojí pět ___.", "cs": "That costs five crowns.", "options": ["korun", "koruny", "koruna"], "answer": 0, "explain": "After 5 and more: korun." },
+        { "id": "a1-02-g1-d2", "kind": "choice", "prompt": "Jsou dvě ___.", "cs": "It's two o'clock.", "options": ["hodin", "hodiny", "hodina"], "answer": 1, "explain": "After 2, 3, 4: hodiny, and the verb is jsou." },
+        { "id": "a1-02-g1-d3", "kind": "fill", "prompt": "Je pět ___.", "cs": "It's five o'clock.", "answers": ["hodin"], "explain": "5+: hodin, with a singular verb je." },
+        { "id": "a1-02-g1-d4", "kind": "choice", "prompt": "Je ___ hodina.", "cs": "It's one o'clock.", "options": ["jedna", "jeden", "jedno"], "answer": 0, "explain": "Hodina is feminine, so one = jedna." },
+        { "id": "a1-02-g1-d5", "kind": "fill", "prompt": "Mám jen tři ___.", "cs": "I have only three crowns.", "answers": ["koruny"], "explain": "After 2, 3, 4: koruny." },
+        { "id": "a1-02-g1-d6", "kind": "choice", "prompt": "Prosím ___ kávy.", "cs": "Two coffees, please.", "options": ["dva", "dvě"], "answer": 1, "explain": "Káva is feminine, so two = dvě." },
+        { "id": "a1-02-g1-d7", "kind": "order", "words": ["trvá", "To", "deset", "minut"], "answer": "To trvá deset minut", "cs": "It takes ten minutes.", "explain": "Deset (10) is 5+, so: minut." },
+        { "id": "a1-02-g1-d8", "kind": "choice", "prompt": "Je mi třicet ___.", "cs": "I'm thirty years old.", "options": ["roků", "roky", "let"], "answer": 2, "explain": "Rok is special: after 5+ Czech says let." }
+      ]
+    },
+    {
+      "id": "a1-02-g2",
+      "title": "Question words and yes/no questions",
+      "body": [
+        { "p": "Czech question words go at the start of the sentence, as in English." },
+        { "table": [["Czech", "English", "example"], ["co", "what", "Co je to?"], ["kdo", "who", "Kdo je to?"], ["kde", "where", "Kde bydlíš?"], ["odkud", "where from", "Odkud jste?"], ["kdy", "when", "Kdy máš čas?"], ["v kolik hodin", "at what time", "V kolik hodin začíná film?"], ["kolik", "how much, how many", "Kolik to stojí?"], ["jak", "how", "Jak se máš?"], ["jaký", "what (kind of)", "Jaký je dnes den?"]] },
+        { "p": "**Yes/no questions** are easier than in English: there is no 'do / does' and no change of word order. Take a statement and **raise your voice** at the end. Often the verb comes first: **Máš čas?** = Do you have time?" },
+        { "p": "To answer, Czechs usually repeat the verb instead of just saying yes: **Máš čas? – Ano, mám.** / **Ne, nemám.**" },
+        { "ex": [["Máte otevřeno?", "Are you open?"], ["Bydlíš v Brně? – Ano, bydlím.", "Do you live in Brno? – Yes, I do."], ["Kdy začíná kurz?", "When does the course start?"]] },
+        { "tip": "Co (what) is pronounced 'tso', because c = ts." }
+      ],
+      "drills": [
+        { "id": "a1-02-g2-d1", "kind": "choice", "prompt": "___ je hodin?", "cs": "What time is it?", "options": ["Kolik", "Kdy", "Co"], "answer": 0, "explain": "Kolik je hodin? – literally 'How many hours is it?'." },
+        { "id": "a1-02-g2-d2", "kind": "choice", "prompt": "___ začíná film?", "cs": "When does the film start?", "options": ["Kdy", "Kde", "Kdo"], "answer": 0, "explain": "Kdy = when." },
+        { "id": "a1-02-g2-d3", "kind": "fill", "prompt": "___ bydlíš?", "cs": "Where do you live?", "answers": ["kde"], "explain": "Kde = where." },
+        { "id": "a1-02-g2-d4", "kind": "fill", "prompt": "___ je to?", "cs": "Who is it?", "answers": ["kdo"], "explain": "Kdo = who." },
+        { "id": "a1-02-g2-d5", "kind": "choice", "prompt": "___ to stojí?", "cs": "How much does it cost?", "options": ["Kolik", "Jak", "Co"], "answer": 0, "explain": "Kolik = how much, how many." },
+        { "id": "a1-02-g2-d6", "kind": "order", "words": ["čas", "zítra", "Máš"], "answer": "Máš zítra čas", "cs": "Do you have time tomorrow?", "explain": "No 'do': the question is shown only by intonation, often with the verb first." },
+        { "id": "a1-02-g2-d7", "kind": "order", "words": ["je", "dnes", "Jaký", "den"], "answer": "Jaký je dnes den", "cs": "What day is it today?", "explain": "The question word comes first." },
+        { "id": "a1-02-g2-d8", "kind": "choice", "prompt": "Máš čas? – Ano, ___.", "cs": "Do you have time? – Yes, I do.", "options": ["mám", "máš", "jsem"], "answer": 0, "explain": "Czechs answer by repeating the verb in the right person: mám." }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a1-02-r1",
+      "title": "Katčin týden",
+      "text": "Jmenuji se Katka a bydlím v Brně. V pondělí, v úterý a ve středu pracuji v kavárně. Začínám v sedm hodin ráno. Ve čtvrtek mám kurz angličtiny. Kurz začíná v šest hodin večer a trvá dvě hodiny. V pátek nepracuji. V sobotu ráno jsem doma a v neděli jsem u babičky v Třebíči. Čaj v naší kavárně stojí třicet korun.",
+      "glossary": [
+        { "t": "pracovat, pracuji", "s": "to work, I work" },
+        { "t": "kavárna, v kavárně", "s": "café, in a café" },
+        { "t": "začínat, začínám", "s": "to start, I start" },
+        { "t": "kurz angličtiny", "s": "English course" },
+        { "t": "trvat, trvá", "s": "to last, it lasts" },
+        { "t": "u babičky", "s": "at grandma's" },
+        { "t": "naše, v naší", "s": "our, in our" }
+      ],
+      "questions": [
+        { "q": "Kde pracuje Katka?", "options": ["V kavárně", "V knihovně", "Doma"], "answer": 0 },
+        { "q": "Kdy začíná kurz angličtiny?", "options": ["V sedm hodin ráno", "V šest hodin večer", "V pátek"], "answer": 1 },
+        { "q": "Jak dlouho trvá kurz?", "options": ["Jednu hodinu", "Dvě hodiny", "Pět hodin"], "answer": 1 },
+        { "q": "Kde je Katka v neděli?", "options": ["V kavárně", "Doma v Brně", "U babičky"], "answer": 2 }
+      ],
+      "translation": "My name is Katka and I live in Brno. On Monday, Tuesday and Wednesday I work in a café. I start at seven in the morning. On Thursday I have an English course. The course starts at six in the evening and lasts two hours. On Friday I don't work. On Saturday morning I'm at home, and on Sunday I'm at my grandma's in Třebíč. Tea in our café costs thirty crowns."
+    },
+    {
+      "id": "a1-02-r2",
+      "title": "V muzeu",
+      "text": "A: Dobrý den. Do kdy máte dnes otevřeno?\nB: Dobrý den. Dnes do pěti hodin.\nA: A zítra?\nB: Zítra je pondělí. V pondělí máme zavřeno.\nA: Aha. Kolik stojí vstupenka?\nB: Sto korun. Pro studenty padesát korun.\nA: Dvě vstupenky, prosím. Jednu pro studenta a jednu normální.\nB: Tak to je sto padesát korun.\nA: Tady je dvě stě.\nB: Děkuji. Padesát korun zpátky.",
+      "glossary": [
+        { "t": "muzeum, v muzeu", "s": "museum, in the museum" },
+        { "t": "do pěti hodin", "s": "until five o'clock" },
+        { "t": "otevřeno / zavřeno", "s": "open / closed" },
+        { "t": "vstupenka", "s": "(entrance) ticket" },
+        { "t": "pro studenty", "s": "for students" },
+        { "t": "padesát", "s": "fifty" },
+        { "t": "dvě stě", "s": "two hundred" },
+        { "t": "zpátky", "s": "back (change)" }
+      ],
+      "questions": [
+        { "q": "Do kdy je dnes otevřeno?", "options": ["Do pěti hodin", "Do šesti hodin", "Do osmi hodin"], "answer": 0 },
+        { "q": "Kdy má muzeum zavřeno?", "options": ["V neděli", "V pondělí", "V sobotu"], "answer": 1 },
+        { "q": "Kolik stojí vstupenka pro studenta?", "options": ["Sto korun", "Padesát korun", "Sto padesát korun"], "answer": 1 },
+        { "q": "Kolik stojí obě vstupenky?", "options": ["Sto korun", "Dvě stě korun", "Sto padesát korun"], "answer": 2 }
+      ],
+      "translation": "A: Hello. Until when are you open today?\nB: Hello. Today until five o'clock.\nA: And tomorrow?\nB: Tomorrow is Monday. On Mondays we are closed.\nA: I see. How much is a ticket?\nB: A hundred crowns. For students fifty crowns.\nA: Two tickets, please. One for a student and one normal.\nB: So that's a hundred and fifty crowns.\nA: Here's two hundred.\nB: Thank you. Fifty crowns change."
+    }
+  ],
+  "speaking": [
+    { "id": "a1-02-s1", "task": "Describe your week: what you do on which days and at what time. (4–6 sentences)", "useful": ["V pondělí pracuji.", "Začínám v … hodin.", "Ve středu mám kurz.", "V sobotu jsem doma.", "V neděli nepracuji."], "model": "V pondělí a v úterý pracuji. Začínám v osm hodin ráno. Ve středu mám kurz češtiny, začíná v šest hodin večer. V pátek nepracuji. V sobotu a v neděli jsem doma." },
+    { "id": "a1-02-s2", "task": "You are at a castle ticket office. Ask until when it is open, whether it is open tomorrow, and how much a ticket costs. Buy two tickets.", "useful": ["Do kdy máte otevřeno?", "Máte zítra otevřeno?", "Kolik stojí vstupenka?", "Dvě vstupenky, prosím."], "model": "Dobrý den. Do kdy máte dnes otevřeno? A máte otevřeno i zítra? Kolik stojí vstupenka? Dobře, dvě vstupenky, prosím. Děkuji." },
+    { "id": "a1-02-s3", "task": "Say what day it is today, what day it is tomorrow, and what time it is now.", "useful": ["Dnes je …", "Zítra je …", "Je jedna hodina. / Jsou dvě hodiny. / Je pět hodin."], "model": "Dnes je středa a zítra je čtvrtek. Teď jsou čtyři hodiny. V šest hodin mám kurz." }
+  ]
+}

@@ -1,0 +1,1109 @@
+{
+  "id": "a1-06",
+  "level": "A1",
+  "order": 6,
+  "title": {
+    "t": "Město a cesta",
+    "s": "Town and directions"
+  },
+  "intro": "You will learn the places in a Czech town, how to ask the way and how to give simple directions. In grammar you will meet the key difference between Kde? (where, location) and Kam? (where to, direction), and the basic imperative (jděte, odbočte).",
+  "items": [
+    {
+      "id": "a1-06-001",
+      "kind": "word",
+      "t": "město",
+      "s": "town, city",
+      "pos": "noun",
+      "g": "n",
+      "forms": "město, města",
+      "n": "Location: ve městě (v + e is added before m). Direction: do města.",
+      "ex": {
+        "t": "Plzeň je velké město.",
+        "s": "Pilsen is a big city."
+      },
+      "tags": [
+        "town"
+      ]
+    },
+    {
+      "id": "a1-06-002",
+      "kind": "word",
+      "t": "pošta",
+      "s": "post office",
+      "pos": "noun",
+      "g": "f",
+      "forms": "pošta, pošty",
+      "n": "Kde? na poště. Kam? na poštu. Czech says \"on the post office\", not \"in\".",
+      "ex": {
+        "t": "Jdu na poštu.",
+        "s": "I'm going to the post office."
+      },
+      "tags": [
+        "town"
+      ]
+    },
+    {
+      "id": "a1-06-003",
+      "kind": "word",
+      "t": "banka",
+      "s": "bank",
+      "pos": "noun",
+      "g": "f",
+      "forms": "banka, banky",
+      "n": "Kde? v bance (k changes to c). Kam? do banky.",
+      "ex": {
+        "t": "Banka je vedle pošty.",
+        "s": "The bank is next to the post office."
+      },
+      "tags": [
+        "town"
+      ]
+    },
+    {
+      "id": "a1-06-004",
+      "kind": "word",
+      "t": "lékárna",
+      "s": "pharmacy, chemist’s",
+      "pos": "noun",
+      "g": "f",
+      "forms": "lékárna, lékárny",
+      "ex": {
+        "t": "Lékárna je otevřená i v sobotu.",
+        "s": "The pharmacy is open on Saturdays too."
+      },
+      "tags": [
+        "town"
+      ]
+    },
+    {
+      "id": "a1-06-005",
+      "kind": "word",
+      "t": "nádraží",
+      "s": "railway station",
+      "pos": "noun",
+      "g": "n",
+      "forms": "nádraží, nádraží",
+      "n": "A soft neuter: the singular hardly changes. Kde? na nádraží. Kam? na nádraží.",
+      "ex": {
+        "t": "Nádraží není daleko.",
+        "s": "The station isn't far."
+      },
+      "tags": [
+        "town"
+      ]
+    },
+    {
+      "id": "a1-06-006",
+      "kind": "word",
+      "t": "zastávka",
+      "s": "stop (bus, tram)",
+      "pos": "noun",
+      "g": "f",
+      "forms": "zastávka, zastávky",
+      "ex": {
+        "t": "Zastávka je naproti kostelu.",
+        "s": "The stop is opposite the church."
+      },
+      "tags": [
+        "town"
+      ]
+    },
+    {
+      "id": "a1-06-007",
+      "kind": "word",
+      "t": "náměstí",
+      "s": "square (in a town)",
+      "pos": "noun",
+      "g": "n",
+      "forms": "náměstí, náměstí",
+      "n": "Every Czech town has its main square, often called náměstí Míru or Masarykovo náměstí.",
+      "ex": {
+        "t": "Na náměstí je kavárna.",
+        "s": "There's a café on the square."
+      },
+      "tags": [
+        "town"
+      ]
+    },
+    {
+      "id": "a1-06-008",
+      "kind": "word",
+      "t": "ulice",
+      "s": "street",
+      "pos": "noun",
+      "g": "f",
+      "forms": "ulice, ulice",
+      "n": "You live v ulici (in a street), not on it.",
+      "ex": {
+        "t": "Bydlím v Dlouhé ulici.",
+        "s": "I live in Dlouhá Street."
+      },
+      "tags": [
+        "town"
+      ]
+    },
+    {
+      "id": "a1-06-009",
+      "kind": "word",
+      "t": "kostel",
+      "s": "church",
+      "pos": "noun",
+      "g": "m",
+      "forms": "kostel, kostela",
+      "ex": {
+        "t": "Kostel je na konci ulice.",
+        "s": "The church is at the end of the street."
+      },
+      "tags": [
+        "town"
+      ]
+    },
+    {
+      "id": "a1-06-010",
+      "kind": "word",
+      "t": "nemocnice",
+      "s": "hospital",
+      "pos": "noun",
+      "g": "f",
+      "forms": "nemocnice, nemocnice",
+      "ex": {
+        "t": "Nemocnice je za řekou.",
+        "s": "The hospital is across the river."
+      },
+      "tags": [
+        "town"
+      ]
+    },
+    {
+      "id": "a1-06-012",
+      "kind": "word",
+      "t": "kavárna",
+      "s": "café",
+      "pos": "noun",
+      "g": "f",
+      "forms": "kavárna, kavárny",
+      "ex": {
+        "t": "Ta kavárna na náměstí je moc hezká.",
+        "s": "That café on the square is very nice."
+      },
+      "tags": [
+        "town"
+      ]
+    },
+    {
+      "id": "a1-06-013",
+      "kind": "word",
+      "t": "parkoviště",
+      "s": "car park",
+      "pos": "noun",
+      "g": "n",
+      "forms": "parkoviště, parkoviště",
+      "ex": {
+        "t": "U nádraží je velké parkoviště.",
+        "s": "There's a big car park by the station."
+      },
+      "tags": [
+        "town"
+      ]
+    },
+    {
+      "id": "a1-06-014",
+      "kind": "word",
+      "t": "most",
+      "s": "bridge",
+      "pos": "noun",
+      "g": "m",
+      "forms": "most, mostu",
+      "n": "Careful: Czech most is a bridge. English \"most\" is nejvíc.",
+      "ex": {
+        "t": "Jděte přes most.",
+        "s": "Go over the bridge."
+      },
+      "ff": {
+        "cs": "most",
+        "cs_means": "nejvíc"
+      },
+      "tags": [
+        "town",
+        "false-friend"
+      ]
+    },
+    {
+      "id": "a1-06-015",
+      "kind": "word",
+      "t": "řeka",
+      "s": "river",
+      "pos": "noun",
+      "g": "f",
+      "forms": "řeka, řeky",
+      "n": "ř is one sound: a rolled r and ž at the same time. Take your time with it.",
+      "ex": {
+        "t": "Hotel je u řeky.",
+        "s": "The hotel is by the river."
+      },
+      "tags": [
+        "town"
+      ]
+    },
+    {
+      "id": "a1-06-016",
+      "kind": "word",
+      "t": "roh",
+      "s": "corner",
+      "pos": "noun",
+      "g": "m",
+      "forms": "roh, rohu",
+      "n": "za rohem = round the corner; na rohu = on the corner.",
+      "ex": {
+        "t": "Banka je na rohu.",
+        "s": "The bank is on the corner."
+      },
+      "tags": [
+        "town"
+      ]
+    },
+    {
+      "id": "a1-06-017",
+      "kind": "word",
+      "t": "křižovatka",
+      "s": "crossroads, junction",
+      "pos": "noun",
+      "g": "f",
+      "forms": "křižovatka, křižovatky",
+      "ex": {
+        "t": "U křižovatky je lékárna.",
+        "s": "There's a pharmacy by the crossroads."
+      },
+      "tags": [
+        "town"
+      ]
+    },
+    {
+      "id": "a1-06-018",
+      "kind": "word",
+      "t": "vlevo",
+      "s": "on the left, left",
+      "pos": "adv",
+      "alt": [
+        "doleva"
+      ],
+      "n": "vlevo = on the left (Kde?); doleva = to the left (Kam?). With odbočit both are used.",
+      "ex": {
+        "t": "Banka je vlevo.",
+        "s": "The bank is on the left."
+      },
+      "tags": [
+        "directions"
+      ]
+    },
+    {
+      "id": "a1-06-019",
+      "kind": "word",
+      "t": "vpravo",
+      "s": "on the right, right",
+      "pos": "adv",
+      "alt": [
+        "doprava"
+      ],
+      "n": "doprava = to the right. Doprava is also a noun: transport.",
+      "ex": {
+        "t": "Pošta je vpravo.",
+        "s": "The post office is on the right."
+      },
+      "tags": [
+        "directions"
+      ]
+    },
+    {
+      "id": "a1-06-020",
+      "kind": "word",
+      "t": "rovně",
+      "s": "straight on",
+      "pos": "adv",
+      "ex": {
+        "t": "Jděte pořád rovně.",
+        "s": "Keep going straight on."
+      },
+      "tags": [
+        "directions"
+      ]
+    },
+    {
+      "id": "a1-06-021",
+      "kind": "word",
+      "t": "blízko",
+      "s": "near, close",
+      "pos": "adv",
+      "ex": {
+        "t": "Lékárna je blízko.",
+        "s": "The pharmacy is close."
+      },
+      "tags": [
+        "directions"
+      ]
+    },
+    {
+      "id": "a1-06-022",
+      "kind": "word",
+      "t": "daleko",
+      "s": "far, far away",
+      "pos": "adv",
+      "ex": {
+        "t": "Je to daleko?",
+        "s": "Is it far?"
+      },
+      "tags": [
+        "directions"
+      ]
+    },
+    {
+      "id": "a1-06-023",
+      "kind": "word",
+      "t": "vedle",
+      "s": "next to",
+      "pos": "prep",
+      "n": "vedle + genitive: vedle banky, vedle pošty, vedle kostela.",
+      "ex": {
+        "t": "Pošta je vedle banky.",
+        "s": "The post office is next to the bank."
+      },
+      "tags": [
+        "directions"
+      ]
+    },
+    {
+      "id": "a1-06-024",
+      "kind": "word",
+      "t": "naproti",
+      "s": "opposite",
+      "pos": "prep",
+      "n": "naproti + dative: naproti kostelu, naproti poště. Learn the pairs as chunks for now.",
+      "ex": {
+        "t": "Kavárna je naproti kostelu.",
+        "s": "The café is opposite the church."
+      },
+      "tags": [
+        "directions"
+      ]
+    },
+    {
+      "id": "a1-06-025",
+      "kind": "word",
+      "t": "za",
+      "s": "behind; across",
+      "pos": "prep",
+      "n": "Kde? za + instrumental: za obchodem, za řekou. For now, learn the chunks.",
+      "ex": {
+        "t": "Parkoviště je za obchodem.",
+        "s": "The car park is behind the shop."
+      },
+      "tags": [
+        "directions"
+      ]
+    },
+    {
+      "id": "a1-06-026",
+      "kind": "word",
+      "t": "autobus",
+      "s": "bus",
+      "pos": "noun",
+      "g": "m",
+      "forms": "autobus, autobusu",
+      "ex": {
+        "t": "Autobus jede každých deset minut.",
+        "s": "The bus goes every ten minutes."
+      },
+      "tags": [
+        "town",
+        "transport"
+      ]
+    },
+    {
+      "id": "a1-06-027",
+      "kind": "word",
+      "t": "tramvaj",
+      "s": "tram",
+      "pos": "noun",
+      "g": "f",
+      "forms": "tramvaj, tramvaje",
+      "n": "Feminine, even though it ends in a consonant: ta tramvaj.",
+      "ex": {
+        "t": "Tramvaj číslo devět jede na nádraží.",
+        "s": "Tram number nine goes to the station."
+      },
+      "tags": [
+        "town",
+        "transport"
+      ]
+    },
+    {
+      "id": "a1-06-028",
+      "kind": "word",
+      "t": "vlak",
+      "s": "train",
+      "pos": "noun",
+      "g": "m",
+      "forms": "vlak, vlaku",
+      "ex": {
+        "t": "Vlak do Brna jede v deset.",
+        "s": "The train to Brno leaves at ten."
+      },
+      "tags": [
+        "town",
+        "transport"
+      ]
+    },
+    {
+      "id": "a1-06-029",
+      "kind": "word",
+      "t": "jízdenka",
+      "s": "ticket (bus, train)",
+      "pos": "noun",
+      "g": "f",
+      "forms": "jízdenka, jízdenky",
+      "n": "For the cinema or a concert you say vstupenka.",
+      "ex": {
+        "t": "Jízdenka stojí čtyřicet korun.",
+        "s": "The ticket costs forty crowns."
+      },
+      "tags": [
+        "town",
+        "transport"
+      ]
+    },
+    {
+      "id": "a1-06-030",
+      "kind": "word",
+      "t": "jít",
+      "s": "go (on foot), walk",
+      "pos": "verb",
+      "forms": "jít, jdu",
+      "n": "Czech splits English \"go\": jít = on foot, jet = by car, bus or train.",
+      "ex": {
+        "t": "Jdu do banky.",
+        "s": "I'm going to the bank."
+      },
+      "tags": [
+        "town"
+      ]
+    },
+    {
+      "id": "a1-06-031",
+      "kind": "word",
+      "t": "jet",
+      "s": "go (by vehicle), ride, drive",
+      "pos": "verb",
+      "forms": "jet, jedu",
+      "ex": {
+        "t": "Zítra jedu do Prahy.",
+        "s": "I'm going to Prague tomorrow."
+      },
+      "tags": [
+        "town"
+      ]
+    },
+    {
+      "id": "a1-06-032",
+      "kind": "word",
+      "t": "odbočit",
+      "s": "turn (left, right)",
+      "pos": "verb",
+      "forms": "odbočit, odbočím",
+      "n": "Perfective. In directions you mostly need the imperative: odbočte doleva.",
+      "ex": {
+        "t": "Na křižovatce odbočte doprava.",
+        "s": "Turn right at the crossroads."
+      },
+      "tags": [
+        "directions"
+      ]
+    },
+    {
+      "id": "a1-06-034",
+      "kind": "word",
+      "t": "pěšky",
+      "s": "on foot",
+      "pos": "adv",
+      "ex": {
+        "t": "Do práce chodím pěšky.",
+        "s": "I walk to work."
+      },
+      "tags": [
+        "directions"
+      ]
+    },
+    {
+      "id": "a1-06-035",
+      "kind": "phrase",
+      "t": "Promiňte, kde je pošta?",
+      "s": "Excuse me, where is the post office?",
+      "pos": "phrase",
+      "tags": [
+        "directions"
+      ]
+    },
+    {
+      "id": "a1-06-036",
+      "kind": "phrase",
+      "t": "Jak se dostanu na nádraží?",
+      "s": "How do I get to the station?",
+      "pos": "phrase",
+      "n": "Dostanu is perfective, so it points to the future. Use the chunk as it is: Jak se dostanu do centra / na náměstí?",
+      "tags": [
+        "directions"
+      ]
+    },
+    {
+      "id": "a1-06-037",
+      "kind": "phrase",
+      "t": "Je to pět minut pěšky.",
+      "s": "It's five minutes on foot.",
+      "pos": "phrase",
+      "tags": [
+        "directions"
+      ]
+    },
+    {
+      "id": "a1-06-038",
+      "kind": "phrase",
+      "t": "na konci ulice",
+      "s": "at the end of the street",
+      "pos": "phrase",
+      "ex": {
+        "t": "Kostel je na konci ulice.",
+        "s": "The church is at the end of the street."
+      },
+      "tags": [
+        "directions"
+      ]
+    },
+    {
+      "id": "a1-06-039",
+      "kind": "phrase",
+      "t": "Jděte rovně a pak doleva.",
+      "s": "Go straight on and then left.",
+      "pos": "phrase",
+      "tags": [
+        "directions"
+      ]
+    },
+    {
+      "id": "a1-06-040",
+      "kind": "phrase",
+      "t": "Kde je nejbližší zastávka?",
+      "s": "Where is the nearest stop?",
+      "pos": "phrase",
+      "tags": [
+        "directions"
+      ]
+    },
+    {
+      "id": "a1-06-041",
+      "kind": "phrase",
+      "t": "Nevím, kde jsem.",
+      "s": "I don't know where I am.",
+      "pos": "phrase",
+      "tags": [
+        "directions"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a1-06-g1",
+      "title": "Kde? × Kam? – location and direction",
+      "body": [
+        {
+          "p": "English uses \"where\" for both, but Czech asks two different questions. **Kde?** = where something is (location) → **v / na + locative**. **Kam?** = where you are going (direction) → **do + genitive** or **na + accusative**."
+        },
+        {
+          "table": [
+            [
+              "",
+              "Kde? (location)",
+              "Kam? (direction)"
+            ],
+            [
+              "f banka",
+              "v bance",
+              "do banky"
+            ],
+            [
+              "f lékárna",
+              "v lékárně",
+              "do lékárny"
+            ],
+            [
+              "m obchod",
+              "v obchodě",
+              "do obchodu"
+            ],
+            [
+              "n město",
+              "ve městě",
+              "do města"
+            ],
+            [
+              "f pošta",
+              "na poště",
+              "na poštu"
+            ],
+            [
+              "n nádraží",
+              "na nádraží",
+              "na nádraží"
+            ],
+            [
+              "—",
+              "doma",
+              "domů"
+            ]
+          ]
+        },
+        {
+          "p": "Rule of thumb: places you are **v** (in) take **do** when you go there: v bance → do banky. Places you are **na** (on, at) keep **na** and change to the accusative: na poště → na poštu. Feminine -a becomes **-u** in the accusative; masculine inanimate and neuter nouns do not change."
+        },
+        {
+          "ex": [
+            [
+              "Jsem v obchodě. Jdu do obchodu.",
+              "I'm in the shop. I'm going to the shop."
+            ],
+            [
+              "Maminka je na poště. Jde na poštu.",
+              "Mum is at the post office. She's going to the post office."
+            ],
+            [
+              "Zítra jedu do Prahy.",
+              "I'm going to Prague tomorrow."
+            ]
+          ]
+        },
+        {
+          "tip": "Which places take na? Learn them with the word: na poště, na nádraží, na náměstí, na úřadě, na koncertě. Most buildings and all towns take v / do."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-06-g1-d1",
+          "kind": "choice",
+          "prompt": "Jsem v ___.",
+          "cs": "I'm in the bank.",
+          "options": [
+            "bance",
+            "banku",
+            "banky"
+          ],
+          "answer": 0,
+          "explain": "Kde? → v + locative: banka → v bance (k becomes c)."
+        },
+        {
+          "id": "a1-06-g1-d2",
+          "kind": "choice",
+          "prompt": "Jdu ___ banky.",
+          "cs": "I'm going to the bank.",
+          "options": [
+            "v",
+            "do",
+            "na"
+          ],
+          "answer": 1,
+          "explain": "Kam? → do + genitive for places you are \"in\": do banky."
+        },
+        {
+          "id": "a1-06-g1-d3",
+          "kind": "fill",
+          "prompt": "Jdu na ___ (pošta).",
+          "cs": "I'm going to the post office.",
+          "answers": [
+            "poštu"
+          ],
+          "explain": "Kam? → na + accusative: pošta → na poštu."
+        },
+        {
+          "id": "a1-06-g1-d4",
+          "kind": "fill",
+          "prompt": "Maminka je na ___ (pošta).",
+          "cs": "Mum is at the post office.",
+          "answers": [
+            "poště"
+          ],
+          "explain": "Kde? → na + locative: na poště."
+        },
+        {
+          "id": "a1-06-g1-d5",
+          "kind": "choice",
+          "prompt": "Petr je ___.",
+          "cs": "Petr is at home.",
+          "options": [
+            "domů",
+            "doma",
+            "dům"
+          ],
+          "answer": 1,
+          "explain": "Kde? → doma. Kam? → domů."
+        },
+        {
+          "id": "a1-06-g1-d6",
+          "kind": "order",
+          "words": [
+            "jedu",
+            "Zítra",
+            "do",
+            "Prahy"
+          ],
+          "answer": "Zítra jedu do Prahy.",
+          "cs": "I'm going to Prague tomorrow."
+        },
+        {
+          "id": "a1-06-g1-d7",
+          "kind": "fill",
+          "prompt": "Jsme ___ náměstí.",
+          "cs": "We're on the square.",
+          "answers": [
+            "na"
+          ],
+          "explain": "Náměstí is a na-place: na náměstí."
+        },
+        {
+          "id": "a1-06-g1-d8",
+          "kind": "choice",
+          "prompt": "Kam jdeš? – Do ___.",
+          "cs": "Where are you going? – To the shop.",
+          "options": [
+            "obchodě",
+            "obchodu",
+            "obchod"
+          ],
+          "answer": 1,
+          "explain": "Kam? → do + genitive: do obchodu."
+        }
+      ]
+    },
+    {
+      "id": "a1-06-g2",
+      "title": "Imperative basics (jděte, odbočte)",
+      "body": [
+        {
+          "p": "To give directions or ask someone to do something, you use the **imperative**. Czech has a form for **ty** (one friend, family, a child) and a form for **vy** (a stranger, polite, or more people). The vy form simply adds **-te**."
+        },
+        {
+          "table": [
+            [
+              "verb",
+              "ty",
+              "vy (polite / plural)"
+            ],
+            [
+              "jít (go)",
+              "jdi",
+              "jděte"
+            ],
+            [
+              "odbočit (turn)",
+              "odboč",
+              "odbočte"
+            ],
+            [
+              "počkat (wait)",
+              "počkej",
+              "počkejte"
+            ],
+            [
+              "mluvit (speak)",
+              "mluv",
+              "mluvte"
+            ],
+            [
+              "podívat se (look)",
+              "podívej se",
+              "podívejte se"
+            ],
+            [
+              "prominout (excuse)",
+              "promiň",
+              "promiňte"
+            ],
+            [
+              "(come)",
+              "pojď",
+              "pojďte"
+            ]
+          ]
+        },
+        {
+          "ex": [
+            [
+              "Jděte rovně a na křižovatce odbočte doleva.",
+              "Go straight on and turn left at the crossroads."
+            ],
+            [
+              "Promiňte, kde je nádraží?",
+              "Excuse me, where is the station?"
+            ],
+            [
+              "Petře, pojď sem!",
+              "Petr, come here!"
+            ]
+          ]
+        },
+        {
+          "tip": "With strangers in the street, always use the vy form: promiňte, jděte, podívejte se. Using ty with an adult you do not know sounds rude."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-06-g2-d1",
+          "kind": "choice",
+          "prompt": "Prosím, ___ rovně.",
+          "cs": "Please go straight on. (polite)",
+          "options": [
+            "jdi",
+            "jděte",
+            "jdu"
+          ],
+          "answer": 1,
+          "explain": "Polite imperative of jít: jděte."
+        },
+        {
+          "id": "a1-06-g2-d2",
+          "kind": "choice",
+          "prompt": "Na křižovatce ___ doleva.",
+          "cs": "Turn left at the crossroads. (polite)",
+          "options": [
+            "odboč",
+            "odbočte",
+            "odbočit"
+          ],
+          "answer": 1,
+          "explain": "vy form: odboč + te → odbočte."
+        },
+        {
+          "id": "a1-06-g2-d3",
+          "kind": "fill",
+          "prompt": "___, kde je nádraží?",
+          "cs": "Excuse me, where is the station? (polite)",
+          "answers": [
+            "promiňte",
+            "Promiňte"
+          ],
+          "explain": "To a stranger: promiňte."
+        },
+        {
+          "id": "a1-06-g2-d4",
+          "kind": "fill",
+          "prompt": "Mami, ___ chvilku!",
+          "cs": "Mum, wait a moment!",
+          "answers": [
+            "počkej",
+            "Počkej"
+          ],
+          "explain": "To family you use ty: počkej."
+        },
+        {
+          "id": "a1-06-g2-d5",
+          "kind": "choice",
+          "prompt": "Petře, ___ sem!",
+          "cs": "Petr, come here!",
+          "options": [
+            "pojď",
+            "pojďte",
+            "jdu"
+          ],
+          "answer": 0,
+          "explain": "One friend → ty form: pojď."
+        },
+        {
+          "id": "a1-06-g2-d6",
+          "kind": "order",
+          "words": [
+            "se",
+            "Podívejte",
+            "mapu",
+            "na"
+          ],
+          "answer": "Podívejte se na mapu.",
+          "cs": "Look at the map. (polite)"
+        },
+        {
+          "id": "a1-06-g2-d7",
+          "kind": "fill",
+          "prompt": "___ pomalu, prosím.",
+          "cs": "Speak slowly, please. (polite)",
+          "answers": [
+            "mluvte",
+            "Mluvte"
+          ],
+          "explain": "mluvit → mluv → mluvte."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a1-06-r1",
+      "title": "Kde je lékárna?",
+      "text": "A: Promiňte, můžete mi pomoct? Jsem v Olomouci poprvé. Hledám lékárnu.\nB: Jasně. Jděte rovně až ke křižovatce.\nA: Ke křižovatce, dobře.\nB: Na křižovatce odbočte doprava. Lékárna je vedle banky, naproti poště.\nA: Je to daleko?\nB: Ne, jen pět minut pěšky.\nA: Moc děkuju!\nB: Není zač.",
+      "glossary": [
+        {
+          "t": "pomoct",
+          "s": "to help"
+        },
+        {
+          "t": "poprvé",
+          "s": "for the first time"
+        },
+        {
+          "t": "až ke křižovatce",
+          "s": "as far as the crossroads"
+        },
+        {
+          "t": "jen",
+          "s": "only"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Co hledá A?",
+          "options": [
+            "Banku",
+            "Lékárnu",
+            "Poštu"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kam odbočí na křižovatce?",
+          "options": [
+            "Doleva",
+            "Doprava",
+            "Rovně"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kde je lékárna?",
+          "options": [
+            "Vedle banky",
+            "Vedle kostela",
+            "Na nádraží"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Jak daleko je lékárna?",
+          "options": [
+            "Pět minut pěšky",
+            "Deset minut autem",
+            "Hodinu pěšky"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "A: Excuse me, can you help me? I'm in Olomouc for the first time. I'm looking for a pharmacy.\nB: Sure. Go straight on as far as the crossroads.\nA: To the crossroads, OK.\nB: At the crossroads turn right. The pharmacy is next to the bank, opposite the post office.\nA: Is it far?\nB: No, only five minutes on foot.\nA: Thanks a lot!\nB: You're welcome."
+    },
+    {
+      "id": "a1-06-r2",
+      "title": "Jana jezdí do Prahy",
+      "text": "Jana bydlí v Berouně, ale pracuje v Praze. Každý den jede do práce vlakem. Ráno jde pěšky na nádraží. Nádraží není daleko, jen deset minut. Jízdenku má na celý měsíc. V Praze jde Jana z nádraží rovně a potom doleva. Její kancelář je blízko, na malém náměstí, vedle kavárny. V pátek po práci chodí Jana do té kavárny. Tam se schází s kamarádkou Petrou.",
+      "glossary": [
+        {
+          "t": "bydlet",
+          "s": "to live"
+        },
+        {
+          "t": "kancelář",
+          "s": "office"
+        },
+        {
+          "t": "na celý měsíc",
+          "s": "for the whole month"
+        },
+        {
+          "t": "po práci",
+          "s": "after work"
+        },
+        {
+          "t": "scházet se",
+          "s": "to meet up"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kde bydlí Jana?",
+          "options": [
+            "V Praze",
+            "V Berouně",
+            "V Brně"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Jak jde Jana na nádraží?",
+          "options": [
+            "Pěšky",
+            "Autobusem",
+            "Autem"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kde je její kancelář?",
+          "options": [
+            "Vedle kavárny",
+            "Vedle banky",
+            "Za kostelem"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "S kým se Jana v pátek schází?",
+          "options": [
+            "S Petrou",
+            "S maminkou",
+            "S kolegou"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "Jana lives in Beroun but works in Prague. Every day she goes to work by train. In the morning she walks to the station. The station is not far, only ten minutes. She has a ticket for the whole month. In Prague Jana walks from the station straight on and then left. Her office is close, on a small square, next to a café. On Fridays after work Jana goes to that café. There she meets up with her friend Petra."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a1-06-s1",
+      "task": "You are in a town you don't know. Politely stop someone, ask how to get to the station, ask if it is far, and say thank you. (4–5 sentences)",
+      "useful": [
+        "Promiňte, …",
+        "Hledám …",
+        "Jak se dostanu na …?",
+        "Je to daleko?",
+        "Moc děkuju!"
+      ],
+      "model": "Promiňte, můžete mi pomoct? Hledám nádraží. Jak se dostanu na nádraží? Je to daleko? Moc děkuju!"
+    },
+    {
+      "id": "a1-06-s2",
+      "task": "A tourist asks you the way from your house to the nearest shop. Explain it politely (vy). (4–5 sentences)",
+      "useful": [
+        "Jděte rovně …",
+        "Na křižovatce odbočte …",
+        "vedle …",
+        "naproti …",
+        "Je to … minut pěšky."
+      ],
+      "model": "Jděte rovně až na konec ulice. Tam odbočte doleva. Obchod je vedle pošty, naproti kostelu. Je to pět minut pěšky."
+    },
+    {
+      "id": "a1-06-s3",
+      "task": "Say where you are now and where you are going today. Use both Kde? and Kam? (4–5 sentences)",
+      "useful": [
+        "Teď jsem …",
+        "Potom jdu do …",
+        "Odpoledne jsem v …",
+        "Večer jdu na …"
+      ],
+      "model": "Teď jsem doma. Potom jdu do banky a na poštu. Odpoledne jsem v práci. Večer jdu do kavárny na náměstí."
+    }
+  ]
+}

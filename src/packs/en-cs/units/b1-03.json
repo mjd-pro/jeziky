@@ -1,0 +1,1088 @@
+{
+  "id": "b1-03",
+  "level": "B1",
+  "order": 3,
+  "title": {
+    "t": "Práce a hledání zaměstnání",
+    "s": "Work and job hunting"
+  },
+  "intro": "Job ads, CVs, interviews and contracts. You will meet the past conditional (byl bych udělal = I would have done) and review the seven Czech cases, with a close look at the vocative, which you need for every formal e-mail and interview.",
+  "items": [
+    {
+      "id": "b1-03-002",
+      "kind": "word",
+      "t": "pracovní místo",
+      "s": "job, position, vacancy",
+      "pos": "noun",
+      "g": "n",
+      "forms": "pracovní místo, pracovního místa",
+      "alt": [
+        "pozice"
+      ],
+      "n": "Volné pracovní místo = a vacancy. Pozice is also common: pozice účetní.",
+      "ex": {
+        "t": "Firma nabízí tři volná pracovní místa.",
+        "s": "The company is offering three vacancies."
+      },
+      "tags": [
+        "jobs"
+      ]
+    },
+    {
+      "id": "b1-03-003",
+      "kind": "word",
+      "t": "inzerát",
+      "s": "advert (classified), job ad",
+      "pos": "noun",
+      "g": "m",
+      "forms": "inzerát, inzerátu",
+      "ex": {
+        "t": "Na inzerát se přihlásilo padesát lidí.",
+        "s": "Fifty people answered the ad."
+      },
+      "tags": [
+        "applying"
+      ]
+    },
+    {
+      "id": "b1-03-005",
+      "kind": "word",
+      "t": "motivační dopis",
+      "s": "cover letter",
+      "pos": "noun",
+      "g": "m",
+      "forms": "motivační dopis, motivačního dopisu",
+      "ex": {
+        "t": "K životopisu přiložte motivační dopis.",
+        "s": "Attach a cover letter to your CV."
+      },
+      "tags": [
+        "applying"
+      ]
+    },
+    {
+      "id": "b1-03-006",
+      "kind": "word",
+      "t": "pohovor",
+      "s": "(job) interview",
+      "pos": "noun",
+      "g": "m",
+      "forms": "pohovor, pohovoru",
+      "n": "Přijímací pohovor = job interview. An interview in the media is rozhovor.",
+      "ex": {
+        "t": "Zítra mám pohovor v bance.",
+        "s": "I have an interview at a bank tomorrow."
+      },
+      "tags": [
+        "applying"
+      ]
+    },
+    {
+      "id": "b1-03-007",
+      "kind": "word",
+      "t": "uchazeč",
+      "s": "applicant, candidate",
+      "pos": "noun",
+      "g": "m",
+      "forms": "uchazeč, uchazeče",
+      "n": "Female: uchazečka.",
+      "ex": {
+        "t": "Vybrali jsme pět uchazečů.",
+        "s": "We have selected five candidates."
+      },
+      "tags": [
+        "applying"
+      ]
+    },
+    {
+      "id": "b1-03-008",
+      "kind": "word",
+      "t": "zaměstnavatel",
+      "s": "employer",
+      "pos": "noun",
+      "g": "m",
+      "forms": "zaměstnavatel, zaměstnavatele",
+      "ex": {
+        "t": "Můj zaměstnavatel mi platí kurz angličtiny.",
+        "s": "My employer pays for my English course."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-009",
+      "kind": "word",
+      "t": "zaměstnanec",
+      "s": "employee",
+      "pos": "noun",
+      "g": "m",
+      "forms": "zaměstnanec, zaměstnance",
+      "n": "Female: zaměstnankyně.",
+      "ex": {
+        "t": "Firma má dvě stě zaměstnanců.",
+        "s": "The company has two hundred employees."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-011",
+      "kind": "word",
+      "t": "smlouva",
+      "s": "contract",
+      "pos": "noun",
+      "g": "f",
+      "forms": "smlouva, smlouvy",
+      "n": "Pracovní smlouva = employment contract; smlouva na dobu určitou / neurčitou = fixed-term / permanent contract.",
+      "ex": {
+        "t": "Smlouvu podepíšeme v pondělí.",
+        "s": "We'll sign the contract on Monday."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-012",
+      "kind": "word",
+      "t": "zkušební doba",
+      "s": "probation period",
+      "pos": "noun",
+      "g": "f",
+      "forms": "zkušební doba, zkušební doby",
+      "ex": {
+        "t": "Zkušební doba trvá tři měsíce.",
+        "s": "The probation period lasts three months."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-013",
+      "kind": "word",
+      "t": "výpověď",
+      "s": "notice (resignation or dismissal)",
+      "pos": "noun",
+      "g": "f",
+      "forms": "výpověď, výpovědi",
+      "n": "Dát výpověď = to hand in your notice (employee) or to give someone notice (employer). Dostat výpověď = to be dismissed.",
+      "ex": {
+        "t": "Dala jsem výpověď a odcházím jinam.",
+        "s": "I've handed in my notice and I'm going somewhere else."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-015",
+      "kind": "word",
+      "t": "úřad práce",
+      "s": "job centre",
+      "pos": "noun",
+      "g": "m",
+      "forms": "úřad práce, úřadu práce",
+      "ex": {
+        "t": "Zaregistrovala se na úřadu práce.",
+        "s": "She registered at the job centre."
+      },
+      "tags": [
+        "jobs"
+      ]
+    },
+    {
+      "id": "b1-03-016",
+      "kind": "word",
+      "t": "kvalifikace",
+      "s": "qualification",
+      "pos": "noun",
+      "g": "f",
+      "forms": "kvalifikace, kvalifikace",
+      "ex": {
+        "t": "Na tu práci nemám potřebnou kvalifikaci.",
+        "s": "I don't have the qualifications needed for that job."
+      },
+      "tags": [
+        "applying"
+      ]
+    },
+    {
+      "id": "b1-03-017",
+      "kind": "word",
+      "t": "dovednost",
+      "s": "skill",
+      "pos": "noun",
+      "g": "f",
+      "forms": "dovednost, dovednosti",
+      "ex": {
+        "t": "Jaké máte jazykové dovednosti?",
+        "s": "What language skills do you have?"
+      },
+      "tags": [
+        "applying"
+      ]
+    },
+    {
+      "id": "b1-03-018",
+      "kind": "word",
+      "t": "praxe",
+      "s": "(work) experience; practice",
+      "pos": "noun",
+      "g": "f",
+      "forms": "praxe, praxe",
+      "n": "In job ads: praxe v oboru = experience in the field. Also a work placement for students.",
+      "ex": {
+        "t": "Požadujeme alespoň dva roky praxe.",
+        "s": "We require at least two years' experience."
+      },
+      "tags": [
+        "applying"
+      ]
+    },
+    {
+      "id": "b1-03-019",
+      "kind": "word",
+      "t": "brigáda",
+      "s": "temporary job, summer job",
+      "pos": "noun",
+      "g": "f",
+      "forms": "brigáda, brigády",
+      "n": "A short-term or part-time job, typically for students.",
+      "ex": {
+        "t": "Přes léto jsem měl brigádu v kavárně.",
+        "s": "Over the summer I had a temporary job in a café."
+      },
+      "tags": [
+        "jobs"
+      ]
+    },
+    {
+      "id": "b1-03-020",
+      "kind": "word",
+      "t": "obor",
+      "s": "field (of work or study)",
+      "pos": "noun",
+      "g": "m",
+      "forms": "obor, oboru",
+      "ex": {
+        "t": "V jakém oboru pracujete?",
+        "s": "What field do you work in?"
+      },
+      "tags": [
+        "jobs"
+      ]
+    },
+    {
+      "id": "b1-03-023",
+      "kind": "word",
+      "t": "směna",
+      "s": "shift",
+      "pos": "noun",
+      "g": "f",
+      "forms": "směna, směny",
+      "n": "Noční / ranní / odpolední směna = night / morning / afternoon shift.",
+      "ex": {
+        "t": "Sestra tento týden pracuje na noční směny.",
+        "s": "My sister is working night shifts this week."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-024",
+      "kind": "word",
+      "t": "přesčas",
+      "s": "overtime",
+      "pos": "noun",
+      "g": "m",
+      "forms": "přesčas, přesčasu",
+      "n": "Usually plural: přesčasy.",
+      "ex": {
+        "t": "Minulý měsíc jsem měl hodně přesčasů.",
+        "s": "Last month I did a lot of overtime."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-025",
+      "kind": "word",
+      "t": "ucházet se",
+      "s": "to apply (for a job)",
+      "pos": "verb",
+      "forms": "ucházet se, ucházím se",
+      "n": "Imperfective, with o + accusative: ucházet se o místo. In speech also hlásit se na místo; perfective přihlásit se.",
+      "ex": {
+        "t": "Ucházím se o místo účetní.",
+        "s": "I'm applying for the job of accountant."
+      },
+      "tags": [
+        "applying"
+      ]
+    },
+    {
+      "id": "b1-03-026",
+      "kind": "word",
+      "t": "přijmout",
+      "s": "to accept; to take on, to hire",
+      "pos": "verb",
+      "forms": "přijmout, přijmu",
+      "n": "Perfective; imperfective přijímat. Přijali mě! = I got the job!",
+      "ex": {
+        "t": "Firma přijala dva nové zaměstnance.",
+        "s": "The company has taken on two new employees."
+      },
+      "tags": [
+        "applying"
+      ]
+    },
+    {
+      "id": "b1-03-027",
+      "kind": "word",
+      "t": "propustit",
+      "s": "to dismiss, to lay off",
+      "pos": "verb",
+      "forms": "propustit, propustím",
+      "n": "Perfective; imperfective propouštět.",
+      "ex": {
+        "t": "Továrna propustila sto lidí.",
+        "s": "The factory laid off a hundred people."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-030",
+      "kind": "word",
+      "t": "nastoupit",
+      "s": "to start (a job); to get on (a bus, train)",
+      "pos": "verb",
+      "forms": "nastoupit, nastoupím",
+      "n": "Perfective; imperfective nastupovat. Nastoupit do práce = to start a job.",
+      "ex": {
+        "t": "Do nové práce nastoupím prvního března.",
+        "s": "I'll start my new job on the first of March."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-031",
+      "kind": "word",
+      "t": "personální oddělení",
+      "s": "HR department",
+      "pos": "noun",
+      "g": "n",
+      "forms": "personální oddělení, personálního oddělení",
+      "n": "Also HR, read 'há er'. A person working there = personalista / personalistka.",
+      "ex": {
+        "t": "Životopis pošlete na personální oddělení.",
+        "s": "Send your CV to the HR department."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-032",
+      "kind": "word",
+      "t": "flexibilní",
+      "s": "flexible",
+      "pos": "adj",
+      "forms": "flexibilní, flexibilní, flexibilní",
+      "n": "Soft adjective: one form for all genders.",
+      "ex": {
+        "t": "Mám flexibilní pracovní dobu.",
+        "s": "I have flexible working hours."
+      },
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-034",
+      "kind": "phrase",
+      "t": "Mám zájem o tuto pozici.",
+      "s": "I'm interested in this position.",
+      "pos": "phrase",
+      "tags": [
+        "applying"
+      ]
+    },
+    {
+      "id": "b1-03-035",
+      "kind": "phrase",
+      "t": "Jaká je náplň práce?",
+      "s": "What does the job involve?",
+      "pos": "phrase",
+      "n": "Náplň práce = job description, duties.",
+      "tags": [
+        "applying"
+      ]
+    },
+    {
+      "id": "b1-03-036",
+      "kind": "phrase",
+      "t": "Kdy bych mohl nastoupit?",
+      "s": "When could I start?",
+      "pos": "phrase",
+      "alt": [
+        "Kdy bych mohla nastoupit?"
+      ],
+      "n": "A woman says: Kdy bych mohla nastoupit?",
+      "tags": [
+        "applying"
+      ]
+    },
+    {
+      "id": "b1-03-037",
+      "kind": "phrase",
+      "t": "Ozveme se vám.",
+      "s": "We'll get back to you.",
+      "pos": "phrase",
+      "tags": [
+        "applying"
+      ]
+    },
+    {
+      "id": "b1-03-038",
+      "kind": "phrase",
+      "t": "na plný úvazek",
+      "s": "full-time",
+      "pos": "phrase",
+      "n": "Na částečný / poloviční úvazek = part-time / half-time.",
+      "tags": [
+        "work"
+      ]
+    },
+    {
+      "id": "b1-03-040",
+      "kind": "phrase",
+      "t": "Kdybych to byl věděl, …",
+      "s": "If I had known, …",
+      "pos": "phrase",
+      "alt": [
+        "Kdybych to byla věděla, …",
+        "Kdybych to věděl, …"
+      ],
+      "n": "Past conditional. In everyday speech people usually just say Kdybych to věděl.",
+      "tags": [
+        "grammar"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b1-03-g1",
+      "title": "The past conditional (byl bych udělal), intro",
+      "body": [
+        {
+          "p": "You know the conditional: **udělal bych** = I would do. For an unreal situation in the past (I would have done), standard Czech can add **byl**: **byl bych udělal** = I would have done. In the if-clause: **kdybych byl věděl** = if I had known."
+        },
+        {
+          "table": [
+            [
+              "",
+              "man",
+              "woman"
+            ],
+            [
+              "já",
+              "byl bych přišel",
+              "byla bych přišla"
+            ],
+            [
+              "ty",
+              "byl bys přišel",
+              "byla bys přišla"
+            ],
+            [
+              "on / ona",
+              "byl by přišel",
+              "byla by přišla"
+            ],
+            [
+              "my",
+              "byli bychom přišli",
+              "byly bychom přišly"
+            ],
+            [
+              "vy",
+              "byli byste přišli",
+              "byly byste přišly"
+            ],
+            [
+              "oni / ony",
+              "byli by přišli",
+              "byly by přišly"
+            ]
+          ]
+        },
+        {
+          "p": "**In everyday Czech the simple conditional usually covers both meanings.** Context tells you which one: Kdybych to věděl, přišel bych. = If I knew, I would come. / If I had known, I would have come. The full past form is used in careful writing or when the past meaning must be clear."
+        },
+        {
+          "p": "Bych, bys, by … are clitics, so they stand in second position. Polite vy to one person uses a singular participle: Kdybyste byl poslal životopis dřív, …"
+        },
+        {
+          "ex": [
+            [
+              "Kdybych byl poslal životopis dřív, byl bych tu práci dostal.",
+              "If I had sent my CV earlier, I would have got the job."
+            ],
+            [
+              "Byla bych přišla, ale byla jsem nemocná.",
+              "I would have come, but I was ill."
+            ],
+            [
+              "Kdybys mi to byl řekl, pomohl bych ti.",
+              "If you had told me, I would have helped you."
+            ]
+          ]
+        },
+        {
+          "tip": "In spoken Czech you will hear bysme and kdybysme instead of bychom and kdybychom. Understand them, but write bychom."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-03-g1-d1",
+          "kind": "choice",
+          "prompt": "Kdybych to byl věděl, ___ bych přišel dřív.",
+          "cs": "If I had known, I would have come earlier.",
+          "options": [
+            "byl",
+            "jsem",
+            "bude"
+          ],
+          "answer": 0,
+          "explain": "Past conditional: byl bych přišel."
+        },
+        {
+          "id": "b1-03-g1-d2",
+          "kind": "choice",
+          "prompt": "___ mi byla zavolala, byl bych ti pomohl.",
+          "cs": "If you had called me, I would have helped you.",
+          "options": [
+            "Kdybys",
+            "Kdybych",
+            "Kdyby"
+          ],
+          "answer": 0,
+          "explain": "Ty → kdybys."
+        },
+        {
+          "id": "b1-03-g1-d3",
+          "kind": "fill",
+          "prompt": "Byli ___ přišli, ale pršelo.",
+          "cs": "We would have come, but it was raining.",
+          "answers": [
+            "bychom"
+          ],
+          "explain": "My → byli bychom přišli."
+        },
+        {
+          "id": "b1-03-g1-d4",
+          "kind": "choice",
+          "prompt": "Ta práce by se ti ___ líbila.",
+          "cs": "You would have liked that job.",
+          "options": [
+            "byla",
+            "byl",
+            "bylo"
+          ],
+          "answer": 0,
+          "explain": "Práce is feminine → byla … líbila."
+        },
+        {
+          "id": "b1-03-g1-d5",
+          "kind": "order",
+          "words": [
+            "bych",
+            "Byla",
+            "místo",
+            "to",
+            "vzala"
+          ],
+          "answer": "Byla bych to místo vzala",
+          "cs": "I would have taken that job. (a woman speaking)",
+          "explain": "byla bych + past form vzala."
+        },
+        {
+          "id": "b1-03-g1-d6",
+          "kind": "fill",
+          "prompt": "Kdybyste byl ___ životopis včas, pozvali bychom vás na pohovor.",
+          "cs": "If you had sent your CV in time, we would have invited you to an interview.",
+          "answers": [
+            "poslal"
+          ],
+          "explain": "Polite vy to one man: kdybyste byl poslal (singular participle)."
+        },
+        {
+          "id": "b1-03-g1-d7",
+          "kind": "choice",
+          "prompt": "___ bych zůstal, ale musel jsem jít.",
+          "cs": "I would have stayed, but I had to go.",
+          "options": [
+            "Byl",
+            "Bude",
+            "Je"
+          ],
+          "answer": 0,
+          "explain": "byl bych zůstal = I would have stayed."
+        },
+        {
+          "id": "b1-03-g1-d8",
+          "kind": "fill",
+          "prompt": "Kdybych to byl ___, nepřijal bych to místo.",
+          "cs": "If I had known that, I wouldn't have accepted the job.",
+          "answers": [
+            "věděl"
+          ],
+          "explain": "kdybych byl věděl = if I had known."
+        }
+      ]
+    },
+    {
+      "id": "b1-03-g2",
+      "title": "The seven cases and the vocative",
+      "body": [
+        {
+          "p": "A quick review. Czech has seven cases, traditionally numbered 1–7 and named by their questions:"
+        },
+        {
+          "table": [
+            [
+              "case",
+              "question",
+              "example"
+            ],
+            [
+              "1 nominative",
+              "kdo? co?",
+              "To je pan Novák."
+            ],
+            [
+              "2 genitive",
+              "koho? čeho?",
+              "Kancelář pana Nováka je vlevo."
+            ],
+            [
+              "3 dative",
+              "komu? čemu?",
+              "Napíšu panu Novákovi."
+            ],
+            [
+              "4 accusative",
+              "koho? co?",
+              "Znám pana Nováka."
+            ],
+            [
+              "5 vocative",
+              "(addressing)",
+              "Dobrý den, pane Nováku!"
+            ],
+            [
+              "6 locative",
+              "o kom? o čem?",
+              "Mluvíme o panu Novákovi."
+            ],
+            [
+              "7 instrumental",
+              "s kým? s čím?",
+              "Jdu s panem Novákem."
+            ]
+          ]
+        },
+        {
+          "p": "The **vocative** is used when you speak to someone. At work you need it in every e-mail and greeting: **Vážený pane Nováku, … / Dobrý den, pane řediteli.**"
+        },
+        {
+          "table": [
+            [
+              "nominative",
+              "vocative",
+              "rule"
+            ],
+            [
+              "pan, Jakub, doktor",
+              "pane, Jakube, doktore",
+              "hard masculine → -e"
+            ],
+            [
+              "Petr, inženýr",
+              "Petře, inženýre",
+              "-r after a consonant → -ře; after a vowel → -re"
+            ],
+            [
+              "Marek, Novák, Vojtěch",
+              "Marku, Nováku, Vojtěchu",
+              "-k, -h, -ch → -u"
+            ],
+            [
+              "Tomáš, ředitel, Ondřej",
+              "Tomáši, řediteli, Ondřeji",
+              "soft masculine → -i"
+            ],
+            [
+              "Pavel, otec",
+              "Pavle, otče",
+              "e drops out; -ec → -če"
+            ],
+            [
+              "kolega, Svoboda",
+              "kolego, Svobodo",
+              "-a → -o"
+            ],
+            [
+              "Jana, Eva, doktorka",
+              "Jano, Evo, doktorko",
+              "feminine -a → -o"
+            ],
+            [
+              "Lucie, paní, Nováková",
+              "Lucie, paní, Nováková",
+              "no change"
+            ]
+          ]
+        },
+        {
+          "p": "**Women's surnames** in -ová and adjective-type names (Novotný, Černá) do not change: paní Nováková, pane Novotný. **Paní** never changes. Titles are used a lot: pane doktore, paní doktorko, pane inženýre, paní ředitelko."
+        },
+        {
+          "ex": [
+            [
+              "Vážený pane Svobodo,",
+              "Dear Mr Svoboda,"
+            ],
+            [
+              "Vážená paní Horáková,",
+              "Dear Ms Horáková,"
+            ],
+            [
+              "Děkuji, pane řediteli.",
+              "Thank you, Director."
+            ]
+          ]
+        },
+        {
+          "tip": "In relaxed speech some people say pane Novák (nominative). In writing always use the vocative: pane Nováku."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-03-g2-d1",
+          "kind": "choice",
+          "prompt": "Dobrý den, pane ___!",
+          "cs": "Hello, Mr Novák!",
+          "options": [
+            "Novák",
+            "Nováku",
+            "Nováka"
+          ],
+          "answer": 1,
+          "explain": "-k → -u: pane Nováku."
+        },
+        {
+          "id": "b1-03-g2-d2",
+          "kind": "fill",
+          "prompt": "Ahoj, ___! Jak se máš?",
+          "cs": "Hi, Petr! How are you?",
+          "answers": [
+            "Petře"
+          ],
+          "explain": "Petr → Petře (-r after a consonant → -ře)."
+        },
+        {
+          "id": "b1-03-g2-d3",
+          "kind": "choice",
+          "prompt": "Vážená paní ___,",
+          "cs": "Dear Ms Svobodová,",
+          "options": [
+            "Svobodová",
+            "Svobodové",
+            "Svobodovo"
+          ],
+          "answer": 0,
+          "explain": "Surnames in -ová do not change in the vocative."
+        },
+        {
+          "id": "b1-03-g2-d4",
+          "kind": "fill",
+          "prompt": "Děkuji, pane ___.",
+          "cs": "Thank you, Director.",
+          "answers": [
+            "řediteli"
+          ],
+          "explain": "Soft masculine → -i: řediteli."
+        },
+        {
+          "id": "b1-03-g2-d5",
+          "kind": "choice",
+          "prompt": "___, pojď sem!",
+          "cs": "Jana, come here!",
+          "options": [
+            "Jana",
+            "Jano",
+            "Janě"
+          ],
+          "answer": 1,
+          "explain": "Feminine -a → -o: Jano."
+        },
+        {
+          "id": "b1-03-g2-d6",
+          "kind": "fill",
+          "prompt": "Dobrý den, paní ___.",
+          "cs": "Good morning, doctor. (to a woman)",
+          "answers": [
+            "doktorko"
+          ],
+          "explain": "doktorka → doktorko."
+        },
+        {
+          "id": "b1-03-g2-d7",
+          "kind": "order",
+          "words": [
+            "pane",
+            "Vážený",
+            "Svobodo"
+          ],
+          "answer": "Vážený pane Svobodo",
+          "cs": "Dear Mr Svoboda",
+          "explain": "Svoboda → Svobodo."
+        },
+        {
+          "id": "b1-03-g2-d8",
+          "kind": "choice",
+          "prompt": "Ahoj, ___!",
+          "cs": "Hi, Marek!",
+          "options": [
+            "Marku",
+            "Marke",
+            "Marek"
+          ],
+          "answer": 0,
+          "explain": "Marek → Marku (e drops out, -k → -u)."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "b1-03-r1",
+      "title": "Odpověď na inzerát",
+      "text": "Vážená paní Horáková,\n\nna webových stránkách vaší firmy jsem si přečetl, že hledáte koordinátora zákaznické podpory pro pobočku v Brně, a rád bych se o tuto pozici ucházel.\n\nVystudoval jsem ekonomii a posledních pět let pracuji v cestovní kanceláři v Olomouci. Mám na starosti komunikaci se zákazníky v češtině, angličtině a němčině, řeším reklamace a vedu tým čtyř kolegů. Práce mě baví, ale firma se bohužel stěhuje do Prahy a já chci zůstat na Moravě.\n\nNa vaší nabídce mě zaujala hlavně možnost dalšího vzdělávání a flexibilní pracovní doba. Kdybych byl dostal takovou nabídku před dvěma lety, asi bych váhal, protože jsem tehdy neměl dost zkušeností s vedením lidí. Dnes si myslím, že jsem na tuto práci připraven. Během posledního roku jsem si také udělal kurz projektového řízení a zlepšil jsem si němčinu na úroveň C1. Ve volném čase pomáhám jako dobrovolník v organizaci, která učí cizince češtinu.\n\nNastoupit mohu od prvního června, protože mám dvouměsíční výpovědní lhůtu. V příloze posílám svůj životopis a doporučení od současného vedoucího.\n\nBudu rád, když mě pozvete na osobní pohovor. Jsem k dispozici každý den po 16. hodině, případně i o víkendu.\n\nS pozdravem\nTomáš Beneš",
+      "glossary": [
+        {
+          "t": "zákaznická podpora",
+          "s": "customer support"
+        },
+        {
+          "t": "pobočka",
+          "s": "branch (office)"
+        },
+        {
+          "t": "vystudovat",
+          "s": "to study (and graduate in)"
+        },
+        {
+          "t": "mít na starosti",
+          "s": "to be in charge of"
+        },
+        {
+          "t": "reklamace",
+          "s": "complaint (about goods or a service)"
+        },
+        {
+          "t": "zaujmout",
+          "s": "to catch someone's interest"
+        },
+        {
+          "t": "váhat",
+          "s": "to hesitate"
+        },
+        {
+          "t": "výpovědní lhůta",
+          "s": "notice period"
+        },
+        {
+          "t": "příloha",
+          "s": "attachment"
+        },
+        {
+          "t": "doporučení",
+          "s": "reference, recommendation"
+        }
+      ],
+      "questions": [
+        {
+          "q": "O jakou pozici se Tomáš uchází?",
+          "options": [
+            "Koordinátor zákaznické podpory",
+            "Vedoucí cestovní kanceláře",
+            "Učitel němčiny"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Proč chce Tomáš změnit práci?",
+          "options": [
+            "Práce ho nebaví",
+            "Firma se stěhuje do Prahy",
+            "Má malý plat"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Od kdy může nastoupit?",
+          "options": [
+            "Hned",
+            "Za rok",
+            "Od prvního června"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Co posílá v příloze?",
+          "options": [
+            "Životopis a doporučení",
+            "Fotky z dovolené",
+            "Pracovní smlouvu"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "Dear Ms Horáková,\n\nI read on your company's website that you are looking for a customer support coordinator for your Brno branch, and I would like to apply for this position.\n\nI studied economics, and for the last five years I have been working at a travel agency in Olomouc. I am in charge of communication with customers in Czech, English and German, I deal with complaints and I lead a team of four colleagues. I enjoy the work, but unfortunately the company is moving to Prague and I want to stay in Moravia.\n\nWhat interested me most in your offer is the opportunity for further training and the flexible working hours. If I had received an offer like this two years ago, I would probably have hesitated, because at that time I didn't have enough experience of managing people. Today I believe I am ready for this job. Over the last year I also completed a course in project management and improved my German to C1 level. In my free time I volunteer for an organisation that teaches Czech to foreigners.\n\nI can start from the first of June, as I have a two-month notice period. Attached please find my CV and a reference from my current manager.\n\nI would be glad if you invited me to an interview. I am available every day after 4 p.m., and at weekends if necessary.\n\nYours sincerely,\nTomáš Beneš"
+    },
+    {
+      "id": "b1-03-r2",
+      "title": "Pohovor",
+      "text": "A: Dobrý den, pane Beneši, posaďte se. Já jsem Eva Horáková z personálního oddělení.\nB: Dobrý den, paní Horáková, děkuji za pozvání.\nA: Váš životopis mě zaujal. Můžete mi říct něco o své současné práci?\nB: Pracuji v cestovní kanceláři. Starám se o zákazníky, řeším reklamace a vedu malý tým.\nA: Co pro vás bylo v práci zatím nejtěžší?\nB: Asi loňské léto. Jedna letecká společnost zrušila několik letů a my jsme museli během dvou dnů najít ubytování pro sto dvacet lidí. Kdybychom to nevyřešili rychle, zákazníci by zůstali na letišti.\nA: To zní náročně. Jak jste to zvládl?\nB: Rozdělil jsem práci v týmu a všichni jsme zůstali v kanceláři do noci. Nakonec měli všichni kde spát.\nA: Výborně. Máte nějaké otázky na nás?\nB: Ano. Jaká je náplň práce v prvních měsících a jak dlouhá je zkušební doba?\nA: Zkušební doba je tři měsíce. První měsíc budete mít školení a pak převezmete tým.\nB: A jaký je nástupní plat?\nA: Nabízíme čtyřicet osm tisíc hrubého a třináctý plat. Do pátku se vám ozveme.\nB: Děkuji, paní Horáková. Na shledanou.",
+      "glossary": [
+        {
+          "t": "posadit se",
+          "s": "to sit down"
+        },
+        {
+          "t": "letecká společnost",
+          "s": "airline"
+        },
+        {
+          "t": "zrušit",
+          "s": "to cancel"
+        },
+        {
+          "t": "ubytování",
+          "s": "accommodation"
+        },
+        {
+          "t": "náročný",
+          "s": "demanding"
+        },
+        {
+          "t": "zvládnout",
+          "s": "to manage, to cope with"
+        },
+        {
+          "t": "školení",
+          "s": "training"
+        },
+        {
+          "t": "převzít",
+          "s": "to take over"
+        },
+        {
+          "t": "nástupní plat",
+          "s": "starting salary"
+        },
+        {
+          "t": "třináctý plat",
+          "s": "thirteenth-month salary (a yearly bonus)"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kdo je Eva Horáková?",
+          "options": [
+            "Pracuje na personálním oddělení",
+            "Je Tomášova kolegyně",
+            "Je zákaznice cestovní kanceláře"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Co se stalo loni v létě?",
+          "options": [
+            "Tomáš dostal výpověď",
+            "Letecká společnost zrušila lety",
+            "Firma zavřela pobočku"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Jak dlouhá je zkušební doba?",
+          "options": [
+            "Jeden měsíc",
+            "Tři měsíce",
+            "Půl roku"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kdy se firma Tomášovi ozve?",
+          "options": [
+            "Do pátku",
+            "Zítra ráno",
+            "Za měsíc"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "A: Good afternoon, Mr Beneš, have a seat. I'm Eva Horáková from the HR department.\nB: Good afternoon, Ms Horáková, thank you for inviting me.\nA: Your CV caught my interest. Can you tell me something about your current job?\nB: I work at a travel agency. I look after customers, deal with complaints and lead a small team.\nA: What has been the hardest thing in your job so far?\nB: Probably last summer. An airline cancelled several flights and we had to find accommodation for a hundred and twenty people within two days. If we hadn't sorted it out quickly, the customers would have been stuck at the airport.\nA: That sounds demanding. How did you manage it?\nB: I divided the work in the team and we all stayed in the office until late at night. In the end everyone had somewhere to sleep.\nA: Excellent. Do you have any questions for us?\nB: Yes. What does the job involve in the first few months, and how long is the probation period?\nA: The probation period is three months. In the first month you'll have training and then you'll take over the team.\nB: And what is the starting salary?\nA: We offer forty-eight thousand gross and a thirteenth-month salary. We'll get back to you by Friday.\nB: Thank you, Ms Horáková. Goodbye."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "b1-03-s1",
+      "task": "Describe your job (or the job you would like): what you do, where, with whom, what you like about it and what you don't. (6–8 sentences)",
+      "useful": [
+        "Pracuji jako …",
+        "Mám na starosti …",
+        "Na své práci mám rád/a …",
+        "Nebaví mě …",
+        "na plný úvazek"
+      ],
+      "model": "Pracuji jako zdravotní sestra v nemocnici v Hradci Králové. Pracuji na plný úvazek, často na noční směny. Mám na starosti pacienty na oddělení a spolupracuji s lékaři. Na své práci mám nejradši kontakt s lidmi. Mám skvělé kolegy a vedoucí je velmi sympatická. Nebaví mě jen papírování a přesčasy. Plat by mohl být vyšší, ale práce má smysl."
+    },
+    {
+      "id": "b1-03-s2",
+      "task": "Answer typical interview questions: introduce yourself, describe your experience and skills, and explain why you want the job. Address the interviewer correctly (pane …, paní …). (6–8 sentences)",
+      "useful": [
+        "Dobrý den, pane … / paní …",
+        "Mám … let praxe v oboru.",
+        "Umím …",
+        "Ucházím se o tuto pozici, protože …",
+        "Nastoupit můžu …"
+      ],
+      "model": "Dobrý den, paní Králová, děkuji za pozvání. Jmenuji se David Smith a pocházím z Bristolu, ale v Česku žiji už šest let. Mám osm let praxe v oboru IT, poslední tři roky vedu malý tým programátorů. Mluvím anglicky, česky a trochu německy. Ucházím se o tuto pozici, protože mě zajímá práce na větších projektech. Líbí se mi také, že nabízíte flexibilní pracovní dobu. Nastoupit můžu od září."
+    },
+    {
+      "id": "b1-03-s3",
+      "task": "Talk about a decision in your working life that you would make differently today. Use the past conditional or the simple conditional with past meaning. (5–6 sentences)",
+      "useful": [
+        "Kdybych byl/a věděl/a, …",
+        "byl/a bych …",
+        "Dnes bych …",
+        "Škoda, že …"
+      ],
+      "model": "Po škole jsem dostal nabídku pracovat rok v Japonsku, ale odmítl jsem ji. Bál jsem se, že tam budu sám. Kdybych byl tu nabídku přijal, naučil bych se japonsky a poznal bych jinou kulturu. Možná bych dnes dělal úplně jinou práci. Škoda, že jsem tehdy neměl víc odvahy. Dnes bych se rozhodl jinak."
+    }
+  ]
+}

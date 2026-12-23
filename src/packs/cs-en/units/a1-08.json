@@ -1,0 +1,1065 @@
+{
+  "id": "a1-08",
+  "level": "A1",
+  "order": 8,
+  "title": {
+    "t": "Clothes and colours",
+    "s": "Oblečení a barvy"
+  },
+  "intro": "Naučíš se pojmenovat oblečení a barvy a domluvit se v obchodě s oblečením. V gramatice se naučíš průběhový přítomný čas (I'm wearing, she's buying) a ukazovací zájmena this, that, these, those.",
+  "items": [
+    {
+      "id": "a1-08-001",
+      "kind": "word",
+      "t": "clothes",
+      "s": "oblečení, šaty",
+      "pos": "noun",
+      "n": "Jen v množném čísle: My clothes are new. Vyslovuje se jednou slabikou: /kləʊðz/.",
+      "ex": {
+        "t": "I need new clothes for work.",
+        "s": "Potřebuju nové oblečení do práce."
+      },
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "a1-08-002",
+      "kind": "word",
+      "t": "T-shirt",
+      "s": "tričko",
+      "pos": "noun",
+      "alt": [
+        "t-shirt",
+        "tee shirt"
+      ],
+      "ex": {
+        "t": "He's wearing a white T-shirt.",
+        "s": "Má na sobě bílé tričko."
+      },
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "a1-08-003",
+      "kind": "word",
+      "t": "shirt",
+      "s": "košile",
+      "pos": "noun",
+      "ex": {
+        "t": "This shirt is too big.",
+        "s": "Tahle košile je moc velká."
+      },
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "a1-08-004",
+      "kind": "word",
+      "t": "trousers",
+      "s": "kalhoty",
+      "pos": "noun",
+      "alt": [
+        "pants"
+      ],
+      "n": "Jen v množném čísle: These trousers are nice. Pozor: britsky pants = spodky, slipy; americky pants = kalhoty.",
+      "ex": {
+        "t": "These trousers are too long.",
+        "s": "Tyhle kalhoty jsou moc dlouhé."
+      },
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "a1-08-005",
+      "kind": "word",
+      "t": "jeans",
+      "s": "džíny, rifle",
+      "pos": "noun",
+      "n": "Množné číslo: my jeans are … Pozor: anglické rifle = puška.",
+      "ex": {
+        "t": "I usually wear jeans at the weekend.",
+        "s": "O víkendu obvykle nosím džíny."
+      },
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "a1-08-006",
+      "kind": "word",
+      "t": "skirt",
+      "s": "sukně",
+      "pos": "noun",
+      "ex": {
+        "t": "She's wearing a long skirt.",
+        "s": "Má na sobě dlouhou sukni."
+      },
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "a1-08-007",
+      "kind": "word",
+      "t": "dress",
+      "s": "šaty (dámské)",
+      "pos": "noun",
+      "forms": "dress, dresses",
+      "n": "A dress = jedny šaty (jednotné číslo!). Get dressed = obléknout se.",
+      "ex": {
+        "t": "What a beautiful dress!",
+        "s": "To jsou krásné šaty!"
+      },
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "a1-08-008",
+      "kind": "word",
+      "t": "suit",
+      "s": "oblek, kostým",
+      "pos": "noun",
+      "n": "Sloveso suit = slušet: It suits you.",
+      "ex": {
+        "t": "He wears a suit to work.",
+        "s": "Do práce nosí oblek."
+      },
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "a1-08-009",
+      "kind": "word",
+      "t": "jacket",
+      "s": "bunda, sako",
+      "pos": "noun",
+      "ex": {
+        "t": "Take a jacket. It's cold.",
+        "s": "Vezmi si bundu. Je zima."
+      },
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "a1-08-010",
+      "kind": "word",
+      "t": "coat",
+      "s": "kabát",
+      "pos": "noun",
+      "ex": {
+        "t": "My winter coat is black.",
+        "s": "Můj zimní kabát je černý."
+      },
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "a1-08-011",
+      "kind": "word",
+      "t": "jumper",
+      "s": "svetr",
+      "pos": "noun",
+      "alt": [
+        "sweater",
+        "pullover"
+      ],
+      "n": "Britsky hlavně jumper, americky sweater. Mikina s kapucí = hoodie.",
+      "ex": {
+        "t": "I'm wearing my old blue jumper.",
+        "s": "Mám na sobě svůj starý modrý svetr."
+      },
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "a1-08-012",
+      "kind": "word",
+      "t": "shoe",
+      "s": "bota",
+      "pos": "noun",
+      "n": "Obvykle v množném čísle: a pair of shoes = jeden pár bot.",
+      "ex": {
+        "t": "These shoes are very comfortable.",
+        "s": "Tyhle boty jsou velmi pohodlné."
+      },
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "a1-08-013",
+      "kind": "word",
+      "t": "trainers",
+      "s": "tenisky, sportovní boty",
+      "pos": "noun",
+      "alt": [
+        "sneakers"
+      ],
+      "n": "Britsky trainers, americky sneakers.",
+      "ex": {
+        "t": "I always wear trainers to the gym.",
+        "s": "Do posilovny nosím vždycky tenisky."
+      },
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "a1-08-014",
+      "kind": "word",
+      "t": "hat",
+      "s": "klobouk, čepice",
+      "pos": "noun",
+      "n": "Pletená zimní čepice = woolly hat (britsky), kšiltovka = cap.",
+      "ex": {
+        "t": "It's cold. Wear a hat.",
+        "s": "Je zima. Vezmi si čepici."
+      },
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "a1-08-015",
+      "kind": "word",
+      "t": "scarf",
+      "s": "šála, šátek",
+      "pos": "noun",
+      "forms": "scarf, scarves",
+      "ex": {
+        "t": "She's wearing a red scarf.",
+        "s": "Má na sobě červenou šálu."
+      },
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "a1-08-017",
+      "kind": "word",
+      "t": "size",
+      "s": "velikost, číslo",
+      "pos": "noun",
+      "n": "Britské velikosti oblečení i bot se liší od evropských.",
+      "ex": {
+        "t": "Have you got this in a smaller size?",
+        "s": "Máte tohle v menší velikosti?"
+      },
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "a1-08-018",
+      "kind": "word",
+      "t": "wear",
+      "s": "nosit, mít na sobě",
+      "pos": "verb",
+      "forms": "wear, wore, worn",
+      "n": "I wear jeans (obvykle) × I'm wearing jeans (teď).",
+      "ex": {
+        "t": "What are you wearing today?",
+        "s": "Co máš dnes na sobě?"
+      },
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "a1-08-019",
+      "kind": "word",
+      "t": "put on",
+      "s": "obléknout si, nasadit si",
+      "pos": "verb",
+      "forms": "put on, put on, put on",
+      "n": "Opak: take off = svléknout si, sundat.",
+      "ex": {
+        "t": "Put on your coat, it's cold.",
+        "s": "Obleč si kabát, je zima."
+      },
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "a1-08-020",
+      "kind": "word",
+      "t": "try on",
+      "s": "vyzkoušet si (oblečení)",
+      "pos": "verb",
+      "forms": "try on, tried on, tried on",
+      "ex": {
+        "t": "Can I try on these jeans?",
+        "s": "Můžu si vyzkoušet tyhle džíny?"
+      },
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "a1-08-021",
+      "kind": "word",
+      "t": "buy",
+      "s": "koupit, kupovat",
+      "pos": "verb",
+      "forms": "buy, bought, bought",
+      "ex": {
+        "t": "I buy my clothes online.",
+        "s": "Oblečení kupuju přes internet."
+      },
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "a1-08-022",
+      "kind": "word",
+      "t": "cost",
+      "s": "stát (o ceně)",
+      "pos": "verb",
+      "forms": "cost, cost, cost",
+      "ex": {
+        "t": "How much does this coat cost?",
+        "s": "Kolik stojí tenhle kabát?"
+      },
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "a1-08-023",
+      "kind": "word",
+      "t": "white",
+      "s": "bílý",
+      "pos": "adj",
+      "ex": {
+        "t": "I need a white shirt.",
+        "s": "Potřebuju bílou košili."
+      },
+      "tags": [
+        "colours"
+      ]
+    },
+    {
+      "id": "a1-08-024",
+      "kind": "word",
+      "t": "black",
+      "s": "černý",
+      "pos": "adj",
+      "ex": {
+        "t": "My shoes are black.",
+        "s": "Moje boty jsou černé."
+      },
+      "tags": [
+        "colours"
+      ]
+    },
+    {
+      "id": "a1-08-025",
+      "kind": "word",
+      "t": "red",
+      "s": "červený",
+      "pos": "adj",
+      "ex": {
+        "t": "She likes red dresses.",
+        "s": "Má ráda červené šaty."
+      },
+      "tags": [
+        "colours"
+      ]
+    },
+    {
+      "id": "a1-08-026",
+      "kind": "word",
+      "t": "blue",
+      "s": "modrý",
+      "pos": "adj",
+      "n": "Světle modrá = light blue, tmavě modrá = dark blue nebo navy.",
+      "ex": {
+        "t": "He's wearing blue jeans.",
+        "s": "Má na sobě modré džíny."
+      },
+      "tags": [
+        "colours"
+      ]
+    },
+    {
+      "id": "a1-08-027",
+      "kind": "word",
+      "t": "green",
+      "s": "zelený",
+      "pos": "adj",
+      "ex": {
+        "t": "Her coat is dark green.",
+        "s": "Její kabát je tmavě zelený."
+      },
+      "tags": [
+        "colours"
+      ]
+    },
+    {
+      "id": "a1-08-028",
+      "kind": "word",
+      "t": "yellow",
+      "s": "žlutý",
+      "pos": "adj",
+      "ex": {
+        "t": "The children are wearing yellow hats.",
+        "s": "Děti mají žluté čepice."
+      },
+      "tags": [
+        "colours"
+      ]
+    },
+    {
+      "id": "a1-08-029",
+      "kind": "word",
+      "t": "brown",
+      "s": "hnědý",
+      "pos": "adj",
+      "ex": {
+        "t": "I've got brown shoes.",
+        "s": "Mám hnědé boty."
+      },
+      "tags": [
+        "colours"
+      ]
+    },
+    {
+      "id": "a1-08-030",
+      "kind": "word",
+      "t": "grey",
+      "s": "šedý",
+      "pos": "adj",
+      "alt": [
+        "gray"
+      ],
+      "n": "Britsky grey, americky gray.",
+      "ex": {
+        "t": "This grey jumper is warm.",
+        "s": "Tenhle šedý svetr je teplý."
+      },
+      "tags": [
+        "colours"
+      ]
+    },
+    {
+      "id": "a1-08-031",
+      "kind": "word",
+      "t": "expensive",
+      "s": "drahý",
+      "pos": "adj",
+      "ex": {
+        "t": "This jacket is too expensive.",
+        "s": "Tahle bunda je moc drahá."
+      },
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "a1-08-032",
+      "kind": "word",
+      "t": "cheap",
+      "s": "levný",
+      "pos": "adj",
+      "n": "Cheap může znít i jako laciný, nekvalitní.",
+      "ex": {
+        "t": "The shoes are cheap but nice.",
+        "s": "Boty jsou levné, ale pěkné."
+      },
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "a1-08-034",
+      "kind": "word",
+      "t": "long",
+      "s": "dlouhý",
+      "pos": "adj",
+      "ex": {
+        "t": "She has got long hair.",
+        "s": "Má dlouhé vlasy."
+      },
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "a1-08-035",
+      "kind": "phrase",
+      "t": "What size are you?",
+      "s": "Jakou máte velikost?",
+      "pos": "phrase",
+      "alt": [
+        "What size do you take?"
+      ],
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "a1-08-036",
+      "kind": "phrase",
+      "t": "Can I try it on?",
+      "s": "Můžu si to vyzkoušet?",
+      "pos": "phrase",
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "a1-08-037",
+      "kind": "phrase",
+      "t": "Where are the changing rooms?",
+      "s": "Kde jsou zkušební kabinky?",
+      "pos": "phrase",
+      "alt": [
+        "Where are the fitting rooms?"
+      ],
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "a1-08-038",
+      "kind": "phrase",
+      "t": "Have you got this in a bigger size?",
+      "s": "Máte to ve větší velikosti?",
+      "pos": "phrase",
+      "alt": [
+        "Do you have this in a bigger size?"
+      ],
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "a1-08-039",
+      "kind": "phrase",
+      "t": "It suits you.",
+      "s": "Sluší ti to.",
+      "pos": "phrase",
+      "tags": [
+        "clothes"
+      ]
+    },
+    {
+      "id": "a1-08-040",
+      "kind": "phrase",
+      "t": "Can I pay by card?",
+      "s": "Můžu zaplatit kartou?",
+      "pos": "phrase",
+      "n": "by card = kartou, in cash = v hotovosti.",
+      "tags": [
+        "shopping"
+      ]
+    },
+    {
+      "id": "a1-08-041",
+      "kind": "phrase",
+      "t": "I'm just looking, thanks.",
+      "s": "Jen se dívám, děkuju.",
+      "pos": "phrase",
+      "tags": [
+        "shopping"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a1-08-g1",
+      "title": "Průběhový přítomný čas (I'm wearing, she's buying)",
+      "body": [
+        {
+          "p": "Angličtina má dva přítomné časy. **Prostý** (I wear) mluví o tom, co děláme obvykle. **Průběhový** (I'm wearing) mluví o tom, co se děje **právě teď**. Čeština tento rozdíl nemá: „nosím“ i „mám na sobě“ je přítomný čas."
+        },
+        {
+          "table": [
+            [
+              "",
+              "kladně",
+              "záporně",
+              "otázka"
+            ],
+            [
+              "I",
+              "I'm working",
+              "I'm not working",
+              "Am I working?"
+            ],
+            [
+              "he / she / it",
+              "she's working",
+              "she isn't working",
+              "Is she working?"
+            ],
+            [
+              "we / you / they",
+              "they're working",
+              "they aren't working",
+              "Are they working?"
+            ]
+          ]
+        },
+        {
+          "p": "Tvoří se **am / is / are + sloveso s -ing**. Pravopis: make → mak**ing** (odpadá -e), sit → si**tt**ing, shop → sho**pp**ing (zdvojení souhlásky po krátké samohlásce)."
+        },
+        {
+          "ex": [
+            [
+              "I'm wearing a new dress today.",
+              "Dnes mám na sobě nové šaty."
+            ],
+            [
+              "She's buying a coat.",
+              "Kupuje (si) kabát."
+            ],
+            [
+              "Are you looking for something?",
+              "Hledáte něco?"
+            ],
+            [
+              "He usually wears a suit, but today he's wearing jeans.",
+              "Obvykle nosí oblek, ale dnes má na sobě džíny."
+            ]
+          ]
+        },
+        {
+          "tip": "Signální slova: **now, at the moment, today, Look!** → průběhový čas. **always, usually, every day** → prostý čas."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-08-g1-d1",
+          "kind": "choice",
+          "prompt": "Look! Petra ___ a new dress.",
+          "cs": "Podívej! Petra má na sobě nové šaty.",
+          "options": [
+            "wears",
+            "is wearing",
+            "wear"
+          ],
+          "answer": 1,
+          "explain": "Look! = právě teď → is wearing."
+        },
+        {
+          "id": "a1-08-g1-d2",
+          "kind": "choice",
+          "prompt": "We ___ shopping at the moment.",
+          "cs": "Právě nakupujeme.",
+          "options": [
+            "are",
+            "is",
+            "am"
+          ],
+          "answer": 0,
+          "explain": "we → are + -ing."
+        },
+        {
+          "id": "a1-08-g1-d3",
+          "kind": "choice",
+          "prompt": "He usually ___ a suit to work.",
+          "cs": "Do práce obvykle nosí oblek.",
+          "options": [
+            "is wearing",
+            "wears",
+            "wearing"
+          ],
+          "answer": 1,
+          "explain": "usually = obvykle → prostý čas: wears."
+        },
+        {
+          "id": "a1-08-g1-d4",
+          "kind": "fill",
+          "prompt": "I ___ looking for a jacket. (be)",
+          "cs": "Hledám bundu.",
+          "answers": [
+            "am",
+            "'m"
+          ],
+          "explain": "I → am (zkráceně I'm)."
+        },
+        {
+          "id": "a1-08-g1-d5",
+          "kind": "fill",
+          "prompt": "She's ___ on a red skirt. (try)",
+          "cs": "Zkouší si červenou sukni.",
+          "answers": [
+            "trying"
+          ],
+          "explain": "try → trying (y zůstává)."
+        },
+        {
+          "id": "a1-08-g1-d6",
+          "kind": "fill",
+          "prompt": "Why are you ___? (sit) Let's go!",
+          "cs": "Proč sedíš? Pojďme!",
+          "answers": [
+            "sitting"
+          ],
+          "explain": "sit → sitting (zdvojení t)."
+        },
+        {
+          "id": "a1-08-g1-d7",
+          "kind": "order",
+          "words": [
+            "isn't",
+            "coat",
+            "wearing",
+            "a",
+            "He"
+          ],
+          "answer": "He isn't wearing a coat",
+          "cs": "Nemá na sobě kabát."
+        },
+        {
+          "id": "a1-08-g1-d8",
+          "kind": "order",
+          "words": [
+            "you",
+            "What",
+            "wearing",
+            "are",
+            "today"
+          ],
+          "answer": "What are you wearing today",
+          "cs": "Co máš dnes na sobě?"
+        }
+      ]
+    },
+    {
+      "id": "a1-08-g2",
+      "title": "This, that, these, those",
+      "body": [
+        {
+          "p": "Čeština říká ten / tento / tamten a mění tvar podle rodu a pádu. Angličtina rozlišuje jen **blízko × daleko** a **jednotné × množné číslo**."
+        },
+        {
+          "table": [
+            [
+              "",
+              "blízko (tady)",
+              "daleko (tam)"
+            ],
+            [
+              "jednotné číslo",
+              "this (tento, tahle)",
+              "that (tamten, tamta)"
+            ],
+            [
+              "množné číslo",
+              "these (tito, tyhle)",
+              "those (tamti, tamty)"
+            ]
+          ]
+        },
+        {
+          "ex": [
+            [
+              "This shirt is nice.",
+              "Tahle košile je hezká."
+            ],
+            [
+              "How much are those shoes?",
+              "Kolik stojí tamty boty?"
+            ],
+            [
+              "I like these trousers.",
+              "Líbí se mi tyhle kalhoty."
+            ],
+            [
+              "Can I see that one, please?",
+              "Můžu vidět tamten, prosím?"
+            ]
+          ]
+        },
+        {
+          "p": "Místo opakování podstatného jména se říká **this one / that one**: Which jacket? – This one."
+        },
+        {
+          "tip": "Pozor: trousers, jeans, clothes, shoes jsou v množném čísle → **these** trousers, **those** jeans. Česky „tyhle kalhoty“ je také množné číslo, ale „tohle oblečení“ ne – anglicky **these clothes**."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-08-g2-d1",
+          "kind": "choice",
+          "prompt": "___ jeans are too small.",
+          "cs": "Tyhle džíny jsou moc malé.",
+          "options": [
+            "This",
+            "These",
+            "That"
+          ],
+          "answer": 1,
+          "explain": "jeans = množné číslo, blízko → these."
+        },
+        {
+          "id": "a1-08-g2-d2",
+          "kind": "choice",
+          "prompt": "Look at ___ red coat over there!",
+          "cs": "Podívej se na tamten červený kabát!",
+          "options": [
+            "that",
+            "those",
+            "these"
+          ],
+          "answer": 0,
+          "explain": "jednotné číslo, daleko → that."
+        },
+        {
+          "id": "a1-08-g2-d3",
+          "kind": "choice",
+          "prompt": "How much are ___ shoes in the window?",
+          "cs": "Kolik stojí ty boty ve výloze?",
+          "options": [
+            "this",
+            "that",
+            "those"
+          ],
+          "answer": 2,
+          "explain": "množné číslo, daleko → those."
+        },
+        {
+          "id": "a1-08-g2-d4",
+          "kind": "fill",
+          "prompt": "I like ___ shirt. I want it. (tahle)",
+          "cs": "Líbí se mi tahle košile. Chci ji.",
+          "answers": [
+            "this"
+          ],
+          "explain": "jednotné číslo, blízko → this."
+        },
+        {
+          "id": "a1-08-g2-d5",
+          "kind": "fill",
+          "prompt": "Which bag? – That ___ there.",
+          "cs": "Která taška? – Tamta.",
+          "answers": [
+            "one"
+          ],
+          "explain": "That one = tamten / tamta."
+        },
+        {
+          "id": "a1-08-g2-d6",
+          "kind": "fill",
+          "prompt": "Are ___ your trousers? (tyhle)",
+          "cs": "Jsou tohle tvoje kalhoty?",
+          "answers": [
+            "these"
+          ],
+          "explain": "trousers = množné číslo → these."
+        },
+        {
+          "id": "a1-08-g2-d7",
+          "kind": "order",
+          "words": [
+            "clothes",
+            "These",
+            "new",
+            "are"
+          ],
+          "answer": "These clothes are new",
+          "cs": "Tohle oblečení je nové."
+        },
+        {
+          "id": "a1-08-g2-d8",
+          "kind": "order",
+          "words": [
+            "try",
+            "Can",
+            "this",
+            "I",
+            "on",
+            "one"
+          ],
+          "answer": "Can I try this one on",
+          "cs": "Můžu si vyzkoušet tenhle?"
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a1-08-r1",
+      "title": "In a clothes shop",
+      "text": "A: Hello. Can I help you?\nB: Yes, please. I'm looking for a jumper.\nA: What size are you?\nB: Medium, I think.\nA: What about this one? It's very warm.\nB: Hmm, I don't like grey. Have you got it in blue?\nA: Yes, here you are. The changing rooms are over there.\nB: Thanks. … It's a bit small. Have you got this in a bigger size?\nA: Here's a large.\nB: Perfect. How much is it?\nA: It's thirty-five pounds.\nB: OK, I'll take it. Can I pay by card?",
+      "glossary": [
+        {
+          "t": "Can I help you?",
+          "s": "Můžu vám pomoct?"
+        },
+        {
+          "t": "medium / large",
+          "s": "střední (M) / velká (L) velikost"
+        },
+        {
+          "t": "What about …?",
+          "s": "Co třeba …?"
+        },
+        {
+          "t": "a bit",
+          "s": "trochu"
+        },
+        {
+          "t": "I'll take it.",
+          "s": "Vezmu si ho."
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is the customer looking for?",
+          "options": [
+            "A jacket",
+            "A jumper",
+            "A scarf"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What colour does she want?",
+          "options": [
+            "Grey",
+            "Blue",
+            "Black"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is the problem with the first jumper?",
+          "options": [
+            "It's too expensive.",
+            "It's a bit small.",
+            "It's too long."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How much is the jumper?",
+          "options": [
+            "£35",
+            "£25",
+            "£53"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "A: Dobrý den. Můžu vám pomoct?\nB: Ano, prosím. Hledám svetr.\nA: Jakou máte velikost?\nB: Myslím, že M.\nA: Co třeba tenhle? Je velmi teplý.\nB: Hm, šedá se mi nelíbí. Máte ho v modré?\nA: Ano, tady je. Zkušební kabinky jsou támhle.\nB: Děkuju. … Je trochu malý. Máte ho ve větší velikosti?\nA: Tady je L.\nB: Výborně. Kolik stojí?\nA: Třicet pět liber.\nB: Dobře, vezmu si ho. Můžu zaplatit kartou?"
+    },
+    {
+      "id": "a1-08-r2",
+      "title": "At the bus stop",
+      "text": "It's Monday morning in Glasgow. Lenka is waiting at the bus stop. She's wearing a long black coat, a red scarf and a woolly hat. Next to her, a young man is listening to music. He isn't wearing a coat. He's wearing jeans, trainers and a thin grey hoodie. He looks cold. An old woman is standing near them. She's holding a big umbrella and she's smiling. It isn't raining now, but this is Scotland!",
+      "glossary": [
+        {
+          "t": "wait",
+          "s": "čekat"
+        },
+        {
+          "t": "woolly hat",
+          "s": "pletená čepice"
+        },
+        {
+          "t": "thin",
+          "s": "tenký"
+        },
+        {
+          "t": "hoodie",
+          "s": "mikina s kapucí"
+        },
+        {
+          "t": "hold",
+          "s": "držet"
+        },
+        {
+          "t": "smile",
+          "s": "usmívat se"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What colour is Lenka's scarf?",
+          "options": [
+            "Black",
+            "Red",
+            "Grey"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What is the young man doing?",
+          "options": [
+            "He's reading.",
+            "He's listening to music.",
+            "He's eating."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Is the young man wearing a coat?",
+          "options": [
+            "Yes, he is.",
+            "No, he isn't.",
+            "We don't know."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What has the old woman got?",
+          "options": [
+            "An umbrella",
+            "A bag",
+            "A hat"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "Je pondělní ráno v Glasgow. Lenka čeká na autobusové zastávce. Má na sobě dlouhý černý kabát, červenou šálu a pletenou čepici. Vedle ní poslouchá hudbu mladý muž. Nemá na sobě kabát. Má na sobě džíny, tenisky a tenkou šedou mikinu s kapucí. Vypadá, že je mu zima. Blízko nich stojí stará paní. Drží velký deštník a usmívá se. Teď neprší, ale tohle je Skotsko!"
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a1-08-s1",
+      "task": "Popiš, co máš právě dnes na sobě, včetně barev. (4–5 vět)",
+      "useful": [
+        "Today I'm wearing …",
+        "My … is / are …",
+        "I'm not wearing …"
+      ],
+      "model": "Today I'm wearing blue jeans and a white T-shirt. I'm wearing a grey jumper too, because it's cold. My shoes are black. I'm not wearing a hat."
+    },
+    {
+      "id": "a1-08-s2",
+      "task": "Jsi v obchodě s oblečením. Řekni, co hledáš, zeptej se na velikost a zkušební kabinku, na cenu a jestli můžeš platit kartou. (5–6 vět)",
+      "useful": [
+        "I'm looking for …",
+        "Have you got this in …?",
+        "Can I try it on?",
+        "How much is it?",
+        "Can I pay by card?"
+      ],
+      "model": "Hello, I'm looking for a winter coat. Have you got this one in black? I'm a size twelve. Can I try it on? Where are the changing rooms? How much is it? OK, I'll take it. Can I pay by card?"
+    },
+    {
+      "id": "a1-08-s3",
+      "task": "Řekni, co obvykle nosíš do práce a co o víkendu. Porovnej to s tím, co máš na sobě dnes. (4–5 vět)",
+      "useful": [
+        "I usually wear …",
+        "At the weekend I …",
+        "but today I'm wearing …"
+      ],
+      "model": "I usually wear a shirt and trousers to work. At the weekend I wear jeans and trainers. I never wear a suit. But today I'm wearing a dress, because it's my friend's birthday."
+    }
+  ]
+}

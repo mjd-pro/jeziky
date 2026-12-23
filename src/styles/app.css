@@ -118,8 +118,8 @@ a { color: var(--accent); }
 .rate .easy { border-color: var(--accent); color: var(--accent); }
 
 /* ---------- forms ---------- */
-label.field { display: block; margin: 0 0 14px; }
-label.field > span { display: block; font-size: 13px; color: var(--muted); margin-bottom: 4px; font-weight: 550; }
+.field { display: block; margin: 0 0 14px; }
+.field > span { display: block; font-size: 13px; color: var(--muted); margin-bottom: 4px; font-weight: 550; }
 input[type=text], input:not([type]), select, textarea {
   width: 100%; min-height: 44px; padding: 8px 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--panel-2);
 }

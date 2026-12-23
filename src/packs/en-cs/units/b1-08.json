@@ -1,0 +1,1030 @@
+{
+  "id": "b1-08",
+  "level": "B1",
+  "order": 8,
+  "title": {
+    "t": "Vztahy",
+    "s": "Relationships"
+  },
+  "intro": "Partners, in-laws, friends, falling in love and falling out. You learn how Czech builds nouns with -ost, -ník and -ka, and why Czech needs a double negative where English has only one: Nikdo nic neřekl.",
+  "items": [
+    {
+      "id": "b1-08-001",
+      "kind": "word",
+      "t": "vztah",
+      "s": "relationship",
+      "pos": "noun",
+      "g": "m",
+      "forms": "vztah, vztahu",
+      "n": "Vztah k někomu = relationship with / attitude to someone.",
+      "ex": {
+        "t": "Mají spolu dobrý vztah.",
+        "s": "They have a good relationship."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-002",
+      "kind": "word",
+      "t": "partner",
+      "s": "partner",
+      "pos": "noun",
+      "g": "m",
+      "forms": "partner, partnera",
+      "n": "Woman: partnerka. Used for unmarried couples and in business.",
+      "ex": {
+        "t": "Přišla na svatbu i se svým partnerem.",
+        "s": "She came to the wedding with her partner."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-005",
+      "kind": "word",
+      "t": "manželství",
+      "s": "marriage",
+      "pos": "noun",
+      "g": "n",
+      "forms": "manželství, manželství",
+      "n": "manžel = husband, manželka = wife, manželé = married couple.",
+      "ex": {
+        "t": "Jejich manželství trvá třicet let.",
+        "s": "Their marriage has lasted thirty years."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "b1-08-006",
+      "kind": "word",
+      "t": "svatba",
+      "s": "wedding",
+      "pos": "noun",
+      "g": "f",
+      "forms": "svatba, svatby",
+      "n": "Zlatá svatba = golden wedding (50 years).",
+      "ex": {
+        "t": "Svatba bude v červnu.",
+        "s": "The wedding will be in June."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "b1-08-007",
+      "kind": "word",
+      "t": "rozvod",
+      "s": "divorce",
+      "pos": "noun",
+      "g": "m",
+      "forms": "rozvod, rozvodu",
+      "ex": {
+        "t": "Po rozvodu se přestěhoval do Prahy.",
+        "s": "After the divorce he moved to Prague."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "b1-08-008",
+      "kind": "word",
+      "t": "rozvést se",
+      "s": "to get divorced",
+      "pos": "verb",
+      "forms": "rozvést se, rozvedu se",
+      "n": "Perfective; imperfective rozvádět se.",
+      "ex": {
+        "t": "Rodiče se rozvedli, když mi bylo deset.",
+        "s": "My parents got divorced when I was ten."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "b1-08-009",
+      "kind": "word",
+      "t": "vzít se",
+      "s": "to get married (of a couple)",
+      "pos": "verb",
+      "forms": "vzít se, vezmu se",
+      "n": "Perfective; imperfective brát se. A man se žení (oženit se), a woman se vdává (vdát se). Vzít si někoho = to marry someone.",
+      "ex": {
+        "t": "Vzali se loni v létě.",
+        "s": "They got married last summer."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "b1-08-010",
+      "kind": "word",
+      "t": "zamilovat se",
+      "s": "to fall in love",
+      "pos": "verb",
+      "forms": "zamilovat se, zamiluji se",
+      "n": "Perfective; imperfective zamilovávat se (rare). Zamilovat se do někoho (genitive).",
+      "ex": {
+        "t": "Zamiloval se do kolegyně.",
+        "s": "He fell in love with a colleague."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-011",
+      "kind": "word",
+      "t": "rozejít se",
+      "s": "to split up, to break up",
+      "pos": "verb",
+      "forms": "rozejít se, rozejdu se",
+      "n": "Perfective; imperfective rozcházet se. Rozejít se s někým.",
+      "ex": {
+        "t": "Po třech letech se rozešli.",
+        "s": "They split up after three years."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-012",
+      "kind": "word",
+      "t": "hádat se",
+      "s": "to argue, to quarrel",
+      "pos": "verb",
+      "forms": "hádat se, hádám se",
+      "n": "Imperfective; perfective pohádat se. Hádat se o něco = to argue about something.",
+      "ex": {
+        "t": "Pořád se hádají o peníze.",
+        "s": "They keep arguing about money."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-013",
+      "kind": "word",
+      "t": "usmířit se",
+      "s": "to make up, to be reconciled",
+      "pos": "verb",
+      "forms": "usmířit se, usmířím se",
+      "n": "Perfective; imperfective usmiřovat se.",
+      "ex": {
+        "t": "Večer se zase usmířili.",
+        "s": "In the evening they made up again."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-014",
+      "kind": "word",
+      "t": "odpustit",
+      "s": "to forgive",
+      "pos": "verb",
+      "forms": "odpustit, odpustím",
+      "n": "Perfective; imperfective odpouštět. Odpustit někomu něco (dative + accusative).",
+      "ex": {
+        "t": "Odpustila mu, že zapomněl na výročí.",
+        "s": "She forgave him for forgetting their anniversary."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-016",
+      "kind": "word",
+      "t": "podporovat",
+      "s": "to support",
+      "pos": "verb",
+      "forms": "podporovat, podporuji",
+      "n": "Imperfective; perfective podpořit.",
+      "ex": {
+        "t": "Rodiče mě vždycky podporovali.",
+        "s": "My parents always supported me."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-017",
+      "kind": "word",
+      "t": "respektovat",
+      "s": "to respect",
+      "pos": "verb",
+      "forms": "respektovat, respektuji",
+      "n": "Imperfective; no common perfective partner.",
+      "ex": {
+        "t": "Musíme respektovat jeho rozhodnutí.",
+        "s": "We have to respect his decision."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-018",
+      "kind": "word",
+      "t": "důvěra",
+      "s": "trust",
+      "pos": "noun",
+      "g": "f",
+      "forms": "důvěra, důvěry",
+      "n": "Mít v někoho důvěru = to trust someone; důvěřovat = to trust.",
+      "ex": {
+        "t": "Bez důvěry vztah nefunguje.",
+        "s": "A relationship doesn't work without trust."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-019",
+      "kind": "word",
+      "t": "věrný",
+      "s": "faithful, loyal",
+      "pos": "adj",
+      "forms": "věrný, věrná, věrné",
+      "n": "Noun: věrnost; the opposite is nevěra (infidelity).",
+      "ex": {
+        "t": "Je to věrný kamarád.",
+        "s": "He's a loyal friend."
+      },
+      "tags": [
+        "character"
+      ]
+    },
+    {
+      "id": "b1-08-020",
+      "kind": "word",
+      "t": "žárlivý",
+      "s": "jealous",
+      "pos": "adj",
+      "forms": "žárlivý, žárlivá, žárlivé",
+      "n": "Žárlit na někoho = to be jealous of someone.",
+      "ex": {
+        "t": "Její přítel je hrozně žárlivý.",
+        "s": "Her boyfriend is terribly jealous."
+      },
+      "tags": [
+        "character"
+      ]
+    },
+    {
+      "id": "b1-08-023",
+      "kind": "word",
+      "t": "ohleduplný",
+      "s": "considerate",
+      "pos": "adj",
+      "forms": "ohleduplný, ohleduplná, ohleduplné",
+      "ex": {
+        "t": "Je ohleduplný k ostatním.",
+        "s": "He's considerate towards others."
+      },
+      "tags": [
+        "character"
+      ]
+    },
+    {
+      "id": "b1-08-025",
+      "kind": "word",
+      "t": "samota",
+      "s": "loneliness; solitude",
+      "pos": "noun",
+      "g": "f",
+      "forms": "samota, samoty",
+      "n": "Also a lonely house in the countryside: bydlí na samotě.",
+      "ex": {
+        "t": "Samota mu nevadí.",
+        "s": "He doesn't mind being alone."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-026",
+      "kind": "word",
+      "t": "tchyně",
+      "s": "mother-in-law",
+      "pos": "noun",
+      "g": "f",
+      "forms": "tchyně, tchyně",
+      "alt": [
+        "tchýně"
+      ],
+      "n": "Also spelled tchýně.",
+      "ex": {
+        "t": "S tchyní vycházím dobře.",
+        "s": "I get on well with my mother-in-law."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "b1-08-027",
+      "kind": "word",
+      "t": "tchán",
+      "s": "father-in-law",
+      "pos": "noun",
+      "g": "m",
+      "forms": "tchán, tchána",
+      "ex": {
+        "t": "Tchán nám pomáhá se stavbou.",
+        "s": "My father-in-law is helping us with the building work."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "b1-08-028",
+      "kind": "word",
+      "t": "švagr",
+      "s": "brother-in-law",
+      "pos": "noun",
+      "g": "m",
+      "forms": "švagr, švagra",
+      "n": "Sister-in-law: švagrová.",
+      "ex": {
+        "t": "Švagr přijede až večer.",
+        "s": "My brother-in-law will come in the evening."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "b1-08-029",
+      "kind": "word",
+      "t": "vnouče",
+      "s": "grandchild",
+      "pos": "noun",
+      "g": "n",
+      "forms": "vnouče, vnoučete",
+      "n": "Plural: vnoučata. Vnuk = grandson, vnučka = granddaughter.",
+      "ex": {
+        "t": "Babička hlídá vnoučata každé úterý.",
+        "s": "Grandma looks after the grandchildren every Tuesday."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "b1-08-030",
+      "kind": "word",
+      "t": "známý",
+      "s": "acquaintance",
+      "pos": "noun",
+      "g": "m",
+      "forms": "známý, známého",
+      "n": "Declines like an adjective. Woman: známá.",
+      "ex": {
+        "t": "To je jeden můj známý z práce.",
+        "s": "That's an acquaintance of mine from work."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-031",
+      "kind": "word",
+      "t": "výročí",
+      "s": "anniversary",
+      "pos": "noun",
+      "g": "n",
+      "forms": "výročí, výročí",
+      "n": "Výročí svatby = wedding anniversary.",
+      "ex": {
+        "t": "Na výročí jsme šli do restaurace.",
+        "s": "For our anniversary we went to a restaurant."
+      },
+      "tags": [
+        "family"
+      ]
+    },
+    {
+      "id": "b1-08-032",
+      "kind": "phrase",
+      "t": "chodit spolu",
+      "s": "to go out (together), to be a couple",
+      "pos": "phrase",
+      "n": "Chodit s někým = to go out with someone.",
+      "ex": {
+        "t": "Chodí spolu už dva roky.",
+        "s": "They've been going out for two years."
+      },
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-033",
+      "kind": "phrase",
+      "t": "Rozumíme si.",
+      "s": "We get on well. We understand each other.",
+      "pos": "phrase",
+      "n": "Nerozumíme si = we don't get on.",
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-034",
+      "kind": "phrase",
+      "t": "Je to složité.",
+      "s": "It's complicated.",
+      "pos": "phrase",
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-036",
+      "kind": "phrase",
+      "t": "Držím ti palce.",
+      "s": "Fingers crossed for you. Good luck.",
+      "pos": "phrase",
+      "n": "Literally \"I am holding my thumbs for you\". Formal: Držím vám palce.",
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-037",
+      "kind": "phrase",
+      "t": "Ozvi se.",
+      "s": "Get in touch. Give me a call.",
+      "pos": "phrase",
+      "n": "Formal: Ozvěte se.",
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-038",
+      "kind": "phrase",
+      "t": "Dej mi vědět.",
+      "s": "Let me know.",
+      "pos": "phrase",
+      "n": "Formal: Dejte mi vědět.",
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-039",
+      "kind": "phrase",
+      "t": "Máme se rádi.",
+      "s": "We love each other.",
+      "pos": "phrase",
+      "n": "Mít někoho rád = to like / love someone; miluji tě is stronger.",
+      "tags": [
+        "relationships"
+      ]
+    },
+    {
+      "id": "b1-08-040",
+      "kind": "phrase",
+      "t": "Nikdo mi nic neřekl.",
+      "s": "Nobody told me anything.",
+      "pos": "phrase",
+      "n": "Double negation: nikdo + nic + negative verb.",
+      "tags": [
+        "relationships"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b1-08-g1",
+      "title": "Word formation: -ost, -ník, -ka",
+      "body": [
+        {
+          "p": "Czech builds many nouns from other words with a few suffixes. If you know the suffix, you can often guess the meaning **and the gender** of a new word."
+        },
+        {
+          "table": [
+            [
+              "suffix",
+              "gender",
+              "meaning",
+              "examples"
+            ],
+            [
+              "-ost",
+              "f",
+              "quality, state (English -ness, -ity)",
+              "věrný → věrnost, žárlivý → žárlivost, spolehlivý → spolehlivost"
+            ],
+            [
+              "-ník",
+              "m",
+              "a person or thing linked to something",
+              "úřad → úředník, zahrada → zahradník, slovo → slovník, den → deník"
+            ],
+            [
+              "-ka",
+              "f",
+              "a woman; a short everyday word",
+              "kamarád → kamarádka, učitel → učitelka, Čech → Češka; účet → účtenka"
+            ]
+          ]
+        },
+        {
+          "p": "**-ost** nouns come from adjectives, are **feminine** and decline like kost: s věrností, o žárlivosti. Many match English -ness / -ity: ohleduplný → ohleduplnost (considerateness), samostatný → samostatnost (independence)."
+        },
+        {
+          "p": "**-ník** nouns are **masculine**: a person who does something (úředník = official, pracovník = worker, zahradník = gardener) or a thing (slovník = dictionary, deník = diary, daily paper). The woman is usually **-nice**: úřednice, pracovnice, zahradnice."
+        },
+        {
+          "p": "**-ka** is the commonest way to make a woman from a man: kamarád → kamarádka, prodavač → prodavačka, Čech → Češka (ch → š). It also makes short everyday words: občanský průkaz → občanka (ID card)."
+        },
+        {
+          "ex": [
+            [
+              "Ve vztahu mi nejvíc záleží na věrnosti.",
+              "What matters most to me in a relationship is faithfulness."
+            ],
+            [
+              "Švagrová je úřednice na radnici.",
+              "My sister-in-law is an official at the town hall."
+            ],
+            [
+              "Jeho žárlivost nás oba unavovala.",
+              "His jealousy wore us both out."
+            ]
+          ]
+        },
+        {
+          "tip": "Not every -ka is a woman: taška, lžička and pohádka aren't people at all. And přítel → přítelkyně, tchán → tchyně are exceptions. Use the suffixes to guess, then check."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-08-g1-d1",
+          "kind": "choice",
+          "prompt": "Ve vztahu je pro mě nejdůležitější ___.",
+          "cs": "In a relationship the most important thing for me is reliability.",
+          "options": [
+            "spolehlivý",
+            "spolehlivost",
+            "spolehlivě"
+          ],
+          "answer": 1,
+          "explain": "-ost makes a noun from spolehlivý."
+        },
+        {
+          "id": "b1-08-g1-d2",
+          "kind": "fill",
+          "prompt": "Tchán je učitel a tchyně je taky ___.",
+          "cs": "My father-in-law is a teacher and my mother-in-law is a teacher too.",
+          "answers": [
+            "učitelka"
+          ],
+          "explain": "učitel + -ka = učitelka."
+        },
+        {
+          "id": "b1-08-g1-d3",
+          "kind": "choice",
+          "prompt": "Jana je ___, pracuje na úřadě.",
+          "cs": "Jana is an official, she works at the council office.",
+          "options": [
+            "úředník",
+            "úřednice",
+            "úřednička"
+          ],
+          "answer": 1,
+          "explain": "Women of -ník nouns usually end in -nice."
+        },
+        {
+          "id": "b1-08-g1-d4",
+          "kind": "fill",
+          "prompt": "To slovo jsem nenašel ve ___.",
+          "cs": "I didn't find that word in the dictionary.",
+          "answers": [
+            "slovníku"
+          ],
+          "explain": "slovník (a thing made with -ník); ve + locative: ve slovníku."
+        },
+        {
+          "id": "b1-08-g1-d5",
+          "kind": "choice",
+          "prompt": "Mluvili jsme o jeho ___.",
+          "cs": "We talked about his jealousy.",
+          "options": [
+            "žárlivost",
+            "žárlivosti",
+            "žárlivostí"
+          ],
+          "answer": 1,
+          "explain": "-ost nouns decline like kost: o + locative → o žárlivosti."
+        },
+        {
+          "id": "b1-08-g1-d6",
+          "kind": "choice",
+          "prompt": "Moje kamarádka je ___, ale bydlí v Londýně.",
+          "cs": "My friend is Czech but lives in London.",
+          "options": [
+            "Čech",
+            "Češka",
+            "Čechka"
+          ],
+          "answer": 1,
+          "explain": "Čech → Češka: ch changes to š before -ka."
+        },
+        {
+          "id": "b1-08-g1-d7",
+          "kind": "order",
+          "words": [
+            "Důvěra",
+            "a",
+            "ohleduplnost",
+            "jsou",
+            "ve",
+            "vztahu",
+            "důležité"
+          ],
+          "answer": "Důvěra a ohleduplnost jsou ve vztahu důležité",
+          "cs": "Trust and considerateness are important in a relationship.",
+          "explain": "ohleduplný → ohleduplnost."
+        }
+      ]
+    },
+    {
+      "id": "b1-08-g2",
+      "title": "Double negation: nikdo nic nikdy",
+      "body": [
+        {
+          "p": "In standard English two negatives cancel each other out (\"I didn't see nobody\" is wrong). In Czech it is the opposite: **every negative word needs a negative verb**. Nikdo **ne**přišel = Nobody came. Nikdy jsem **nic ne**slyšel = I've never heard anything."
+        },
+        {
+          "table": [
+            [
+              "positive",
+              "negative (+ ne- on the verb)"
+            ],
+            [
+              "někdo (somebody)",
+              "nikdo (nobody)"
+            ],
+            [
+              "něco (something)",
+              "nic (nothing)"
+            ],
+            [
+              "někdy (sometimes, ever)",
+              "nikdy (never)"
+            ],
+            [
+              "někde (somewhere)",
+              "nikde (nowhere)"
+            ],
+            [
+              "někam (to somewhere)",
+              "nikam (to nowhere)"
+            ],
+            [
+              "nějaký (some)",
+              "žádný (no, not any)"
+            ]
+          ]
+        },
+        {
+          "p": "You can stack as many as you like; the verb stays negative: **Nikdo nikdy nikomu nic neřekl.** = Nobody ever told anybody anything."
+        },
+        {
+          "p": "English \"anybody, anything, ever\" in a negative sentence = the **ni-** words: I don't know anybody here = **Nikoho** tady **ne**znám. In a question (not negative) use the **ně-** words: Byl jsi **někdy** v Brně? = Have you ever been to Brno?"
+        },
+        {
+          "ex": [
+            [
+              "Nikdy jsme se nehádali.",
+              "We never argued."
+            ],
+            [
+              "Nikomu to neříkej.",
+              "Don't tell anybody."
+            ],
+            [
+              "Žádný z nich nepřišel.",
+              "None of them came."
+            ]
+          ]
+        },
+        {
+          "tip": "nikdo and nic decline: nikoho, nikomu, s nikým; ničeho, ničemu, s ničím. With a preposition they stay as one word: o nikom, o ničem."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-08-g2-d1",
+          "kind": "choice",
+          "prompt": "Na večírku jsem ___ neznal.",
+          "cs": "I didn't know anybody at the party.",
+          "options": [
+            "někoho",
+            "nikoho",
+            "nikdo"
+          ],
+          "answer": 1,
+          "explain": "Negative verb → ni- word; znát koho → nikoho."
+        },
+        {
+          "id": "b1-08-g2-d2",
+          "kind": "fill",
+          "prompt": "Nikdy mi ___ neřekl, že se rozvádějí.",
+          "cs": "Nobody ever told me they were getting divorced.",
+          "answers": [
+            "nikdo"
+          ],
+          "explain": "nikdo is the subject; the verb stays negative."
+        },
+        {
+          "id": "b1-08-g2-d3",
+          "kind": "choice",
+          "prompt": "Nikdo ___.",
+          "cs": "Nobody called.",
+          "options": [
+            "zavolal",
+            "nezavolal"
+          ],
+          "answer": 1,
+          "explain": "Czech needs the negative verb with nikdo."
+        },
+        {
+          "id": "b1-08-g2-d4",
+          "kind": "choice",
+          "prompt": "Byl jsi ___ v Ostravě?",
+          "cs": "Have you ever been to Ostrava?",
+          "options": [
+            "někdy",
+            "nikdy"
+          ],
+          "answer": 0,
+          "explain": "A question, not a negative → někdy."
+        },
+        {
+          "id": "b1-08-g2-d5",
+          "kind": "fill",
+          "prompt": "V tom městě nemám ___ přátele.",
+          "cs": "I haven't got any friends in that town.",
+          "answers": [
+            "žádné"
+          ],
+          "explain": "nějaký → žádný; přátele is accusative plural → žádné."
+        },
+        {
+          "id": "b1-08-g2-d6",
+          "kind": "order",
+          "words": [
+            "Nikdo",
+            "mi",
+            "nikdy",
+            "nic",
+            "neřekl"
+          ],
+          "answer": "Nikdo mi nikdy nic neřekl",
+          "cs": "Nobody ever told me anything.",
+          "explain": "Three negative words, one negative verb."
+        },
+        {
+          "id": "b1-08-g2-d7",
+          "kind": "choice",
+          "prompt": "O tom jsem ještě s ___ nemluvila.",
+          "cs": "I haven't talked to anybody about it yet.",
+          "options": [
+            "někým",
+            "nikým",
+            "nikdo"
+          ],
+          "answer": 1,
+          "explain": "s + instrumental: s nikým."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "b1-08-r1",
+      "title": "Dopis do poradny",
+      "text": "Dobrý den,\nje mi dvaatřicet a s přítelem Markem spolu chodíme čtyři roky. Bydlíme spolu v Plzni, máme psa a společné přátele. Marek je spolehlivý, ohleduplný a moji rodiče ho mají rádi. Problém je, že kdykoli mluvím o svatbě nebo o dětech, změní téma. Nikdy mi nic neslíbí, ale ani neřekne, že nechce. Minulý týden jsme se kvůli tomu poprvé opravdu pohádali. Teď spolu mluvíme jen o nákupech a o psovi. Nechci mu dávat ultimáta, ale ani nechci čekat dalších deset let. Co mám dělat?\nPetra\n\nMilá Petro,\nnejste v tom sama. Mnoho lidí se bojí velkých rozhodnutí, a čím víc na ně někdo tlačí, tím víc se stahují. Zkuste si s Markem promluvit ve chvíli, kdy nejste unavení ani rozčílení, třeba na procházce se psem. Neptejte se, kdy si vás vezme, ale řekněte mu, co cítíte vy a co pro vás znamená budoucnost. Pak se zeptejte, jak ji vidí on, a nechte ho mluvit. Možná zjistíte, že má obavy, o kterých vám nikdy neřekl: z peněz, z odpovědnosti nebo z toho, že se jeho rodiče rozvedli. Pokud ani po takovém rozhovoru nebude chtít o budoucnosti mluvit, má smysl zajít spolu do párové poradny. Držím vám palce.\nHana, psycholožka",
+      "glossary": [
+        {
+          "t": "změnit téma",
+          "s": "to change the subject"
+        },
+        {
+          "t": "slíbit",
+          "s": "to promise"
+        },
+        {
+          "t": "tlačit na někoho",
+          "s": "to put pressure on someone"
+        },
+        {
+          "t": "stahovat se",
+          "s": "to withdraw, to pull back"
+        },
+        {
+          "t": "rozčílený",
+          "s": "upset, annoyed"
+        },
+        {
+          "t": "obava",
+          "s": "worry, fear"
+        },
+        {
+          "t": "odpovědnost",
+          "s": "responsibility"
+        },
+        {
+          "t": "párová poradna",
+          "s": "couples counselling"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Jak dlouho spolu Petra a Marek chodí?",
+          "options": [
+            "Dva roky",
+            "Čtyři roky",
+            "Deset let"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Co udělá Marek, když Petra mluví o svatbě?",
+          "options": [
+            "Změní téma",
+            "Rozčílí se",
+            "Odejde z domu"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Co Hana radí?",
+          "options": [
+            "Mluvit o svých pocitech a nechat Marka mluvit",
+            "Dát Markovi ultimátum",
+            "Přestěhovat se k rodičům"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kdy má podle Hany smysl jít do párové poradny?",
+          "options": [
+            "Když Marek ani potom nebude chtít mluvit",
+            "Hned zítra",
+            "Až budou mít děti"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "Hello,\nI'm thirty-two and my boyfriend Marek and I have been going out for four years. We live together in Plzeň, we have a dog and friends in common. Marek is reliable and considerate, and my parents like him. The problem is that whenever I talk about a wedding or about children, he changes the subject. He never promises me anything, but he doesn't say he doesn't want it either. Last week we had our first real argument about it. Now we only talk about shopping and the dog. I don't want to give him ultimatums, but I don't want to wait another ten years either. What should I do?\nPetra\n\nDear Petra,\nyou're not alone in this. Many people are afraid of big decisions, and the more someone pushes them, the more they pull back. Try to talk to Marek at a moment when you're neither tired nor upset, for example on a walk with the dog. Don't ask him when he's going to marry you; tell him what you feel and what the future means to you. Then ask how he sees it, and let him talk. You may find out that he has worries he has never told you about: about money, about responsibility, or because his parents got divorced. If even after such a conversation he doesn't want to talk about the future, it makes sense to go to couples counselling together. Fingers crossed.\nHana, psychologist"
+    },
+    {
+      "id": "b1-08-r2",
+      "title": "Zlatá svatba",
+      "text": "Lukáš: Ivano, kam jedeš v sobotu tak brzo ráno?\nIvana: Do Tábora. Babička s dědou mají zlatou svatbu, padesát let manželství.\nLukáš: Padesát let! To dneska skoro nikdo nevydrží. Jak se seznámili?\nIvana: Na tancovačce. Děda prý celý večer stál u baru a s nikým netancoval, protože se styděl. Babička ho nakonec vyzvala sama.\nLukáš: To byla odvážná. A hádají se někdy?\nIvana: Pořád! Hlavně o to, kdo má pravdu v křížovce. Ale nikdy nejdou spát rozhádaní. Babička říká, že tohle je jejich tajemství.\nLukáš: A co jim dáte?\nIvana: Sestra udělala album se starými fotkami. Některé fotky jsme dlouho nemohli nikde najít, až nakonec ležely u tety na půdě. A já jsem napsala básničku. Doufám, že se nikdo nebude smát.\nLukáš: Proč by se smáli? Básničku od vnučky jim nikdo jiný nedá. Určitě budou dojatí. Vyřiď jim ode mě, že jim přeju hodně zdraví.\nIvana: Vyřídím. Ty bys mohl přijet taky, děda tě má rád.\nLukáš: Rád bych, ale v sobotu se žení můj kamarád a jsem mu za svědka.\nIvana: Tak to je velký den pro dva páry najednou. Jeden začíná a druhý slaví padesátku.",
+      "glossary": [
+        {
+          "t": "zlatá svatba",
+          "s": "golden wedding"
+        },
+        {
+          "t": "tancovačka",
+          "s": "dance (informal)"
+        },
+        {
+          "t": "stydět se",
+          "s": "to be shy, to be embarrassed"
+        },
+        {
+          "t": "vyzvat (k tanci)",
+          "s": "to ask (to dance)"
+        },
+        {
+          "t": "odvážný",
+          "s": "brave"
+        },
+        {
+          "t": "křížovka",
+          "s": "crossword"
+        },
+        {
+          "t": "rozhádaný",
+          "s": "on bad terms (after a quarrel)"
+        },
+        {
+          "t": "půda",
+          "s": "attic"
+        },
+        {
+          "t": "dojatý",
+          "s": "moved, touched"
+        },
+        {
+          "t": "vyřídit",
+          "s": "to pass on (a message)"
+        },
+        {
+          "t": "svědek",
+          "s": "witness; best man"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Jak dlouho jsou Ivanini prarodiče manželé?",
+          "options": [
+            "Padesát let",
+            "Pětadvacet let",
+            "Čtyřicet let"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kdo koho vyzval k tanci?",
+          "options": [
+            "Babička dědu",
+            "Děda babičku",
+            "Ivana Lukáše"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Co je podle babičky jejich tajemství?",
+          "options": [
+            "Nikdy nejdou spát rozhádaní",
+            "Nikdy se nehádají",
+            "Každý den tancují"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Proč Lukáš nemůže přijet?",
+          "options": [
+            "Je svědkem na svatbě kamaráda",
+            "Musí pracovat",
+            "Je nemocný"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "Lukáš: Ivana, where are you going so early on Saturday morning?\nIvana: To Tábor. Grandma and Grandpa are celebrating their golden wedding, fifty years of marriage.\nLukáš: Fifty years! Hardly anybody manages that nowadays. How did they meet?\nIvana: At a dance. Apparently Grandpa stood at the bar all evening and didn't dance with anybody, because he was shy. In the end Grandma asked him herself.\nLukáš: She was brave. And do they ever argue?\nIvana: All the time! Mostly about who's right in the crossword. But they never go to bed on bad terms. Grandma says that's their secret.\nLukáš: And what are you giving them?\nIvana: My sister made an album of old photos. We couldn't find some of the photos anywhere for a long time, until in the end they turned up in my aunt's attic. And I wrote a little poem. I hope nobody will laugh.\nLukáš: Why would they laugh? Nobody else will give them a poem from their granddaughter. I'm sure they'll be moved. Pass on my best wishes for their health.\nIvana: I will. You could come too, Grandpa likes you.\nLukáš: I'd love to, but on Saturday my friend is getting married and I'm his best man.\nIvana: So it's a big day for two couples at once. One is just starting and the other is celebrating fifty."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "b1-08-s1",
+      "task": "Tell how two people you know met (friends, parents or grandparents). (6 sentences)",
+      "useful": [
+        "Seznámili se na / v …",
+        "Nejdřív …",
+        "Pak spolu začali chodit.",
+        "Vzali se v roce …"
+      ],
+      "model": "Moji rodiče se seznámili na vysoké škole v Olomouci. Táta studoval historii a máma angličtinu. Nejdřív spolu jen chodili do knihovny. Pak spolu začali chodit a po třech letech se vzali. Teď jsou spolu přes třicet let. Pořád se rádi smějí stejným vtipům."
+    },
+    {
+      "id": "b1-08-s2",
+      "task": "Describe what matters to you in a friendship or relationship. Use at least three nouns in -ost. (5–6 sentences)",
+      "useful": [
+        "Nejdůležitější je pro mě …",
+        "Vážím si …",
+        "Nesnáším žárlivost.",
+        "Dobrý kamarád je …"
+      ],
+      "model": "Ve vztahu je pro mě nejdůležitější důvěra. Taky si vážím spolehlivosti: když někdo něco slíbí, má to udělat. Velkou roli hraje i ohleduplnost k druhým. Nesnáším žárlivost, protože ničí svobodu. Dobrý kamarád je upřímný a umí naslouchat. A je fajn, když se spolu umíme zasmát."
+    },
+    {
+      "id": "b1-08-s3",
+      "task": "Write a short reply to Petra's letter with your own advice. Use at least two double negatives (nikdy … ne-, nikdo … ne-). (5–6 sentences)",
+      "useful": [
+        "Milá Petro, …",
+        "Nikdo vás nemůže nutit …",
+        "Nikdy nic nerozhodujte …",
+        "Zkuste …"
+      ],
+      "model": "Milá Petro, rozumím vám. Nikdo vás nemůže nutit čekat donekonečna. Ale nikdy nic nerozhodujte, když jste rozčílená. Zkuste Markovi napsat dopis, někdy je to snazší než mluvit. Řekněte mu, že nechcete nic hned, jen chcete vědět, kam jdete. Držím vám palce."
+    }
+  ]
+}

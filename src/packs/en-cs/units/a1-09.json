@@ -1,0 +1,1108 @@
+{
+  "id": "a1-09",
+  "level": "A1",
+  "order": 9,
+  "title": {
+    "t": "Počasí a roční období",
+    "s": "Weather and seasons"
+  },
+  "intro": "You will learn to talk about the weather and the seasons, a favourite topic of small talk in the Czech Republic too. In grammar you will see that Czech weather sentences have no \"it\" (Prší. Je zima.) and how to say when: v pondělí, v zimě, v pět hodin.",
+  "items": [
+    {
+      "id": "a1-09-001",
+      "kind": "word",
+      "t": "počasí",
+      "s": "weather",
+      "pos": "noun",
+      "g": "n",
+      "forms": "počasí, počasí",
+      "ex": {
+        "t": "Dnes je hezké počasí.",
+        "s": "The weather is nice today."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-002",
+      "kind": "word",
+      "t": "slunce",
+      "s": "sun",
+      "pos": "noun",
+      "g": "n",
+      "forms": "slunce, slunce",
+      "n": "Neuter in Czech: to slunce.",
+      "ex": {
+        "t": "Svítí slunce.",
+        "s": "The sun is shining."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-003",
+      "kind": "word",
+      "t": "déšť",
+      "s": "rain",
+      "pos": "noun",
+      "g": "m",
+      "forms": "déšť, deště",
+      "n": "The vowel shortens in other forms: déšť → deště.",
+      "ex": {
+        "t": "Nemám rád déšť.",
+        "s": "I don't like rain."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-004",
+      "kind": "word",
+      "t": "sníh",
+      "s": "snow",
+      "pos": "noun",
+      "g": "m",
+      "forms": "sníh, sněhu",
+      "ex": {
+        "t": "Na horách je sníh.",
+        "s": "There's snow in the mountains."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-005",
+      "kind": "word",
+      "t": "vítr",
+      "s": "wind",
+      "pos": "noun",
+      "g": "m",
+      "forms": "vítr, větru",
+      "ex": {
+        "t": "Venku fouká silný vítr.",
+        "s": "There's a strong wind outside."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-006",
+      "kind": "word",
+      "t": "mrak",
+      "s": "cloud",
+      "pos": "noun",
+      "g": "m",
+      "forms": "mrak, mraku",
+      "alt": [
+        "oblak"
+      ],
+      "ex": {
+        "t": "Na obloze jsou černé mraky.",
+        "s": "There are black clouds in the sky."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-007",
+      "kind": "word",
+      "t": "mlha",
+      "s": "fog, mist",
+      "pos": "noun",
+      "g": "f",
+      "forms": "mlha, mlhy",
+      "ex": {
+        "t": "Ráno je často mlha.",
+        "s": "It's often foggy in the morning."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-008",
+      "kind": "word",
+      "t": "bouřka",
+      "s": "storm, thunderstorm",
+      "pos": "noun",
+      "g": "f",
+      "forms": "bouřka, bouřky",
+      "ex": {
+        "t": "V létě jsou odpoledne často bouřky.",
+        "s": "In summer there are often storms in the afternoon."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-009",
+      "kind": "word",
+      "t": "led",
+      "s": "ice",
+      "pos": "noun",
+      "g": "m",
+      "forms": "led, ledu",
+      "ex": {
+        "t": "Pozor, na silnici je led!",
+        "s": "Careful, there's ice on the road!"
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-010",
+      "kind": "word",
+      "t": "obloha",
+      "s": "sky",
+      "pos": "noun",
+      "g": "f",
+      "forms": "obloha, oblohy",
+      "n": "Also nebe (n), which is used for heaven too.",
+      "ex": {
+        "t": "Obloha je modrá.",
+        "s": "The sky is blue."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-011",
+      "kind": "word",
+      "t": "deštník",
+      "s": "umbrella",
+      "pos": "noun",
+      "g": "m",
+      "forms": "deštník, deštníku",
+      "ex": {
+        "t": "Vezmi si deštník!",
+        "s": "Take an umbrella!"
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-012",
+      "kind": "word",
+      "t": "teplota",
+      "s": "temperature",
+      "pos": "noun",
+      "g": "f",
+      "forms": "teplota, teploty",
+      "n": "Also a raised body temperature: Mám teplotu = I have a temperature.",
+      "ex": {
+        "t": "Teplota je dnes dvacet stupňů.",
+        "s": "The temperature today is twenty degrees."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-013",
+      "kind": "word",
+      "t": "stupeň",
+      "s": "degree",
+      "pos": "noun",
+      "g": "m",
+      "forms": "stupeň, stupně",
+      "n": "1 stupeň, 2–4 stupně, 5 and more stupňů. Below zero: pod nulou.",
+      "ex": {
+        "t": "Venku je pět stupňů.",
+        "s": "It's five degrees outside."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-014",
+      "kind": "word",
+      "t": "předpověď počasí",
+      "s": "weather forecast",
+      "pos": "noun",
+      "g": "f",
+      "forms": "předpověď počasí, předpovědi počasí",
+      "ex": {
+        "t": "Předpověď počasí je dobrá.",
+        "s": "The weather forecast is good."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-015",
+      "kind": "word",
+      "t": "teplo",
+      "s": "warm",
+      "pos": "adv",
+      "n": "Je teplo = It is warm. Also a noun: the warmth.",
+      "ex": {
+        "t": "Dnes je teplo.",
+        "s": "It's warm today."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-016",
+      "kind": "word",
+      "t": "zima",
+      "s": "winter; cold",
+      "pos": "noun",
+      "g": "f",
+      "forms": "zima, zimy",
+      "n": "Je zima = It is cold. Je mi zima = I am cold. v zimě = in winter.",
+      "ex": {
+        "t": "Venku je zima.",
+        "s": "It's cold outside."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-017",
+      "kind": "word",
+      "t": "horko",
+      "s": "hot",
+      "pos": "adv",
+      "n": "Je horko = It is hot. Very hot weather is also vedro.",
+      "ex": {
+        "t": "V létě je ve městě horko.",
+        "s": "In summer it's hot in town."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-018",
+      "kind": "word",
+      "t": "chladno",
+      "s": "cool, chilly",
+      "pos": "adv",
+      "ex": {
+        "t": "Večer je chladno.",
+        "s": "It's chilly in the evening."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-019",
+      "kind": "word",
+      "t": "slunečno",
+      "s": "sunny",
+      "pos": "adv",
+      "ex": {
+        "t": "Dnes je slunečno.",
+        "s": "It's sunny today."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-020",
+      "kind": "word",
+      "t": "zataženo",
+      "s": "overcast, cloudy",
+      "pos": "adv",
+      "ex": {
+        "t": "Je zataženo, ale neprší.",
+        "s": "It's cloudy, but it isn't raining."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-021",
+      "kind": "word",
+      "t": "pršet",
+      "s": "rain",
+      "pos": "verb",
+      "forms": "pršet, prší",
+      "n": "A weather verb: only the 3rd person exists, prší = it is raining.",
+      "ex": {
+        "t": "Venku prší.",
+        "s": "It's raining outside."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-022",
+      "kind": "word",
+      "t": "sněžit",
+      "s": "snow",
+      "pos": "verb",
+      "forms": "sněžit, sněží",
+      "n": "Only the 3rd person: sněží = it is snowing.",
+      "ex": {
+        "t": "Na horách sněží.",
+        "s": "It's snowing in the mountains."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-023",
+      "kind": "word",
+      "t": "foukat",
+      "s": "blow",
+      "pos": "verb",
+      "forms": "foukat, foukám",
+      "n": "For wind: fouká = it is windy.",
+      "ex": {
+        "t": "Dnes hodně fouká.",
+        "s": "It's very windy today."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-024",
+      "kind": "word",
+      "t": "svítit",
+      "s": "shine",
+      "pos": "verb",
+      "forms": "svítit, svítím",
+      "ex": {
+        "t": "Slunce svítí celý den.",
+        "s": "The sun shines all day."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-025",
+      "kind": "word",
+      "t": "jaro",
+      "s": "spring",
+      "pos": "noun",
+      "g": "n",
+      "forms": "jaro, jara",
+      "n": "na jaře (with na!), v létě, na podzim, v zimě.",
+      "ex": {
+        "t": "Na jaře je všechno zelené.",
+        "s": "In spring everything is green."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-026",
+      "kind": "word",
+      "t": "léto",
+      "s": "summer",
+      "pos": "noun",
+      "g": "n",
+      "forms": "léto, léta",
+      "ex": {
+        "t": "V létě jezdíme na chatu.",
+        "s": "In summer we go to our cottage."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-027",
+      "kind": "word",
+      "t": "podzim",
+      "s": "autumn",
+      "pos": "noun",
+      "g": "m",
+      "forms": "podzim, podzimu",
+      "ex": {
+        "t": "Na podzim často prší.",
+        "s": "It often rains in autumn."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-028",
+      "kind": "word",
+      "t": "roční období",
+      "s": "season (of the year)",
+      "pos": "noun",
+      "g": "n",
+      "forms": "roční období, ročního období",
+      "ex": {
+        "t": "Jaké roční období máš nejraději?",
+        "s": "Which season do you like best?"
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-029",
+      "kind": "word",
+      "t": "hora",
+      "s": "mountain",
+      "pos": "noun",
+      "g": "f",
+      "forms": "hora, hory",
+      "n": "jet na hory = go to the mountains; na horách = in the mountains.",
+      "ex": {
+        "t": "O víkendu jedeme na hory.",
+        "s": "At the weekend we're going to the mountains."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-030",
+      "kind": "word",
+      "t": "chata",
+      "s": "cottage, weekend house",
+      "pos": "noun",
+      "g": "f",
+      "forms": "chata, chaty",
+      "n": "Many Czech families have a chata or chalupa in the country and spend weekends there.",
+      "ex": {
+        "t": "Chata je v lese u řeky.",
+        "s": "The cottage is in the woods by the river."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-031",
+      "kind": "word",
+      "t": "venku",
+      "s": "outside",
+      "pos": "adv",
+      "ex": {
+        "t": "Venku je zima.",
+        "s": "It's cold outside."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-032",
+      "kind": "word",
+      "t": "studený",
+      "s": "cold (to the touch)",
+      "pos": "adj",
+      "forms": "studený, studená, studené",
+      "n": "For things: studená voda. For the weather say je zima, not ✗ je studený.",
+      "ex": {
+        "t": "Voda je studená.",
+        "s": "The water is cold."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-033",
+      "kind": "word",
+      "t": "teplý",
+      "s": "warm",
+      "pos": "adj",
+      "forms": "teplý, teplá, teplé",
+      "ex": {
+        "t": "Potřebuju teplý kabát.",
+        "s": "I need a warm coat."
+      },
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-034",
+      "kind": "phrase",
+      "t": "Jaké je počasí?",
+      "s": "What's the weather like?",
+      "pos": "phrase",
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-035",
+      "kind": "phrase",
+      "t": "Je mi zima.",
+      "s": "I'm cold.",
+      "pos": "phrase",
+      "n": "Literally \"it is cold to me\". ✗ Jsem zima.",
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-036",
+      "kind": "phrase",
+      "t": "Je mi horko.",
+      "s": "I'm hot.",
+      "pos": "phrase",
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-037",
+      "kind": "phrase",
+      "t": "Kolik je stupňů?",
+      "s": "What's the temperature?",
+      "pos": "phrase",
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-038",
+      "kind": "phrase",
+      "t": "To je ale hezký den!",
+      "s": "What a lovely day!",
+      "pos": "phrase",
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-039",
+      "kind": "phrase",
+      "t": "Leje jako z konve.",
+      "s": "It's pouring (with rain).",
+      "pos": "phrase",
+      "n": "Literally \"it is pouring as if from a watering can\".",
+      "tags": [
+        "weather"
+      ]
+    },
+    {
+      "id": "a1-09-040",
+      "kind": "phrase",
+      "t": "o víkendu",
+      "s": "at the weekend",
+      "pos": "phrase",
+      "ex": {
+        "t": "O víkendu jsme na chatě.",
+        "s": "At the weekend we're at the cottage."
+      },
+      "tags": [
+        "weather"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a1-09-g1",
+      "title": "Impersonal sentences: Prší. Je zima.",
+      "body": [
+        {
+          "p": "English weather sentences need the empty subject \"it\". Czech has **no subject at all**: the verb stands alone."
+        },
+        {
+          "table": [
+            [
+              "English",
+              "Czech"
+            ],
+            [
+              "It's raining.",
+              "Prší."
+            ],
+            [
+              "It's snowing.",
+              "Sněží."
+            ],
+            [
+              "It's windy.",
+              "Fouká."
+            ],
+            [
+              "It's cold / warm / hot.",
+              "Je zima / teplo / horko."
+            ],
+            [
+              "It's cloudy.",
+              "Je zataženo."
+            ],
+            [
+              "It isn't raining.",
+              "Neprší."
+            ],
+            [
+              "It isn't cold.",
+              "Není zima."
+            ]
+          ]
+        },
+        {
+          "p": "To say how **you** feel, add the person in the dative: **Je mi zima** (I am cold), **Je ti horko?** (Are you hot?). Literally \"it is cold to me\"."
+        },
+        {
+          "ex": [
+            [
+              "Dnes neprší, ale je zima.",
+              "It isn't raining today, but it's cold."
+            ],
+            [
+              "Je ti zima? – Ne, je mi teplo.",
+              "Are you cold? – No, I'm warm."
+            ]
+          ]
+        },
+        {
+          "tip": "Do not translate \"it\": ✗ To prší. And do not say ✗ Jsem zima – that means \"I am winter\"."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-09-g1-d1",
+          "kind": "choice",
+          "prompt": "Venku ___.",
+          "cs": "It's raining outside.",
+          "options": [
+            "prší",
+            "je prší",
+            "to prší"
+          ],
+          "answer": 0,
+          "explain": "No subject and no je: Prší."
+        },
+        {
+          "id": "a1-09-g1-d2",
+          "kind": "choice",
+          "prompt": "___ zima.",
+          "cs": "It's cold.",
+          "options": [
+            "Je",
+            "Jsem",
+            "Má"
+          ],
+          "answer": 0,
+          "explain": "Je zima = It is cold."
+        },
+        {
+          "id": "a1-09-g1-d3",
+          "kind": "fill",
+          "prompt": "Je ___ zima.",
+          "cs": "I'm cold.",
+          "answers": [
+            "mi"
+          ],
+          "explain": "The person is in the dative: mi."
+        },
+        {
+          "id": "a1-09-g1-d4",
+          "kind": "fill",
+          "prompt": "Dnes ___.",
+          "cs": "It isn't raining today.",
+          "answers": [
+            "neprší"
+          ],
+          "explain": "ne + prší, written as one word."
+        },
+        {
+          "id": "a1-09-g1-d5",
+          "kind": "choice",
+          "prompt": "Je ___ horko?",
+          "cs": "Are you hot? (ty)",
+          "options": [
+            "ti",
+            "tě",
+            "tobě"
+          ],
+          "answer": 0,
+          "explain": "Short dative of ty: ti."
+        },
+        {
+          "id": "a1-09-g1-d6",
+          "kind": "order",
+          "words": [
+            "Na",
+            "horách",
+            "sněží"
+          ],
+          "answer": "Na horách sněží.",
+          "cs": "It's snowing in the mountains."
+        },
+        {
+          "id": "a1-09-g1-d7",
+          "kind": "choice",
+          "prompt": "Dnes ___ zima.",
+          "cs": "It isn't cold today.",
+          "options": [
+            "není",
+            "nejsou",
+            "nemá"
+          ],
+          "answer": 0,
+          "explain": "je → není."
+        }
+      ]
+    },
+    {
+      "id": "a1-09-g2",
+      "title": "Time phrases: v pondělí, v zimě, v pět hodin",
+      "body": [
+        {
+          "p": "English uses on, in and at. Czech mostly uses **v / ve + accusative** for days and clock times, and a small set of fixed phrases for seasons."
+        },
+        {
+          "table": [
+            [
+              "days",
+              "seasons",
+              "clock"
+            ],
+            [
+              "v pondělí",
+              "na jaře",
+              "v jednu (hodinu)"
+            ],
+            [
+              "v úterý",
+              "v létě",
+              "ve dvě (hodiny)"
+            ],
+            [
+              "ve středu",
+              "na podzim",
+              "ve tři"
+            ],
+            [
+              "ve čtvrtek",
+              "v zimě",
+              "ve čtyři"
+            ],
+            [
+              "v pátek",
+              "",
+              "v pět (hodin)"
+            ],
+            [
+              "v sobotu",
+              "",
+              "v šest"
+            ],
+            [
+              "v neděli",
+              "",
+              "ve dvanáct"
+            ]
+          ]
+        },
+        {
+          "p": "**ve** is used before some consonant groups that are hard to say after v: ve středu, ve čtvrtek, ve dvě, ve tři. Parts of the day need **no preposition**: ráno, dopoledne, odpoledne, večer. The weekend: **o víkendu**."
+        },
+        {
+          "ex": [
+            [
+              "V zimě často sněží.",
+              "It often snows in winter."
+            ],
+            [
+              "Ve středu mám volno.",
+              "I'm free on Wednesday."
+            ],
+            [
+              "Vlak jede v pět hodin.",
+              "The train goes at five."
+            ]
+          ]
+        },
+        {
+          "tip": "Learn the seasons as four chunks: na jaře, v létě, na podzim, v zimě. Spring and autumn take na."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-09-g2-d1",
+          "kind": "choice",
+          "prompt": "___ často prší.",
+          "cs": "It often rains in autumn.",
+          "options": [
+            "Na podzim",
+            "V podzimu",
+            "Na podzimu"
+          ],
+          "answer": 0,
+          "explain": "Fixed phrase: na podzim."
+        },
+        {
+          "id": "a1-09-g2-d2",
+          "kind": "fill",
+          "prompt": "Mám volno ___ středu.",
+          "cs": "I'm free on Wednesday.",
+          "answers": [
+            "ve"
+          ],
+          "explain": "ve before st-: ve středu."
+        },
+        {
+          "id": "a1-09-g2-d3",
+          "kind": "choice",
+          "prompt": "Na hory jezdíme ___.",
+          "cs": "We go to the mountains in winter.",
+          "options": [
+            "v zimě",
+            "na zimu",
+            "v zimu"
+          ],
+          "answer": 0,
+          "explain": "in winter = v zimě (na zimu = for the winter)."
+        },
+        {
+          "id": "a1-09-g2-d4",
+          "kind": "fill",
+          "prompt": "Vlak jede ___ pět hodin.",
+          "cs": "The train goes at five.",
+          "answers": [
+            "v"
+          ],
+          "explain": "Clock time: v + accusative."
+        },
+        {
+          "id": "a1-09-g2-d5",
+          "kind": "choice",
+          "prompt": "___ je u nás horko.",
+          "cs": "In summer it's hot here.",
+          "options": [
+            "V létě",
+            "Na létě",
+            "V léto"
+          ],
+          "answer": 0,
+          "explain": "Fixed phrase: v létě."
+        },
+        {
+          "id": "a1-09-g2-d6",
+          "kind": "fill",
+          "prompt": "Na koncert jdeme ___ sobotu.",
+          "cs": "We're going to the concert on Saturday.",
+          "answers": [
+            "v"
+          ],
+          "explain": "sobota → v sobotu."
+        },
+        {
+          "id": "a1-09-g2-d7",
+          "kind": "order",
+          "words": [
+            "jaře",
+            "Na",
+            "kvete",
+            "všechno"
+          ],
+          "answer": "Na jaře všechno kvete.",
+          "cs": "In spring everything is in flower."
+        },
+        {
+          "id": "a1-09-g2-d8",
+          "kind": "choice",
+          "prompt": "Sejdeme se ___.",
+          "cs": "Let's meet at two.",
+          "options": [
+            "ve dvě",
+            "v dvě",
+            "na dvě"
+          ],
+          "answer": 0,
+          "explain": "At two = ve dvě."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a1-09-r1",
+      "title": "Ráno na horách",
+      "text": "Jana bydlí v malé vesnici na horách. Ráno otvírá okno a dívá se ven. Dnes je obloha jasná a svítí slunce, ale je zima: jen dva stupně. V zimě je tady často mlha, dnes ale mlha není. Jana si bere teplý kabát a čepici. Na zastávce čeká soused, pan Novák. „Hezký den, že?“ říká soused. „Opravdu hezký, ale je mi zima,“ odpovídá Jana. Soused se usmívá: „Tady na horách to tak je. Ráno je zima, ale odpoledne je teplo.“",
+      "glossary": [
+        {
+          "t": "vesnice",
+          "s": "village"
+        },
+        {
+          "t": "otvírat",
+          "s": "open"
+        },
+        {
+          "t": "jasný",
+          "s": "clear"
+        },
+        {
+          "t": "brát si",
+          "s": "take, put on"
+        },
+        {
+          "t": "usmívat se",
+          "s": "smile"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Jaké je ráno počasí?",
+          "options": [
+            "Svítí slunce",
+            "Prší",
+            "Sněží"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kolik je stupňů?",
+          "options": [
+            "Dva",
+            "Dvanáct",
+            "Dvacet"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Co si Jana bere?",
+          "options": [
+            "Deštník",
+            "Teplý kabát a čepici",
+            "Tričko"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Jaké je podle souseda počasí odpoledne?",
+          "options": [
+            "Je zima",
+            "Je teplo",
+            "Prší"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Jana lives in a small village in the mountains. In the morning she opens the window and looks out. Today the sky is clear and the sun is shining, but it's cold: only two degrees. In winter it's often foggy here, but today there's no fog. Jana takes a warm coat and a hat. At the bus stop her neighbour, Mr Novák, is waiting. \"Lovely day, isn't it?\" says the neighbour. \"Really lovely, but I'm cold,\" Jana answers. The neighbour smiles: \"That's how it is here in the mountains. It's cold in the morning, but warm in the afternoon.\""
+    },
+    {
+      "id": "a1-09-r2",
+      "title": "Horký den",
+      "text": "A: Ahoj, Marku! Jak se máš?\nB: Dobře, díky. Ale dnes je velké horko, třicet stupňů!\nA: To je pravda. Nechceš jít k rybníku? Voda je teplá.\nB: Dobrý nápad. Ale podívej se na oblohu, tam jsou černé mraky.\nA: V létě jsou odpoledne často bouřky.\nB: Tak pojďme teď, dopoledne. Ve dvě jsme zase doma.\nA: Dobře. Vezmu si plavky a deštník.\nB: Deštník? K rybníku?\nA: Samozřejmě. V létě člověk nikdy neví!",
+      "glossary": [
+        {
+          "t": "rybník",
+          "s": "pond (fish pond)"
+        },
+        {
+          "t": "nápad",
+          "s": "idea"
+        },
+        {
+          "t": "pojďme",
+          "s": "let's go"
+        },
+        {
+          "t": "plavky",
+          "s": "swimsuit"
+        },
+        {
+          "t": "člověk nikdy neví",
+          "s": "you never know"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kolik je stupňů?",
+          "options": [
+            "Dvacet",
+            "Třicet",
+            "Deset"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Co je na obloze?",
+          "options": [
+            "Černé mraky",
+            "Jen slunce",
+            "Mlha"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kdy jdou k rybníku?",
+          "options": [
+            "Dopoledne",
+            "Odpoledne",
+            "Večer"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Co si A bere?",
+          "options": [
+            "Plavky a deštník",
+            "Kabát",
+            "Čepici"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "A: Hi, Marek! How are you?\nB: Fine, thanks. But it's really hot today, thirty degrees!\nA: That's true. Do you want to go to the pond? The water is warm.\nB: Good idea. But look at the sky, there are black clouds over there.\nA: In summer there are often storms in the afternoon.\nB: So let's go now, in the morning. We'll be back home by two.\nA: OK. I'll take my swimsuit and an umbrella.\nB: An umbrella? To the pond?\nA: Of course. In summer you never know!"
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a1-09-s1",
+      "task": "Describe the weather today where you are: sun, rain, wind, temperature. (4–5 sentences)",
+      "useful": [
+        "Dnes je …",
+        "Prší / Neprší.",
+        "Fouká vítr.",
+        "Venku je … stupňů.",
+        "Je mi …"
+      ],
+      "model": "Dnes je zataženo, ale neprší. Fouká vítr. Venku je osm stupňů. Je mi trochu zima, a tak mám teplý svetr."
+    },
+    {
+      "id": "a1-09-s2",
+      "task": "Talk about your favourite season: what the weather is like and what you do then. (4–5 sentences)",
+      "useful": [
+        "Mám nejraději …",
+        "Na jaře / V létě / Na podzim / V zimě …",
+        "Často …",
+        "O víkendu …"
+      ],
+      "model": "Mám nejraději léto. V létě je teplo a svítí slunce. O víkendu jezdíme na chatu. Často plavu v rybníku. Večer sedíme venku."
+    },
+    {
+      "id": "a1-09-s3",
+      "task": "Small talk at the bus stop: talk about the weather with a neighbour (vy). Say at least four sentences.",
+      "useful": [
+        "Dobrý den!",
+        "To je ale hezký den!",
+        "Je vám zima?",
+        "Zítra má pršet.",
+        "Leje jako z konve."
+      ],
+      "model": "Dobrý den! Dnes je ale zima, že? Svítí slunce, ale fouká vítr. Je vám zima? Mně taky. Odpoledne má být teplo."
+    }
+  ]
+}

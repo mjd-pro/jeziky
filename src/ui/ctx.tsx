@@ -14,7 +14,8 @@ export type Screen =
   | { name: 'library'; unitId?: string }
   | { name: 'sync' }
   | { name: 'settings' }
-  | { name: 'stats' };
+  | { name: 'stats' }
+  | { name: 'tools' };
 
 export interface AppCtx {
   store: Store;

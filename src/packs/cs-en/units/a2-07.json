@@ -1,0 +1,939 @@
+{
+  "id": "a2-07",
+  "level": "A2",
+  "order": 7,
+  "title": {
+    "t": "At the doctor's",
+    "s": "U lékaře"
+  },
+  "intro": "Naučíš se objednat se k lékaři, popsat příznaky a domluvit se v lékárně. Z gramatiky: rady se should / shouldn't a rozdíl mezi must a have to – a hlavně zrádné mustn't (nesmíš) × don't have to (nemusíš).",
+  "items": [
+    {
+      "id": "a2-07-001",
+      "kind": "word",
+      "t": "GP",
+      "s": "praktický lékař",
+      "pos": "noun",
+      "alt": [
+        "general practitioner",
+        "family doctor"
+      ],
+      "n": "General practitioner. V Británii jdete s většinou potíží nejdřív ke svému GP.",
+      "ex": {
+        "t": "I need to see my GP.",
+        "s": "Potřebuju jít ke svému praktikovi."
+      },
+      "tags": [
+        "doctor"
+      ]
+    },
+    {
+      "id": "a2-07-002",
+      "kind": "word",
+      "t": "surgery",
+      "s": "ordinace (praktického lékaře); operace",
+      "pos": "noun",
+      "forms": "surgery, surgeries",
+      "n": "V britské angličtině doctor's surgery = ordinace. Jinak surgery znamená operaci.",
+      "ex": {
+        "t": "The surgery opens at eight o'clock.",
+        "s": "Ordinace otevírá v osm hodin."
+      },
+      "tags": [
+        "doctor"
+      ]
+    },
+    {
+      "id": "a2-07-003",
+      "kind": "word",
+      "t": "waiting room",
+      "s": "čekárna",
+      "pos": "noun",
+      "ex": {
+        "t": "There were six people in the waiting room.",
+        "s": "V čekárně bylo šest lidí."
+      },
+      "tags": [
+        "doctor"
+      ]
+    },
+    {
+      "id": "a2-07-008",
+      "kind": "word",
+      "t": "tablet",
+      "s": "tableta, prášek",
+      "pos": "noun",
+      "alt": [
+        "pill"
+      ],
+      "ex": {
+        "t": "Take two tablets after breakfast.",
+        "s": "Vezměte si dvě tablety po snídani."
+      },
+      "tags": [
+        "medicine"
+      ]
+    },
+    {
+      "id": "a2-07-009",
+      "kind": "word",
+      "t": "dentist",
+      "s": "zubař, zubařka",
+      "pos": "noun",
+      "ex": {
+        "t": "I'm going to the dentist tomorrow.",
+        "s": "Zítra jdu k zubaři."
+      },
+      "tags": [
+        "doctor"
+      ]
+    },
+    {
+      "id": "a2-07-011",
+      "kind": "word",
+      "t": "patient",
+      "s": "pacient, pacientka",
+      "pos": "noun",
+      "n": "Jako přídavné jméno patient = trpělivý.",
+      "ex": {
+        "t": "The doctor has a lot of patients today.",
+        "s": "Lékař má dnes hodně pacientů."
+      },
+      "tags": [
+        "doctor"
+      ]
+    },
+    {
+      "id": "a2-07-012",
+      "kind": "word",
+      "t": "cough",
+      "s": "kašel",
+      "pos": "noun",
+      "n": "Výslovnost [kɒf]. Sloveso: to cough = kašlat.",
+      "ex": {
+        "t": "I've had a bad cough for a week.",
+        "s": "Už týden mám ošklivý kašel."
+      },
+      "tags": [
+        "symptoms"
+      ]
+    },
+    {
+      "id": "a2-07-013",
+      "kind": "word",
+      "t": "sore throat",
+      "s": "bolest v krku",
+      "pos": "noun",
+      "n": "I've got a sore throat = bolí mě v krku. Pozor: české angína je tonsillitis; anglické angina je onemocnění srdce.",
+      "ex": {
+        "t": "I've got a sore throat and I can't talk.",
+        "s": "Bolí mě v krku a nemůžu mluvit."
+      },
+      "tags": [
+        "symptoms"
+      ]
+    },
+    {
+      "id": "a2-07-016",
+      "kind": "word",
+      "t": "runny nose",
+      "s": "rýma (teče mi z nosu)",
+      "pos": "noun",
+      "ex": {
+        "t": "She's got a cold and a runny nose.",
+        "s": "Je nachlazená a má rýmu."
+      },
+      "tags": [
+        "symptoms"
+      ]
+    },
+    {
+      "id": "a2-07-017",
+      "kind": "word",
+      "t": "breathe",
+      "s": "dýchat",
+      "pos": "verb",
+      "forms": "breathe, breathed, breathed",
+      "n": "Pozor: breath [breθ] = dech (podstatné jméno), breathe [briːð] = dýchat.",
+      "ex": {
+        "t": "Breathe in deeply, please.",
+        "s": "Zhluboka se nadechněte, prosím."
+      },
+      "tags": [
+        "symptoms"
+      ]
+    },
+    {
+      "id": "a2-07-018",
+      "kind": "phrase",
+      "t": "be sick",
+      "s": "zvracet",
+      "pos": "phrase",
+      "alt": [
+        "vomit"
+      ],
+      "n": "V britské angličtině be sick = zvracet; I feel sick = je mi špatně od žaludku. V americké angličtině sick = nemocný.",
+      "ex": {
+        "t": "He was sick twice in the night.",
+        "s": "V noci dvakrát zvracel."
+      },
+      "tags": [
+        "symptoms"
+      ]
+    },
+    {
+      "id": "a2-07-019",
+      "kind": "word",
+      "t": "allergy",
+      "s": "alergie",
+      "pos": "noun",
+      "forms": "allergy, allergies",
+      "n": "Přídavné jméno: allergic to = alergický na.",
+      "ex": {
+        "t": "Have you got any allergies?",
+        "s": "Máte nějaké alergie?"
+      },
+      "tags": [
+        "doctor"
+      ]
+    },
+    {
+      "id": "a2-07-020",
+      "kind": "word",
+      "t": "blood pressure",
+      "s": "krevní tlak",
+      "pos": "noun",
+      "ex": {
+        "t": "Your blood pressure is a bit high.",
+        "s": "Máte trochu vysoký tlak."
+      },
+      "tags": [
+        "doctor"
+      ]
+    },
+    {
+      "id": "a2-07-021",
+      "kind": "word",
+      "t": "injury",
+      "s": "zranění, úraz",
+      "pos": "noun",
+      "forms": "injury, injuries",
+      "ex": {
+        "t": "It's only a small injury.",
+        "s": "Je to jen malé zranění."
+      },
+      "tags": [
+        "injury"
+      ]
+    },
+    {
+      "id": "a2-07-023",
+      "kind": "word",
+      "t": "break",
+      "s": "zlomit",
+      "pos": "verb",
+      "forms": "break, broke, broken",
+      "ex": {
+        "t": "He broke his arm when he was skiing.",
+        "s": "Zlomil si ruku při lyžování."
+      },
+      "tags": [
+        "injury"
+      ]
+    },
+    {
+      "id": "a2-07-024",
+      "kind": "word",
+      "t": "plaster",
+      "s": "náplast",
+      "pos": "noun",
+      "alt": [
+        "sticking plaster"
+      ],
+      "n": "V americké angličtině Band-Aid.",
+      "ex": {
+        "t": "Have you got a plaster? I've cut my finger.",
+        "s": "Nemáš náplast? Řízl jsem se do prstu."
+      },
+      "tags": [
+        "injury",
+        "medicine"
+      ]
+    },
+    {
+      "id": "a2-07-025",
+      "kind": "word",
+      "t": "cream",
+      "s": "mast, krém",
+      "pos": "noun",
+      "ex": {
+        "t": "Put this cream on twice a day.",
+        "s": "Mažte se touto mastí dvakrát denně."
+      },
+      "tags": [
+        "medicine"
+      ]
+    },
+    {
+      "id": "a2-07-026",
+      "kind": "word",
+      "t": "drops",
+      "s": "kapky (lék)",
+      "pos": "noun",
+      "ex": {
+        "t": "The doctor gave me some eye drops.",
+        "s": "Lékař mi dal oční kapky."
+      },
+      "tags": [
+        "medicine"
+      ]
+    },
+    {
+      "id": "a2-07-028",
+      "kind": "word",
+      "t": "A&E",
+      "s": "pohotovost, urgentní příjem",
+      "pos": "noun",
+      "alt": [
+        "accident and emergency",
+        "emergency department"
+      ],
+      "n": "Accident and Emergency, oddělení v nemocnici. Americky ER (emergency room).",
+      "ex": {
+        "t": "We waited four hours at A&E.",
+        "s": "Na pohotovosti jsme čekali čtyři hodiny."
+      },
+      "tags": [
+        "emergency"
+      ]
+    },
+    {
+      "id": "a2-07-029",
+      "kind": "word",
+      "t": "vaccination",
+      "s": "očkování",
+      "pos": "noun",
+      "n": "Hovorově britsky jab: a flu jab = očkování proti chřipce.",
+      "ex": {
+        "t": "Have you had your flu vaccination this year?",
+        "s": "Nechal ses letos očkovat proti chřipce?"
+      },
+      "tags": [
+        "doctor"
+      ]
+    },
+    {
+      "id": "a2-07-030",
+      "kind": "word",
+      "t": "check-up",
+      "s": "prohlídka (preventivní)",
+      "pos": "noun",
+      "ex": {
+        "t": "I go to the dentist for a check-up every year.",
+        "s": "Každý rok chodím k zubaři na prohlídku."
+      },
+      "tags": [
+        "doctor"
+      ]
+    },
+    {
+      "id": "a2-07-031",
+      "kind": "word",
+      "t": "examine",
+      "s": "vyšetřit",
+      "pos": "verb",
+      "forms": "examine, examined, examined",
+      "ex": {
+        "t": "The doctor examined my knee.",
+        "s": "Lékař mi vyšetřil koleno."
+      },
+      "tags": [
+        "doctor"
+      ]
+    },
+    {
+      "id": "a2-07-032",
+      "kind": "word",
+      "t": "prescribe",
+      "s": "předepsat",
+      "pos": "verb",
+      "forms": "prescribe, prescribed, prescribed",
+      "ex": {
+        "t": "She prescribed some cough syrup.",
+        "s": "Předepsala sirup proti kašli."
+      },
+      "tags": [
+        "doctor",
+        "medicine"
+      ]
+    },
+    {
+      "id": "a2-07-033",
+      "kind": "word",
+      "t": "sick note",
+      "s": "potvrzení o pracovní neschopnosti, neschopenka",
+      "pos": "noun",
+      "alt": [
+        "fit note"
+      ],
+      "n": "Oficiální název je fit note, hovorově se říká sick note.",
+      "ex": {
+        "t": "Can you give me a sick note for my employer?",
+        "s": "Můžete mi dát neschopenku pro zaměstnavatele?"
+      },
+      "tags": [
+        "doctor",
+        "work"
+      ]
+    },
+    {
+      "id": "a2-07-034",
+      "kind": "phrase",
+      "t": "I feel dizzy.",
+      "s": "Točí se mi hlava.",
+      "pos": "phrase",
+      "tags": [
+        "symptoms"
+      ]
+    },
+    {
+      "id": "a2-07-035",
+      "kind": "phrase",
+      "t": "I'd like to make an appointment.",
+      "s": "Chtěl(a) bych se objednat.",
+      "pos": "phrase",
+      "tags": [
+        "doctor"
+      ]
+    },
+    {
+      "id": "a2-07-036",
+      "kind": "phrase",
+      "t": "Have you got anything earlier?",
+      "s": "Nemáte nějaký dřívější termín?",
+      "pos": "phrase",
+      "tags": [
+        "doctor"
+      ]
+    },
+    {
+      "id": "a2-07-037",
+      "kind": "phrase",
+      "t": "What seems to be the problem?",
+      "s": "Co vás trápí?",
+      "pos": "phrase",
+      "alt": [
+        "What's the problem?"
+      ],
+      "n": "Typická otázka lékaře na začátku.",
+      "tags": [
+        "doctor"
+      ]
+    },
+    {
+      "id": "a2-07-038",
+      "kind": "phrase",
+      "t": "How long have you had these symptoms?",
+      "s": "Jak dlouho už máte tyto potíže?",
+      "pos": "phrase",
+      "tags": [
+        "doctor"
+      ]
+    },
+    {
+      "id": "a2-07-039",
+      "kind": "phrase",
+      "t": "I'm allergic to penicillin.",
+      "s": "Jsem alergický/á na penicilin.",
+      "pos": "phrase",
+      "tags": [
+        "doctor"
+      ]
+    },
+    {
+      "id": "a2-07-040",
+      "kind": "phrase",
+      "t": "three times a day after meals",
+      "s": "třikrát denně po jídle",
+      "pos": "phrase",
+      "tags": [
+        "medicine"
+      ]
+    },
+    {
+      "id": "a2-07-041",
+      "kind": "phrase",
+      "t": "Call an ambulance!",
+      "s": "Zavolejte sanitku!",
+      "pos": "phrase",
+      "n": "Tísňové číslo ve Spojeném království je 999, funguje i 112.",
+      "tags": [
+        "emergency"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a2-07-g1",
+      "title": "Rady: should / shouldn't",
+      "body": [
+        {
+          "p": "**should** + infinitiv bez to = **měl bys / měla byste** (rada, doporučení). Zápor **shouldn't** = neměl bys. Tvar je pro všechny osoby stejný – žádné -s ve 3. osobě."
+        },
+        {
+          "table": [
+            [
+              "",
+              "kladná věta",
+              "zápor",
+              "otázka"
+            ],
+            [
+              "I / you / we / they",
+              "You should rest.",
+              "You shouldn't go out.",
+              "Should I stay at home?"
+            ],
+            [
+              "he / she / it",
+              "She should rest.",
+              "She shouldn't go out.",
+              "Should she stay at home?"
+            ]
+          ]
+        },
+        {
+          "ex": [
+            [
+              "You should drink a lot of water.",
+              "Měl bys pít hodně vody."
+            ],
+            [
+              "You shouldn't go to work with a temperature.",
+              "Neměla bys chodit do práce s horečkou."
+            ],
+            [
+              "Should I take it before or after meals?",
+              "Mám to brát před jídlem, nebo po jídle?"
+            ],
+            [
+              "I think you should see a doctor.",
+              "Myslím, že bys měl jít k lékaři."
+            ]
+          ]
+        },
+        {
+          "tip": "Česká otázka **Mám …?** (Mám si vzít prášek?) se často řekne **Should I …?** Pozor na chybu *You should to go* – po should nikdy nestojí to."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-07-g1-d1",
+          "kind": "choice",
+          "prompt": "You ___ stay in bed for a few days.",
+          "cs": "Měl bys pár dní zůstat v posteli.",
+          "options": [
+            "should",
+            "should to",
+            "shoulds"
+          ],
+          "answer": 0,
+          "explain": "should + infinitiv bez to, bez -s."
+        },
+        {
+          "id": "a2-07-g1-d2",
+          "kind": "fill",
+          "prompt": "You ___ drink so much coffee.",
+          "cs": "Neměla bys pít tolik kávy.",
+          "answers": [
+            "shouldn't",
+            "should not"
+          ],
+          "explain": "Zápor: shouldn't."
+        },
+        {
+          "id": "a2-07-g1-d3",
+          "kind": "choice",
+          "prompt": "___ I take this medicine before or after meals?",
+          "cs": "Mám ten lék brát před jídlem, nebo po jídle?",
+          "options": [
+            "Should",
+            "Do",
+            "Am"
+          ],
+          "answer": 0,
+          "explain": "Mám …? ve smyslu rady = Should I …?"
+        },
+        {
+          "id": "a2-07-g1-d4",
+          "kind": "fill",
+          "prompt": "He ___ go to work with a temperature.",
+          "cs": "Neměl by chodit do práce s horečkou.",
+          "answers": [
+            "shouldn't",
+            "should not"
+          ],
+          "explain": "Rada v záporu: shouldn't."
+        },
+        {
+          "id": "a2-07-g1-d5",
+          "kind": "choice",
+          "prompt": "She's always thirsty. She ___ more water.",
+          "cs": "Pořád má žízeň. Měla by pít víc vody.",
+          "options": [
+            "should drink",
+            "should drinks",
+            "should drinking"
+          ],
+          "answer": 0,
+          "explain": "Po should holý infinitiv: drink."
+        },
+        {
+          "id": "a2-07-g1-d6",
+          "kind": "order",
+          "words": [
+            "should",
+            "doctor",
+            "see",
+            "You",
+            "a"
+          ],
+          "answer": "You should see a doctor",
+          "cs": "Měl bys jít k lékaři."
+        },
+        {
+          "id": "a2-07-g1-d7",
+          "kind": "order",
+          "words": [
+            "What",
+            "do",
+            "you",
+            "think",
+            "I",
+            "should",
+            "do"
+          ],
+          "answer": "What do you think I should do",
+          "cs": "Co myslíš, že bych měl udělat?"
+        }
+      ]
+    },
+    {
+      "id": "a2-07-g2",
+      "title": "must × have to; mustn't × don't have to",
+      "body": [
+        {
+          "p": "**must** i **have to** znamenají **muset**. **must** zní spíš jako osobní pocit nebo příkaz (I must call my mum; na cedulích: Visitors must …). **have to** vyjadřuje povinnost zvenčí (I have to work on Saturday). V mluvené britské angličtině je have to častější."
+        },
+        {
+          "p": "Minulý čas má jen **had to** (musel jsem). Otázka a zápor u have to: **Do you have to …? / I don't have to …**"
+        },
+        {
+          "table": [
+            [
+              "anglicky",
+              "česky"
+            ],
+            [
+              "You must / have to wait.",
+              "Musíte počkat."
+            ],
+            [
+              "You mustn't eat before the test.",
+              "Před testem nesmíte jíst."
+            ],
+            [
+              "You don't have to come back.",
+              "Nemusíte přijít znovu."
+            ],
+            [
+              "I had to wait two hours.",
+              "Musel jsem čekat dvě hodiny."
+            ]
+          ]
+        },
+        {
+          "ex": [
+            [
+              "You mustn't drive after taking this medicine.",
+              "Po užití tohoto léku nesmíte řídit."
+            ],
+            [
+              "It's free. You don't have to pay.",
+              "Je to zdarma. Nemusíte platit."
+            ],
+            [
+              "Does she have to stay in hospital?",
+              "Musí zůstat v nemocnici?"
+            ]
+          ]
+        },
+        {
+          "tip": "Největší past pro Čechy: **mustn't = nesmíš** (zákaz), **don't have to = nemusíš** (není to nutné). „Nemusíš přijít“ tedy NENÍ you mustn't come."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-07-g2-d1",
+          "kind": "choice",
+          "prompt": "You ___ eat anything before the blood test.",
+          "cs": "Před odběrem krve nesmíte nic jíst.",
+          "options": [
+            "mustn't",
+            "don't have to"
+          ],
+          "answer": 0,
+          "explain": "Zákaz = mustn't."
+        },
+        {
+          "id": "a2-07-g2-d2",
+          "kind": "choice",
+          "prompt": "It's not serious. You ___ come back next week.",
+          "cs": "Není to vážné. Příští týden nemusíte přijít znovu.",
+          "options": [
+            "mustn't",
+            "don't have to"
+          ],
+          "answer": 1,
+          "explain": "Není to nutné = don't have to."
+        },
+        {
+          "id": "a2-07-g2-d3",
+          "kind": "fill",
+          "prompt": "I ___ take these tablets three times a day.",
+          "cs": "Musím brát tyto tablety třikrát denně.",
+          "answers": [
+            "have to",
+            "must"
+          ],
+          "explain": "Povinnost: have to (nebo must)."
+        },
+        {
+          "id": "a2-07-g2-d4",
+          "kind": "fill",
+          "prompt": "Yesterday I ___ wait two hours at A&E.",
+          "cs": "Včera jsem musel čekat dvě hodiny na pohotovosti.",
+          "answers": [
+            "had to"
+          ],
+          "explain": "Minulý čas od must / have to je vždy had to."
+        },
+        {
+          "id": "a2-07-g2-d5",
+          "kind": "choice",
+          "prompt": "___ she have to stay in hospital?",
+          "cs": "Musí zůstat v nemocnici?",
+          "options": [
+            "Does",
+            "Must",
+            "Has"
+          ],
+          "answer": 0,
+          "explain": "Otázka s have to: Does she have to …?"
+        },
+        {
+          "id": "a2-07-g2-d6",
+          "kind": "order",
+          "words": [
+            "to",
+            "have",
+            "I",
+            "dentist",
+            "go",
+            "the",
+            "to"
+          ],
+          "answer": "I have to go to the dentist",
+          "cs": "Musím jít k zubaři."
+        },
+        {
+          "id": "a2-07-g2-d7",
+          "kind": "order",
+          "words": [
+            "You",
+            "drive",
+            "mustn't",
+            "after",
+            "this",
+            "taking",
+            "medicine"
+          ],
+          "answer": "You mustn't drive after taking this medicine",
+          "cs": "Po užití tohoto léku nesmíte řídit."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a2-07-r1",
+      "title": "A visit to the GP",
+      "text": "Martin is from Brno and works in Leeds. Last Monday he woke up with a sore throat and a high temperature. He phoned the surgery at eight o'clock, but he had to wait twenty minutes before somebody answered. Finally he got an appointment for the afternoon. The doctor was a young woman, Dr Shah. She examined his throat and listened to his chest. 'It's a virus,' she said. 'You don't need antibiotics. You should rest, drink a lot of water and take paracetamol for the temperature.' Martin was a bit disappointed, because he wanted some strong medicine. 'You shouldn't go to work for a few days,' Dr Shah said. 'And if you aren't better in a week, come back and see me.' Martin went home, made a cup of tea with honey and went to bed.",
+      "glossary": [
+        {
+          "t": "woke up",
+          "s": "probudil se"
+        },
+        {
+          "t": "finally",
+          "s": "nakonec, konečně"
+        },
+        {
+          "t": "chest",
+          "s": "hrudník"
+        },
+        {
+          "t": "disappointed",
+          "s": "zklamaný"
+        },
+        {
+          "t": "honey",
+          "s": "med"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What was wrong with Martin?",
+          "options": [
+            "He broke his arm.",
+            "He had a sore throat and a temperature.",
+            "He had a bad back."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "When was his appointment?",
+          "options": [
+            "In the morning",
+            "In the afternoon",
+            "The next day"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What did the doctor say?",
+          "options": [
+            "He needed antibiotics.",
+            "He should rest and drink a lot.",
+            "He had to go to hospital."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What should he do if he isn't better in a week?",
+          "options": [
+            "Go to A&E",
+            "Come back to the doctor",
+            "Go back to work"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Martin je z Brna a pracuje v Leedsu. Minulé pondělí se probudil s bolestí v krku a vysokou horečkou. V osm hodin zavolal do ordinace, ale musel čekat dvacet minut, než to někdo zvedl. Nakonec dostal termín na odpoledne. Lékařkou byla mladá žena, doktorka Shahová. Vyšetřila mu krk a poslechla si hrudník. „Je to virus,“ řekla. „Antibiotika nepotřebujete. Měl byste odpočívat, pít hodně vody a na horečku brát paracetamol.“ Martin byl trochu zklamaný, protože chtěl nějaký silný lék. „Pár dní byste neměl chodit do práce,“ řekla doktorka Shahová. „A jestli vám za týden nebude lépe, přijďte znovu.“ Martin šel domů, uvařil si čaj s medem a šel do postele."
+    },
+    {
+      "id": "a2-07-r2",
+      "title": "At the chemist's",
+      "text": "A: Hello, can I help you?\nB: Hello. I've got a terrible cough and a runny nose. Have you got anything for it?\nA: How long have you had the cough?\nB: About four days.\nA: Have you got a temperature?\nB: No, I don't think so.\nA: Are you taking any other medicine?\nB: No, nothing.\nA: OK. This cough syrup is good. You should take one spoonful three times a day, after meals.\nB: Can I take it at night too? I can't sleep because of the cough.\nA: There's another one for the night, but it can make you sleepy, so you mustn't drive after you take it.\nB: That's fine, I don't drive. I'll take both, please.\nA: Here you are. If you aren't better in a week, you should see your GP.\nB: Thank you very much.",
+      "glossary": [
+        {
+          "t": "terrible",
+          "s": "hrozný"
+        },
+        {
+          "t": "cough syrup",
+          "s": "sirup proti kašli"
+        },
+        {
+          "t": "spoonful",
+          "s": "lžíce (množství)"
+        },
+        {
+          "t": "because of",
+          "s": "kvůli"
+        },
+        {
+          "t": "sleepy",
+          "s": "ospalý"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What problems has B got?",
+          "options": [
+            "A cough and a runny nose",
+            "A headache and a temperature",
+            "A sore throat and a temperature"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "How often should B take the cough syrup?",
+          "options": [
+            "Once a day",
+            "Twice a day",
+            "Three times a day"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Why mustn't you drive after the night medicine?",
+          "options": [
+            "It can make you sleepy.",
+            "It is very strong for the stomach.",
+            "It is only for children."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "When should B see a GP?",
+          "options": [
+            "Tomorrow",
+            "If B isn't better in a week",
+            "Never"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "A: Dobrý den, můžu vám pomoct?\nB: Dobrý den. Mám hrozný kašel a rýmu. Máte na to něco?\nA: Jak dlouho už kašlete?\nB: Asi čtyři dny.\nA: Máte horečku?\nB: Ne, myslím, že ne.\nA: Berete nějaké jiné léky?\nB: Ne, nic.\nA: Dobře. Tenhle sirup proti kašli je dobrý. Měl(a) byste brát jednu lžíci třikrát denně po jídle.\nB: Můžu ho brát i v noci? Kvůli kašli nemůžu spát.\nA: Na noc je jiný, ale může způsobit ospalost, takže po něm nesmíte řídit.\nB: To nevadí, já neřídím. Vezmu si oba, prosím.\nA: Tady je máte. Jestli vám za týden nebude lépe, měl(a) byste jít ke svému praktickému lékaři.\nB: Moc děkuji."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a2-07-s1",
+      "task": "Voláš do ordinace a chceš se objednat. Řekni, kdo jsi, co ti je a od kdy, a domluv si termín. (5–6 vět)",
+      "useful": [
+        "I'd like to make an appointment.",
+        "I've had … since …",
+        "Have you got anything earlier?",
+        "Is … OK?",
+        "My date of birth is …"
+      ],
+      "model": "Hello, my name is Petra Horáková. I'd like to make an appointment with a doctor, please. I've had a bad cough and a temperature since Saturday. Thursday is a bit late. Have you got anything earlier? Tomorrow at ten? Yes, that's fine. Thank you very much."
+    },
+    {
+      "id": "a2-07-s2",
+      "task": "Jsi u lékaře. Odpověz na otázku What seems to be the problem?: popiš příznaky, jak dlouho je máš, a řekni, na co jsi alergický/á. (5–6 vět)",
+      "useful": [
+        "I've got a …",
+        "… hurts.",
+        "I feel dizzy / sick.",
+        "I've had it for … days.",
+        "I'm allergic to …"
+      ],
+      "model": "I've got a terrible headache and a sore throat. I've had it for three days. Yesterday I had a high temperature too. Today I feel a bit dizzy and I can't eat much. I'm allergic to penicillin. Should I stay at home this week?"
+    },
+    {
+      "id": "a2-07-s3",
+      "task": "Kamarád je nachlazený, ale chce jít v sobotu na fotbal. Poraď mu, co by měl a neměl dělat, a co musí / nemusí. (5–6 vět)",
+      "useful": [
+        "You should …",
+        "You shouldn't …",
+        "You don't have to …",
+        "You mustn't …",
+        "If you …, you'll …"
+      ],
+      "model": "Oh no, you sound terrible! You should stay in bed today and drink a lot of hot tea. You shouldn't go to the match on Saturday, it's going to be cold. You don't have to go to the doctor, it's only a cold. But you mustn't take those tablets with alcohol. Get well soon!"
+    }
+  ]
+}

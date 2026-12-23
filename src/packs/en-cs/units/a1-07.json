@@ -1,0 +1,1009 @@
+{
+  "id": "a1-07",
+  "level": "A1",
+  "order": 7,
+  "title": {
+    "t": "Můj den",
+    "s": "My day"
+  },
+  "intro": "You will learn to talk about your daily routine: getting up, meals, work and rest, and how often you do things. In grammar you will meet the little words se and si and their fixed place in the sentence, and the modal verbs muset, moct, chtít, smět and umět.",
+  "items": [
+    {
+      "id": "a1-07-001",
+      "kind": "word",
+      "t": "vstávat",
+      "s": "get up",
+      "pos": "verb",
+      "forms": "vstávat, vstávám",
+      "n": "Imperfective, for habits: Vstávám v šest. The perfective is vstát (vstanu).",
+      "ex": {
+        "t": "Vstávám v šest.",
+        "s": "I get up at six."
+      },
+      "tags": [
+        "day"
+      ]
+    },
+    {
+      "id": "a1-07-002",
+      "kind": "word",
+      "t": "probouzet se",
+      "s": "wake up",
+      "pos": "verb",
+      "forms": "probouzet se, probouzím se",
+      "ex": {
+        "t": "Probouzím se brzy.",
+        "s": "I wake up early."
+      },
+      "tags": [
+        "day"
+      ]
+    },
+    {
+      "id": "a1-07-003",
+      "kind": "word",
+      "t": "mýt se",
+      "s": "wash (yourself)",
+      "pos": "verb",
+      "forms": "mýt se, myju se",
+      "n": "Also myji se (more formal). Myju si ruce = I wash my hands.",
+      "ex": {
+        "t": "Ráno se myju studenou vodou.",
+        "s": "In the morning I wash in cold water."
+      },
+      "tags": [
+        "day"
+      ]
+    },
+    {
+      "id": "a1-07-004",
+      "kind": "word",
+      "t": "sprchovat se",
+      "s": "have a shower",
+      "pos": "verb",
+      "forms": "sprchovat se, sprchuju se",
+      "n": "Also sprchuji se (more formal). Both are correct.",
+      "ex": {
+        "t": "Večer se sprchuju.",
+        "s": "I have a shower in the evening."
+      },
+      "tags": [
+        "day"
+      ]
+    },
+    {
+      "id": "a1-07-005",
+      "kind": "word",
+      "t": "oblékat se",
+      "s": "get dressed",
+      "pos": "verb",
+      "forms": "oblékat se, oblékám se",
+      "ex": {
+        "t": "Oblékám se rychle.",
+        "s": "I get dressed quickly."
+      },
+      "tags": [
+        "day"
+      ]
+    },
+    {
+      "id": "a1-07-006",
+      "kind": "word",
+      "t": "snídat",
+      "s": "have breakfast",
+      "pos": "verb",
+      "forms": "snídat, snídám",
+      "n": "Czech has a verb for each meal: snídat, obědvat, večeřet.",
+      "ex": {
+        "t": "Snídám v kuchyni.",
+        "s": "I have breakfast in the kitchen."
+      },
+      "tags": [
+        "day"
+      ]
+    },
+    {
+      "id": "a1-07-007",
+      "kind": "word",
+      "t": "obědvat",
+      "s": "have lunch",
+      "pos": "verb",
+      "forms": "obědvat, obědvám",
+      "ex": {
+        "t": "Obědvám v práci.",
+        "s": "I have lunch at work."
+      },
+      "tags": [
+        "day"
+      ]
+    },
+    {
+      "id": "a1-07-011",
+      "kind": "word",
+      "t": "pracovat",
+      "s": "work",
+      "pos": "verb",
+      "forms": "pracovat, pracuju",
+      "n": "Also pracuji (more formal).",
+      "ex": {
+        "t": "Pracuju v obchodě.",
+        "s": "I work in a shop."
+      },
+      "tags": [
+        "day"
+      ]
+    },
+    {
+      "id": "a1-07-012",
+      "kind": "word",
+      "t": "spát",
+      "s": "sleep",
+      "pos": "verb",
+      "forms": "spát, spím",
+      "ex": {
+        "t": "V neděli spím dlouho.",
+        "s": "On Sundays I sleep late."
+      },
+      "tags": [
+        "day"
+      ]
+    },
+    {
+      "id": "a1-07-013",
+      "kind": "word",
+      "t": "odpočívat",
+      "s": "rest, relax",
+      "pos": "verb",
+      "forms": "odpočívat, odpočívám",
+      "ex": {
+        "t": "Odpoledne odpočívám.",
+        "s": "In the afternoon I rest."
+      },
+      "tags": [
+        "day"
+      ]
+    },
+    {
+      "id": "a1-07-014",
+      "kind": "word",
+      "t": "číst",
+      "s": "read",
+      "pos": "verb",
+      "forms": "číst, čtu",
+      "ex": {
+        "t": "Večer čtu knihu.",
+        "s": "In the evening I read a book."
+      },
+      "tags": [
+        "day"
+      ]
+    },
+    {
+      "id": "a1-07-015",
+      "kind": "word",
+      "t": "dívat se",
+      "s": "watch, look",
+      "pos": "verb",
+      "forms": "dívat se, dívám se",
+      "n": "dívat se na + accusative: dívám se na televizi, na film.",
+      "ex": {
+        "t": "Dívám se na televizi.",
+        "s": "I'm watching TV."
+      },
+      "tags": [
+        "day"
+      ]
+    },
+    {
+      "id": "a1-07-016",
+      "kind": "word",
+      "t": "vracet se",
+      "s": "come back, return",
+      "pos": "verb",
+      "forms": "vracet se, vracím se",
+      "ex": {
+        "t": "Domů se vracím v pět.",
+        "s": "I come home at five."
+      },
+      "tags": [
+        "day"
+      ]
+    },
+    {
+      "id": "a1-07-017",
+      "kind": "word",
+      "t": "muset",
+      "s": "must, have to",
+      "pos": "verb",
+      "forms": "muset, musím",
+      "ex": {
+        "t": "Musím jít do práce.",
+        "s": "I have to go to work."
+      },
+      "tags": [
+        "day"
+      ]
+    },
+    {
+      "id": "a1-07-018",
+      "kind": "word",
+      "t": "moct",
+      "s": "can, be able to",
+      "pos": "verb",
+      "forms": "moct, můžu",
+      "n": "Also written moci, mohu (more formal). Both are standard.",
+      "ex": {
+        "t": "Můžu přijít v pět?",
+        "s": "Can I come at five?"
+      },
+      "tags": [
+        "day"
+      ]
+    },
+    {
+      "id": "a1-07-020",
+      "kind": "word",
+      "t": "umět",
+      "s": "can, know how to",
+      "pos": "verb",
+      "forms": "umět, umím",
+      "n": "For skills: Umím vařit = I can cook.",
+      "ex": {
+        "t": "Umím vařit.",
+        "s": "I can cook."
+      },
+      "tags": [
+        "day"
+      ]
+    },
+    {
+      "id": "a1-07-021",
+      "kind": "word",
+      "t": "smět",
+      "s": "may, be allowed to",
+      "pos": "verb",
+      "forms": "smět, smím",
+      "n": "Nesmíš = you mustn’t. Not the same as nemusíš = you don’t have to.",
+      "ex": {
+        "t": "Smím dál?",
+        "s": "May I come in?"
+      },
+      "tags": [
+        "day"
+      ]
+    },
+    {
+      "id": "a1-07-023",
+      "kind": "word",
+      "t": "dopoledne",
+      "s": "in the morning (before noon)",
+      "pos": "adv",
+      "ex": {
+        "t": "Dopoledne jsem v práci.",
+        "s": "In the morning I'm at work."
+      },
+      "tags": [
+        "day"
+      ]
+    },
+    {
+      "id": "a1-07-024",
+      "kind": "word",
+      "t": "odpoledne",
+      "s": "in the afternoon",
+      "pos": "adv",
+      "ex": {
+        "t": "Odpoledne mám volno.",
+        "s": "I'm free in the afternoon."
+      },
+      "tags": [
+        "day"
+      ]
+    },
+    {
+      "id": "a1-07-026",
+      "kind": "phrase",
+      "t": "v noci",
+      "s": "at night",
+      "pos": "phrase",
+      "ex": {
+        "t": "Moje sestra pracuje v noci.",
+        "s": "My sister works at night."
+      },
+      "tags": [
+        "day"
+      ]
+    },
+    {
+      "id": "a1-07-027",
+      "kind": "word",
+      "t": "vždycky",
+      "s": "always",
+      "pos": "adv",
+      "alt": [
+        "vždy"
+      ],
+      "n": "vždy is a little more formal.",
+      "ex": {
+        "t": "Vždycky snídám doma.",
+        "s": "I always have breakfast at home."
+      },
+      "tags": [
+        "day"
+      ]
+    },
+    {
+      "id": "a1-07-028",
+      "kind": "word",
+      "t": "často",
+      "s": "often",
+      "pos": "adv",
+      "ex": {
+        "t": "Často chodím pěšky.",
+        "s": "I often walk."
+      },
+      "tags": [
+        "day"
+      ]
+    },
+    {
+      "id": "a1-07-029",
+      "kind": "word",
+      "t": "někdy",
+      "s": "sometimes",
+      "pos": "adv",
+      "ex": {
+        "t": "Někdy vařím já.",
+        "s": "Sometimes I cook."
+      },
+      "tags": [
+        "day"
+      ]
+    },
+    {
+      "id": "a1-07-030",
+      "kind": "word",
+      "t": "málokdy",
+      "s": "rarely, seldom",
+      "pos": "adv",
+      "ex": {
+        "t": "Málokdy se dívám na televizi.",
+        "s": "I rarely watch TV."
+      },
+      "tags": [
+        "day"
+      ]
+    },
+    {
+      "id": "a1-07-031",
+      "kind": "word",
+      "t": "nikdy",
+      "s": "never",
+      "pos": "adv",
+      "n": "Czech needs a negative verb too: Nikdy nesnídám = I never have breakfast (literally \"never don’t\").",
+      "ex": {
+        "t": "Nikdy nesnídám.",
+        "s": "I never have breakfast."
+      },
+      "tags": [
+        "day"
+      ]
+    },
+    {
+      "id": "a1-07-032",
+      "kind": "word",
+      "t": "brzy",
+      "s": "early; soon",
+      "pos": "adv",
+      "ex": {
+        "t": "V pondělí vstávám brzy.",
+        "s": "On Mondays I get up early."
+      },
+      "tags": [
+        "day"
+      ]
+    },
+    {
+      "id": "a1-07-033",
+      "kind": "word",
+      "t": "pozdě",
+      "s": "late",
+      "pos": "adv",
+      "ex": {
+        "t": "Často chodím spát pozdě.",
+        "s": "I often go to bed late."
+      },
+      "tags": [
+        "day"
+      ]
+    },
+    {
+      "id": "a1-07-034",
+      "kind": "phrase",
+      "t": "každý den",
+      "s": "every day",
+      "pos": "phrase",
+      "ex": {
+        "t": "Každý den jezdím do práce autobusem.",
+        "s": "Every day I go to work by bus."
+      },
+      "tags": [
+        "day"
+      ]
+    },
+    {
+      "id": "a1-07-035",
+      "kind": "phrase",
+      "t": "jít spát",
+      "s": "go to bed",
+      "pos": "phrase",
+      "ex": {
+        "t": "V deset jdu spát.",
+        "s": "I go to bed at ten."
+      },
+      "tags": [
+        "day"
+      ]
+    },
+    {
+      "id": "a1-07-037",
+      "kind": "phrase",
+      "t": "Je sedm hodin.",
+      "s": "It's seven o'clock.",
+      "pos": "phrase",
+      "n": "1 → je jedna hodina, 2–4 → jsou dvě hodiny, 5+ → je pět hodin.",
+      "tags": [
+        "day"
+      ]
+    },
+    {
+      "id": "a1-07-038",
+      "kind": "phrase",
+      "t": "v půl osmé",
+      "s": "at half past seven",
+      "pos": "phrase",
+      "n": "Czech counts towards the next hour: půl osmé = half (on the way) to eight = 7:30.",
+      "tags": [
+        "day"
+      ]
+    },
+    {
+      "id": "a1-07-039",
+      "kind": "phrase",
+      "t": "Kdy vstáváš?",
+      "s": "When do you get up?",
+      "pos": "phrase",
+      "tags": [
+        "day"
+      ]
+    },
+    {
+      "id": "a1-07-040",
+      "kind": "phrase",
+      "t": "Nemám čas.",
+      "s": "I haven't got time.",
+      "pos": "phrase",
+      "tags": [
+        "day"
+      ]
+    },
+    {
+      "id": "a1-07-041",
+      "kind": "phrase",
+      "t": "Spěchám.",
+      "s": "I'm in a hurry.",
+      "pos": "phrase",
+      "tags": [
+        "day"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a1-07-g1",
+      "title": "se and si, and the second position",
+      "body": [
+        {
+          "p": "Many Czech verbs come with **se** or **si**. **se** means \"myself / yourself …\" (accusative), **si** means \"to / for myself …\" (dative). Often English has nothing there at all: dívat se (watch), vracet se (come back), sprchovat se (shower)."
+        },
+        {
+          "table": [
+            [
+              "Czech",
+              "English"
+            ],
+            [
+              "Myju se.",
+              "I wash (myself)."
+            ],
+            [
+              "Myju si ruce.",
+              "I wash my hands."
+            ],
+            [
+              "Čistím si zuby.",
+              "I brush my teeth."
+            ],
+            [
+              "Dám si kávu.",
+              "I'll have a coffee."
+            ],
+            [
+              "Jak se jmenuješ?",
+              "What's your name?"
+            ]
+          ]
+        },
+        {
+          "p": "**se** and **si** are short, unstressed words (clitics). They always stand in the **second position** of the clause: after the first word or phrase, not necessarily next to the verb."
+        },
+        {
+          "ex": [
+            [
+              "Ráno se sprchuju.",
+              "In the morning I have a shower."
+            ],
+            [
+              "Já se sprchuju večer.",
+              "I have a shower in the evening."
+            ],
+            [
+              "Každý den se dívám na zprávy.",
+              "Every day I watch the news."
+            ]
+          ]
+        },
+        {
+          "tip": "Never start a sentence with se or si. ✗ Se sprchuju. ✓ Sprchuju se."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-07-g1-d1",
+          "kind": "choice",
+          "prompt": "Ráno ___ sprchuju.",
+          "cs": "I have a shower in the morning.",
+          "options": [
+            "se",
+            "si",
+            "sebe"
+          ],
+          "answer": 0,
+          "explain": "sprchovat se; se goes in second position."
+        },
+        {
+          "id": "a1-07-g1-d2",
+          "kind": "choice",
+          "prompt": "Čistím ___ zuby.",
+          "cs": "I brush my teeth.",
+          "options": [
+            "se",
+            "si",
+            "sebe"
+          ],
+          "answer": 1,
+          "explain": "You brush the teeth \"for yourself\": si."
+        },
+        {
+          "id": "a1-07-g1-d3",
+          "kind": "order",
+          "words": [
+            "se",
+            "Večer",
+            "na",
+            "dívám",
+            "film"
+          ],
+          "answer": "Večer se dívám na film.",
+          "cs": "In the evening I watch a film."
+        },
+        {
+          "id": "a1-07-g1-d4",
+          "kind": "fill",
+          "prompt": "Dám ___ kávu, prosím.",
+          "cs": "I'll have a coffee, please.",
+          "answers": [
+            "si"
+          ],
+          "explain": "dát si = to have (food, drink)."
+        },
+        {
+          "id": "a1-07-g1-d5",
+          "kind": "order",
+          "words": [
+            "se",
+            "domů",
+            "Petr",
+            "vrací",
+            "v",
+            "šest"
+          ],
+          "answer": "Petr se vrací domů v šest.",
+          "cs": "Petr comes home at six."
+        },
+        {
+          "id": "a1-07-g1-d6",
+          "kind": "fill",
+          "prompt": "Jak ___ jmenuješ?",
+          "cs": "What's your name?",
+          "answers": [
+            "se"
+          ],
+          "explain": "jmenovat se; se in second position."
+        },
+        {
+          "id": "a1-07-g1-d7",
+          "kind": "choice",
+          "prompt": "Myju ___ ruce.",
+          "cs": "I wash my hands.",
+          "options": [
+            "se",
+            "si",
+            "sebe"
+          ],
+          "answer": 1,
+          "explain": "The object is ruce, so you wash them \"for yourself\": si."
+        }
+      ]
+    },
+    {
+      "id": "a1-07-g2",
+      "title": "Modal verbs: muset, moct, chtít, smět, umět",
+      "body": [
+        {
+          "p": "These verbs are followed by an **infinitive**, just like in English: Musím pracovat. Chci spát."
+        },
+        {
+          "table": [
+            [
+              "",
+              "muset",
+              "moct",
+              "chtít",
+              "smět",
+              "umět"
+            ],
+            [
+              "já",
+              "musím",
+              "můžu",
+              "chci",
+              "smím",
+              "umím"
+            ],
+            [
+              "ty",
+              "musíš",
+              "můžeš",
+              "chceš",
+              "smíš",
+              "umíš"
+            ],
+            [
+              "on, ona",
+              "musí",
+              "může",
+              "chce",
+              "smí",
+              "umí"
+            ],
+            [
+              "my",
+              "musíme",
+              "můžeme",
+              "chceme",
+              "smíme",
+              "umíme"
+            ],
+            [
+              "vy",
+              "musíte",
+              "můžete",
+              "chcete",
+              "smíte",
+              "umíte"
+            ],
+            [
+              "oni",
+              "musí",
+              "můžou",
+              "chtějí",
+              "smějí",
+              "umějí"
+            ]
+          ]
+        },
+        {
+          "p": "English \"can\" has three Czech partners: **moct** = it is possible (Dnes můžu přijít), **umět** = I know how (Umím plavat), **smět** = I am allowed (Smím tady parkovat?)."
+        },
+        {
+          "ex": [
+            [
+              "Zítra musím vstávat v pět.",
+              "Tomorrow I have to get up at five."
+            ],
+            [
+              "Umíš plavat?",
+              "Can you swim?"
+            ],
+            [
+              "Tady se nesmí kouřit.",
+              "You mustn't smoke here."
+            ]
+          ]
+        },
+        {
+          "tip": "Watch the negatives: **nemusím** = I don’t have to; **nesmím** = I mustn’t. More formal forms: mohu, mohou; 3rd person plural also smí, umí."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-07-g2-d1",
+          "kind": "choice",
+          "prompt": "___ plavat.",
+          "cs": "I can swim. (I know how.)",
+          "options": [
+            "Umím",
+            "Můžu",
+            "Musím"
+          ],
+          "answer": 0,
+          "explain": "A skill → umět."
+        },
+        {
+          "id": "a1-07-g2-d2",
+          "kind": "choice",
+          "prompt": "Tady se ___ kouřit.",
+          "cs": "You mustn't smoke here.",
+          "options": [
+            "nesmí",
+            "nemusí",
+            "neumí"
+          ],
+          "answer": 0,
+          "explain": "Not allowed → nesmět."
+        },
+        {
+          "id": "a1-07-g2-d3",
+          "kind": "fill",
+          "prompt": "Zítra ___ vstávat v pět.",
+          "cs": "Tomorrow I have to get up at five.",
+          "answers": [
+            "musím"
+          ],
+          "explain": "muset → já musím."
+        },
+        {
+          "id": "a1-07-g2-d4",
+          "kind": "choice",
+          "prompt": "Dnes ___ přijít, mám čas.",
+          "cs": "I can come today, I have time.",
+          "options": [
+            "umím",
+            "můžu",
+            "smím"
+          ],
+          "answer": 1,
+          "explain": "It is possible → moct."
+        },
+        {
+          "id": "a1-07-g2-d5",
+          "kind": "fill",
+          "prompt": "Co ___ (chtít) dělat večer?",
+          "cs": "What do you want to do tonight?",
+          "answers": [
+            "chceš"
+          ],
+          "explain": "chtít → ty chceš."
+        },
+        {
+          "id": "a1-07-g2-d6",
+          "kind": "choice",
+          "prompt": "V sobotu ___ pracovat. Mám volno.",
+          "cs": "I don't have to work on Saturday. I'm off.",
+          "options": [
+            "nesmím",
+            "nemusím",
+            "neumím"
+          ],
+          "answer": 1,
+          "explain": "Don't have to = nemusím."
+        },
+        {
+          "id": "a1-07-g2-d7",
+          "kind": "order",
+          "words": [
+            "Můžu",
+            "otevřít",
+            "okno"
+          ],
+          "answer": "Můžu otevřít okno?",
+          "cs": "Can I open the window?"
+        },
+        {
+          "id": "a1-07-g2-d8",
+          "kind": "fill",
+          "prompt": "Děti ___ (chtít) jít ven.",
+          "cs": "The children want to go out.",
+          "answers": [
+            "chtějí"
+          ],
+          "explain": "chtít → oni chtějí."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a1-07-r1",
+      "title": "Hanin den",
+      "text": "Hana je zdravotní sestra. Bydlí v Kladně, ale pracuje v Praze. Každý den vstává v půl šesté. Nejdřív se sprchuje, potom se obléká a pije kávu. Snídá málokdy, protože vždycky spěchá. V šest jede autobusem do práce. Pracuje do dvou. Odpoledne vaří oběd a trochu odpočívá. Večer jde někdy na procházku do parku. V deset jde spát, protože musí brzy vstávat.",
+      "glossary": [
+        {
+          "t": "zdravotní sestra",
+          "s": "nurse"
+        },
+        {
+          "t": "nejdřív",
+          "s": "first"
+        },
+        {
+          "t": "protože",
+          "s": "because"
+        },
+        {
+          "t": "do dvou",
+          "s": "until two"
+        },
+        {
+          "t": "procházka",
+          "s": "walk"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Co je Hana?",
+          "options": [
+            "Učitelka",
+            "Zdravotní sestra",
+            "Prodavačka"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kdy Hana vstává?",
+          "options": [
+            "V půl šesté",
+            "V šest",
+            "V půl osmé"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Proč málokdy snídá?",
+          "options": [
+            "Nemá hlad",
+            "Vždycky spěchá",
+            "Nemá chleba"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kdy jde spát?",
+          "options": [
+            "V devět",
+            "V deset",
+            "V jedenáct"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Hana is a nurse. She lives in Kladno but works in Prague. Every day she gets up at half past five. First she has a shower, then she gets dressed and drinks coffee. She rarely has breakfast because she is always in a hurry. At six she goes to work by bus. She works until two. In the afternoon she cooks lunch and rests a little. In the evening she sometimes goes for a walk in the park. At ten she goes to bed because she has to get up early."
+    },
+    {
+      "id": "a1-07-r2",
+      "title": "V sobotu k řece",
+      "text": "A: Ahoj, Terezo! Chceš jít v sobotu na procházku k řece?\nB: Ráda, ale v sobotu ráno musím pracovat.\nA: Kdy máš volno?\nB: Odpoledne. Ve dvě můžu přijít.\nA: Super. Sejdeme se na mostě ve tři?\nB: Dobře. Můžu vzít psa?\nA: Jasně! Umí tvůj pes plavat?\nB: Umí, ale nechce. Bojí se vody.\nA: Tak dobře. Uvidíme se v sobotu!",
+      "glossary": [
+        {
+          "t": "volno",
+          "s": "free time"
+        },
+        {
+          "t": "sejdeme se",
+          "s": "let's meet"
+        },
+        {
+          "t": "pes",
+          "s": "dog"
+        },
+        {
+          "t": "bát se",
+          "s": "be afraid"
+        },
+        {
+          "t": "Uvidíme se!",
+          "s": "See you!"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Proč Tereza nemůže v sobotu ráno?",
+          "options": [
+            "Musí pracovat",
+            "Musí spát",
+            "Je nemocná"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kdy má Tereza volno?",
+          "options": [
+            "Ráno",
+            "Odpoledne",
+            "Večer"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kde se sejdou?",
+          "options": [
+            "Na mostě",
+            "Na nádraží",
+            "V kavárně"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Umí pes plavat?",
+          "options": [
+            "Ano, ale nechce",
+            "Ne",
+            "Ano a rád plave"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "A: Hi, Tereza! Do you want to go for a walk by the river on Saturday?\nB: I'd love to, but on Saturday morning I have to work.\nA: When are you free?\nB: In the afternoon. I can come at two.\nA: Great. Shall we meet on the bridge at three?\nB: OK. Can I bring the dog?\nA: Sure! Can your dog swim?\nB: He can, but he doesn't want to. He's afraid of water.\nA: All right then. See you on Saturday!"
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a1-07-s1",
+      "task": "Describe a normal weekday: when you get up, what you do in the morning, at work and in the evening. (5–6 sentences)",
+      "useful": [
+        "Vstávám v …",
+        "Sprchuju se a …",
+        "Snídám …",
+        "Pracuju do …",
+        "Večer se dívám na …",
+        "Jdu spát v …"
+      ],
+      "model": "Vstávám v šest. Sprchuju se a oblékám se. Snídám v kuchyni a piju kávu. V sedm jedu do práce. Pracuju do čtyř. Večer se dívám na film a v jedenáct jdu spát."
+    },
+    {
+      "id": "a1-07-s2",
+      "task": "Say what you must, can and want to do this week, and one thing you can do well. (4–5 sentences)",
+      "useful": [
+        "Musím …",
+        "Můžu …",
+        "Chci …",
+        "Umím …",
+        "Nemusím …"
+      ],
+      "model": "Tento týden musím hodně pracovat. Ve středu můžu přijít domů brzy. V sobotu chci jít na procházku. Umím dobře vařit, a tak v neděli vařím pro rodinu."
+    },
+    {
+      "id": "a1-07-s3",
+      "task": "Ask a friend about their day. Ask at least four questions. (ty)",
+      "useful": [
+        "Kdy vstáváš?",
+        "Snídáš?",
+        "Kdy se vracíš domů?",
+        "Co děláš večer?",
+        "Kdy jdeš spát?"
+      ],
+      "model": "Kdy vstáváš? Snídáš doma? Kdy se vracíš z práce? Co děláš večer? Kdy jdeš spát?"
+    }
+  ]
+}

@@ -136,7 +136,7 @@ DRILL kinds:
 
 ## Per-unit quantities
 
-- items: 36–44
+- items: 36–44 when written; 28–44 after removing words already taught in an earlier unit (`scripts/dedupe-pack.mjs`)
 - grammar: exactly the 2 assigned topics, each 6–8 drills, mix of all three drill kinds
 - reading: 2 texts (one may be a dialogue — then use "A: … \n B: …" lines with `\n`)
 - speaking: 3 prompts

@@ -1,0 +1,1117 @@
+{
+  "id": "b1-02",
+  "level": "B1",
+  "order": 2,
+  "title": {
+    "t": "Mediji in novice",
+    "s": "Média a zprávy"
+  },
+  "intro": "Naučíš se mluvit o zprávách, novinách, televizi a sociálních sítích a rozlišovat spolehlivé zdroje od fám. Z gramatiky se naučíš nepřímou řeč (da, naj) a minulý kondicionál (bi bil naredil).",
+  "items": [
+    {
+      "id": "b1-02-001",
+      "kind": "word",
+      "t": "novica",
+      "s": "zpráva, novinka",
+      "pos": "noun",
+      "g": "f",
+      "forms": "novica, novice",
+      "ex": {
+        "t": "Ta novica me je zelo presenetila.",
+        "s": "Ta zpráva mě hodně překvapila."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-002",
+      "kind": "word",
+      "t": "poročila",
+      "s": "zprávy (v televizi, v rádiu)",
+      "pos": "noun",
+      "g": "pl",
+      "forms": "poročila, poročil",
+      "n": "Jen v množném čísle (střední rod). Hlavní večerní zprávy na TV Slovenija se jmenují Dnevnik.",
+      "ex": {
+        "t": "V poročilih so povedali, da bo jutri snežilo.",
+        "s": "Ve zprávách říkali, že zítra bude sněžit."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-003",
+      "kind": "word",
+      "t": "časnik",
+      "s": "noviny, deník",
+      "pos": "noun",
+      "g": "m",
+      "forms": "časnik, časnika",
+      "n": "Běžně také časopis; časnik je spíš deník (vychází denně).",
+      "ex": {
+        "t": "Lokalni časnik izhaja enkrat na teden.",
+        "s": "Místní noviny vycházejí jednou týdně."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-004",
+      "kind": "word",
+      "t": "revija",
+      "s": "časopis, magazín",
+      "pos": "noun",
+      "g": "f",
+      "forms": "revija, revije",
+      "ex": {
+        "t": "V čakalnici je bilo nekaj starih revij.",
+        "s": "V čekárně bylo pár starých časopisů."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-005",
+      "kind": "word",
+      "t": "naročnina",
+      "s": "předplatné",
+      "pos": "noun",
+      "g": "f",
+      "forms": "naročnina, naročnine",
+      "ex": {
+        "t": "Naročnino sem odpovedala, ker nimam časa za branje.",
+        "s": "Předplatné jsem zrušila, protože nemám čas číst."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-007",
+      "kind": "word",
+      "t": "novinar",
+      "s": "novinář",
+      "pos": "noun",
+      "g": "m",
+      "forms": "novinar, novinarja",
+      "n": "Ženský tvar: novinarka.",
+      "alt": [
+        "novinarka"
+      ],
+      "ex": {
+        "t": "Novinarka je županu postavila nekaj neprijetnih vprašanj.",
+        "s": "Novinářka položila starostovi několik nepříjemných otázek."
+      },
+      "tags": [
+        "media",
+        "people"
+      ]
+    },
+    {
+      "id": "b1-02-008",
+      "kind": "word",
+      "t": "članek",
+      "s": "článek",
+      "pos": "noun",
+      "g": "m",
+      "forms": "članek, članka",
+      "ex": {
+        "t": "Članek je izšel v sobotni prilogi.",
+        "s": "Článek vyšel v sobotní příloze."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-009",
+      "kind": "word",
+      "t": "naslovnica",
+      "s": "titulní strana",
+      "pos": "noun",
+      "g": "f",
+      "forms": "naslovnica, naslovnice",
+      "ex": {
+        "t": "Fotografija požara je bila na vseh naslovnicah.",
+        "s": "Fotka požáru byla na všech titulních stranách."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-010",
+      "kind": "word",
+      "t": "oddaja",
+      "s": "pořad (TV, rozhlasový)",
+      "pos": "noun",
+      "g": "f",
+      "forms": "oddaja, oddaje",
+      "ex": {
+        "t": "Ta oddaja je na sporedu vsak četrtek zvečer.",
+        "s": "Tenhle pořad se vysílá každý čtvrtek večer."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-011",
+      "kind": "word",
+      "t": "spored",
+      "s": "program (vysílání)",
+      "pos": "noun",
+      "g": "m",
+      "forms": "spored, sporeda",
+      "n": "biti na sporedu = být na programu, vysílat se.",
+      "ex": {
+        "t": "Kaj je danes na sporedu?",
+        "s": "Co dnes dávají?"
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-012",
+      "kind": "word",
+      "t": "voditelj",
+      "s": "moderátor",
+      "pos": "noun",
+      "g": "m",
+      "forms": "voditelj, voditelja",
+      "n": "Ženský tvar: voditeljica.",
+      "alt": [
+        "voditeljica"
+      ],
+      "ex": {
+        "t": "Voditeljica je goste pozdravila in začela pogovor.",
+        "s": "Moderátorka pozdravila hosty a začala rozhovor."
+      },
+      "tags": [
+        "media",
+        "people"
+      ]
+    },
+    {
+      "id": "b1-02-013",
+      "kind": "word",
+      "t": "intervju",
+      "s": "rozhovor (s novinářem), interview",
+      "pos": "noun",
+      "g": "m",
+      "forms": "intervju, intervjuja",
+      "ex": {
+        "t": "V intervjuju je povedal, da se bo upokojil.",
+        "s": "V rozhovoru řekl, že odejde do důchodu."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-014",
+      "kind": "word",
+      "t": "objaviti",
+      "s": "zveřejnit, publikovat",
+      "pos": "verb",
+      "forms": "objaviti, objavim",
+      "ex": {
+        "t": "Fotografijo je objavila na spletu brez mojega dovoljenja.",
+        "s": "Fotku zveřejnila na internetu bez mého svolení."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-015",
+      "kind": "word",
+      "t": "objava",
+      "s": "příspěvek (na síti); zveřejnění",
+      "pos": "noun",
+      "g": "f",
+      "forms": "objava, objave",
+      "ex": {
+        "t": "Njegova objava je dobila na tisoče všečkov.",
+        "s": "Jeho příspěvek dostal tisíce lajků."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-016",
+      "kind": "word",
+      "t": "izhajati",
+      "s": "vycházet (o tisku)",
+      "pos": "verb",
+      "forms": "izhajati, izhajam",
+      "n": "Dokonavé: iziti (izide, izšel). Knjiga je izšla lani = Kniha vyšla loni.",
+      "ex": {
+        "t": "Revija izhaja vsak mesec.",
+        "s": "Časopis vychází každý měsíc."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-017",
+      "kind": "word",
+      "t": "poročati",
+      "s": "informovat, podávat zprávu",
+      "pos": "verb",
+      "forms": "poročati, poročam",
+      "n": "Pozor: poročiti se = oženit se, vdát se.",
+      "ex": {
+        "t": "Novinarji poročajo, da je bila cesta zaprta več ur.",
+        "s": "Novináři informují, že silnice byla několik hodin uzavřená."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-018",
+      "kind": "word",
+      "t": "vir",
+      "s": "zdroj; pramen",
+      "pos": "noun",
+      "g": "m",
+      "forms": "vir, vira",
+      "ex": {
+        "t": "Vedno preveri, kdo je vir informacije.",
+        "s": "Vždycky si ověř, kdo je zdrojem informace."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-019",
+      "kind": "phrase",
+      "t": "lažna novica",
+      "s": "falešná zpráva, fake news",
+      "pos": "phrase",
+      "ex": {
+        "t": "Lažne novice se širijo hitreje kot prave.",
+        "s": "Falešné zprávy se šíří rychleji než pravdivé."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-020",
+      "kind": "phrase",
+      "t": "družbeno omrežje",
+      "s": "sociální síť",
+      "pos": "phrase",
+      "ex": {
+        "t": "Na družbenih omrežjih preživi preveč časa.",
+        "s": "Na sociálních sítích tráví příliš mnoho času."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-021",
+      "kind": "word",
+      "t": "širiti",
+      "s": "šířit",
+      "pos": "verb",
+      "forms": "širiti, širim",
+      "n": "širiti se = šířit se.",
+      "ex": {
+        "t": "Prosim, ne širi govoric.",
+        "s": "Prosím tě, nešiř drby."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-022",
+      "kind": "word",
+      "t": "deliti",
+      "s": "sdílet; dělit",
+      "pos": "verb",
+      "forms": "deliti, delim",
+      "ex": {
+        "t": "Članek je delila s prijatelji.",
+        "s": "Článek sdílela s přáteli."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-023",
+      "kind": "word",
+      "t": "povezava",
+      "s": "odkaz (link); spojení",
+      "pos": "noun",
+      "g": "f",
+      "forms": "povezava, povezave",
+      "ex": {
+        "t": "Pošlji mi povezavo do tega članka.",
+        "s": "Pošli mi odkaz na ten článek."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-024",
+      "kind": "word",
+      "t": "govorica",
+      "s": "fáma, drb; řeč",
+      "pos": "noun",
+      "g": "f",
+      "forms": "govorica, govorice",
+      "ex": {
+        "t": "Po vasi so se razširile govorice, da se bosta ločila.",
+        "s": "Po vesnici se rozšířily fámy, že se rozvedou."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-026",
+      "kind": "word",
+      "t": "pristranski",
+      "s": "zaujatý, nevyvážený",
+      "pos": "adj",
+      "forms": "pristranski, pristranska, pristransko",
+      "ex": {
+        "t": "Poročanje o volitvah se mi je zdelo pristransko.",
+        "s": "Zpravodajství o volbách mi přišlo zaujaté."
+      },
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "b1-02-027",
+      "kind": "word",
+      "t": "zanesljiv",
+      "s": "spolehlivý",
+      "pos": "adj",
+      "forms": "zanesljiv, zanesljiva, zanesljivo",
+      "ex": {
+        "t": "To ni zanesljiv vir.",
+        "s": "To není spolehlivý zdroj."
+      },
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "b1-02-028",
+      "kind": "word",
+      "t": "dogajanje",
+      "s": "dění",
+      "pos": "noun",
+      "g": "n",
+      "forms": "dogajanje, dogajanja",
+      "ex": {
+        "t": "Rada spremljam dogajanje v naši občini.",
+        "s": "Ráda sleduju dění v naší obci."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-029",
+      "kind": "word",
+      "t": "spremljati",
+      "s": "sledovat; doprovázet",
+      "pos": "verb",
+      "forms": "spremljati, spremljam",
+      "ex": {
+        "t": "Tekmo smo spremljali po radiu.",
+        "s": "Zápas jsme sledovali v rádiu."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-030",
+      "kind": "word",
+      "t": "napoved",
+      "s": "předpověď; ohlášení",
+      "pos": "noun",
+      "g": "f",
+      "forms": "napoved, napovedi",
+      "ex": {
+        "t": "Vremenska napoved za vikend ni dobra.",
+        "s": "Předpověď počasí na víkend není dobrá."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-031",
+      "kind": "word",
+      "t": "izjava",
+      "s": "prohlášení, výrok",
+      "pos": "noun",
+      "g": "f",
+      "forms": "izjava, izjave",
+      "ex": {
+        "t": "Županja je dala izjavo za medije.",
+        "s": "Starostka poskytla médiím prohlášení."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-032",
+      "kind": "word",
+      "t": "trditi",
+      "s": "tvrdit",
+      "pos": "verb",
+      "forms": "trditi, trdim",
+      "ex": {
+        "t": "Trdi, da o tem ni nič vedel.",
+        "s": "Tvrdí, že o tom nic nevěděl."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-033",
+      "kind": "word",
+      "t": "zanikati",
+      "s": "popřít",
+      "pos": "verb",
+      "forms": "zanikati, zanikam",
+      "ex": {
+        "t": "Podjetje je zanikalo vse obtožbe.",
+        "s": "Firma popřela všechna obvinění."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-034",
+      "kind": "word",
+      "t": "potrditi",
+      "s": "potvrdit",
+      "pos": "verb",
+      "forms": "potrditi, potrdim",
+      "ex": {
+        "t": "Policija je novico potrdila šele zvečer.",
+        "s": "Policie zprávu potvrdila až večer."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-035",
+      "kind": "phrase",
+      "t": "naj bi",
+      "s": "prý, údajně, měl by (podle zpráv)",
+      "pos": "phrase",
+      "n": "Vyjadřuje převzatou, neověřenou informaci.",
+      "ex": {
+        "t": "Dela naj bi trajala dva meseca.",
+        "s": "Práce mají údajně trvat dva měsíce."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-036",
+      "kind": "phrase",
+      "t": "Ali si slišal, da …?",
+      "s": "Slyšel jsi, že …?",
+      "pos": "phrase",
+      "n": "Ženě: Ali si slišala …?",
+      "alt": [
+        "Ali si slišala, da …?"
+      ],
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-037",
+      "kind": "phrase",
+      "t": "Po mojem mnenju …",
+      "s": "Podle mého názoru …",
+      "pos": "phrase",
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "b1-02-038",
+      "kind": "phrase",
+      "t": "Kot poroča …",
+      "s": "Jak informuje …",
+      "pos": "phrase",
+      "ex": {
+        "t": "Kot poroča lokalni časnik, bo knjižnica zaprta do ponedeljka.",
+        "s": "Jak informují místní noviny, knihovna bude zavřená do pondělí."
+      },
+      "tags": [
+        "media"
+      ]
+    },
+    {
+      "id": "b1-02-039",
+      "kind": "phrase",
+      "t": "To ne drži.",
+      "s": "To není pravda.",
+      "pos": "phrase",
+      "tags": [
+        "opinion"
+      ]
+    },
+    {
+      "id": "b1-02-040",
+      "kind": "phrase",
+      "t": "Kje si pa to prebral?",
+      "s": "Kdes to vyčetl?",
+      "pos": "phrase",
+      "n": "Ženě: … prebrala?",
+      "alt": [
+        "Kje si pa to prebrala?"
+      ],
+      "tags": [
+        "media"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b1-02-g1",
+      "title": "Nepřímá řeč (da, naj)",
+      "body": [
+        {
+          "p": "Nepřímá řeč funguje **jako v češtině**: čas se neposouvá, mění se jen osoba. Oznamovací věta se uvozuje spojkou **da** (= česky „že“)."
+        },
+        {
+          "table": [
+            [
+              "přímá řeč",
+              "nepřímá řeč",
+              "česky"
+            ],
+            [
+              "»Utrujena sem.«",
+              "Rekla je, da je utrujena.",
+              "Řekla, že je unavená."
+            ],
+            [
+              "»Jutri bom prišel.«",
+              "Rekel je, da bo jutri prišel.",
+              "Řekl, že zítra přijde."
+            ],
+            [
+              "»Most je bil zaprt.«",
+              "Poročali so, da je bil most zaprt.",
+              "Informovali, že most byl uzavřený."
+            ],
+            [
+              "»Pridite ob osmih!«",
+              "Rekel nam je, naj pridemo ob osmih.",
+              "Řekl nám, ať přijdeme v osm."
+            ]
+          ]
+        },
+        {
+          "p": "**Rozkaz a prosba** se převádějí částicí **naj** + přítomný čas (česky „ať“ nebo „abych“): *Šef mi je rekel, naj pokličem stranko.* = Šéf mi řekl, ať zavolám zákazníkovi / abych zavolal zákazníkovi."
+        },
+        {
+          "p": "Slovinské **že** znamená „už“! Česká spojka „že“ se vždy překládá **da**: *Vem, da si že tukaj.* = Vím, že už jsi tady."
+        },
+        {
+          "ex": [
+            [
+              "V poročilih so rekli, da bo jutri deževalo.",
+              "Ve zprávách říkali, že zítra bude pršet."
+            ],
+            [
+              "Mama mi je napisala, naj kupim mleko.",
+              "Máma mi napsala, ať koupím mléko."
+            ],
+            [
+              "Županja je izjavila, da o tem ne ve ničesar.",
+              "Starostka prohlásila, že o tom nic neví."
+            ]
+          ]
+        },
+        {
+          "tip": "Převzatou, neověřenou informaci („prý“) vyjádříš pomocí **naj bi**: *Most naj bi bil zaprt dva meseca.* = Most má být prý uzavřený dva měsíce."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-02-g1-d1",
+          "kind": "choice",
+          "prompt": "Marko je rekel, ___ bo prišel kasneje.",
+          "cs": "Marko řekl, že přijde později.",
+          "options": [
+            "da",
+            "že",
+            "ki"
+          ],
+          "answer": 0,
+          "explain": "Česká spojka „že“ = slovinsky da. Slovinské že znamená „už“."
+        },
+        {
+          "id": "b1-02-g1-d2",
+          "kind": "choice",
+          "prompt": "Šef mi je rekel, ___ pokličem stranko.",
+          "cs": "Šéf mi řekl, ať zavolám zákazníkovi.",
+          "options": [
+            "naj",
+            "ali",
+            "ker"
+          ],
+          "answer": 0,
+          "explain": "Rozkaz v nepřímé řeči: naj + přítomný čas."
+        },
+        {
+          "id": "b1-02-g1-d3",
+          "kind": "fill",
+          "prompt": "Novinarka je povedala, ___ je bila cesta zaprta.",
+          "cs": "Novinářka řekla, že silnice byla uzavřená.",
+          "answers": [
+            "da"
+          ],
+          "explain": "Oznamovací nepřímá řeč: da."
+        },
+        {
+          "id": "b1-02-g1-d4",
+          "kind": "fill",
+          "prompt": "»Pridite jutri.« → Rekel nam je, ___ pridemo jutri.",
+          "cs": "Řekl nám, ať přijdeme zítra.",
+          "answers": [
+            "naj"
+          ],
+          "explain": "Rozkazovací způsob se v nepřímé řeči mění na naj + přítomný čas."
+        },
+        {
+          "id": "b1-02-g1-d5",
+          "kind": "choice",
+          "prompt": "»Utrujena sem.« → Rekla je, da ___ utrujena.",
+          "cs": "Řekla, že je unavená.",
+          "options": [
+            "je",
+            "sem",
+            "bi"
+          ],
+          "answer": 0,
+          "explain": "Mění se osoba (sem → je), čas zůstává přítomný – jako v češtině."
+        },
+        {
+          "id": "b1-02-g1-d6",
+          "kind": "choice",
+          "prompt": "Dela ___ bi trajala dva meseca.",
+          "cs": "Práce mají prý trvat dva měsíce.",
+          "options": [
+            "naj",
+            "da",
+            "ali"
+          ],
+          "answer": 0,
+          "explain": "Naj bi = prý, údajně (převzatá informace)."
+        },
+        {
+          "id": "b1-02-g1-d7",
+          "kind": "order",
+          "words": [
+            "poročilih",
+            "da",
+            "V",
+            "jutri",
+            "rekli,",
+            "deževalo",
+            "so",
+            "bo"
+          ],
+          "answer": "V poročilih so rekli, da bo jutri deževalo.",
+          "cs": "Ve zprávách říkali, že zítra bude pršet."
+        },
+        {
+          "id": "b1-02-g1-d8",
+          "kind": "order",
+          "words": [
+            "mleko",
+            "napisala,",
+            "kupim",
+            "mi",
+            "Mama",
+            "naj",
+            "je"
+          ],
+          "answer": "Mama mi je napisala, naj kupim mleko.",
+          "cs": "Máma mi napsala, ať koupím mléko."
+        }
+      ]
+    },
+    {
+      "id": "b1-02-g2",
+      "title": "Minulý kondicionál (bi bil naredil)",
+      "body": [
+        {
+          "p": "Běžný kondicionál (**bi** + příčestí na -l) se ve slovinštině používá pro přítomnost i minulost: *Če bi vedela, bi prišla.* = Kdybych to věděla, přišla bych / byla bych přišla. Z kontextu je obvykle jasné, o jakou dobu jde."
+        },
+        {
+          "p": "Když chceš zdůraznit, že jde o minulost, která se už nedá změnit, použij **minulý kondicionál**: **bi + bil/bila/bili + příčestí na -l**. Je to stejná konstrukce jako české „byl bych udělal“ a stejně jako v češtině působí spíš knižně."
+        },
+        {
+          "table": [
+            [
+              "",
+              "slovinsky",
+              "česky"
+            ],
+            [
+              "přítomný",
+              "Če bi imela čas, bi prišla.",
+              "Kdybych měla čas, přišla bych."
+            ],
+            [
+              "minulý",
+              "Če bi bila imela čas, bi bila prišla.",
+              "Kdybych byla měla čas, byla bych přišla."
+            ],
+            [
+              "běžná řeč",
+              "Če bi včeraj imela čas, bi prišla.",
+              "Kdybych včera měla čas, přišla bych."
+            ]
+          ]
+        },
+        {
+          "p": "Slovo **bi** je stejné pro všechny osoby (jaz bi, ti bi, mi bi …) – na rozdíl od českého bych, bys, bychom. Zápor: **ne bi** (Ne bi šla = Nešla bych)."
+        },
+        {
+          "ex": [
+            [
+              "Če bi brala novice, bi vedela za stavko.",
+              "Kdybych četla zprávy, věděla bych o stávce."
+            ],
+            [
+              "Rad bi bil prišel, pa nisem mogel.",
+              "Rád bych byl přišel, ale nemohl jsem."
+            ],
+            [
+              "Brez tvoje pomoči tega ne bi zmogla.",
+              "Bez tvé pomoci bych to nezvládla."
+            ],
+            [
+              "Lahko bi nas bili obvestili prej.",
+              "Mohli nás informovat dřív."
+            ]
+          ]
+        },
+        {
+          "tip": "V hovorové řeči skoro vždy uslyšíš jen jednoduché *bi naredil*. Minulý kondicionál stačí rozpoznat v textu; sám ho používej hlavně tam, kde chceš jasně říct „ale už se to nestalo“."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-02-g2-d1",
+          "kind": "choice",
+          "prompt": "Če bi ___ novice, bi vedela za stavko.",
+          "cs": "Kdybych četla zprávy, věděla bych o stávce.",
+          "options": [
+            "brala",
+            "brati",
+            "berem"
+          ],
+          "answer": 0,
+          "explain": "Kondicionál: bi + příčestí na -l (brala)."
+        },
+        {
+          "id": "b1-02-g2-d2",
+          "kind": "choice",
+          "prompt": "Če bi bil vedel, ___ bil prišel prej.",
+          "cs": "Kdybych byl věděl, byl bych přišel dřív.",
+          "options": [
+            "bi",
+            "bom",
+            "sem"
+          ],
+          "answer": 0,
+          "explain": "Minulý kondicionál: bi + bil + příčestí. Bi je stejné ve všech osobách."
+        },
+        {
+          "id": "b1-02-g2-d3",
+          "kind": "fill",
+          "prompt": "Če bi ___ prej, ne bi zamudili vlaka. (iti)",
+          "cs": "Kdybychom šli dřív, nezmeškali bychom vlak.",
+          "answers": [
+            "šli"
+          ],
+          "explain": "Příčestí od iti: šel, šla, šli → bi šli."
+        },
+        {
+          "id": "b1-02-g2-d4",
+          "kind": "fill",
+          "prompt": "Brez tvoje pomoči tega ne ___ zmogla.",
+          "cs": "Bez tvé pomoci bych to nezvládla.",
+          "answers": [
+            "bi"
+          ],
+          "explain": "Zápor kondicionálu: ne bi + příčestí."
+        },
+        {
+          "id": "b1-02-g2-d5",
+          "kind": "choice",
+          "prompt": "Če ne bi deževalo, ___ šli na izlet.",
+          "cs": "Kdyby nepršelo, šli bychom na výlet.",
+          "options": [
+            "bi",
+            "bomo",
+            "smo"
+          ],
+          "answer": 0,
+          "explain": "Obě části podmínkového souvětí mají bi."
+        },
+        {
+          "id": "b1-02-g2-d6",
+          "kind": "choice",
+          "prompt": "Lahko bi nas ___ obvestili prej.",
+          "cs": "Mohli nás informovat dřív.",
+          "options": [
+            "bili",
+            "bila",
+            "bil"
+          ],
+          "answer": 0,
+          "explain": "Podmět je v množném čísle (oni) → bi bili obvestili."
+        },
+        {
+          "id": "b1-02-g2-d7",
+          "kind": "order",
+          "words": [
+            "bi",
+            "Če",
+            "povedala",
+            "bi",
+            "ti",
+            "vedela,"
+          ],
+          "answer": "Če bi vedela, bi ti povedala.",
+          "cs": "Kdybych to věděla, řekla bych ti to."
+        },
+        {
+          "id": "b1-02-g2-d8",
+          "kind": "order",
+          "words": [
+            "nisem",
+            "pa",
+            "bi",
+            "Rad",
+            "prišel,",
+            "bil",
+            "mogel"
+          ],
+          "answer": "Rad bi bil prišel, pa nisem mogel.",
+          "cs": "Rád bych byl přišel, ale nemohl jsem."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "b1-02-r1",
+      "title": "Stari most bo dva meseca zaprt",
+      "text": "Občina je v ponedeljek sporočila, da bo stari most čez reko od 1. aprila zaprt za ves promet. Most je bil zgrajen pred več kot petdesetimi leti in je v slabem stanju. Kot so povedali na občini, ga bodo temeljito prenovili, dela pa naj bi trajala dva meseca.\n\nŽupan je na novinarski konferenci izjavil, da se zaveda, kako pomemben je most za domačine. »Če bi z obnovo še čakali, bi bil most čez nekaj let lahko nevaren,« je dejal. Dodal je, da bo občina v tem času organizirala brezplačen avtobusni prevoz do šole in zdravstvenega doma.\n\nKrajani so novico sprejeli mešano. Gospa Marija, ki ima ob mostu majhno trgovino, nam je povedala, da jo skrbi, ker bo imela manj strank. »Lahko bi nas bili obvestili prej,« je rekla. Učitelj Andrej pa je dejal, da je obnova nujna in da so ljudje nanjo čakali že dolgo.\n\nNa družbenih omrežjih so se medtem razširile govorice, da bo most zaprt celo leto. Občina je to zanikala in prebivalce pozvala, naj informacije preverjajo na njeni spletni strani.\n\nVeč o obnovi boste lahko prebrali v naši naslednji številki.",
+      "glossary": [
+        {
+          "t": "temeljito",
+          "s": "důkladně"
+        },
+        {
+          "t": "zavedati se",
+          "s": "uvědomovat si"
+        },
+        {
+          "t": "obnova",
+          "s": "obnova, oprava"
+        },
+        {
+          "t": "krajan",
+          "s": "místní obyvatel"
+        },
+        {
+          "t": "stranka",
+          "s": "zákazník, klient"
+        },
+        {
+          "t": "pozvati",
+          "s": "vyzvat"
+        },
+        {
+          "t": "številka",
+          "s": "číslo (vydání novin)"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Zakaj bo most zaprt?",
+          "options": [
+            "Ker ga bodo prenovili",
+            "Ker so zgradili novega",
+            "Zaradi poplave"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Koliko časa naj bi trajala dela?",
+          "options": [
+            "Dva tedna",
+            "Dva meseca",
+            "Eno leto"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kaj skrbi gospo Marijo?",
+          "options": [
+            "Da bo imela manj strank",
+            "Da bo most nevaren",
+            "Da ne bo avtobusa"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kaj je občina zanikala?",
+          "options": [
+            "Da bo prevoz brezplačen",
+            "Da bo most zaprt celo leto",
+            "Da je most star"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Obec v pondělí oznámila, že starý most přes řeku bude od 1. dubna uzavřen pro veškerou dopravu. Most byl postaven před více než padesáti lety a je ve špatném stavu. Jak na obci řekli, důkladně ho zrenovují a práce mají údajně trvat dva měsíce.\n\nStarosta na tiskové konferenci prohlásil, že si uvědomuje, jak důležitý je most pro místní. „Kdybychom s opravou ještě čekali, mohl by být most za pár let nebezpečný,“ řekl. Dodal, že obec v té době zajistí bezplatnou autobusovou dopravu do školy a do zdravotního střediska.\n\nObyvatelé přijali zprávu se smíšenými pocity. Paní Marija, která má u mostu malý obchod, nám řekla, že má obavy, protože bude mít méně zákazníků. „Mohli nás informovat dřív,“ řekla. Učitel Andrej naopak prohlásil, že oprava je nutná a že lidé na ni čekali už dlouho.\n\nNa sociálních sítích se mezitím rozšířily fámy, že most bude uzavřený celý rok. Obec to popřela a vyzvala obyvatele, ať si informace ověřují na jejích webových stránkách.\n\nVíce o opravě si budete moci přečíst v našem příštím čísle."
+    },
+    {
+      "id": "b1-02-r2",
+      "title": "Si slišal?",
+      "text": "A: Si slišal, da bodo zaprli mestno knjižnico?\nB: Res? Kje si pa to prebrala?\nA: Sestra mi je poslala povezavo. Članek je delilo že na stotine ljudi.\nB: Kdo ga je napisal? Ali je naveden vir?\nA: Hm, ne vem. Piše samo, da je to povedal nekdo z občine.\nB: Vidiš, to je sumljivo. Včeraj sem gledal poročila in o tem niso rekli ničesar. Tudi v lokalnem časniku ni bilo nobene novice.\nA: Mogoče pa še ne vedo.\nB: Mogoče. Ampak lažne novice se včasih širijo hitreje kot prave. Lani je nekdo objavil, da bo zaradi snega zaprta avtocesta, in pol mesta je ostalo doma.\nA: Tega se spomnim! Šef mi je takrat napisal, naj pridem v službo z vlakom, potem pa je bila cesta čisto prevozna.\nB: No, zato vedno preverim, ali je novico objavil tudi kakšen zanesljiv medij.\nA: Prav imaš. Če bi to naredila prej, ne bi bila po nepotrebnem razburjena. Kar bom poklicala knjižnico in vprašala.\nB: Dobra ideja. In potem mi povej, kaj so ti rekli.\nA: Prav. Pa še nekaj: kje ti najraje spremljaš novice?\nB: Zjutraj poslušam radio, zvečer pa pogledam poročila.",
+      "glossary": [
+        {
+          "t": "naveden",
+          "s": "uvedený"
+        },
+        {
+          "t": "sumljiv",
+          "s": "podezřelý"
+        },
+        {
+          "t": "prevozen",
+          "s": "sjízdný"
+        },
+        {
+          "t": "po nepotrebnem",
+          "s": "zbytečně"
+        },
+        {
+          "t": "razburjen",
+          "s": "rozrušený"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kaj je slišala A?",
+          "options": [
+            "Da bodo zaprli knjižnico",
+            "Da bodo odprli novo knjižnico",
+            "Da bo zaprta avtocesta"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Zakaj se B zdi novica sumljiva?",
+          "options": [
+            "Ker ni naveden vir",
+            "Ker jo je poslala sestra",
+            "Ker je predolga"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kaj se je zgodilo lani?",
+          "options": [
+            "Avtocesta je bila res zaprta",
+            "Zaradi lažne novice so ljudje ostali doma",
+            "Knjižnica je bila zaprta"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kaj bo naredila A?",
+          "options": [
+            "Delila bo članek",
+            "Poklicala bo knjižnico",
+            "Pisala bo novinarju"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "A: Slyšel jsi, že zavřou městskou knihovnu?\nB: Vážně? Kdes to vyčetla?\nA: Ségra mi poslala odkaz. Článek už sdílely stovky lidí.\nB: Kdo ho napsal? Je uvedený zdroj?\nA: Hm, nevím. Píše se tam jen, že to řekl někdo z obce.\nB: Vidíš, to je podezřelé. Včera jsem se díval na zprávy a nic o tom neříkali. Ani v místních novinách nebyla žádná zpráva.\nA: Možná to ještě nevědí.\nB: Možná. Ale falešné zprávy se někdy šíří rychleji než pravdivé. Loni někdo zveřejnil, že kvůli sněhu bude uzavřená dálnice, a půlka města zůstala doma.\nA: Na to si vzpomínám! Šéf mi tehdy napsal, ať přijedu do práce vlakem, a pak byla silnice úplně sjízdná.\nB: No, proto si vždycky ověřím, jestli zprávu zveřejnilo i nějaké spolehlivé médium.\nA: Máš pravdu. Kdybych to udělala dřív, nebyla bych zbytečně rozrušená. Prostě zavolám do knihovny a zeptám se.\nB: Dobrý nápad. A pak mi řekni, co ti řekli.\nA: Dobře. A ještě něco: kde ty nejradši sleduješ zprávy?\nB: Ráno poslouchám rádio a večer se podívám na zprávy."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "b1-02-s1",
+      "task": "Převyprávěj zprávu, kterou jsi v poslední době slyšel(a) nebo četl(a). Použij nepřímou řeč (da, naj, naj bi). (5–6 vět)",
+      "useful": [
+        "V poročilih so rekli, da …",
+        "Kot poroča …",
+        "Županja je izjavila, da …",
+        "… naj bi …",
+        "Ljudi so pozvali, naj …"
+      ],
+      "model": "Včeraj sem v poročilih slišala, da bo v Kranju nov kolesarski most. Kot poroča lokalni časnik, naj bi gradnja trajala eno leto. Županja je izjavila, da bo most varnejši za otroke. Nekateri krajani pa pravijo, da je predrag. Ljudi so pozvali, naj na občino pošljejo svoje predloge."
+    },
+    {
+      "id": "b1-02-s2",
+      "task": "Vzpomeň si na situaci, kdy jsi něco udělal(a) jinak, než jsi měl(a). Co bys byl(a) udělal(a) jinak a co by se stalo? (4–6 vět)",
+      "useful": [
+        "Če bi vedel/vedela …",
+        "… bi bil/bila …",
+        "Lahko bi …",
+        "Raje bi …",
+        "Ne bi …"
+      ],
+      "model": "Lani sem kupila rabljen avto, ne da bi ga prej pokazala mehaniku. Če bi bila bolj previdna, bi ga dala pregledati. Čez dva meseca se je pokvaril motor. Lahko bi prihranila veliko denarja. Danes bi ravnala drugače."
+    },
+    {
+      "id": "b1-02-s3",
+      "task": "Odkud bereš nebo posloucháš zprávy? Jak poznáš falešnou zprávu? Vyjádři svůj názor. (5–7 vět)",
+      "useful": [
+        "Novice najraje spremljam …",
+        "Po mojem mnenju …",
+        "Vedno preverim vir.",
+        "Ne zaupam …",
+        "Če članek nima vira, …"
+      ],
+      "model": "Novice najraje spremljam po radiu, ko se zjutraj vozim v službo. Zvečer včasih pogledam še poročila. Po mojem mnenju je na družbenih omrežjih preveč lažnih novic. Zato vedno preverim, kdo je članek napisal in ali je naveden vir. Če iste novice ne najdem v nobenem zanesljivem mediju, je ne delim."
+    }
+  ]
+}

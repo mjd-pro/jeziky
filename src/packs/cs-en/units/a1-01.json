@@ -1,0 +1,1162 @@
+{
+  "id": "a1-01",
+  "level": "A1",
+  "order": 1,
+  "title": {
+    "t": "Greetings and introductions",
+    "s": "Pozdravy a představení"
+  },
+  "intro": "V první lekci se naučíš pozdravit, představit se a říct, odkud jsi. Ukážeme si také sloveso to be (být) a proč angličtina nikdy nevynechává podmět – na rozdíl od češtiny.",
+  "items": [
+    {
+      "id": "a1-01-001",
+      "kind": "word",
+      "t": "hello",
+      "s": "ahoj, dobrý den",
+      "pos": "interj",
+      "n": "Univerzální pozdrav – neformální i zdvořilý, kdykoli během dne.",
+      "ex": {
+        "t": "Hello, Mrs Smith!",
+        "s": "Dobrý den, paní Smithová!"
+      },
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-002",
+      "kind": "word",
+      "t": "hi",
+      "s": "ahoj, čau",
+      "pos": "interj",
+      "n": "Neformální pozdrav jen při setkání, ne při loučení.",
+      "ex": {
+        "t": "Hi, Tom! How are you?",
+        "s": "Ahoj, Tome! Jak se máš?"
+      },
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-003",
+      "kind": "phrase",
+      "t": "good morning",
+      "s": "dobré ráno, dobrý den (dopoledne)",
+      "pos": "phrase",
+      "n": "Do poledne. Angličtina nemá jedno „dobrý den“ – pozdrav se řídí denní dobou, nebo stačí hello.",
+      "ex": {
+        "t": "Good morning, everyone!",
+        "s": "Dobré ráno všem!"
+      },
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-004",
+      "kind": "phrase",
+      "t": "good afternoon",
+      "s": "dobré odpoledne, dobrý den (odpoledne)",
+      "pos": "phrase",
+      "n": "Od poledne zhruba do šesti večer; spíše zdvořilé.",
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-005",
+      "kind": "phrase",
+      "t": "good evening",
+      "s": "dobrý večer",
+      "pos": "phrase",
+      "ex": {
+        "t": "Good evening, Mr Brown.",
+        "s": "Dobrý večer, pane Browne."
+      },
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-006",
+      "kind": "word",
+      "t": "goodbye",
+      "s": "na shledanou",
+      "pos": "interj",
+      "ex": {
+        "t": "Goodbye and thank you!",
+        "s": "Na shledanou a děkuji!"
+      },
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-007",
+      "kind": "word",
+      "t": "bye",
+      "s": "ahoj, čau (při loučení)",
+      "pos": "interj",
+      "n": "Neformální rozloučení, často i Bye-bye.",
+      "ex": {
+        "t": "Bye, Jana! See you!",
+        "s": "Ahoj, Jano! Uvidíme se!"
+      },
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-008",
+      "kind": "phrase",
+      "t": "See you later.",
+      "s": "Uvidíme se (později)., Zatím ahoj.",
+      "pos": "phrase",
+      "alt": [
+        "See you!",
+        "See you soon."
+      ],
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-009",
+      "kind": "phrase",
+      "t": "good night",
+      "s": "dobrou noc",
+      "pos": "phrase",
+      "n": "Jen při loučení večer nebo před spaním. Jako pozdrav večer použij good evening.",
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-010",
+      "kind": "phrase",
+      "t": "thank you",
+      "s": "děkuji, díky",
+      "pos": "phrase",
+      "alt": [
+        "thanks"
+      ],
+      "n": "Thanks je neformálnější. Thank you very much = moc děkuji.",
+      "ex": {
+        "t": "Thank you for your help.",
+        "s": "Děkuji za pomoc."
+      },
+      "tags": [
+        "courtesy"
+      ]
+    },
+    {
+      "id": "a1-01-011",
+      "kind": "word",
+      "t": "please",
+      "s": "prosím (při žádosti)",
+      "pos": "adv",
+      "n": "Na rozdíl od českého prosím jen při žádosti. Na poděkování odpovíš You're welcome, a když něco nezaslechneš, řekneš Sorry? nebo Pardon?",
+      "ex": {
+        "t": "A coffee, please.",
+        "s": "Kávu, prosím."
+      },
+      "tags": [
+        "courtesy"
+      ]
+    },
+    {
+      "id": "a1-01-012",
+      "kind": "phrase",
+      "t": "You're welcome.",
+      "s": "Není zač., Prosím. (odpověď na poděkování)",
+      "pos": "phrase",
+      "alt": [
+        "You are welcome.",
+        "No problem."
+      ],
+      "tags": [
+        "courtesy"
+      ]
+    },
+    {
+      "id": "a1-01-013",
+      "kind": "word",
+      "t": "sorry",
+      "s": "promiň, promiňte; prosím? (když jsi nerozuměl)",
+      "pos": "interj",
+      "n": "Omluva, ale také otázka, když jsi něco nezaslechl: Sorry?",
+      "ex": {
+        "t": "Sorry, I'm late.",
+        "s": "Promiň, jdu pozdě."
+      },
+      "tags": [
+        "courtesy"
+      ]
+    },
+    {
+      "id": "a1-01-014",
+      "kind": "phrase",
+      "t": "excuse me",
+      "s": "promiňte (když někoho oslovuješ)",
+      "pos": "phrase",
+      "n": "Když chceš upoutat pozornost nebo projít. Za chybu se omlouváš slovem sorry.",
+      "ex": {
+        "t": "Excuse me, where is the station?",
+        "s": "Promiňte, kde je nádraží?"
+      },
+      "tags": [
+        "courtesy"
+      ]
+    },
+    {
+      "id": "a1-01-015",
+      "kind": "word",
+      "t": "name",
+      "s": "jméno",
+      "pos": "noun",
+      "ex": {
+        "t": "My name is Petr Novák.",
+        "s": "Jmenuji se Petr Novák."
+      },
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-016",
+      "kind": "word",
+      "t": "first name",
+      "s": "křestní jméno",
+      "pos": "noun",
+      "alt": [
+        "given name"
+      ],
+      "ex": {
+        "t": "My first name is Jana.",
+        "s": "Moje křestní jméno je Jana."
+      },
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-017",
+      "kind": "word",
+      "t": "surname",
+      "s": "příjmení",
+      "pos": "noun",
+      "alt": [
+        "last name",
+        "family name"
+      ],
+      "n": "Ve formulářích často last name nebo family name.",
+      "ex": {
+        "t": "What's your surname, please?",
+        "s": "Jaké je vaše příjmení, prosím?"
+      },
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-018",
+      "kind": "phrase",
+      "t": "What's your name?",
+      "s": "Jak se jmenuješ?, Jak se jmenujete?",
+      "pos": "phrase",
+      "alt": [
+        "What is your name?"
+      ],
+      "n": "Angličtina nerozlišuje tykání a vykání: you = ty i vy.",
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-019",
+      "kind": "phrase",
+      "t": "My name's Jana.",
+      "s": "Jmenuji se Jana.",
+      "pos": "phrase",
+      "alt": [
+        "My name is Jana.",
+        "I'm Jana.",
+        "I am Jana."
+      ],
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-020",
+      "kind": "phrase",
+      "t": "Nice to meet you.",
+      "s": "Těší mě.",
+      "pos": "phrase",
+      "alt": [
+        "Pleased to meet you."
+      ],
+      "n": "Odpověď: Nice to meet you too.",
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-021",
+      "kind": "phrase",
+      "t": "How are you?",
+      "s": "Jak se máš?, Jak se máte?",
+      "pos": "phrase",
+      "n": "Často jen zdvořilý pozdrav; nikdo nečeká dlouhou odpověď.",
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-022",
+      "kind": "phrase",
+      "t": "I'm fine, thanks. And you?",
+      "s": "Dobře, díky. A ty?",
+      "pos": "phrase",
+      "alt": [
+        "I'm fine, thank you. And you?",
+        "Fine, thanks. And you?",
+        "I am fine, thanks. And you?"
+      ],
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-023",
+      "kind": "phrase",
+      "t": "Where are you from?",
+      "s": "Odkud jsi?, Odkud jste?",
+      "pos": "phrase",
+      "n": "Předložka from stojí na konci otázky.",
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-024",
+      "kind": "phrase",
+      "t": "I'm from the Czech Republic.",
+      "s": "Jsem z Česka.",
+      "pos": "phrase",
+      "alt": [
+        "I'm from Czechia.",
+        "I am from the Czech Republic."
+      ],
+      "n": "Krátký název Czechia existuje, ale v běžné řeči se častěji říká the Czech Republic – se členem the.",
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-025",
+      "kind": "phrase",
+      "t": "I live in London.",
+      "s": "Bydlím v Londýně.",
+      "pos": "phrase",
+      "alt": [
+        "I live in London"
+      ],
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-026",
+      "kind": "word",
+      "t": "Czech",
+      "s": "český; Čech, Češka; čeština",
+      "pos": "adj",
+      "n": "Jedno slovo pro národnost, přídavné jméno i jazyk – vždy s velkým písmenem.",
+      "ex": {
+        "t": "I'm Czech. I speak Czech.",
+        "s": "Jsem Čech. Mluvím česky."
+      },
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-027",
+      "kind": "word",
+      "t": "English",
+      "s": "anglický; angličtina",
+      "pos": "adj",
+      "n": "Velké písmeno i u přídavného jména. English = anglický, ne britský: Skot není English, ale British.",
+      "ex": {
+        "t": "My English is not very good.",
+        "s": "Moje angličtina není moc dobrá."
+      },
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-028",
+      "kind": "word",
+      "t": "British",
+      "s": "britský; Brit, Britka",
+      "pos": "adj",
+      "ex": {
+        "t": "Is she British? – Yes, she's Scottish.",
+        "s": "Je Britka? – Ano, je Skotka."
+      },
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-029",
+      "kind": "word",
+      "t": "England",
+      "s": "Anglie",
+      "pos": "noun",
+      "n": "Anglie je jen část Spojeného království (vedle Skotska, Walesu a Severního Irska).",
+      "ex": {
+        "t": "Manchester is in England.",
+        "s": "Manchester je v Anglii."
+      },
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-030",
+      "kind": "word",
+      "t": "the UK",
+      "s": "Spojené království, Velká Británie",
+      "pos": "noun",
+      "alt": [
+        "UK",
+        "the United Kingdom",
+        "Britain"
+      ],
+      "ex": {
+        "t": "I live in the UK.",
+        "s": "Žiju ve Spojeném království."
+      },
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-031",
+      "kind": "word",
+      "t": "Scotland",
+      "s": "Skotsko",
+      "pos": "noun",
+      "ex": {
+        "t": "Edinburgh is in Scotland.",
+        "s": "Edinburgh je ve Skotsku."
+      },
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-032",
+      "kind": "word",
+      "t": "language",
+      "s": "jazyk (řeč)",
+      "pos": "noun",
+      "n": "Jazyk v ústech je tongue.",
+      "ex": {
+        "t": "I speak three languages.",
+        "s": "Mluvím třemi jazyky."
+      },
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-033",
+      "kind": "word",
+      "t": "speak",
+      "s": "mluvit (jazykem)",
+      "pos": "verb",
+      "forms": "speak, spoke, spoken",
+      "n": "Mluvit anglicky = speak English (bez -ly).",
+      "ex": {
+        "t": "I speak Czech and a little English.",
+        "s": "Mluvím česky a trochu anglicky."
+      },
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-034",
+      "kind": "word",
+      "t": "understand",
+      "s": "rozumět",
+      "pos": "verb",
+      "forms": "understand, understood, understood",
+      "ex": {
+        "t": "I understand a little.",
+        "s": "Trochu rozumím."
+      },
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-035",
+      "kind": "phrase",
+      "t": "I don't understand.",
+      "s": "Nerozumím.",
+      "pos": "phrase",
+      "alt": [
+        "I do not understand.",
+        "Sorry, I don't understand."
+      ],
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-036",
+      "kind": "word",
+      "t": "slowly",
+      "s": "pomalu",
+      "pos": "adv",
+      "ex": {
+        "t": "Please speak slowly.",
+        "s": "Mluvte prosím pomalu."
+      },
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-037",
+      "kind": "phrase",
+      "t": "Can you say that again, please?",
+      "s": "Můžete to prosím zopakovat?",
+      "pos": "phrase",
+      "alt": [
+        "Could you say that again, please?",
+        "Can you repeat that, please?"
+      ],
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-038",
+      "kind": "word",
+      "t": "Mr",
+      "s": "pan",
+      "pos": "noun",
+      "n": "Jen s příjmením: Mr Smith. V britské angličtině bez tečky.",
+      "ex": {
+        "t": "Good morning, Mr Smith.",
+        "s": "Dobré ráno, pane Smithi."
+      },
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-039",
+      "kind": "word",
+      "t": "Mrs",
+      "s": "paní (vdaná)",
+      "pos": "noun",
+      "n": "Vyslovuje se [ˈmɪsɪz]. Neutrální Ms [məz] nic neříká o rodinném stavu – když nevíš, použij Ms.",
+      "ex": {
+        "t": "This is Mrs Brown.",
+        "s": "To je paní Brownová."
+      },
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-040",
+      "kind": "word",
+      "t": "yes",
+      "s": "ano",
+      "pos": "part",
+      "ex": {
+        "t": "Are you Jana? – Yes, I am.",
+        "s": "Ty jsi Jana? – Ano."
+      },
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-041",
+      "kind": "word",
+      "t": "no",
+      "s": "ne",
+      "pos": "part",
+      "ex": {
+        "t": "Are you English? – No, I'm not.",
+        "s": "Jsi Angličan? – Ne, nejsem."
+      },
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-042",
+      "kind": "word",
+      "t": "too",
+      "s": "také, taky",
+      "pos": "adv",
+      "n": "Stojí na konci věty.",
+      "ex": {
+        "t": "I'm a student too.",
+        "s": "Já jsem taky student."
+      },
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-043",
+      "kind": "word",
+      "t": "nice",
+      "s": "milý, hezký, sympatický",
+      "pos": "adj",
+      "n": "Pozor: sympatický člověk je nice, ne sympathetic – to znamená soucitný.",
+      "ex": {
+        "t": "Your neighbour is very nice.",
+        "s": "Tvoje sousedka je moc milá."
+      },
+      "tags": [
+        "greeting"
+      ]
+    },
+    {
+      "id": "a1-01-044",
+      "kind": "word",
+      "t": "welcome",
+      "s": "vítejte",
+      "pos": "interj",
+      "ex": {
+        "t": "Welcome to Scotland!",
+        "s": "Vítejte ve Skotsku!"
+      },
+      "tags": [
+        "greeting"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a1-01-g1",
+      "title": "Sloveso to be (být): am / is / are, zápor a otázky",
+      "body": [
+        {
+          "p": "Sloveso **to be** má v přítomném čase jen tři tvary: **am, is, are**. V mluvené řeči se skoro vždy zkracují: I'm, you're, he's, it's, we're, they're."
+        },
+        {
+          "table": [
+            [
+              "",
+              "kladně",
+              "zápor",
+              "otázka"
+            ],
+            [
+              "I",
+              "I am (I'm)",
+              "I'm not",
+              "Am I …?"
+            ],
+            [
+              "you",
+              "you are (you're)",
+              "you aren't",
+              "Are you …?"
+            ],
+            [
+              "he / she / it",
+              "is (he's, she's, it's)",
+              "isn't",
+              "Is he / she / it …?"
+            ],
+            [
+              "we / they",
+              "are (we're, they're)",
+              "aren't",
+              "Are we / they …?"
+            ]
+          ]
+        },
+        {
+          "p": "**Zápor** tvoříme slůvkem **not** za slovesem (isn't, aren't; u I jen I'm not). **Otázka** vzniká tím, že sloveso přeskočí před podmět: You are Czech. → **Are you** Czech?"
+        },
+        {
+          "p": "Na otázku se odpovídá **krátkou odpovědí**: Yes, I am. / No, I'm not. – Yes, she is. / No, she isn't. V kladné krátké odpovědi se **nezkracuje**: Yes, I am (ne Yes, I'm)."
+        },
+        {
+          "ex": [
+            [
+              "I'm from Brno.",
+              "Jsem z Brna."
+            ],
+            [
+              "She isn't English. She's Irish.",
+              "Není Angličanka. Je Irka."
+            ],
+            [
+              "Are you a student? – Yes, I am.",
+              "Jsi student? – Ano."
+            ]
+          ]
+        },
+        {
+          "tip": "Na rozdíl od češtiny se v otázce mění pořadí slov, nestačí jen intonace: Are you Czech? (ne You are Czech?). A odpověď jen „Yes.“ zní stroze – přidej Yes, I am."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-01-g1-d1",
+          "kind": "choice",
+          "prompt": "I ___ from Brno.",
+          "cs": "Jsem z Brna.",
+          "options": [
+            "am",
+            "is",
+            "are"
+          ],
+          "answer": 0,
+          "explain": "S I vždy am (zkráceně I'm)."
+        },
+        {
+          "id": "a1-01-g1-d2",
+          "kind": "fill",
+          "prompt": "She ___ a teacher.",
+          "cs": "Je učitelka.",
+          "answers": [
+            "is",
+            "'s"
+          ],
+          "explain": "He / she / it → is."
+        },
+        {
+          "id": "a1-01-g1-d3",
+          "kind": "choice",
+          "prompt": "___ you Czech?",
+          "cs": "Jsi Čech?",
+          "options": [
+            "Is",
+            "Are",
+            "Am"
+          ],
+          "answer": 1,
+          "explain": "Otázka: sloveso jde před podmět – Are you …?"
+        },
+        {
+          "id": "a1-01-g1-d4",
+          "kind": "fill",
+          "prompt": "We ___ from England. We're from Scotland.",
+          "cs": "Nejsme z Anglie. Jsme ze Skotska.",
+          "answers": [
+            "aren't",
+            "are not"
+          ],
+          "explain": "Zápor od are: aren't (are not)."
+        },
+        {
+          "id": "a1-01-g1-d5",
+          "kind": "choice",
+          "prompt": "Is Tom at home? – No, he ___.",
+          "cs": "Je Tom doma? – Ne, není.",
+          "options": [
+            "isn't",
+            "not",
+            "aren't"
+          ],
+          "answer": 0,
+          "explain": "Krátká záporná odpověď: No, he isn't."
+        },
+        {
+          "id": "a1-01-g1-d6",
+          "kind": "choice",
+          "prompt": "Are you a student? – Yes, I ___.",
+          "cs": "Jsi student? – Ano.",
+          "options": [
+            "am",
+            "'m",
+            "are"
+          ],
+          "answer": 0,
+          "explain": "V kladné krátké odpovědi se nezkracuje: Yes, I am."
+        },
+        {
+          "id": "a1-01-g1-d7",
+          "kind": "order",
+          "words": [
+            "from",
+            "are",
+            "Where",
+            "you"
+          ],
+          "answer": "Where are you from?",
+          "cs": "Odkud jsi?"
+        },
+        {
+          "id": "a1-01-g1-d8",
+          "kind": "order",
+          "words": [
+            "from",
+            "am",
+            "I",
+            "not",
+            "London"
+          ],
+          "answer": "I am not from London.",
+          "cs": "Nejsem z Londýna."
+        }
+      ]
+    },
+    {
+      "id": "a1-01-g2",
+      "title": "Osobní zájmena a členy a / an",
+      "body": [
+        {
+          "p": "V češtině podmět často vynecháváme („Jsem z Prahy.“). V angličtině **podmět musí být vždy**: **I'm** from Prague. Proto potřebuješ osobní zájmena:"
+        },
+        {
+          "table": [
+            [
+              "angličtina",
+              "čeština"
+            ],
+            [
+              "I",
+              "já (vždy velké I)"
+            ],
+            [
+              "you",
+              "ty, vy (jedno slovo)"
+            ],
+            [
+              "he",
+              "on (o muži)"
+            ],
+            [
+              "she",
+              "ona (o ženě)"
+            ],
+            [
+              "it",
+              "ono, on, ona (o věcech, místech, zvířatech)"
+            ],
+            [
+              "we",
+              "my"
+            ],
+            [
+              "they",
+              "oni, ony, ona"
+            ]
+          ]
+        },
+        {
+          "p": "Věci mají v angličtině rod jen jeden: **it**. Stůl, kniha i město jsou it. Česky „je to …“ = **it's …**"
+        },
+        {
+          "p": "Před podstatné jméno v jednotném čísle, když o věci mluvíme poprvé nebo říkáme, co to je, dáváme člen **a** (před samohláskovou hláskou **an**). Čeština člen nemá, proto ho Češi často vynechávají – hlavně u povolání: Jsem učitelka. = **I'm a teacher.**"
+        },
+        {
+          "p": "Rozhoduje **výslovnost**, ne písmeno: **an** engineer, **an** hour (h se nečte), ale **a** university [juː-], **a** European city."
+        },
+        {
+          "ex": [
+            [
+              "Petr is from Prague. He's Czech.",
+              "Petr je z Prahy. Je Čech."
+            ],
+            [
+              "Where is the hotel? – It's in King Street.",
+              "Kde je hotel? – Je v King Street."
+            ],
+            [
+              "She's an English teacher.",
+              "Je učitelka angličtiny."
+            ]
+          ]
+        },
+        {
+          "tip": "Na rozdíl od češtiny: žádná věta bez podmětu a žádné povolání bez členu. „Is teacher.“ je chyba – správně She's a teacher."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a1-01-g2-d1",
+          "kind": "choice",
+          "prompt": "Petr is from Prague. ___ is Czech.",
+          "cs": "Petr je z Prahy. Je Čech.",
+          "options": [
+            "He",
+            "She",
+            "It"
+          ],
+          "answer": 0,
+          "explain": "O muži: he."
+        },
+        {
+          "id": "a1-01-g2-d2",
+          "kind": "choice",
+          "prompt": "This is Anna. ___ is my friend.",
+          "cs": "To je Anna. Je to moje kamarádka.",
+          "options": [
+            "He",
+            "She",
+            "It"
+          ],
+          "answer": 1,
+          "explain": "O ženě: she."
+        },
+        {
+          "id": "a1-01-g2-d3",
+          "kind": "choice",
+          "prompt": "Where's the hotel? – ___ is in King Street.",
+          "cs": "Kde je hotel? – Je v King Street.",
+          "options": [
+            "He",
+            "It",
+            "She"
+          ],
+          "answer": 1,
+          "explain": "Věci a místa jsou vždy it."
+        },
+        {
+          "id": "a1-01-g2-d4",
+          "kind": "choice",
+          "prompt": "I'm ___ engineer.",
+          "cs": "Jsem inženýr.",
+          "options": [
+            "a",
+            "an",
+            "–"
+          ],
+          "answer": 1,
+          "explain": "Engineer začíná samohláskou → an. A u povolání člen nevynecháváme."
+        },
+        {
+          "id": "a1-01-g2-d5",
+          "kind": "fill",
+          "prompt": "She is ___ teacher.",
+          "cs": "Je učitelka.",
+          "answers": [
+            "a"
+          ],
+          "explain": "U povolání nikdy nevynecháváme člen: a teacher."
+        },
+        {
+          "id": "a1-01-g2-d6",
+          "kind": "choice",
+          "prompt": "It's ___ university in Leeds.",
+          "cs": "Je to univerzita v Leedsu.",
+          "options": [
+            "a",
+            "an"
+          ],
+          "answer": 0,
+          "explain": "University se vyslovuje [juː-], začíná hláskou j, proto a."
+        },
+        {
+          "id": "a1-01-g2-d7",
+          "kind": "choice",
+          "prompt": "Jana and Tom are here. ___ are from York.",
+          "cs": "Jana a Tom jsou tady. Jsou z Yorku.",
+          "options": [
+            "We",
+            "They",
+            "You"
+          ],
+          "answer": 1,
+          "explain": "Oni / ony = they."
+        },
+        {
+          "id": "a1-01-g2-d8",
+          "kind": "order",
+          "words": [
+            "English",
+            "is",
+            "She",
+            "an",
+            "teacher"
+          ],
+          "answer": "She is an English teacher.",
+          "cs": "Je učitelka angličtiny."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a1-01-r1",
+      "title": "A new neighbour",
+      "text": "Jana is Czech. She is from Brno, but now she lives in Leeds. Her neighbour is Mrs Brown. Mrs Brown is English. ‘Hello! I'm Margaret Brown,’ says the neighbour. ‘Hello! Nice to meet you. I'm Jana.’ ‘Where are you from, Jana?’ ‘I'm from the Czech Republic. My English isn't very good.’ ‘That's OK. I speak slowly.’ Jana smiles. English isn't easy, but Mrs Brown is very nice.",
+      "glossary": [
+        {
+          "t": "neighbour",
+          "s": "soused, sousedka"
+        },
+        {
+          "t": "now",
+          "s": "teď"
+        },
+        {
+          "t": "but",
+          "s": "ale"
+        },
+        {
+          "t": "says",
+          "s": "říká"
+        },
+        {
+          "t": "That's OK.",
+          "s": "To nevadí."
+        },
+        {
+          "t": "smiles",
+          "s": "usměje se"
+        },
+        {
+          "t": "easy",
+          "s": "snadný, lehký"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where is Jana from?",
+          "options": [
+            "Leeds",
+            "Brno",
+            "London"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Who is Mrs Brown?",
+          "options": [
+            "Jana's neighbour",
+            "Jana's sister",
+            "A teacher"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Is Mrs Brown Czech?",
+          "options": [
+            "Yes, she is.",
+            "No, she isn't. She's English.",
+            "No, she isn't. She's from Brno."
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Jana je Češka. Je z Brna, ale teď bydlí v Leedsu. Její sousedka je paní Brownová. Paní Brownová je Angličanka. „Dobrý den! Já jsem Margaret Brownová,“ říká sousedka. „Dobrý den! Těší mě. Já jsem Jana.“ „Odkud jste, Jano?“ „Jsem z Česka. Moje angličtina není moc dobrá.“ „To nevadí. Mluvím pomalu.“ Jana se usměje. Angličtina není snadná, ale paní Brownová je moc milá."
+    },
+    {
+      "id": "a1-01-r2",
+      "title": "An English class in Edinburgh",
+      "text": "A: Good morning! Welcome to the English class. What's your name?\nB: Good morning. My name's Petr.\nA: Nice to meet you, Petr. I'm Fiona, the teacher. Where are you from?\nB: I'm from the Czech Republic, from Prague. Now I live in Edinburgh.\nA: Great. Is your English good?\nB: Not very. I understand a lot, but I don't speak well.\nA: That's OK. That's normal.\nB: Sorry, I don't understand. Can you speak slowly, please?\nA: Of course. Is that better?\nB: Yes, thank you!",
+      "glossary": [
+        {
+          "t": "Great.",
+          "s": "Výborně."
+        },
+        {
+          "t": "a lot",
+          "s": "hodně"
+        },
+        {
+          "t": "well",
+          "s": "dobře (příslovce)"
+        },
+        {
+          "t": "normal",
+          "s": "normální"
+        },
+        {
+          "t": "Of course.",
+          "s": "Samozřejmě."
+        },
+        {
+          "t": "better",
+          "s": "lepší, líp"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What's the teacher's name?",
+          "options": [
+            "Petr",
+            "Fiona",
+            "Edinburgh"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Where is Petr from?",
+          "options": [
+            "Edinburgh",
+            "Prague",
+            "Brno"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Is Petr's English very good?",
+          "options": [
+            "Yes, it is.",
+            "No, not very.",
+            "He doesn't speak English."
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "A: Dobré ráno! Vítejte na kurzu angličtiny. Jak se jmenujete?\nB: Dobré ráno. Jmenuji se Petr.\nA: Těší mě, Petře. Já jsem Fiona, učitelka. Odkud jste?\nB: Jsem z Česka, z Prahy. Teď bydlím v Edinburghu.\nA: Výborně. Je vaše angličtina dobrá?\nB: Moc ne. Rozumím hodně, ale nemluvím dobře.\nA: To nevadí. To je normální.\nB: Promiňte, nerozumím. Můžete mluvit pomalu, prosím?\nA: Samozřejmě. Je to tak lepší?\nB: Ano, děkuji!"
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a1-01-s1",
+      "task": "Představ se: jak se jmenuješ, odkud jsi, kde bydlíš a jakými jazyky mluvíš. (4–5 vět)",
+      "useful": [
+        "My name's …",
+        "I'm from …",
+        "I live in …",
+        "I speak Czech and a little English."
+      ],
+      "model": "Hello! My name's Jana. I'm Czech, from Brno. Now I live in Leeds. I speak Czech and a little English."
+    },
+    {
+      "id": "a1-01-s2",
+      "task": "Na úřadě mluví úřednice moc rychle. Řekni, že nerozumíš, požádej, aby mluvila pomalu a zopakovala to, a poděkuj.",
+      "useful": [
+        "Sorry, I don't understand.",
+        "Can you speak slowly, please?",
+        "Can you say that again, please?",
+        "Thank you very much."
+      ],
+      "model": "Sorry, I don't understand. Can you speak slowly, please? Can you say that again, please? Thank you very much."
+    },
+    {
+      "id": "a1-01-s3",
+      "task": "Potkáš nového souseda. Pozdrav ho, zeptej se, jak se jmenuje, odkud je a jak se má. Řekni něco i o sobě.",
+      "useful": [
+        "Hi, I'm …",
+        "What's your name?",
+        "Where are you from?",
+        "How are you?"
+      ],
+      "model": "Hi! I'm Petr, your new neighbour. What's your name? Nice to meet you. Where are you from? I'm from the Czech Republic. How are you?"
+    }
+  ]
+}

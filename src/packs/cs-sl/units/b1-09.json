@@ -1,0 +1,1008 @@
+{
+  "id": "b1-09",
+  "level": "B1",
+  "order": 9,
+  "title": {
+    "t": "Denar in storitve",
+    "s": "Peníze a služby"
+  },
+  "intro": "Banka, pojištění, předplatné a reklamace – slovní zásoba, kterou potřebuješ, když něco nefunguje, jak má. Z gramatiky se naučíš psát formální dopisy a stížnosti a převádět otázky do nepřímé řeči s ali / če.",
+  "items": [
+    {
+      "id": "b1-09-001",
+      "kind": "phrase",
+      "t": "transakcijski račun",
+      "s": "běžný účet",
+      "pos": "phrase",
+      "ex": {
+        "t": "Plačo dobim na transakcijski račun.",
+        "s": "Výplatu dostávám na běžný účet."
+      },
+      "tags": [
+        "bank"
+      ]
+    },
+    {
+      "id": "b1-09-003",
+      "kind": "word",
+      "t": "nakazati",
+      "s": "poukázat, převést (peníze)",
+      "pos": "verb",
+      "forms": "nakazati, nakažem",
+      "ex": {
+        "t": "Denar vam bomo nakazali do konca meseca.",
+        "s": "Peníze vám převedeme do konce měsíce."
+      },
+      "tags": [
+        "bank"
+      ]
+    },
+    {
+      "id": "b1-09-005",
+      "kind": "phrase",
+      "t": "spletna banka",
+      "s": "internetové bankovnictví",
+      "pos": "phrase",
+      "ex": {
+        "t": "V spletni banki lahko kadar koli preverite stanje.",
+        "s": "V internetovém bankovnictví si můžete kdykoli zkontrolovat zůstatek."
+      },
+      "tags": [
+        "bank"
+      ]
+    },
+    {
+      "id": "b1-09-006",
+      "kind": "word",
+      "t": "stanje",
+      "s": "stav; zůstatek (na účtu)",
+      "pos": "noun",
+      "g": "n",
+      "forms": "stanje, stanja",
+      "ex": {
+        "t": "Stanje na računu je nižje, kot sem pričakovala.",
+        "s": "Zůstatek na účtu je nižší, než jsem čekala."
+      },
+      "tags": [
+        "bank"
+      ]
+    },
+    {
+      "id": "b1-09-007",
+      "kind": "word",
+      "t": "provizija",
+      "s": "poplatek (bankovní), provize",
+      "pos": "noun",
+      "g": "f",
+      "forms": "provizija, provizije",
+      "ex": {
+        "t": "Za dvig na tujem bankomatu banka zaračuna provizijo.",
+        "s": "Za výběr z cizího bankomatu si banka účtuje poplatek."
+      },
+      "tags": [
+        "bank"
+      ]
+    },
+    {
+      "id": "b1-09-008",
+      "kind": "word",
+      "t": "zaračunati",
+      "s": "naúčtovat",
+      "pos": "verb",
+      "forms": "zaračunati, zaračunam",
+      "ex": {
+        "t": "Isto storitev so mi zaračunali dvakrat.",
+        "s": "Tutéž službu mi naúčtovali dvakrát."
+      },
+      "tags": [
+        "bank",
+        "complaint"
+      ]
+    },
+    {
+      "id": "b1-09-009",
+      "kind": "word",
+      "t": "dvigniti",
+      "s": "vybrat (peníze); zvednout",
+      "pos": "verb",
+      "forms": "dvigniti, dvignem",
+      "ex": {
+        "t": "Na bankomatu sem dvignila sto evrov.",
+        "s": "Z bankomatu jsem vybrala sto eur."
+      },
+      "tags": [
+        "bank"
+      ]
+    },
+    {
+      "id": "b1-09-010",
+      "kind": "word",
+      "t": "posojilo",
+      "s": "půjčka, úvěr",
+      "pos": "noun",
+      "g": "n",
+      "forms": "posojilo, posojila",
+      "ex": {
+        "t": "Za avto sta vzela posojilo.",
+        "s": "Na auto si vzali půjčku."
+      },
+      "tags": [
+        "bank"
+      ]
+    },
+    {
+      "id": "b1-09-011",
+      "kind": "word",
+      "t": "obrok",
+      "s": "splátka; (také) jídlo",
+      "pos": "noun",
+      "g": "m",
+      "forms": "obrok, obroka",
+      "ex": {
+        "t": "Posojilo odplačujem v mesečnih obrokih.",
+        "s": "Půjčku splácím v měsíčních splátkách."
+      },
+      "tags": [
+        "bank"
+      ]
+    },
+    {
+      "id": "b1-09-012",
+      "kind": "word",
+      "t": "obresti",
+      "s": "úroky",
+      "pos": "noun",
+      "g": "pl",
+      "forms": "obresti, obresti",
+      "ex": {
+        "t": "Pri tej banki so obresti nižje.",
+        "s": "V této bance jsou úroky nižší."
+      },
+      "tags": [
+        "bank"
+      ]
+    },
+    {
+      "id": "b1-09-013",
+      "kind": "word",
+      "t": "zavarovanje",
+      "s": "pojištění",
+      "pos": "noun",
+      "g": "n",
+      "forms": "zavarovanje, zavarovanja",
+      "ex": {
+        "t": "Ali imate nezgodno zavarovanje?",
+        "s": "Máte úrazové pojištění?"
+      },
+      "tags": [
+        "insurance"
+      ]
+    },
+    {
+      "id": "b1-09-014",
+      "kind": "word",
+      "t": "zavarovalnica",
+      "s": "pojišťovna",
+      "pos": "noun",
+      "g": "f",
+      "forms": "zavarovalnica, zavarovalnice",
+      "ex": {
+        "t": "Škodo sem prijavila zavarovalnici.",
+        "s": "Škodu jsem nahlásila pojišťovně."
+      },
+      "tags": [
+        "insurance"
+      ]
+    },
+    {
+      "id": "b1-09-015",
+      "kind": "word",
+      "t": "škoda",
+      "s": "škoda (způsobená)",
+      "pos": "noun",
+      "g": "f",
+      "forms": "škoda, škode",
+      "n": "Také citoslovce: Škoda! = Škoda!",
+      "ex": {
+        "t": "Toča je na avtu povzročila veliko škode.",
+        "s": "Kroupy způsobily na autě velkou škodu."
+      },
+      "tags": [
+        "insurance"
+      ]
+    },
+    {
+      "id": "b1-09-016",
+      "kind": "word",
+      "t": "polica",
+      "s": "pojistka (pojistná smlouva); polička",
+      "pos": "noun",
+      "g": "f",
+      "forms": "polica, police",
+      "n": "zavarovalna polica = pojistka",
+      "ex": {
+        "t": "Zavarovalno polico hranim v mapi z dokumenti.",
+        "s": "Pojistku mám uloženou ve složce s dokumenty."
+      },
+      "tags": [
+        "insurance"
+      ]
+    },
+    {
+      "id": "b1-09-017",
+      "kind": "word",
+      "t": "pritožba",
+      "s": "stížnost",
+      "pos": "noun",
+      "g": "f",
+      "forms": "pritožba, pritožbe",
+      "ex": {
+        "t": "Vložila sem pisno pritožbo.",
+        "s": "Podala jsem písemnou stížnost."
+      },
+      "tags": [
+        "complaint"
+      ]
+    },
+    {
+      "id": "b1-09-020",
+      "kind": "word",
+      "t": "garancija",
+      "s": "záruka",
+      "pos": "noun",
+      "g": "f",
+      "forms": "garancija, garancije",
+      "ex": {
+        "t": "Pralni stroj je še v garanciji.",
+        "s": "Pračka je ještě v záruce."
+      },
+      "tags": [
+        "complaint"
+      ]
+    },
+    {
+      "id": "b1-09-021",
+      "kind": "word",
+      "t": "vračilo",
+      "s": "vrácení (peněz)",
+      "pos": "noun",
+      "g": "n",
+      "forms": "vračilo, vračila",
+      "ex": {
+        "t": "Zahtevala sem vračilo denarja.",
+        "s": "Požadovala jsem vrácení peněz."
+      },
+      "tags": [
+        "complaint"
+      ]
+    },
+    {
+      "id": "b1-09-022",
+      "kind": "word",
+      "t": "zahtevati",
+      "s": "požadovat, žádat",
+      "pos": "verb",
+      "forms": "zahtevati, zahtevam",
+      "ex": {
+        "t": "Stranka je zahtevala pogovor z vodjo.",
+        "s": "Zákaznice požadovala rozhovor s vedoucím."
+      },
+      "tags": [
+        "complaint"
+      ]
+    },
+    {
+      "id": "b1-09-023",
+      "kind": "word",
+      "t": "pokvarjen",
+      "s": "porouchaný, rozbitý; zkažený",
+      "pos": "adj",
+      "forms": "pokvarjen, pokvarjena, pokvarjeno",
+      "ex": {
+        "t": "Telefon je bil pokvarjen že prvi dan.",
+        "s": "Telefon byl rozbitý hned první den."
+      },
+      "tags": [
+        "complaint"
+      ]
+    },
+    {
+      "id": "b1-09-024",
+      "kind": "word",
+      "t": "storitev",
+      "s": "služba (servis), služby",
+      "pos": "noun",
+      "g": "f",
+      "forms": "storitev, storitve",
+      "ex": {
+        "t": "S storitvijo nisem bila zadovoljna.",
+        "s": "Se službou jsem nebyla spokojená."
+      },
+      "tags": [
+        "services"
+      ]
+    },
+    {
+      "id": "b1-09-030",
+      "kind": "word",
+      "t": "plačilo",
+      "s": "platba",
+      "pos": "noun",
+      "g": "n",
+      "forms": "plačilo, plačila",
+      "ex": {
+        "t": "Plačilo s kartico danes ni mogoče.",
+        "s": "Platba kartou dnes není možná."
+      },
+      "tags": [
+        "services"
+      ]
+    },
+    {
+      "id": "b1-09-031",
+      "kind": "word",
+      "t": "dopis",
+      "s": "(úřední) dopis",
+      "pos": "noun",
+      "g": "m",
+      "forms": "dopis, dopisa",
+      "ex": {
+        "t": "Odgovor na vaš dopis smo poslali po pošti.",
+        "s": "Odpověď na váš dopis jsme poslali poštou."
+      },
+      "tags": [
+        "writing"
+      ]
+    },
+    {
+      "id": "b1-09-032",
+      "kind": "word",
+      "t": "priloga",
+      "s": "příloha",
+      "pos": "noun",
+      "g": "f",
+      "forms": "priloga, priloge",
+      "ex": {
+        "t": "Kopijo računa vam pošiljam v prilogi.",
+        "s": "Kopii faktury vám posílám v příloze."
+      },
+      "tags": [
+        "writing"
+      ]
+    },
+    {
+      "id": "b1-09-033",
+      "kind": "word",
+      "t": "obvestiti",
+      "s": "informovat, vyrozumět",
+      "pos": "verb",
+      "forms": "obvestiti, obvestim",
+      "ex": {
+        "t": "O spremembi vas bomo obvestili po pošti.",
+        "s": "O změně vás budeme informovat poštou."
+      },
+      "tags": [
+        "writing"
+      ]
+    },
+    {
+      "id": "b1-09-034",
+      "kind": "word",
+      "t": "ustrezen",
+      "s": "vhodný, odpovídající",
+      "pos": "adj",
+      "forms": "ustrezen, ustrezna, ustrezno",
+      "ex": {
+        "t": "Prosim za ustrezno rešitev.",
+        "s": "Prosím o vhodné řešení."
+      },
+      "tags": [
+        "writing"
+      ]
+    },
+    {
+      "id": "b1-09-035",
+      "kind": "word",
+      "t": "upravičen",
+      "s": "oprávněný",
+      "pos": "adj",
+      "forms": "upravičen, upravičena, upravičeno",
+      "ex": {
+        "t": "Vaša pritožba je upravičena.",
+        "s": "Vaše stížnost je oprávněná."
+      },
+      "tags": [
+        "complaint"
+      ]
+    },
+    {
+      "id": "b1-09-036",
+      "kind": "phrase",
+      "t": "v zvezi z",
+      "s": "v souvislosti s, ohledně",
+      "pos": "phrase",
+      "ex": {
+        "t": "Pišem vam v zvezi z reklamacijo.",
+        "s": "Píšu vám ohledně reklamace."
+      },
+      "tags": [
+        "writing"
+      ]
+    },
+    {
+      "id": "b1-09-037",
+      "kind": "phrase",
+      "t": "Obračam se na vas …",
+      "s": "Obracím se na vás …",
+      "pos": "phrase",
+      "ex": {
+        "t": "Obračam se na vas z vprašanjem glede računa.",
+        "s": "Obracím se na vás s dotazem ohledně faktury."
+      },
+      "tags": [
+        "writing",
+        "polite"
+      ]
+    },
+    {
+      "id": "b1-09-038",
+      "kind": "phrase",
+      "t": "Prosim, da mi sporočite …",
+      "s": "Prosím, abyste mi sdělil(a) …",
+      "pos": "phrase",
+      "ex": {
+        "t": "Prosim, da mi sporočite, kdaj bo popravilo končano.",
+        "s": "Prosím, sdělte mi, kdy bude oprava hotová."
+      },
+      "tags": [
+        "writing",
+        "polite"
+      ]
+    },
+    {
+      "id": "b1-09-039",
+      "kind": "phrase",
+      "t": "Za morebitna vprašanja sem vam na voljo.",
+      "s": "V případě dotazů jsem vám k dispozici.",
+      "pos": "phrase",
+      "tags": [
+        "writing",
+        "polite"
+      ]
+    },
+    {
+      "id": "b1-09-040",
+      "kind": "phrase",
+      "t": "S spoštovanjem,",
+      "s": "S úctou,",
+      "pos": "phrase",
+      "n": "Formálnější než Lep pozdrav.",
+      "tags": [
+        "writing",
+        "polite"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b1-09-g1",
+      "title": "Formální styl v psaném projevu",
+      "body": [
+        {
+          "p": "Základy vykání a e-mailu už znáš. V B1 se naučíš ustálené obraty, které z dopisu udělají skutečně formální text – hodí se pro stížnosti, reklamace a dopisy bance nebo pojišťovně."
+        },
+        {
+          "table": [
+            [
+              "část dopisu",
+              "slovinsky",
+              "česky"
+            ],
+            [
+              "oslovení",
+              "Spoštovani, / Spoštovana gospa Kranjc,",
+              "Vážení, / Vážená paní Kranjcová,"
+            ],
+            [
+              "úvod",
+              "Obračam se na vas v zvezi z …",
+              "Obracím se na vás ohledně …"
+            ],
+            [
+              "odkaz",
+              "Glede na vaš dopis z dne 3. 5. …",
+              "S ohledem na váš dopis ze dne 3. 5. …"
+            ],
+            [
+              "prosba",
+              "Prosim, da mi sporočite … / Vljudno prosim za …",
+              "Prosím, abyste mi sdělili … / Zdvořile žádám o …"
+            ],
+            [
+              "příloha",
+              "V prilogi vam pošiljam …",
+              "V příloze vám zasílám …"
+            ],
+            [
+              "závěr",
+              "Za morebitna vprašanja sem vam na voljo.",
+              "V případě dotazů jsem vám k dispozici."
+            ],
+            [
+              "pozdrav",
+              "S spoštovanjem, / Lep pozdrav,",
+              "S úctou, / S pozdravem,"
+            ]
+          ]
+        },
+        {
+          "p": "**Na rozdíl od češtiny** se po „prosim, da“ obvykle používá prostý oznamovací způsob: **Prosim, da mi sporočite …** (česky: abyste mi sdělili)."
+        },
+        {
+          "p": "Firmy a úřady píšou v 1. osobě množného čísla: **Sporočamo vam, da je bila vaša pritožba upravičena.** (Sdělujeme vám, že vaše stížnost byla oprávněná.)"
+        },
+        {
+          "ex": [
+            [
+              "Obračam se na vas v zvezi z reklamacijo pralnega stroja.",
+              "Obracím se na vás ve věci reklamace pračky."
+            ],
+            [
+              "Vljudno prosim za vračilo denarja.",
+              "Zdvořile žádám o vrácení peněz."
+            ],
+            [
+              "V pričakovanju vašega odgovora vas lepo pozdravljam.",
+              "V očekávání vaší odpovědi vás srdečně zdravím."
+            ]
+          ]
+        },
+        {
+          "tip": "Hovorové výrazy jako „ok“, „hvala za info“ nebo zkratka „lp“ (lep pozdrav) do formálního dopisu nepatří."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-09-g1-d1",
+          "kind": "choice",
+          "prompt": "___ gospa Novak,",
+          "cs": "Vážená paní Nováková,",
+          "options": [
+            "Spoštovana",
+            "Draga",
+            "Živijo"
+          ],
+          "answer": 0,
+          "explain": "Formální oslovení: Spoštovana gospa …"
+        },
+        {
+          "id": "b1-09-g1-d2",
+          "kind": "choice",
+          "prompt": "Obračam se na vas v ___ z reklamacijo.",
+          "cs": "Obracím se na vás ohledně reklamace.",
+          "options": [
+            "zvezi",
+            "zadevi",
+            "stvari"
+          ],
+          "answer": 0,
+          "explain": "Ustálený obrat: v zvezi z."
+        },
+        {
+          "id": "b1-09-g1-d3",
+          "kind": "choice",
+          "prompt": "Prosim, da mi ___ , kdaj bo denar vrnjen.",
+          "cs": "Prosím, sdělte mi, kdy budou peníze vráceny.",
+          "options": [
+            "sporočite",
+            "sporočiš",
+            "sporoči"
+          ],
+          "answer": 0,
+          "explain": "Vykání, 2. osoba množného čísla: sporočite."
+        },
+        {
+          "id": "b1-09-g1-d4",
+          "kind": "fill",
+          "prompt": "V ___ vam pošiljam kopijo računa.",
+          "cs": "V příloze vám posílám kopii faktury.",
+          "answers": [
+            "prilogi"
+          ],
+          "explain": "v prilogi = v příloze."
+        },
+        {
+          "id": "b1-09-g1-d5",
+          "kind": "fill",
+          "prompt": "Za morebitna vprašanja sem vam na ___ .",
+          "cs": "V případě dotazů jsem vám k dispozici.",
+          "answers": [
+            "voljo"
+          ],
+          "explain": "biti na voljo = být k dispozici."
+        },
+        {
+          "id": "b1-09-g1-d6",
+          "kind": "fill",
+          "prompt": "S ___ , Jana Horáková",
+          "cs": "S úctou Jana Horáková",
+          "answers": [
+            "spoštovanjem"
+          ],
+          "explain": "Formální závěr: S spoštovanjem."
+        },
+        {
+          "id": "b1-09-g1-d7",
+          "kind": "order",
+          "words": [
+            "Sporočamo",
+            "vam,",
+            "da",
+            "je",
+            "bila",
+            "vaša",
+            "pritožba",
+            "upravičena."
+          ],
+          "answer": "Sporočamo vam, da je bila vaša pritožba upravičena.",
+          "cs": "Sdělujeme vám, že vaše stížnost byla oprávněná."
+        },
+        {
+          "id": "b1-09-g1-d8",
+          "kind": "order",
+          "words": [
+            "Vljudno",
+            "prosim",
+            "za",
+            "vračilo",
+            "denarja."
+          ],
+          "answer": "Vljudno prosim za vračilo denarja.",
+          "cs": "Zdvořile žádám o vrácení peněz."
+        }
+      ]
+    },
+    {
+      "id": "b1-09-g2",
+      "title": "Nepřímé otázky s ali / če",
+      "body": [
+        {
+          "p": "Zjišťovací otázku (ano/ne) převedeš do nepřímé řeči spojkou **ali** nebo **če** (česky jestli, zda). Doplňovací otázka si ponechá své tázací slovo (kdaj, koliko, kje …)."
+        },
+        {
+          "table": [
+            [
+              "přímá otázka",
+              "nepřímá otázka",
+              "česky"
+            ],
+            [
+              "»Ali je banka odprta?«",
+              "Vprašal je, ali je banka odprta.",
+              "Zeptal se, jestli je banka otevřená."
+            ],
+            [
+              "»Ali imate garancijo?«",
+              "Prodajalec me je vprašal, če imam garancijo.",
+              "Prodavač se mě zeptal, jestli mám záruku."
+            ],
+            [
+              "»Kdaj bo denar na računu?«",
+              "Zanima me, kdaj bo denar na računu.",
+              "Zajímá mě, kdy budou peníze na účtu."
+            ],
+            [
+              "»Koliko stane zavarovanje?«",
+              "Vprašala sem, koliko stane zavarovanje.",
+              "Zeptala jsem se, kolik stojí pojištění."
+            ]
+          ]
+        },
+        {
+          "p": "Stejně jako v češtině se **čas nemění**, mění se jen osoba: »Ali boš prišla?« → Vprašal me je, ali bom prišla. (Zeptal se mě, jestli přijdu.)"
+        },
+        {
+          "p": "V přímé otázce se ali v mluvené řeči často vynechává (Je banka odprta?), v nepřímé otázce ale **ali / če musí zůstat**. Ve formálním psaném textu se dává přednost ali."
+        },
+        {
+          "ex": [
+            [
+              "Ne vem, ali je položnica že plačana.",
+              "Nevím, jestli je složenka už zaplacená."
+            ],
+            [
+              "Uslužbenka me je vprašala, če želim odpreti račun.",
+              "Úřednice se mě zeptala, jestli si chci otevřít účet."
+            ]
+          ]
+        },
+        {
+          "tip": "če znamená i „jestliže, když“ (podmínka): Če boš imel čas, pridi. Z kontextu je vždy jasné, o kterou funkci jde."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-09-g2-d1",
+          "kind": "choice",
+          "prompt": "Vprašala me je, ___ imam s seboj osebno izkaznico.",
+          "cs": "Zeptala se mě, jestli mám s sebou občanku.",
+          "options": [
+            "ali",
+            "da",
+            "ki"
+          ],
+          "answer": 0,
+          "explain": "Nepřímá zjišťovací otázka: ali (nebo če)."
+        },
+        {
+          "id": "b1-09-g2-d2",
+          "kind": "choice",
+          "prompt": "Zanima me, ___ bo popravilo končano.",
+          "cs": "Zajímá mě, kdy bude oprava hotová.",
+          "options": [
+            "kdaj",
+            "ki",
+            "da"
+          ],
+          "answer": 0,
+          "explain": "Doplňovací otázka si ponechá tázací slovo: kdaj."
+        },
+        {
+          "id": "b1-09-g2-d3",
+          "kind": "fill",
+          "prompt": "Uslužbenec je vprašal, ___ želim odpreti račun.",
+          "cs": "Úředník se zeptal, jestli si chci otevřít účet.",
+          "answers": [
+            "ali",
+            "če"
+          ],
+          "explain": "ali nebo če = jestli."
+        },
+        {
+          "id": "b1-09-g2-d4",
+          "kind": "fill",
+          "prompt": "Vprašal sem jo, koliko ___ zavarovanje. (stati)",
+          "cs": "Zeptal jsem se jí, kolik stojí pojištění.",
+          "answers": [
+            "stane"
+          ],
+          "explain": "Čas se nemění: stane."
+        },
+        {
+          "id": "b1-09-g2-d5",
+          "kind": "choice",
+          "prompt": "»Ali ste zadovoljni?« → Vprašala nas je, ali ___ zadovoljni.",
+          "cs": "Zeptala se nás, jestli jsme spokojení.",
+          "options": [
+            "smo",
+            "ste",
+            "so"
+          ],
+          "answer": 0,
+          "explain": "Mění se osoba: vi → mi, tedy smo."
+        },
+        {
+          "id": "b1-09-g2-d6",
+          "kind": "fill",
+          "prompt": "»Ali boš prišla?« → Vprašal me je, če ___ prišla.",
+          "cs": "Zeptal se mě, jestli přijdu.",
+          "answers": [
+            "bom"
+          ],
+          "explain": "boš → bom (změna osoby, čas zůstává budoucí)."
+        },
+        {
+          "id": "b1-09-g2-d7",
+          "kind": "order",
+          "words": [
+            "Ne",
+            "vem,",
+            "ali",
+            "je",
+            "položnica",
+            "že",
+            "plačana."
+          ],
+          "answer": "Ne vem, ali je položnica že plačana.",
+          "cs": "Nevím, jestli je složenka už zaplacená."
+        },
+        {
+          "id": "b1-09-g2-d8",
+          "kind": "order",
+          "words": [
+            "Vprašala",
+            "je,",
+            "koliko",
+            "stane",
+            "naročnina."
+          ],
+          "answer": "Vprašala je, koliko stane naročnina.",
+          "cs": "Zeptala se, kolik stojí předplatné."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "b1-09-r1",
+      "title": "Reklamacija pralnega stroja",
+      "text": "Zadeva: Reklamacija pralnega stroja, račun št. 1187\n\nSpoštovani,\n\nobračam se na vas v zvezi s pralnim strojem, ki sem ga 14. marca kupila v vaši trgovini v Kranju. Stroj je brezhibno deloval le tri tedne, nato pa je med pranjem začel močno ropotati in iz njega je pritekla voda. Serviser, ki je prišel na dom, je ugotovil, da je pokvarjena črpalka, in mi svetoval, naj napako reklamiram pri prodajalcu.\n\nPred desetimi dnevi sem reklamacijo prijavila osebno. Prodajalec mi je zagotovil, da me bo serviser poklical v treh dneh, vendar me do danes ni nihče poklical. Ko sem prejšnji teden telefonirala v trgovino, so mi rekli, da ne vedo, ali je bila reklamacija sploh poslana naprej. Obljubili so, da bodo preverili in me poklicali naslednji dan, a se tudi to ni zgodilo. Medtem perilo perem pri sestri, kar je zelo nerodno.\n\nKer je stroj še v garanciji in imam doma dva majhna otroka, vljudno prosim, da mi v roku osmih dni sporočite, kdaj bo stroj popravljen ali zamenjan. Če popravilo ne bo mogoče, zahtevam vračilo kupnine.\n\nV prilogi vam pošiljam kopijo računa, garancijskega lista in poročila serviserja.\n\nZa morebitna vprašanja sem vam na voljo.\n\nS spoštovanjem,\nHana Dvořáková",
+      "glossary": [
+        {
+          "t": "brezhibno",
+          "s": "bezvadně"
+        },
+        {
+          "t": "ropotati",
+          "s": "rachotit, hlučet"
+        },
+        {
+          "t": "črpalka",
+          "s": "čerpadlo"
+        },
+        {
+          "t": "zagotoviti",
+          "s": "ujistit; zajistit"
+        },
+        {
+          "t": "kupnina",
+          "s": "kupní cena"
+        },
+        {
+          "t": "garancijski list",
+          "s": "záruční list"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kaj je narobe s pralnim strojem?",
+          "options": [
+            "Pokvarjena je črpalka",
+            "Ne prižge se",
+            "Vrata se ne zaprejo"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kaj je obljubil prodajalec?",
+          "options": [
+            "Da bo stroj takoj zamenjan",
+            "Da jo bo serviser poklical v treh dneh",
+            "Da ji bo vrnil denar"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kaj Hana zahteva, če popravilo ne bo mogoče?",
+          "options": [
+            "Nov stroj druge znamke",
+            "Vračilo kupnine",
+            "Brezplačen servis"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kaj je poslala v prilogi?",
+          "options": [
+            "Fotografije stroja",
+            "Kopijo računa, garancijskega lista in poročila serviserja",
+            "Svojo osebno izkaznico"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Věc: Reklamace pračky, faktura č. 1187\n\nVážení,\n\nobracím se na vás ve věci pračky, kterou jsem 14. března koupila ve vaší prodejně v Kranji. Pračka fungovala bez problémů jen tři týdny, pak začala při praní hlasitě rachotit a vytekla z ní voda. Technik, který přišel domů, zjistil, že je vadné čerpadlo, a poradil mi, abych závadu reklamovala u prodejce.\n\nPřed deseti dny jsem reklamaci nahlásila osobně. Prodavač mě ujistil, že mi technik do tří dnů zavolá, ale dodnes mi nikdo nezavolal. Když jsem minulý týden telefonovala do prodejny, řekli mi, že nevědí, jestli byla reklamace vůbec odeslána dál. Slíbili, že to prověří a druhý den mi zavolají, ale ani to se nestalo. Mezitím peru prádlo u sestry, což je velmi nepraktické.\n\nProtože je pračka ještě v záruce a doma mám dvě malé děti, zdvořile vás žádám, abyste mi do osmi dnů sdělili, kdy bude pračka opravena nebo vyměněna. Pokud oprava nebude možná, požaduji vrácení kupní ceny.\n\nV příloze vám zasílám kopii faktury, záručního listu a zprávy technika.\n\nV případě dotazů jsem vám k dispozici.\n\nS úctou\nHana Dvořáková"
+    },
+    {
+      "id": "b1-09-r2",
+      "title": "Po toči na zavarovalnico",
+      "text": "Prejšnji teden je nad Škofjo Loko padala toča, debela kot orehi. Tomášev avto je stal pred hišo, zato je imel zjutraj na strehi in na pokrovu motorja na desetine udrtin. Ker ima kasko zavarovanje, je še isti dan odšel na zavarovalnico.\n\nUslužbenka, ki ga je sprejela, je bila zelo prijazna, vendar je imela veliko vprašanj. Najprej ga je vprašala, ali je avto med neurjem stal v garaži ali na prostem. Potem je hotela vedeti, kdaj natančno se je toča začela in ali ima fotografije škode. Tomáš ji je pokazal posnetke na telefonu. Vprašala ga je še, če je že kdaj prej prijavil kakšno škodo.\n\nNa koncu je Tomáš vprašal tisto, kar ga je najbolj zanimalo: ali bo zavarovalnica plačala celotno popravilo. Uslužbenka mu je razložila, da bo najprej prišel cenilec, ki bo škodo pregledal in ocenil. Šele potem bodo vedeli, koliko denarja mu bodo izplačali. Povedala mu je tudi, da mora del stroškov plačati sam, ker ima v pogodbi soudeležbo.\n\nCenilec je prišel čez tri dni. Tomáš ga je vprašal, kako dolgo bo trajalo popravilo, in izvedel, da bo avto v delavnici vsaj teden dni. »Ko bo avto popravljen, bom končno pospravil garažo,« je rekel ženi. »Pod milim nebom ne bom več parkiral.«",
+      "glossary": [
+        {
+          "t": "udrtina",
+          "s": "promáčklina, důlek"
+        },
+        {
+          "t": "pokrov motorja",
+          "s": "kapota"
+        },
+        {
+          "t": "kasko zavarovanje",
+          "s": "havarijní pojištění"
+        },
+        {
+          "t": "na prostem",
+          "s": "venku, pod širým nebem"
+        },
+        {
+          "t": "cenilec",
+          "s": "odhadce, likvidátor"
+        },
+        {
+          "t": "soudeležba",
+          "s": "spoluúčast"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Zakaj je Tomáš šel na zavarovalnico?",
+          "options": [
+            "Toča mu je poškodovala avto",
+            "Imel je prometno nesrečo",
+            "Hotel je odpovedati zavarovanje"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kaj ga je uslužbenka vprašala najprej?",
+          "options": [
+            "Ali je avto stal v garaži ali na prostem",
+            "Koliko stane popravilo",
+            "Kje dela"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kdo bo ocenil škodo?",
+          "options": [
+            "Uslužbenka",
+            "Cenilec",
+            "Mehanik"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Zakaj mora Tomáš del stroškov plačati sam?",
+          "options": [
+            "Ker ima v pogodbi soudeležbo",
+            "Ker ni imel fotografij",
+            "Ker je avto stal v garaži"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "Minulý týden nad Škofjou Lokou padaly kroupy velké jako ořechy. Tomášovo auto stálo před domem, takže měl ráno na střeše a na kapotě desítky promáčklin. Protože má havarijní pojištění, ještě týž den zašel na pojišťovnu.\n\nÚřednice, která ho přijala, byla velmi milá, ale měla spoustu otázek. Nejdřív se ho zeptala, jestli auto během bouřky stálo v garáži, nebo venku. Pak chtěla vědět, kdy přesně kroupy začaly padat a jestli má fotografie škody. Tomáš jí ukázal snímky v telefonu. Ještě se ho zeptala, jestli už někdy dřív hlásil nějakou škodu.\n\nNakonec se Tomáš zeptal na to, co ho zajímalo nejvíc: jestli pojišťovna zaplatí celou opravu. Úřednice mu vysvětlila, že nejdřív přijde odhadce, který škodu prohlédne a ocení. Teprve potom budou vědět, kolik peněz mu vyplatí. Řekla mu také, že část nákladů musí zaplatit sám, protože má ve smlouvě spoluúčast.\n\nOdhadce přišel za tři dny. Tomáš se ho zeptal, jak dlouho bude oprava trvat, a dozvěděl se, že auto bude v dílně nejméně týden. „Až bude auto opravené, konečně uklidím garáž,“ řekl ženě. „Pod širým nebem už parkovat nebudu.“"
+    }
+  ],
+  "speaking": [
+    {
+      "id": "b1-09-s1",
+      "task": "Napiš formální stížnost telefonnímu operátorovi: tento měsíc ti naúčtovali paušál dvakrát. Popiš problém, co požaduješ a do kdy. (6–8 vět)",
+      "useful": [
+        "Zadeva: …",
+        "Spoštovani,",
+        "Obračam se na vas v zvezi z …",
+        "zaračunali ste mi …",
+        "Prosim, da mi …",
+        "V prilogi …",
+        "S spoštovanjem,"
+      ],
+      "model": "Zadeva: Dvojno zaračunana naročnina\n\nSpoštovani,\n\nobračam se na vas v zvezi z računom za mesec oktober. Mesečno naročnino ste mi zaračunali dvakrat, čeprav imam samo eno telefonsko številko. Oba zneska sem že plačala. Prosim, da mi v roku osmih dni vrnete preveč plačani znesek in mi sporočite, kako se je napaka zgodila. V prilogi vam pošiljam kopijo računa in izpisek iz banke.\n\nZa morebitna vprašanja sem vam na voljo.\n\nS spoštovanjem,\nTereza Horáková"
+    },
+    {
+      "id": "b1-09-s2",
+      "task": "Byl(a) jsi v bance otevřít si účet. Vyprávěj kamarádovi, na co všechno se tě úřednice ptala a na co ses ptal(a) ty. Použij nepřímé otázky s ali/če a s tázacími slovy. (6–8 vět)",
+      "useful": [
+        "Vprašala me je, ali …",
+        "Hotela je vedeti, kje …",
+        "Zanimalo jo je, koliko …",
+        "Jaz sem jo vprašala, če …",
+        "Povedala mi je, da …"
+      ],
+      "model": "Včeraj sem bila v banki, da bi odprla račun. Uslužbenka me je najprej vprašala, ali imam s seboj osebni dokument. Potem je hotela vedeti, kje delam in koliko zaslužim. Vprašala me je tudi, če želim kreditno kartico. Jaz sem jo vprašala, koliko stane vodenje računa in ali lahko uporabljam spletno banko. Povedala mi je, da je spletna banka brezplačna. Na koncu sem jo vprašala še, kdaj bom dobila kartico."
+    },
+    {
+      "id": "b1-09-s3",
+      "task": "Telefonuješ na pojišťovnu: v noci ti bouřka poškodila střechu nebo auto. Popiš, co se stalo, a zeptej se, co máš dělat dál. (6–8 vět)",
+      "useful": [
+        "Rada bi prijavila škodo.",
+        "Ponoči je bilo neurje …",
+        "Imam fotografije …",
+        "Ali bo prišel cenilec?",
+        "Kdaj bom izvedela …?",
+        "Kaj moram poslati?"
+      ],
+      "model": "Dober dan, rada bi prijavila škodo. Ponoči je bilo pri nas močno neurje in veter je odnesel del strehe na garaži. Imam zavarovanje doma pri vaši zavarovalnici, številko police imam pred sabo. Naredila sem fotografije škode. Ali bo prišel cenilec in kdaj? Zanima me tudi, ali moram streho začasno pokriti sama. Kaj vse vam moram poslati po e-pošti?"
+    }
+  ]
+}

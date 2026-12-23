@@ -1,0 +1,1020 @@
+{
+  "id": "b1-10",
+  "level": "B1",
+  "order": 10,
+  "title": {
+    "t": "Learning and the future",
+    "s": "Vzdělávání a budoucnost"
+  },
+  "intro": "Naučíš se mluvit o škole, kurzech a zkouškách, o rekvalifikaci a plánech do budoucna. V gramatice: různé významy slovesa get a spojovací výrazy although, however, despite.",
+  "items": [
+    {
+      "id": "b1-10-001",
+      "kind": "word",
+      "t": "education",
+      "s": "vzdělání; školství",
+      "pos": "noun",
+      "ex": {
+        "t": "Education is free in many countries.",
+        "s": "V mnoha zemích je vzdělání zdarma."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-004",
+      "kind": "word",
+      "t": "graduate",
+      "s": "absolvovat (vysokou školu); absolvent",
+      "pos": "verb",
+      "forms": "graduate, graduated, graduated",
+      "ex": {
+        "t": "He graduated from university last year.",
+        "s": "Loni dokončil vysokou školu."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-005",
+      "kind": "word",
+      "t": "lecture",
+      "s": "přednáška",
+      "pos": "noun",
+      "ex": {
+        "t": "The first lecture starts at nine.",
+        "s": "První přednáška začíná v devět."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-006",
+      "kind": "word",
+      "t": "lecturer",
+      "s": "vysokoškolský učitel, přednášející",
+      "pos": "noun",
+      "n": "Český lektor (jazyka, kurzu) je spíš teacher, tutor nebo trainer.",
+      "ex": {
+        "t": "Our lecturer explained it very clearly.",
+        "s": "Náš vyučující to vysvětlil velmi jasně."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-008",
+      "kind": "word",
+      "t": "apply",
+      "s": "podat přihlášku, ucházet se",
+      "pos": "verb",
+      "forms": "apply, applied, applied",
+      "n": "apply for a course / a job.",
+      "ex": {
+        "t": "I applied for a place at the university.",
+        "s": "Podal/a jsem si přihlášku na univerzitu."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-009",
+      "kind": "word",
+      "t": "enrol",
+      "s": "zapsat se, přihlásit se (do kurzu)",
+      "pos": "verb",
+      "forms": "enrol, enrolled, enrolled",
+      "alt": [
+        "enroll"
+      ],
+      "n": "Britsky enrol on a course, americky enroll in.",
+      "ex": {
+        "t": "I've enrolled on an English course.",
+        "s": "Zapsal/a jsem se do kurzu angličtiny."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-011",
+      "kind": "word",
+      "t": "pass",
+      "s": "udělat (zkoušku), projít",
+      "pos": "verb",
+      "forms": "pass, passed, passed",
+      "ex": {
+        "t": "She passed her driving test first time.",
+        "s": "Řidičák udělala napoprvé."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-012",
+      "kind": "word",
+      "t": "fail",
+      "s": "neudělat (zkoušku), propadnout",
+      "pos": "verb",
+      "forms": "fail, failed, failed",
+      "ex": {
+        "t": "I failed the maths exam, so I have to take it again.",
+        "s": "Neudělal/a jsem zkoušku z matiky, takže ji musím opakovat."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-013",
+      "kind": "word",
+      "t": "revise",
+      "s": "opakovat si, učit se (na zkoušku)",
+      "pos": "verb",
+      "forms": "revise, revised, revised",
+      "n": "Britsky revise, americky review.",
+      "ex": {
+        "t": "I can't come out tonight – I'm revising for my exams.",
+        "s": "Dnes večer nemůžu jít ven – učím se na zkoušky."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-014",
+      "kind": "word",
+      "t": "knowledge",
+      "s": "znalosti, vědomosti",
+      "pos": "noun",
+      "n": "Nepočitatelné, k se nevyslovuje: [ˈnɒlɪdʒ].",
+      "ex": {
+        "t": "He has a good knowledge of history.",
+        "s": "Má dobré znalosti z historie."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-016",
+      "kind": "word",
+      "t": "improve",
+      "s": "zlepšit (se)",
+      "pos": "verb",
+      "forms": "improve, improved, improved",
+      "ex": {
+        "t": "I want to improve my English.",
+        "s": "Chci si zlepšit angličtinu."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-017",
+      "kind": "word",
+      "t": "progress",
+      "s": "pokrok",
+      "pos": "noun",
+      "n": "Nepočitatelné: make progress, ne „a progress“.",
+      "ex": {
+        "t": "You've made a lot of progress this year.",
+        "s": "Letos jsi udělal/a velký pokrok."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-018",
+      "kind": "word",
+      "t": "fluent",
+      "s": "plynulý",
+      "pos": "adj",
+      "ex": {
+        "t": "She's fluent in three languages.",
+        "s": "Mluví plynně třemi jazyky."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-019",
+      "kind": "word",
+      "t": "online course",
+      "s": "online kurz",
+      "pos": "noun",
+      "ex": {
+        "t": "I'm doing an online course in programming.",
+        "s": "Dělám online kurz programování."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-020",
+      "kind": "word",
+      "t": "scholarship",
+      "s": "stipendium",
+      "pos": "noun",
+      "ex": {
+        "t": "She got a scholarship to study in Edinburgh.",
+        "s": "Dostala stipendium na studium v Edinburghu."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-021",
+      "kind": "word",
+      "t": "tuition fees",
+      "s": "školné",
+      "pos": "noun",
+      "ex": {
+        "t": "Tuition fees can be very high, so many students take out loans.",
+        "s": "Školné může být velmi vysoké, proto si mnoho studentů bere půjčky."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-024",
+      "kind": "word",
+      "t": "goal",
+      "s": "cíl",
+      "pos": "noun",
+      "ex": {
+        "t": "My goal is to pass the B2 exam next year.",
+        "s": "Mým cílem je příští rok udělat zkoušku B2."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-025",
+      "kind": "word",
+      "t": "ambition",
+      "s": "ambice, životní cíl",
+      "pos": "noun",
+      "ex": {
+        "t": "Her ambition is to become a doctor.",
+        "s": "Jejím snem je stát se lékařkou."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-027",
+      "kind": "word",
+      "t": "retrain",
+      "s": "rekvalifikovat se",
+      "pos": "verb",
+      "forms": "retrain, retrained, retrained",
+      "ex": {
+        "t": "At forty she decided to retrain as a nurse.",
+        "s": "Ve čtyřiceti se rozhodla rekvalifikovat na zdravotní sestru."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-028",
+      "kind": "word",
+      "t": "lifelong learning",
+      "s": "celoživotní vzdělávání",
+      "pos": "noun",
+      "ex": {
+        "t": "The college offers courses in lifelong learning.",
+        "s": "Vyšší odborná škola nabízí kurzy celoživotního vzdělávání."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-029",
+      "kind": "word",
+      "t": "artificial intelligence",
+      "s": "umělá inteligence",
+      "pos": "noun",
+      "alt": [
+        "AI"
+      ],
+      "ex": {
+        "t": "Artificial intelligence might change many jobs.",
+        "s": "Umělá inteligence možná změní mnoho povolání."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-030",
+      "kind": "word",
+      "t": "predict",
+      "s": "předpovědět",
+      "pos": "verb",
+      "forms": "predict, predicted, predicted",
+      "ex": {
+        "t": "Nobody can predict the future.",
+        "s": "Budoucnost nikdo nedokáže předpovědět."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-031",
+      "kind": "word",
+      "t": "likely",
+      "s": "pravděpodobný",
+      "pos": "adj",
+      "n": "Opak: unlikely.",
+      "ex": {
+        "t": "It's likely to rain tomorrow.",
+        "s": "Zítra bude pravděpodobně pršet."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-032",
+      "kind": "word",
+      "t": "catch up",
+      "s": "dohnat (zameškané)",
+      "pos": "verb",
+      "forms": "catch up, caught up, caught up",
+      "ex": {
+        "t": "I missed two lessons, so I need to catch up.",
+        "s": "Zameškal/a jsem dvě hodiny, takže to musím dohnat."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-033",
+      "kind": "word",
+      "t": "secondary school",
+      "s": "střední škola",
+      "pos": "noun",
+      "n": "Gymnázium se dá přeložit jako grammar school; anglické gym(nasium) je tělocvična nebo posilovna.",
+      "ex": {
+        "t": "My daughter has just started secondary school.",
+        "s": "Dcera právě nastoupila na střední školu."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-035",
+      "kind": "phrase",
+      "t": "I'm not very good at maths.",
+      "s": "Matika mi moc nejde.",
+      "pos": "phrase",
+      "alt": [
+        "I am not very good at maths."
+      ],
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-036",
+      "kind": "phrase",
+      "t": "It's never too late to learn.",
+      "s": "Učit se není nikdy pozdě.",
+      "pos": "phrase",
+      "alt": [
+        "It is never too late to learn."
+      ],
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-037",
+      "kind": "phrase",
+      "t": "What do you want to do when you finish school?",
+      "s": "Co chceš dělat, až dokončíš školu?",
+      "pos": "phrase",
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-038",
+      "kind": "phrase",
+      "t": "I'm thinking of doing a master's.",
+      "s": "Uvažuju, že si udělám magisterské studium.",
+      "pos": "phrase",
+      "alt": [
+        "I am thinking of doing a master's."
+      ],
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-039",
+      "kind": "phrase",
+      "t": "Practice makes perfect.",
+      "s": "Cvičení dělá mistra.",
+      "pos": "phrase",
+      "n": "Britsky practice = podstatné jméno, practise = sloveso.",
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-040",
+      "kind": "phrase",
+      "t": "Good luck with your exams!",
+      "s": "Hodně štěstí u zkoušek!",
+      "pos": "phrase",
+      "tags": [
+        "learning"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b1-10-g1",
+      "title": "Sloveso get a jeho významy",
+      "body": [
+        {
+          "p": "**Get** (get, got, got) je jedno z nejčastějších anglických sloves. V mluvené řeči nahrazuje mnoho jiných sloves a jeho význam záleží na tom, co po něm následuje."
+        },
+        {
+          "table": [
+            [
+              "get + …",
+              "význam",
+              "příklad"
+            ],
+            [
+              "podstatné jméno",
+              "dostat, obdržet",
+              "I got a letter."
+            ],
+            [
+              "podstatné jméno",
+              "sehnat, získat, koupit",
+              "She got a job. Can you get some milk?"
+            ],
+            [
+              "přídavné jméno",
+              "stát se, začít být",
+              "get tired, get better, get married, get dark"
+            ],
+            [
+              "místo",
+              "dostat se, dorazit",
+              "get home, get to work, get there"
+            ],
+            [
+              "částice",
+              "frázová slovesa",
+              "get up (vstát), get on / off (nastoupit / vystoupit), get on with (vycházet s)"
+            ],
+            [
+              "it",
+              "pochopit (hovorově)",
+              "I don't get it."
+            ]
+          ]
+        },
+        {
+          "p": "Ve formálním psaní volíme přesnější slovesa: **receive** místo get (a letter), **obtain** (a certificate), **become** (tired), **arrive** (at the station)."
+        },
+        {
+          "ex": [
+            [
+              "She got a job at a school in Dublin.",
+              "Dostala práci ve škole v Dublinu."
+            ],
+            [
+              "It's getting late.",
+              "Už je pozdě., Dělá se pozdě."
+            ],
+            [
+              "What time did you get home?",
+              "V kolik jsi dorazil/a domů?"
+            ],
+            [
+              "Your English is getting better.",
+              "Tvoje angličtina se zlepšuje."
+            ]
+          ]
+        },
+        {
+          "tip": "Get home, get there – bez to, stejně jako go home. Ale get to work, get to school."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-10-g1-d1",
+          "kind": "choice",
+          "prompt": "What time did you ___ home last night?",
+          "cs": "V kolik jsi včera dorazil/a domů?",
+          "options": [
+            "get",
+            "get to",
+            "got"
+          ],
+          "answer": 0,
+          "explain": "get home – bez to (stejně jako go home). Po did je základní tvar."
+        },
+        {
+          "id": "b1-10-g1-d2",
+          "kind": "choice",
+          "prompt": "It's ___ dark. Let's go back.",
+          "cs": "Stmívá se. Pojďme zpátky.",
+          "options": [
+            "getting",
+            "going",
+            "making"
+          ],
+          "answer": 0,
+          "explain": "get + přídavné jméno = začínat být: get dark = stmívat se."
+        },
+        {
+          "id": "b1-10-g1-d3",
+          "kind": "fill",
+          "prompt": "I ___ a letter from the university yesterday.",
+          "cs": "Včera mi přišel dopis z univerzity.",
+          "answers": [
+            "got",
+            "received"
+          ],
+          "explain": "get = dostat, obdržet (formálně receive)."
+        },
+        {
+          "id": "b1-10-g1-d4",
+          "kind": "choice",
+          "prompt": "Sorry, I don't ___ it. Can you explain it again?",
+          "cs": "Promiň, nechápu to. Můžeš to vysvětlit znovu?",
+          "options": [
+            "get",
+            "take",
+            "have"
+          ],
+          "answer": 0,
+          "explain": "Hovorově get = pochopit."
+        },
+        {
+          "id": "b1-10-g1-d5",
+          "kind": "fill",
+          "prompt": "We ___ off the bus at the station.",
+          "cs": "Vystoupili jsme z autobusu u nádraží.",
+          "answers": [
+            "got"
+          ],
+          "explain": "get off = vystoupit, get on = nastoupit (autobus, vlak)."
+        },
+        {
+          "id": "b1-10-g1-d6",
+          "kind": "choice",
+          "prompt": "Your English is ___ better and better.",
+          "cs": "Tvoje angličtina je čím dál lepší.",
+          "options": [
+            "getting",
+            "making",
+            "doing"
+          ],
+          "answer": 0,
+          "explain": "get better = zlepšovat se."
+        },
+        {
+          "id": "b1-10-g1-d7",
+          "kind": "choice",
+          "prompt": "Can you ___ some bread on your way home?",
+          "cs": "Můžeš cestou domů koupit chleba?",
+          "options": [
+            "get",
+            "make",
+            "do"
+          ],
+          "answer": 0,
+          "explain": "get = koupit, sehnat."
+        },
+        {
+          "id": "b1-10-g1-d8",
+          "kind": "order",
+          "words": [
+            "a",
+            "in",
+            "She",
+            "a",
+            "job",
+            "Dublin",
+            "got",
+            "school",
+            "at"
+          ],
+          "answer": "She got a job at a school in Dublin.",
+          "cs": "Dostala práci ve škole v Dublinu."
+        }
+      ]
+    },
+    {
+      "id": "b1-10-g2",
+      "title": "Spojovací výrazy: although, however, despite",
+      "body": [
+        {
+          "p": "Všechny tři výrazy vyjadřují **protiklad** (přestože, ale, navzdory). Liší se tím, **co po nich následuje** a kde stojí ve větě."
+        },
+        {
+          "table": [
+            [
+              "výraz",
+              "čeština",
+              "co následuje",
+              "příklad"
+            ],
+            [
+              "although / even though",
+              "přestože, i když",
+              "celá věta (podmět + sloveso)",
+              "Although it was hard, I passed."
+            ],
+            [
+              "though",
+              "i když (hovorovější)",
+              "celá věta",
+              "I passed, though I didn't revise much."
+            ],
+            [
+              "however",
+              "však, nicméně, přesto",
+              "nová věta, za however čárka",
+              "It was hard. However, I passed."
+            ],
+            [
+              "despite / in spite of",
+              "navzdory, přes",
+              "podstatné jméno nebo -ing",
+              "Despite the problems, I passed."
+            ],
+            [
+              "despite the fact that",
+              "přestože",
+              "celá věta",
+              "Despite the fact that it was hard, I passed."
+            ]
+          ]
+        },
+        {
+          "p": "Po **despite** nikdy nestojí celá věta: ne „Despite it was hard“, ale **Despite the difficulties** nebo **Despite studying hard**."
+        },
+        {
+          "ex": [
+            [
+              "Although he was tired, he went to his evening class.",
+              "Přestože byl unavený, šel na večerní kurz."
+            ],
+            [
+              "The course was expensive. However, it was worth it.",
+              "Kurz byl drahý. Přesto se vyplatil."
+            ],
+            [
+              "Despite her age, she started university.",
+              "Navzdory svému věku nastoupila na vysokou školu."
+            ]
+          ]
+        },
+        {
+          "tip": "Despite je bez of, in spite of vždy s of. „Despite of“ je chyba."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-10-g2-d1",
+          "kind": "choice",
+          "prompt": "___ it was raining, we walked to school.",
+          "cs": "Přestože pršelo, šli jsme do školy pěšky.",
+          "options": [
+            "Although",
+            "Despite",
+            "However"
+          ],
+          "answer": 0,
+          "explain": "Za although následuje celá věta."
+        },
+        {
+          "id": "b1-10-g2-d2",
+          "kind": "choice",
+          "prompt": "___ the rain, we walked to school.",
+          "cs": "Navzdory dešti jsme šli do školy pěšky.",
+          "options": [
+            "Although",
+            "Despite",
+            "However"
+          ],
+          "answer": 1,
+          "explain": "Despite + podstatné jméno."
+        },
+        {
+          "id": "b1-10-g2-d3",
+          "kind": "choice",
+          "prompt": "The course was expensive. ___, it was worth it.",
+          "cs": "Kurz byl drahý. Přesto se vyplatil.",
+          "options": [
+            "However",
+            "Although",
+            "Despite"
+          ],
+          "answer": 0,
+          "explain": "However začíná novou větu a má za sebou čárku."
+        },
+        {
+          "id": "b1-10-g2-d4",
+          "kind": "fill",
+          "prompt": "In spite ___ her age, she started university.",
+          "cs": "Navzdory svému věku nastoupila na vysokou školu.",
+          "answers": [
+            "of"
+          ],
+          "explain": "in spite of – vždy s of."
+        },
+        {
+          "id": "b1-10-g2-d5",
+          "kind": "choice",
+          "prompt": "Despite ___ hard, he failed the exam.",
+          "cs": "Přestože se pilně učil, zkoušku neudělal.",
+          "options": [
+            "studying",
+            "he studied",
+            "to study"
+          ],
+          "answer": 0,
+          "explain": "Po despite následuje -ing nebo podstatné jméno, ne celá věta."
+        },
+        {
+          "id": "b1-10-g2-d6",
+          "kind": "fill",
+          "prompt": "I passed the exam, ___ I didn't revise much.",
+          "cs": "Zkoušku jsem udělal/a, i když jsem se moc neučil/a.",
+          "answers": [
+            "although",
+            "though",
+            "even though"
+          ],
+          "explain": "although / though / even though + celá věta."
+        },
+        {
+          "id": "b1-10-g2-d7",
+          "kind": "order",
+          "words": [
+            "went",
+            "tired",
+            "evening",
+            "she",
+            "to",
+            "she",
+            "class",
+            "was",
+            "her",
+            "Although"
+          ],
+          "answer": "Although she was tired, she went to her evening class.",
+          "cs": "Přestože byla unavená, šla na večerní kurz."
+        },
+        {
+          "id": "b1-10-g2-d8",
+          "kind": "order",
+          "words": [
+            "get",
+            "excellent",
+            "He",
+            "despite",
+            "the",
+            "results",
+            "didn't",
+            "his",
+            "scholarship"
+          ],
+          "answer": "He didn't get the scholarship despite his excellent results.",
+          "cs": "Stipendium nedostal navzdory svým výborným výsledkům."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "b1-10-r1",
+      "title": "Back to the classroom at 45",
+      "text": "When Martin Černý arrived in Newcastle twelve years ago, he spoke very little English. He got a job in a warehouse, where he packed boxes on the night shift. ‘The money was OK,’ he says, ‘but I always felt I could do more. Although I had trained as an electrician in the Czech Republic, my qualifications weren't recognised here, and I didn't know where to start.’\nThings changed when his daughter started secondary school. ‘She was getting better at English every day, and she kept correcting me,’ he laughs. ‘I decided it was time to do something.’ First he enrolled on an evening English course at a local college. Despite working nights, he never missed a lesson. Two years later he passed an advanced exam, and his teacher encouraged him to apply for a course in electrical installation.\nIt wasn't easy. Martin was the oldest student in his class by about twenty years, and some of the maths was hard for him. However, he had something the younger students didn't have: experience. ‘They knew the theory, but I'd worked with real cables for years,’ he says.\nLast summer Martin got his certificate, and now he works for a small company that fits solar panels on houses. He earns more than before, and he's at home in the evenings.\nHis advice? ‘It's never too late to learn. You get tired, you get frustrated, but eventually you get there.’",
+      "glossary": [
+        {
+          "t": "warehouse",
+          "s": "sklad"
+        },
+        {
+          "t": "night shift",
+          "s": "noční směna"
+        },
+        {
+          "t": "recognise",
+          "s": "uznat"
+        },
+        {
+          "t": "correct",
+          "s": "opravovat"
+        },
+        {
+          "t": "encourage",
+          "s": "povzbudit"
+        },
+        {
+          "t": "electrical installation",
+          "s": "elektroinstalace"
+        },
+        {
+          "t": "certificate",
+          "s": "osvědčení, certifikát"
+        },
+        {
+          "t": "fit",
+          "s": "montovat, instalovat"
+        },
+        {
+          "t": "earn",
+          "s": "vydělávat"
+        },
+        {
+          "t": "get there",
+          "s": "dosáhnout cíle"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What was Martin's first job in Newcastle?",
+          "options": [
+            "In a warehouse",
+            "As an electrician",
+            "At a college"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Why did he decide to study?",
+          "options": [
+            "His daughter kept correcting his English.",
+            "His company paid for it.",
+            "He lost his job."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What did Martin have that the younger students didn't?",
+          "options": [
+            "Better maths",
+            "Practical experience",
+            "More free time"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What does he do now?",
+          "options": [
+            "He teaches English.",
+            "He fits solar panels on houses.",
+            "He still works night shifts."
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Když Martin Černý před dvanácti lety přijel do Newcastlu, uměl anglicky jen velmi málo. Dostal práci ve skladu, kde na noční směně balil krabice. „Peníze byly v pořádku,“ říká, „ale vždycky jsem měl pocit, že zvládnu víc. Přestože jsem se v Česku vyučil elektrikářem, moje kvalifikace tu nebyla uznaná a nevěděl jsem, kde začít.“\nVšechno se změnilo, když jeho dcera nastoupila na střední školu. „Každým dnem se zlepšovala v angličtině a pořád mě opravovala,“ směje se. „Rozhodl jsem se, že je čas něco udělat.“ Nejdřív se zapsal do večerního kurzu angličtiny na místní škole. Přestože pracoval v noci, nevynechal ani jednu hodinu. O dva roky později udělal zkoušku na pokročilé úrovni a jeho učitelka ho povzbudila, aby se přihlásil do kurzu elektroinstalací.\nNebylo to snadné. Martin byl ve třídě nejstarší, asi o dvacet let, a část matematiky mu dělala potíže. Měl ale něco, co mladší studenti neměli: zkušenosti. „Oni znali teorii, ale já jsem léta pracoval se skutečnými kabely,“ říká.\nLoni v létě Martin získal osvědčení a teď pracuje pro malou firmu, která montuje solární panely na domy. Vydělává víc než dřív a večery tráví doma.\nJeho rada? „Učit se není nikdy pozdě. Jste unavení, jste frustrovaní, ale nakonec to dokážete.“"
+    },
+    {
+      "id": "b1-10-r2",
+      "title": "At the careers adviser",
+      "text": "A: Come in, Klára. So, you're finishing school this summer. Have you decided what you want to do next?\nB: Not really. Everyone says I should go to university, but I'm not sure.\nA: What are you good at?\nB: I like languages – I speak Czech at home, and I'm getting quite good at Spanish. But I'm also interested in computers.\nA: That's a great combination. Have you thought about studying something like computational linguistics?\nB: I didn't know that existed! But won't computers do all the translating in the future?\nA: Some of it, probably. However, someone has to build those systems and check them. And people will still need human translators for important documents.\nB: I suppose so. The problem is money. Tuition fees are so high, and I don't want to get into debt.\nA: That's understandable. You could look for scholarships, or think about a degree apprenticeship. You work for a company and study for a degree at the same time, and you don't pay tuition fees.\nB: Really? That sounds perfect. How do I apply?\nA: Companies advertise them at different times of the year, so you'll need to check regularly. Although there's a lot of competition, your grades are very good. I'll send you some links.\nB: Thanks. I feel much better now. A month ago I had no idea what to do.\nA: That's normal. Nobody knows exactly what the future will bring. The most important thing is to keep learning.",
+      "glossary": [
+        {
+          "t": "careers adviser",
+          "s": "kariérní poradce"
+        },
+        {
+          "t": "computational linguistics",
+          "s": "počítačová lingvistika"
+        },
+        {
+          "t": "translator",
+          "s": "překladatel"
+        },
+        {
+          "t": "get into debt",
+          "s": "zadlužit se"
+        },
+        {
+          "t": "degree apprenticeship",
+          "s": "studium při zaměstnání zakončené vysokoškolským titulem"
+        },
+        {
+          "t": "advertise",
+          "s": "inzerovat"
+        },
+        {
+          "t": "competition",
+          "s": "konkurence, soutěž"
+        },
+        {
+          "t": "grades",
+          "s": "známky"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What is Klára not sure about?",
+          "options": [
+            "Whether to go to university",
+            "Whether to learn Spanish",
+            "Whether to leave home"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What does the adviser say about computers and translation?",
+          "options": [
+            "Computers will do all translation.",
+            "People will still be needed.",
+            "Translation is not a good career."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Why is Klára worried about university?",
+          "options": [
+            "She doesn't want to get into debt.",
+            "Her grades are bad.",
+            "She doesn't like computers."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What is a degree apprenticeship?",
+          "options": [
+            "Working and studying for a degree at the same time",
+            "A course for language teachers",
+            "A scholarship for students from abroad"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "A: Pojď dál, Kláro. Takže letos v létě končíš školu. Už ses rozhodla, co budeš dělat dál?\nB: Vlastně ne. Všichni říkají, že bych měla jít na vysokou, ale nejsem si jistá.\nA: V čem jsi dobrá?\nB: Baví mě jazyky – doma mluvím česky a ve španělštině jsem čím dál lepší. Ale zajímají mě i počítače.\nA: To je skvělá kombinace. Napadlo tě studovat něco jako počítačovou lingvistiku?\nB: Nevěděla jsem, že něco takového existuje! Ale nebudou v budoucnu všechno překládat počítače?\nA: Něco asi ano. Někdo ale ty systémy musí vytvářet a kontrolovat. A na důležité dokumenty budou lidé pořád potřebovat živé překladatele.\nB: Asi máte pravdu. Problém jsou peníze. Školné je tak vysoké a já se nechci zadlužit.\nA: To je pochopitelné. Mohla by ses poohlédnout po stipendiích nebo zvážit studium při zaměstnání, tzv. degree apprenticeship. Pracuješ pro firmu, zároveň studuješ na titul a školné neplatíš.\nB: Opravdu? To zní ideálně. Jak se přihlásím?\nA: Firmy je inzerují v různých obdobích roku, takže to budeš muset pravidelně sledovat. I když je velká konkurence, máš velmi dobré známky. Pošlu ti pár odkazů.\nB: Děkuju. Je mi teď mnohem líp. Před měsícem jsem neměla tušení, co dělat.\nA: To je normální. Nikdo přesně neví, co přinese budoucnost. Nejdůležitější je pořád se učit."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "b1-10-s1",
+      "task": "Popiš, jak se učíš angličtinu: co ti pomáhá, co ne a jaký máš cíl. Použij although, however a despite. (6–8 vět)",
+      "useful": [
+        "Although I …, I …",
+        "… However, …",
+        "Despite …-ing, …",
+        "My goal is to …"
+      ],
+      "model": "I've been learning English for about three years. Although I don't have much time, I try to practise every day for fifteen minutes. I watch British series with English subtitles, and I read the news online. However, speaking is still difficult for me, because I don't have many chances to practise. Despite making a lot of mistakes, I'm getting better. My goal is to pass the B2 exam next year and eventually to work for an international company."
+    },
+    {
+      "id": "b1-10-s2",
+      "task": "Jaké máš plány na příštích pět let? Mluv o práci, vzdělávání a osobním životě. Použij will, might, going to a get. (6–8 vět)",
+      "useful": [
+        "I'm going to …",
+        "I might …",
+        "I hope I will get …",
+        "It's likely that …"
+      ],
+      "model": "In the next five years I'm going to finish my degree in nursing. After that I hope I'll get a job in a hospital in Scotland. I might do a master's later, but it depends on money. I'd also like to get better at driving, because I don't feel very confident yet. In my personal life, I'm going to move in with my boyfriend next year. Maybe we'll get married, but we haven't decided yet. Nobody can predict the future, but I'm quite optimistic."
+    },
+    {
+      "id": "b1-10-s3",
+      "task": "Vyjádři názor: Jak umělá inteligence změní školy? Uveď argumenty pro i proti. (6–8 vět)",
+      "useful": [
+        "On the one hand, …",
+        "On the other hand, …",
+        "Although AI can …, …",
+        "In my opinion, …"
+      ],
+      "model": "On the one hand, artificial intelligence can help students a lot. It can explain things again and again, and it never gets tired. Students who are shy might ask it questions they wouldn't ask a teacher. On the other hand, some students will just copy the answers without learning anything. Although AI can give information, it can't replace a good teacher who knows the class. In my opinion, schools should teach students how to use AI sensibly, not ban it."
+    }
+  ]
+}

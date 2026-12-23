@@ -1,0 +1,1079 @@
+{
+  "id": "a2-01",
+  "level": "A2",
+  "order": 1,
+  "title": {
+    "t": "What did you do yesterday?",
+    "s": "Co jsi dělal včera?"
+  },
+  "intro": "Vyprávění o tom, co se stalo: víkend, výlety, návštěvy. Naučíš se minulý čas slovesa být (was / were) a minulý čas prostý pravidelných i nepravidelných sloves. Dobrá zpráva: anglický minulý čas má pro všechny osoby stejný tvar.",
+  "items": [
+    {
+      "id": "a2-01-002",
+      "kind": "phrase",
+      "t": "the day before yesterday",
+      "s": "předevčírem",
+      "pos": "phrase",
+      "ex": {
+        "t": "It snowed the day before yesterday.",
+        "s": "Předevčírem sněžilo."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a2-01-003",
+      "kind": "phrase",
+      "t": "last year",
+      "s": "loni, minulý rok",
+      "pos": "phrase",
+      "ex": {
+        "t": "Last year we went to Scotland.",
+        "s": "Loni jsme jeli do Skotska."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a2-01-004",
+      "kind": "word",
+      "t": "last",
+      "s": "minulý, poslední",
+      "pos": "adj",
+      "n": "last week, last month, last Saturday – bez předložky a bez členu (ne *in the last week).",
+      "ex": {
+        "t": "I was ill last week.",
+        "s": "Minulý týden jsem byl nemocný."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a2-01-005",
+      "kind": "word",
+      "t": "ago",
+      "s": "před (časově)",
+      "pos": "adv",
+      "n": "Stojí až za časovým údajem: two days ago = před dvěma dny.",
+      "ex": {
+        "t": "We moved to Leeds two years ago.",
+        "s": "Před dvěma lety jsme se přestěhovali do Leedsu."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a2-01-007",
+      "kind": "word",
+      "t": "trip",
+      "s": "výlet, cesta",
+      "pos": "noun",
+      "ex": {
+        "t": "We went on a trip to the seaside.",
+        "s": "Jeli jsme na výlet k moři."
+      },
+      "tags": [
+        "free time"
+      ]
+    },
+    {
+      "id": "a2-01-008",
+      "kind": "word",
+      "t": "walk",
+      "s": "procházka",
+      "pos": "noun",
+      "n": "go for a walk = jít na procházku.",
+      "ex": {
+        "t": "After lunch we went for a walk in the park.",
+        "s": "Po obědě jsme šli na procházku do parku."
+      },
+      "tags": [
+        "free time"
+      ]
+    },
+    {
+      "id": "a2-01-009",
+      "kind": "word",
+      "t": "visit",
+      "s": "navštívit",
+      "pos": "verb",
+      "forms": "visit, visited, visited",
+      "n": "Bez předložky: visit my parents (ne *visit to).",
+      "ex": {
+        "t": "Last month I visited my parents in Brno.",
+        "s": "Minulý měsíc jsem navštívila rodiče v Brně."
+      },
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "a2-01-010",
+      "kind": "word",
+      "t": "meet",
+      "s": "potkat, setkat se",
+      "pos": "verb",
+      "forms": "meet, met, met",
+      "ex": {
+        "t": "I met an old friend in town.",
+        "s": "Ve městě jsem potkal starého kamaráda."
+      },
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "a2-01-011",
+      "kind": "word",
+      "t": "come",
+      "s": "přijít, přijet",
+      "pos": "verb",
+      "forms": "come, came, come",
+      "ex": {
+        "t": "My sister came for lunch on Sunday.",
+        "s": "V neděli přišla na oběd sestra."
+      },
+      "tags": [
+        "movement"
+      ]
+    },
+    {
+      "id": "a2-01-012",
+      "kind": "word",
+      "t": "see",
+      "s": "vidět",
+      "pos": "verb",
+      "forms": "see, saw, seen",
+      "ex": {
+        "t": "We saw a good film last night.",
+        "s": "Včera večer jsme viděli dobrý film."
+      },
+      "tags": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "a2-01-013",
+      "kind": "word",
+      "t": "tidy up",
+      "s": "uklidit",
+      "pos": "verb",
+      "forms": "tidy up, tidied up, tidied up",
+      "alt": [
+        "clean up"
+      ],
+      "ex": {
+        "t": "On Sunday I tidied up the flat.",
+        "s": "V neděli jsem uklidila byt."
+      },
+      "tags": [
+        "home"
+      ]
+    },
+    {
+      "id": "a2-01-014",
+      "kind": "word",
+      "t": "birthday",
+      "s": "narozeniny",
+      "pos": "noun",
+      "n": "V angličtině jednotné číslo: my birthday = moje narozeniny.",
+      "ex": {
+        "t": "It was my birthday on Friday.",
+        "s": "V pátek jsem měl narozeniny."
+      },
+      "tags": [
+        "celebration"
+      ]
+    },
+    {
+      "id": "a2-01-015",
+      "kind": "word",
+      "t": "whole",
+      "s": "celý",
+      "pos": "adj",
+      "n": "the whole day = all day = celý den.",
+      "ex": {
+        "t": "I slept the whole afternoon.",
+        "s": "Prospala jsem celé odpoledne."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a2-01-016",
+      "kind": "word",
+      "t": "first",
+      "s": "nejdřív, nejprve",
+      "pos": "adv",
+      "ex": {
+        "t": "First we had breakfast, then we went to the park.",
+        "s": "Nejdřív jsme se nasnídali, pak jsme šli do parku."
+      },
+      "tags": [
+        "sequence"
+      ]
+    },
+    {
+      "id": "a2-01-017",
+      "kind": "word",
+      "t": "then",
+      "s": "potom, pak",
+      "pos": "adv",
+      "ex": {
+        "t": "Then we took the bus home.",
+        "s": "Potom jsme jeli autobusem domů."
+      },
+      "tags": [
+        "sequence"
+      ]
+    },
+    {
+      "id": "a2-01-018",
+      "kind": "phrase",
+      "t": "after that",
+      "s": "poté, potom",
+      "pos": "phrase",
+      "ex": {
+        "t": "After that we had a coffee.",
+        "s": "Poté jsme si dali kávu."
+      },
+      "tags": [
+        "sequence"
+      ]
+    },
+    {
+      "id": "a2-01-019",
+      "kind": "word",
+      "t": "finally",
+      "s": "konečně, nakonec",
+      "pos": "adv",
+      "ex": {
+        "t": "The bus finally came at ten o'clock.",
+        "s": "Autobus konečně přijel v deset hodin."
+      },
+      "tags": [
+        "sequence"
+      ]
+    },
+    {
+      "id": "a2-01-020",
+      "kind": "word",
+      "t": "eventually",
+      "s": "nakonec (po delší době)",
+      "pos": "adv",
+      "n": "Pozor: eventually neznamená „eventuálně“. Eventuálně = possibly, if necessary.",
+      "ff": {
+        "cs": "eventuálně",
+        "cs_means": "possibly"
+      },
+      "ex": {
+        "t": "We got lost, but eventually we found the hotel.",
+        "s": "Zabloudili jsme, ale nakonec jsme hotel našli."
+      },
+      "tags": [
+        "sequence"
+      ]
+    },
+    {
+      "id": "a2-01-021",
+      "kind": "word",
+      "t": "spend",
+      "s": "strávit (čas), utratit (peníze)",
+      "pos": "verb",
+      "forms": "spend, spent, spent",
+      "ex": {
+        "t": "I spent the weekend in the garden.",
+        "s": "Víkend jsem strávil na zahradě."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a2-01-022",
+      "kind": "word",
+      "t": "forget",
+      "s": "zapomenout",
+      "pos": "verb",
+      "forms": "forget, forgot, forgotten",
+      "ex": {
+        "t": "I forgot my umbrella on the train.",
+        "s": "Zapomněla jsem deštník ve vlaku."
+      },
+      "tags": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "a2-01-023",
+      "kind": "word",
+      "t": "lose",
+      "s": "ztratit",
+      "pos": "verb",
+      "forms": "lose, lost, lost",
+      "ex": {
+        "t": "I lost my keys yesterday.",
+        "s": "Včera jsem ztratil klíče."
+      },
+      "tags": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "a2-01-024",
+      "kind": "word",
+      "t": "get",
+      "s": "dostat",
+      "pos": "verb",
+      "forms": "get, got, got",
+      "n": "Americky příčestí často gotten.",
+      "ex": {
+        "t": "I got a nice present for my birthday.",
+        "s": "K narozeninám jsem dostala hezký dárek."
+      },
+      "tags": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "a2-01-025",
+      "kind": "word",
+      "t": "decide",
+      "s": "rozhodnout se",
+      "pos": "verb",
+      "forms": "decide, decided, decided",
+      "n": "Bez zvratného „se“: we decided to stay = rozhodli jsme se zůstat.",
+      "ex": {
+        "t": "We decided to stay at home.",
+        "s": "Rozhodli jsme se zůstat doma."
+      },
+      "tags": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "a2-01-026",
+      "kind": "word",
+      "t": "chat",
+      "s": "povídat si, klábosit",
+      "pos": "verb",
+      "forms": "chat, chatted, chatted",
+      "ex": {
+        "t": "We sat in the café and chatted for hours.",
+        "s": "Seděli jsme v kavárně a celé hodiny si povídali."
+      },
+      "tags": [
+        "people"
+      ]
+    },
+    {
+      "id": "a2-01-027",
+      "kind": "phrase",
+      "t": "fall asleep",
+      "s": "usnout",
+      "pos": "verb",
+      "forms": "fall asleep, fell asleep, fallen asleep",
+      "ex": {
+        "t": "I fell asleep in front of the TV.",
+        "s": "Usnul jsem u televize."
+      },
+      "tags": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "a2-01-028",
+      "kind": "phrase",
+      "t": "last night",
+      "s": "včera večer, včera v noci",
+      "pos": "phrase",
+      "ex": {
+        "t": "Did you go out last night?",
+        "s": "Byl jsi včera večer venku?"
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a2-01-029",
+      "kind": "phrase",
+      "t": "the last time",
+      "s": "naposledy",
+      "pos": "phrase",
+      "ex": {
+        "t": "The last time I was in London, it rained every day.",
+        "s": "Když jsem byl naposledy v Londýně, každý den pršelo."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a2-01-030",
+      "kind": "word",
+      "t": "recently",
+      "s": "nedávno, v poslední době",
+      "pos": "adv",
+      "ex": {
+        "t": "I started a new job recently.",
+        "s": "Nedávno jsem nastoupila do nové práce."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a2-01-031",
+      "kind": "word",
+      "t": "immediately",
+      "s": "hned, ihned",
+      "pos": "adv",
+      "ex": {
+        "t": "I called her immediately.",
+        "s": "Hned jsem jí zavolal."
+      },
+      "tags": [
+        "time"
+      ]
+    },
+    {
+      "id": "a2-01-032",
+      "kind": "word",
+      "t": "happen",
+      "s": "stát se (o události)",
+      "pos": "verb",
+      "forms": "happen, happened, happened",
+      "ex": {
+        "t": "It happened last Friday.",
+        "s": "Stalo se to minulý pátek."
+      },
+      "tags": [
+        "verbs"
+      ]
+    },
+    {
+      "id": "a2-01-034",
+      "kind": "phrase",
+      "t": "have a good time",
+      "s": "dobře se bavit, užít si",
+      "pos": "phrase",
+      "forms": "have, had, had",
+      "ex": {
+        "t": "We had a great time in Brighton.",
+        "s": "V Brightonu jsme si to skvěle užili."
+      },
+      "tags": [
+        "free time"
+      ]
+    },
+    {
+      "id": "a2-01-035",
+      "kind": "phrase",
+      "t": "What did you do yesterday?",
+      "s": "Co jsi dělal včera?",
+      "pos": "phrase",
+      "tags": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "a2-01-036",
+      "kind": "phrase",
+      "t": "How was it?",
+      "s": "Jaké to bylo?",
+      "pos": "phrase",
+      "tags": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "a2-01-037",
+      "kind": "phrase",
+      "t": "It was lovely.",
+      "s": "Bylo to hezké.",
+      "pos": "phrase",
+      "alt": [
+        "It was nice."
+      ],
+      "n": "lovely je v britské angličtině velmi časté.",
+      "tags": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "a2-01-038",
+      "kind": "phrase",
+      "t": "How was your weekend?",
+      "s": "Jaký byl víkend?",
+      "pos": "phrase",
+      "tags": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "a2-01-039",
+      "kind": "phrase",
+      "t": "I didn't have time.",
+      "s": "Neměl jsem čas.",
+      "pos": "phrase",
+      "alt": [
+        "I did not have time."
+      ],
+      "tags": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "a2-01-040",
+      "kind": "phrase",
+      "t": "What happened?",
+      "s": "Co se stalo?",
+      "pos": "phrase",
+      "n": "Otázka na podmět – bez did.",
+      "tags": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "a2-01-041",
+      "kind": "phrase",
+      "t": "Nothing special.",
+      "s": "Nic zvláštního.",
+      "pos": "phrase",
+      "alt": [
+        "Nothing much."
+      ],
+      "tags": [
+        "conversation"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "a2-01-g1",
+      "title": "Minulý čas slovesa to be (was / were)",
+      "body": [
+        {
+          "p": "Sloveso **to be** má v minulém čase jen dva tvary: **was** (I, he, she, it) a **were** (you, we, they). Na rozdíl od češtiny se nemění podle rodu: byl, byla i bylo = **was**."
+        },
+        {
+          "table": [
+            [
+              "",
+              "kladná věta",
+              "zápor",
+              "otázka"
+            ],
+            [
+              "I",
+              "I was",
+              "I wasn't",
+              "Was I …?"
+            ],
+            [
+              "he / she / it",
+              "she was",
+              "she wasn't",
+              "Was she …?"
+            ],
+            [
+              "you / we / they",
+              "we were",
+              "we weren't",
+              "Were we …?"
+            ]
+          ]
+        },
+        {
+          "p": "Zápor: **was not / were not**, v mluvené řeči **wasn't / weren't**. Otázka: sloveso jde před podmět. Krátké odpovědi: **Yes, I was. / No, they weren't.**"
+        },
+        {
+          "ex": [
+            [
+              "I was at home yesterday.",
+              "Včera jsem byl doma."
+            ],
+            [
+              "The weather wasn't very good.",
+              "Počasí nebylo moc hezké."
+            ],
+            [
+              "Were you at work on Monday? – No, I wasn't.",
+              "Byla jsi v pondělí v práci? – Ne, nebyla."
+            ],
+            [
+              "There were a lot of people in the park.",
+              "V parku bylo hodně lidí."
+            ]
+          ]
+        },
+        {
+          "tip": "there is / there are má minulý čas **there was / there were**: There was a concert. There were two concerts. Česky v obou případech „byl / byly“ nebo „bylo“."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-01-g1-d1",
+          "kind": "choice",
+          "prompt": "I ___ at home yesterday.",
+          "cs": "Včera jsem byl doma.",
+          "options": [
+            "was",
+            "were",
+            "am"
+          ],
+          "answer": 0,
+          "explain": "I → was."
+        },
+        {
+          "id": "a2-01-g1-d2",
+          "kind": "choice",
+          "prompt": "We ___ in Edinburgh last year.",
+          "cs": "Loni jsme byli v Edinburghu.",
+          "options": [
+            "was",
+            "were",
+            "be"
+          ],
+          "answer": 1,
+          "explain": "we → were."
+        },
+        {
+          "id": "a2-01-g1-d3",
+          "kind": "fill",
+          "prompt": "The film ___ very good.",
+          "cs": "Film nebyl moc dobrý.",
+          "answers": [
+            "wasn't",
+            "was not"
+          ],
+          "explain": "it (the film) → was, zápor wasn't."
+        },
+        {
+          "id": "a2-01-g1-d4",
+          "kind": "fill",
+          "prompt": "___ you at work on Monday?",
+          "cs": "Byl jsi v pondělí v práci?",
+          "answers": [
+            "were"
+          ],
+          "explain": "Otázka: were před podmětem you."
+        },
+        {
+          "id": "a2-01-g1-d5",
+          "kind": "choice",
+          "prompt": "There ___ a lot of people at the party.",
+          "cs": "Na večírku bylo hodně lidí.",
+          "options": [
+            "was",
+            "were",
+            "is"
+          ],
+          "answer": 1,
+          "explain": "a lot of people = množné číslo → there were."
+        },
+        {
+          "id": "a2-01-g1-d6",
+          "kind": "order",
+          "words": [
+            "were",
+            "Where",
+            "you",
+            "yesterday"
+          ],
+          "answer": "Where were you yesterday?",
+          "cs": "Kde jsi byl včera?"
+        },
+        {
+          "id": "a2-01-g1-d7",
+          "kind": "fill",
+          "prompt": "My parents ___ at home last night.",
+          "cs": "Rodiče včera večer nebyli doma.",
+          "answers": [
+            "weren't",
+            "were not"
+          ],
+          "explain": "they (my parents) → were, zápor weren't."
+        },
+        {
+          "id": "a2-01-g1-d8",
+          "kind": "order",
+          "words": [
+            "wasn't",
+            "She",
+            "tired",
+            "very"
+          ],
+          "answer": "She wasn't very tired.",
+          "cs": "Nebyla moc unavená."
+        }
+      ]
+    },
+    {
+      "id": "a2-01-g2",
+      "title": "Minulý čas prostý: pravidelná a nepravidelná slovesa",
+      "body": [
+        {
+          "p": "Pravidelná slovesa přidávají **-ed**: work → **worked**, play → **played**. Pravopis: live → **lived**, stop → **stopped**, study → **studied**. Výslovnost -ed: /t/ (worked), /d/ (played), /ɪd/ po t a d (wanted, decided)."
+        },
+        {
+          "p": "Nepravidelná slovesa je třeba se naučit. Nejčastější:"
+        },
+        {
+          "table": [
+            [
+              "základ",
+              "minulý čas",
+              "česky"
+            ],
+            [
+              "go",
+              "went",
+              "jít, jet"
+            ],
+            [
+              "have",
+              "had",
+              "mít"
+            ],
+            [
+              "get",
+              "got",
+              "dostat"
+            ],
+            [
+              "see",
+              "saw",
+              "vidět"
+            ],
+            [
+              "come",
+              "came",
+              "přijít"
+            ],
+            [
+              "buy",
+              "bought",
+              "koupit"
+            ],
+            [
+              "eat",
+              "ate",
+              "jíst"
+            ],
+            [
+              "take",
+              "took",
+              "vzít"
+            ],
+            [
+              "make",
+              "made",
+              "udělat"
+            ],
+            [
+              "meet",
+              "met",
+              "potkat"
+            ]
+          ]
+        },
+        {
+          "p": "Tvar je **pro všechny osoby stejný**: I went, she went, they went. Česky šel, šla, šli – anglicky vždy **went**."
+        },
+        {
+          "ex": [
+            [
+              "We visited my aunt in Bristol.",
+              "Navštívili jsme tetu v Bristolu."
+            ],
+            [
+              "She bought a new coat.",
+              "Koupila si nový kabát."
+            ],
+            [
+              "I met Anna two days ago.",
+              "Před dvěma dny jsem potkal Annu."
+            ],
+            [
+              "They went to the cinema.",
+              "Šli do kina."
+            ]
+          ]
+        },
+        {
+          "tip": "Angličtina nemá vid jako čeština. I cooked dinner = vařil jsem i uvařil jsem večeři. Minulý čas prostý se používá s konkrétním časem v minulosti: yesterday, last week, two years ago, in 2019."
+        }
+      ],
+      "drills": [
+        {
+          "id": "a2-01-g2-d1",
+          "kind": "choice",
+          "prompt": "Yesterday I ___ to the cinema.",
+          "cs": "Včera jsem šel do kina.",
+          "options": [
+            "went",
+            "goed",
+            "gone"
+          ],
+          "answer": 0,
+          "explain": "go je nepravidelné: go – went – gone."
+        },
+        {
+          "id": "a2-01-g2-d2",
+          "kind": "fill",
+          "prompt": "We ___ (visit) my aunt in Bristol last Sunday.",
+          "cs": "Minulou neděli jsme navštívili tetu v Bristolu.",
+          "answers": [
+            "visited"
+          ],
+          "explain": "Pravidelné sloveso: visit + -ed."
+        },
+        {
+          "id": "a2-01-g2-d3",
+          "kind": "fill",
+          "prompt": "She ___ (buy) a new coat on Saturday.",
+          "cs": "V sobotu si koupila nový kabát.",
+          "answers": [
+            "bought"
+          ],
+          "explain": "buy – bought – bought."
+        },
+        {
+          "id": "a2-01-g2-d4",
+          "kind": "choice",
+          "prompt": "I ___ my keys last week.",
+          "cs": "Minulý týden jsem ztratil klíče.",
+          "options": [
+            "lost",
+            "losed",
+            "lose"
+          ],
+          "answer": 0,
+          "explain": "lose – lost – lost."
+        },
+        {
+          "id": "a2-01-g2-d5",
+          "kind": "fill",
+          "prompt": "They ___ (stop) at a café on the way.",
+          "cs": "Cestou se zastavili v kavárně.",
+          "answers": [
+            "stopped"
+          ],
+          "explain": "Krátká slabika se souhláskou na konci: koncová souhláska se zdvojí (stop → stopped)."
+        },
+        {
+          "id": "a2-01-g2-d6",
+          "kind": "order",
+          "words": [
+            "met",
+            "I",
+            "Anna",
+            "ago",
+            "two",
+            "days"
+          ],
+          "answer": "I met Anna two days ago.",
+          "cs": "Před dvěma dny jsem potkal Annu."
+        },
+        {
+          "id": "a2-01-g2-d7",
+          "kind": "choice",
+          "prompt": "We ___ a great time in Brighton.",
+          "cs": "V Brightonu jsme si to skvěle užili.",
+          "options": [
+            "had",
+            "haved",
+            "has"
+          ],
+          "answer": 0,
+          "explain": "have – had – had."
+        },
+        {
+          "id": "a2-01-g2-d8",
+          "kind": "fill",
+          "prompt": "He ___ (study) in Manchester.",
+          "cs": "Studoval v Manchesteru.",
+          "answers": [
+            "studied"
+          ],
+          "explain": "Souhláska + y → -ied: study → studied."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "a2-01-r1",
+      "title": "A day in York",
+      "text": "Petra is from Brno, but she lives in Leeds with her husband, Tom. Last Saturday they got up early because the weather was lovely. They decided to go on a trip to York. They went by train and the journey was short. First they walked along the old city walls. Then they visited a small museum and had lunch in a pub. In the afternoon it started to rain, so they went into a café and chatted for two hours. Petra bought a book about the history of the city. They came home late in the evening. Petra was tired, but happy. \"It was a lovely day,\" she said.",
+      "glossary": [
+        {
+          "t": "get up (got up)",
+          "s": "vstát"
+        },
+        {
+          "t": "journey",
+          "s": "cesta, jízda"
+        },
+        {
+          "t": "city walls",
+          "s": "městské hradby"
+        },
+        {
+          "t": "start to rain",
+          "s": "začít pršet"
+        },
+        {
+          "t": "history",
+          "s": "historie, dějiny"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where do Petra and Tom live?",
+          "options": [
+            "In York",
+            "In Leeds",
+            "In Brno"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "How did they get to York?",
+          "options": [
+            "By car",
+            "By bus",
+            "By train"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What did they do when it started to rain?",
+          "options": [
+            "They went into a café.",
+            "They went home.",
+            "They visited a museum."
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What did Petra buy?",
+          "options": [
+            "A map",
+            "A book",
+            "An umbrella"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Petra je z Brna, ale žije v Leedsu se svým manželem Tomem. Minulou sobotu vstali brzy, protože bylo krásné počasí. Rozhodli se, že pojedou na výlet do Yorku. Jeli vlakem a cesta byla krátká. Nejdřív se prošli po starých městských hradbách. Potom navštívili malé muzeum a poobědvali v hospodě. Odpoledne začalo pršet, a tak šli do kavárny a dvě hodiny si povídali. Petra si koupila knihu o historii města. Domů přijeli pozdě večer. Petra byla unavená, ale šťastná. „Byl to krásný den,“ řekla."
+    },
+    {
+      "id": "a2-01-r2",
+      "title": "Monday morning at the office",
+      "text": "A: Morning, Jana! How was your weekend?\nB: Morning, Mark! It was great, thanks. On Friday night I was at a concert.\nA: Really? Who played?\nB: A young Scottish band. I forgot their name, but they were very good.\nA: And what did you do on Saturday?\nB: Nothing special. I tidied up the flat and slept the whole afternoon. What about you?\nA: I visited my parents in Stirling. My mum made a big lunch and I ate too much.\nB: Sounds lovely!\nA: It was. But on Sunday I lost my phone on the bus.\nB: Oh no! Did you find it?\nA: Yes, eventually. A nice old lady took it to the bus station.",
+      "glossary": [
+        {
+          "t": "band",
+          "s": "kapela"
+        },
+        {
+          "t": "What about you?",
+          "s": "A co ty?"
+        },
+        {
+          "t": "Sounds lovely!",
+          "s": "To zní hezky!"
+        },
+        {
+          "t": "bus station",
+          "s": "autobusové nádraží"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Where was Jana on Friday night?",
+          "options": [
+            "At a concert",
+            "At her parents'",
+            "At the cinema"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "What did Jana do on Saturday afternoon?",
+          "options": [
+            "She went shopping.",
+            "She slept.",
+            "She played in a band."
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Who made lunch for Mark?",
+          "options": [
+            "Jana",
+            "His mum",
+            "An old lady"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What happened on Sunday?",
+          "options": [
+            "Mark lost his phone.",
+            "Mark missed the bus.",
+            "Mark forgot his keys."
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "A: Dobré ráno, Jano! Jaký byl víkend?\nB: Dobré ráno, Marku! Skvělý, díky. V pátek večer jsem byla na koncertě.\nA: Vážně? Kdo hrál?\nB: Nějaká mladá skotská kapela. Jméno jsem zapomněla, ale byli moc dobří.\nA: A co jsi dělala v sobotu?\nB: Nic zvláštního. Uklidila jsem byt a celé odpoledne jsem prospala. A co ty?\nA: Byl jsem za rodiči ve Stirlingu. Máma uvařila velký oběd a já se přejedl.\nB: To zní hezky!\nA: To bylo. Ale v neděli jsem v autobuse ztratil telefon.\nB: Ale ne! Našel jsi ho?\nA: Ano, nakonec ano. Jedna milá starší paní ho odnesla na autobusové nádraží."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "a2-01-s1",
+      "task": "Popiš svůj minulý víkend: co jsi dělal v sobotu a v neděli, s kým a jaké to bylo. (5–6 vět)",
+      "useful": [
+        "On Saturday I …",
+        "First … then …",
+        "After that we …",
+        "It was lovely.",
+        "On Sunday I didn't …"
+      ],
+      "model": "On Saturday I got up early and went to the market. In the afternoon my husband and I went for a walk by the river. After that we had a coffee in a small café. In the evening some friends came for dinner. On Sunday I didn't do much, I just relaxed at home. It was a lovely weekend."
+    },
+    {
+      "id": "a2-01-s2",
+      "task": "Vyprávěj o posledním výletě: kam jsi jel, jak, co jsi viděl a co se ti líbilo. (5–6 vět)",
+      "useful": [
+        "Last month I went to …",
+        "We went by …",
+        "We saw …",
+        "The weather was …",
+        "We had a great time."
+      ],
+      "model": "Last month I went to Edinburgh with my sister. We went by train from London. First we visited the castle, then we walked down the old streets. The weather wasn't very good, it rained a lot. But the food was great and we had a great time."
+    },
+    {
+      "id": "a2-01-s3",
+      "task": "Kamarád se ptá: What did you do yesterday? Odpověz a zeptej se ho na totéž. (4–5 vět)",
+      "useful": [
+        "Yesterday I …",
+        "In the morning …",
+        "In the evening …",
+        "I was very tired.",
+        "What about you?"
+      ],
+      "model": "Yesterday I worked from nine to five. After work I went to the supermarket. In the evening I cooked dinner and watched a film. I fell asleep at ten because I was very tired. What about you? What did you do yesterday?"
+    }
+  ]
+}

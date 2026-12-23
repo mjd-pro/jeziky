@@ -1,0 +1,918 @@
+{
+  "id": "b1-04",
+  "level": "B1",
+  "order": 4,
+  "title": {
+    "t": "Health and lifestyle",
+    "s": "Zdraví a životní styl"
+  },
+  "intro": "Naučíš se mluvit o životním stylu, stravě, pohybu a stresu a objednat se k praktickému lékaři. V gramatice: nepřímé otázky (She asked me if …) a vztažné věty s who, which, that, where, whose.",
+  "items": [
+    {
+      "id": "b1-04-001",
+      "kind": "word",
+      "t": "lifestyle",
+      "s": "životní styl",
+      "pos": "noun",
+      "ex": {
+        "t": "A healthy lifestyle doesn't have to be expensive.",
+        "s": "Zdravý životní styl nemusí být drahý."
+      },
+      "tags": [
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "b1-04-002",
+      "kind": "word",
+      "t": "diet",
+      "s": "strava; dieta",
+      "pos": "noun",
+      "n": "Diet znamená hlavně jídelníček, strava obecně. Držet dietu: be on a diet.",
+      "ex": {
+        "t": "A balanced diet includes plenty of vegetables.",
+        "s": "Vyvážená strava obsahuje hodně zeleniny."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "b1-04-003",
+      "kind": "word",
+      "t": "balanced",
+      "s": "vyvážený",
+      "pos": "adj",
+      "ex": {
+        "t": "Try to eat a balanced breakfast.",
+        "s": "Snaž se jíst vyváženou snídani."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "b1-04-004",
+      "kind": "word",
+      "t": "nutritious",
+      "s": "výživný",
+      "pos": "adj",
+      "ex": {
+        "t": "Soup is cheap and very nutritious.",
+        "s": "Polévka je levná a velmi výživná."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "b1-04-005",
+      "kind": "word",
+      "t": "junk food",
+      "s": "nezdravé jídlo, rychlé občerstvení",
+      "pos": "noun",
+      "ex": {
+        "t": "I try not to eat junk food during the week.",
+        "s": "Přes týden se snažím nejíst nezdravé jídlo."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "b1-04-006",
+      "kind": "word",
+      "t": "portion",
+      "s": "porce",
+      "pos": "noun",
+      "ex": {
+        "t": "The portions in that restaurant are huge.",
+        "s": "V té restauraci mají obrovské porce."
+      },
+      "tags": [
+        "food"
+      ]
+    },
+    {
+      "id": "b1-04-007",
+      "kind": "word",
+      "t": "fit",
+      "s": "v kondici, fit",
+      "pos": "adj",
+      "n": "Keep fit = udržovat se v kondici.",
+      "ex": {
+        "t": "Cycling to work keeps me fit.",
+        "s": "Díky ježdění do práce na kole se udržuju v kondici."
+      },
+      "tags": [
+        "exercise"
+      ]
+    },
+    {
+      "id": "b1-04-008",
+      "kind": "word",
+      "t": "work out",
+      "s": "cvičit, posilovat",
+      "pos": "verb",
+      "forms": "work out, worked out, worked out",
+      "ex": {
+        "t": "She works out three times a week.",
+        "s": "Cvičí třikrát týdně."
+      },
+      "tags": [
+        "exercise"
+      ]
+    },
+    {
+      "id": "b1-04-010",
+      "kind": "word",
+      "t": "habit",
+      "s": "zvyk, návyk",
+      "pos": "noun",
+      "ex": {
+        "t": "Eating late is a bad habit.",
+        "s": "Pozdní jídlo je špatný zvyk."
+      },
+      "tags": [
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "b1-04-011",
+      "kind": "word",
+      "t": "give up",
+      "s": "přestat s (něčím), vzdát se",
+      "pos": "verb",
+      "forms": "give up, gave up, given up",
+      "ex": {
+        "t": "My father gave up smoking ten years ago.",
+        "s": "Táta přestal kouřit před deseti lety."
+      },
+      "tags": [
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "b1-04-012",
+      "kind": "word",
+      "t": "cut down on",
+      "s": "omezit (něco)",
+      "pos": "verb",
+      "forms": "cut down, cut down, cut down",
+      "ex": {
+        "t": "I'm trying to cut down on sugar.",
+        "s": "Snažím se omezit cukr."
+      },
+      "tags": [
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "b1-04-013",
+      "kind": "word",
+      "t": "addicted",
+      "s": "závislý",
+      "pos": "adj",
+      "n": "Addicted to something = závislý na něčem.",
+      "ex": {
+        "t": "I think I'm addicted to my phone.",
+        "s": "Myslím, že jsem závislý na mobilu."
+      },
+      "tags": [
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "b1-04-014",
+      "kind": "word",
+      "t": "cope with",
+      "s": "zvládat, vyrovnat se s",
+      "pos": "verb",
+      "forms": "cope, coped, coped",
+      "ex": {
+        "t": "How do you cope with stress at work?",
+        "s": "Jak zvládáš stres v práci?"
+      },
+      "tags": [
+        "mental health"
+      ]
+    },
+    {
+      "id": "b1-04-015",
+      "kind": "word",
+      "t": "stressful",
+      "s": "stresující",
+      "pos": "adj",
+      "ex": {
+        "t": "Moving to a new country is very stressful.",
+        "s": "Stěhování do nové země je hodně stresující."
+      },
+      "tags": [
+        "mental health"
+      ]
+    },
+    {
+      "id": "b1-04-016",
+      "kind": "word",
+      "t": "burnout",
+      "s": "vyhoření",
+      "pos": "noun",
+      "ex": {
+        "t": "She took three months off work because of burnout.",
+        "s": "Kvůli vyhoření si vzala tři měsíce volna."
+      },
+      "tags": [
+        "mental health"
+      ]
+    },
+    {
+      "id": "b1-04-017",
+      "kind": "word",
+      "t": "mental health",
+      "s": "duševní zdraví",
+      "pos": "noun",
+      "ex": {
+        "t": "Talking to friends is good for your mental health.",
+        "s": "Mluvit s přáteli prospívá duševnímu zdraví."
+      },
+      "tags": [
+        "mental health"
+      ]
+    },
+    {
+      "id": "b1-04-018",
+      "kind": "word",
+      "t": "wellbeing",
+      "s": "pohoda, celková spokojenost (tělesná i duševní)",
+      "pos": "noun",
+      "ex": {
+        "t": "Our company offers a wellbeing programme for staff.",
+        "s": "Naše firma nabízí zaměstnancům program pro jejich pohodu a zdraví."
+      },
+      "tags": [
+        "mental health"
+      ]
+    },
+    {
+      "id": "b1-04-023",
+      "kind": "word",
+      "t": "symptom",
+      "s": "příznak",
+      "pos": "noun",
+      "ex": {
+        "t": "What are the symptoms of flu?",
+        "s": "Jaké jsou příznaky chřipky?"
+      },
+      "tags": [
+        "doctor"
+      ]
+    },
+    {
+      "id": "b1-04-026",
+      "kind": "word",
+      "t": "painkiller",
+      "s": "lék proti bolesti",
+      "pos": "noun",
+      "ex": {
+        "t": "Take a painkiller and go to bed.",
+        "s": "Vezmi si něco proti bolesti a jdi spát."
+      },
+      "tags": [
+        "doctor"
+      ]
+    },
+    {
+      "id": "b1-04-027",
+      "kind": "word",
+      "t": "treatment",
+      "s": "léčba",
+      "pos": "noun",
+      "ex": {
+        "t": "The treatment takes about six weeks.",
+        "s": "Léčba trvá asi šest týdnů."
+      },
+      "tags": [
+        "doctor"
+      ]
+    },
+    {
+      "id": "b1-04-028",
+      "kind": "word",
+      "t": "recover",
+      "s": "zotavit se, uzdravit se",
+      "pos": "verb",
+      "forms": "recover, recovered, recovered",
+      "ex": {
+        "t": "It took me a month to recover from the operation.",
+        "s": "Zotavit se z operace mi trvalo měsíc."
+      },
+      "tags": [
+        "doctor"
+      ]
+    },
+    {
+      "id": "b1-04-030",
+      "kind": "word",
+      "t": "allergic",
+      "s": "alergický",
+      "pos": "adj",
+      "n": "Allergic to = alergický na.",
+      "ex": {
+        "t": "I'm allergic to nuts.",
+        "s": "Jsem alergický na ořechy."
+      },
+      "tags": [
+        "doctor"
+      ]
+    },
+    {
+      "id": "b1-04-033",
+      "kind": "phrase",
+      "t": "lose weight",
+      "s": "zhubnout",
+      "pos": "phrase",
+      "n": "Opak: put on weight = přibrat.",
+      "ex": {
+        "t": "He lost ten kilos in six months.",
+        "s": "Za šest měsíců zhubl deset kilo."
+      },
+      "tags": [
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "b1-04-034",
+      "kind": "phrase",
+      "t": "get enough sleep",
+      "s": "dostatečně se vyspat",
+      "pos": "phrase",
+      "ex": {
+        "t": "Teenagers often don't get enough sleep.",
+        "s": "Teenageři se často nevyspí dost."
+      },
+      "tags": [
+        "lifestyle"
+      ]
+    },
+    {
+      "id": "b1-04-035",
+      "kind": "phrase",
+      "t": "be on sick leave",
+      "s": "být na nemocenské",
+      "pos": "phrase",
+      "ex": {
+        "t": "My colleague has been on sick leave for two weeks.",
+        "s": "Kolega je už dva týdny na nemocenské."
+      },
+      "tags": [
+        "doctor"
+      ]
+    },
+    {
+      "id": "b1-04-036",
+      "kind": "phrase",
+      "t": "I've been feeling a bit under the weather.",
+      "s": "Nějak mi není dobře, cítím se nesvůj.",
+      "pos": "phrase",
+      "tags": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "b1-04-037",
+      "kind": "phrase",
+      "t": "Take it easy.",
+      "s": "Nepřeháněj to, odpočívej.",
+      "pos": "phrase",
+      "tags": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "b1-04-038",
+      "kind": "phrase",
+      "t": "How often do you exercise?",
+      "s": "Jak často se hýbeš / cvičíš?",
+      "pos": "phrase",
+      "tags": [
+        "conversation"
+      ]
+    },
+    {
+      "id": "b1-04-040",
+      "kind": "phrase",
+      "t": "stick to",
+      "s": "dodržovat, vydržet u (něčeho)",
+      "pos": "phrase",
+      "ex": {
+        "t": "It's easy to make a plan, but hard to stick to it.",
+        "s": "Udělat si plán je snadné, ale vydržet u něj je těžké."
+      },
+      "tags": [
+        "lifestyle"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b1-04-g1",
+      "title": "Nepřímé otázky (She asked me if …)",
+      "body": [
+        {
+          "p": "Když převádíš otázku do nepřímé řeči, platí stejný **posun času** jako u oznamovacích vět (am → was, do → did …). Navíc má nepřímá otázka **slovosled oznamovací věty** a **bez do / does / did**."
+        },
+        {
+          "table": [
+            [
+              "přímá otázka",
+              "nepřímá otázka"
+            ],
+            [
+              "‘Do you smoke?’",
+              "She asked me if / whether I smoked."
+            ],
+            [
+              "‘Are you allergic to anything?’",
+              "He asked if I was allergic to anything."
+            ],
+            [
+              "‘Where do you live?’",
+              "She asked me where I lived."
+            ],
+            [
+              "‘How long have you had the pain?’",
+              "He asked how long I had had the pain."
+            ],
+            [
+              "‘Can you come on Tuesday?’",
+              "She asked if I could come on Tuesday."
+            ]
+          ]
+        },
+        {
+          "ex": [
+            [
+              "The doctor asked me what I had eaten.",
+              "Lékař se mě zeptal, co jsem jedl."
+            ],
+            [
+              "She asked whether I slept well.",
+              "Zeptala se, jestli dobře spím."
+            ]
+          ]
+        },
+        {
+          "p": "Otázky typu ano/ne uvádí **if** nebo **whether** (= jestli). Otázky s tázacím slovem si ho ponechají: what, where, how long… Na konci je tečka, ne otazník."
+        },
+        {
+          "tip": "Čeština nepřímou otázku uvádí „jestli“ a slovosled nemění – podobně jako angličtina. Chyba vzniká přenášením přímé otázky: ne „She asked me where do I live“, ale She asked me where I lived."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-04-g1-d1",
+          "kind": "choice",
+          "prompt": "‘Do you smoke?’ → The doctor asked me ___ I smoked.",
+          "cs": "Lékař se mě zeptal, jestli kouřím.",
+          "options": [
+            "if",
+            "that",
+            "do"
+          ],
+          "answer": 0,
+          "explain": "Otázka ano/ne: if / whether."
+        },
+        {
+          "id": "b1-04-g1-d2",
+          "kind": "choice",
+          "prompt": "‘Where do you live?’ → She asked me where ___.",
+          "cs": "Zeptala se mě, kde bydlím.",
+          "options": [
+            "did I live",
+            "I lived",
+            "do I live"
+          ],
+          "answer": 1,
+          "explain": "Oznamovací slovosled, bez did: where I lived."
+        },
+        {
+          "id": "b1-04-g1-d3",
+          "kind": "fill",
+          "prompt": "‘Are you allergic to anything?’ → The nurse asked ___ I was allergic to anything.",
+          "cs": "Sestra se zeptala, jestli jsem na něco alergický.",
+          "answers": [
+            "if",
+            "whether"
+          ],
+          "explain": "Otázka ano/ne: if nebo whether."
+        },
+        {
+          "id": "b1-04-g1-d4",
+          "kind": "fill",
+          "prompt": "‘How long have you had the pain?’ → He asked me how long I ___ the pain.",
+          "cs": "Zeptal se mě, jak dlouho mě to bolí.",
+          "answers": [
+            "had had"
+          ],
+          "explain": "Posun: have had → had had."
+        },
+        {
+          "id": "b1-04-g1-d5",
+          "kind": "order",
+          "words": [
+            "She",
+            "asked",
+            "me",
+            "what",
+            "I",
+            "had",
+            "eaten",
+            "for",
+            "breakfast"
+          ],
+          "answer": "She asked me what I had eaten for breakfast.",
+          "cs": "Zeptala se mě, co jsem měl k snídani."
+        },
+        {
+          "id": "b1-04-g1-d6",
+          "kind": "choice",
+          "prompt": "‘Can you come on Tuesday?’ → The receptionist asked if I ___ come on Tuesday.",
+          "cs": "Recepční se zeptala, jestli můžu přijít v úterý.",
+          "options": [
+            "can",
+            "would can",
+            "could"
+          ],
+          "answer": 2,
+          "explain": "Posun: can → could."
+        },
+        {
+          "id": "b1-04-g1-d7",
+          "kind": "fill",
+          "prompt": "‘How often do you exercise?’ → My GP asked me how often I ___.",
+          "cs": "Praktik se mě zeptal, jak často cvičím.",
+          "answers": [
+            "exercised"
+          ],
+          "explain": "Bez do, posun do minulého času: exercised."
+        },
+        {
+          "id": "b1-04-g1-d8",
+          "kind": "order",
+          "words": [
+            "He",
+            "asked",
+            "whether",
+            "I",
+            "slept",
+            "well"
+          ],
+          "answer": "He asked whether I slept well.",
+          "cs": "Zeptal se, jestli dobře spím."
+        }
+      ]
+    },
+    {
+      "id": "b1-04-g2",
+      "title": "Vztažné věty: who, which, that, where, whose",
+      "body": [
+        {
+          "p": "Vztažná věta blíže určuje podstatné jméno (česky „který, kde, jehož“). **Who** pro lidi, **which** pro věci, **that** pro lidi i věci, **where** pro místa, **whose** pro vlastnictví."
+        },
+        {
+          "table": [
+            [
+              "druh",
+              "čárky",
+              "that?",
+              "příklad"
+            ],
+            [
+              "určující (defining)",
+              "ne",
+              "ano",
+              "A GP is a doctor who/that treats general problems."
+            ],
+            [
+              "neurčující (non-defining)",
+              "ano",
+              "ne",
+              "My sister, who is a nurse, works nights."
+            ]
+          ]
+        },
+        {
+          "ex": [
+            [
+              "This is the gym where I work out.",
+              "Tohle je fitko, kde cvičím."
+            ],
+            [
+              "That's the woman whose son is a physiotherapist.",
+              "To je ta paní, jejíž syn je fyzioterapeut."
+            ],
+            [
+              "The diet, which was recommended by my doctor, really works.",
+              "Ta dieta, kterou mi doporučil lékař, opravdu funguje."
+            ]
+          ]
+        },
+        {
+          "p": "Když je vztažné zájmeno v určující větě **předmětem**, můžeš ho vynechat: The tablets (that) I bought didn't help. Jako podmět vynechat nejde: the doctor who helped me."
+        },
+        {
+          "tip": "V češtině se čárka před „který“ píše vždycky. V angličtině čárky mění význam: určující věta (bez čárek) říká, o kterou věc jde; neurčující (s čárkami) přidává jen doplňující informaci. V neurčující větě nikdy nepoužívej that."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-04-g2-d1",
+          "kind": "choice",
+          "prompt": "A GP is a doctor ___ treats general health problems.",
+          "cs": "Praktický lékař je lékař, který léčí běžné zdravotní potíže.",
+          "options": [
+            "who",
+            "which",
+            "where"
+          ],
+          "answer": 0,
+          "explain": "Osoba: who (nebo that)."
+        },
+        {
+          "id": "b1-04-g2-d2",
+          "kind": "choice",
+          "prompt": "This is the gym ___ I work out.",
+          "cs": "Tohle je fitko, kde cvičím.",
+          "options": [
+            "which",
+            "where",
+            "who"
+          ],
+          "answer": 1,
+          "explain": "Místo: where."
+        },
+        {
+          "id": "b1-04-g2-d3",
+          "kind": "fill",
+          "prompt": "My sister, ___ is a nurse, works night shifts.",
+          "cs": "Moje sestra, která je zdravotní sestra, pracuje na noční směny.",
+          "answers": [
+            "who"
+          ],
+          "explain": "Neurčující věta o osobě: who (that nelze)."
+        },
+        {
+          "id": "b1-04-g2-d4",
+          "kind": "choice",
+          "prompt": "The diet, ___ was recommended by my doctor, really works.",
+          "cs": "Ta dieta, kterou mi doporučil lékař, opravdu funguje.",
+          "options": [
+            "that",
+            "which",
+            "what"
+          ],
+          "answer": 1,
+          "explain": "Neurčující věta (s čárkami) o věci: which, ne that."
+        },
+        {
+          "id": "b1-04-g2-d5",
+          "kind": "fill",
+          "prompt": "That's the woman ___ son is a physiotherapist.",
+          "cs": "To je ta paní, jejíž syn je fyzioterapeut.",
+          "answers": [
+            "whose"
+          ],
+          "explain": "Vlastnictví: whose."
+        },
+        {
+          "id": "b1-04-g2-d6",
+          "kind": "order",
+          "words": [
+            "The",
+            "tablets",
+            "I",
+            "bought",
+            "didn't",
+            "help"
+          ],
+          "answer": "The tablets I bought didn't help.",
+          "cs": "Tablety, které jsem si koupil, nepomohly."
+        },
+        {
+          "id": "b1-04-g2-d7",
+          "kind": "choice",
+          "prompt": "Is there anything ___ I can do?",
+          "cs": "Můžu pro vás něco udělat?",
+          "options": [
+            "what",
+            "that",
+            "who"
+          ],
+          "answer": 1,
+          "explain": "Po anything, something, everything se používá that (nebo se vynechá), ne what."
+        },
+        {
+          "id": "b1-04-g2-d8",
+          "kind": "fill",
+          "prompt": "We stayed at a hotel ___ had a great swimming pool.",
+          "cs": "Bydleli jsme v hotelu, který měl skvělý bazén.",
+          "answers": [
+            "which",
+            "that"
+          ],
+          "explain": "Určující věta o věci: which nebo that."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "b1-04-r1",
+      "title": "Three small changes",
+      "text": "When Marek Svoboda turned forty, he went to his GP in Dublin for a check-up. The doctor, who had known him for years, asked him how much he walked every day and whether he ever ate breakfast. Marek laughed and said that his only exercise was the walk from the car park to his office.\n\nHis blood pressure was too high, and the doctor told him that he needed to change his lifestyle. She didn't put him on a strict diet. Instead, she suggested three small changes which he could start that week: walk for thirty minutes a day, drink water instead of fizzy drinks, and go to bed before eleven.\n\n‘At first I thought it was too simple to work,’ Marek says. ‘I'd always believed that getting fit meant expensive gyms and green smoothies.’\n\nHe started by getting off the bus two stops early. Then a colleague whose husband ran a walking club invited him to join them on Saturdays. Six months later, Marek had lost eight kilos and his blood pressure was back to normal.\n\nThe thing that surprised him most was his sleep. ‘I used to wake up three or four times a night. Now I sleep like a baby.’\n\nHis advice for people who feel they don't have time? ‘Don't change everything at once. Choose one habit and stick to it.’",
+      "glossary": [
+        {
+          "t": "turn forty",
+          "s": "dovršit čtyřicet let"
+        },
+        {
+          "t": "strict",
+          "s": "přísný"
+        },
+        {
+          "t": "suggest",
+          "s": "navrhnout, doporučit"
+        },
+        {
+          "t": "fizzy drinks",
+          "s": "sladké perlivé nápoje, limonády"
+        },
+        {
+          "t": "get off the bus",
+          "s": "vystoupit z autobusu"
+        },
+        {
+          "t": "run a club",
+          "s": "vést klub"
+        },
+        {
+          "t": "sleep like a baby",
+          "s": "spát jako mimino"
+        }
+      ],
+      "questions": [
+        {
+          "q": "What did the doctor ask Marek?",
+          "options": [
+            "How much he walked and whether he ate breakfast",
+            "Whether he smoked",
+            "How many hours he worked"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Which of these was NOT one of the three changes?",
+          "options": [
+            "Walking thirty minutes a day",
+            "Joining an expensive gym",
+            "Going to bed before eleven"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Who invited Marek to the walking club?",
+          "options": [
+            "His doctor",
+            "His neighbour",
+            "A colleague whose husband ran it"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What surprised Marek most?",
+          "options": [
+            "How much weight he lost",
+            "How well he slept",
+            "How much he liked smoothies"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Když bylo Markovi Svobodovi čtyřicet, šel ke svému praktickému lékaři v Dublinu na preventivní prohlídku. Lékařka, která ho znala už léta, se ho zeptala, kolik denně nachodí a jestli vůbec snídá. Marek se zasmál a řekl, že jeho jediný pohyb je cesta z parkoviště do kanceláře.\n\nMěl příliš vysoký tlak a lékařka mu řekla, že musí změnit životní styl. Nenaordinovala mu přísnou dietu. Místo toho navrhla tři malé změny, se kterými mohl začít hned ten týden: chodit třicet minut denně, pít vodu místo limonád a chodit spát před jedenáctou.\n\n„Zpočátku jsem si myslel, že je to moc jednoduché, než aby to fungovalo,“ říká Marek. „Vždycky jsem věřil, že dostat se do formy znamená drahé posilovny a zelená smoothie.“\n\nZačal tím, že vystupoval z autobusu o dvě zastávky dřív. Pak ho kolegyně, jejíž manžel vedl turistický klub, pozvala, aby s nimi chodil v sobotu. O šest měsíců později měl Marek o osm kilo méně a tlak zase v normálu.\n\nNejvíc ho překvapil spánek. „Dřív jsem se budil třikrát čtyřikrát za noc. Teď spím jako mimino.“\n\nJeho rada pro lidi, kteří mají pocit, že nemají čas? „Neměňte všechno najednou. Vyberte si jeden zvyk a vydržte u něj.“"
+    },
+    {
+      "id": "b1-04-r2",
+      "title": "Calling the surgery",
+      "text": "A: Good morning, Riverside Surgery. How can I help?\nB: Hello, I'd like to make an appointment with a GP, please.\nA: Are you registered with us?\nB: Yes, I am. My name's Eva Procházková.\nA: And your date of birth, please?\nB: The fourteenth of May, 1988.\nA: Thank you. What seems to be the problem?\nB: I've had a sore throat and a high temperature since Saturday. I've been taking painkillers, but they aren't helping much.\nA: I see. Have you got any other symptoms?\nB: A bad cough, and I feel very tired all the time.\nA: The earliest appointment I've got is tomorrow at ten past nine, with Dr Patel. Is that all right?\nB: That's fine, thank you. Should I bring anything with me?\nA: Just a list of any medicines that you're taking at the moment.\nB: OK. And what should I do if I feel worse tonight?\nA: Call 111. That's the NHS number that gives medical advice when the surgery is closed. In an emergency, of course, call 999.\nB: Thank you, that's really helpful.\nA: You're welcome. I hope you feel better soon. Goodbye.\nB: Goodbye.",
+      "glossary": [
+        {
+          "t": "be registered with",
+          "s": "být registrovaný u (lékaře)"
+        },
+        {
+          "t": "date of birth",
+          "s": "datum narození"
+        },
+        {
+          "t": "What seems to be the problem?",
+          "s": "Co vás trápí?"
+        },
+        {
+          "t": "sore throat",
+          "s": "bolest v krku"
+        },
+        {
+          "t": "high temperature",
+          "s": "horečka"
+        },
+        {
+          "t": "cough",
+          "s": "kašel"
+        },
+        {
+          "t": "NHS",
+          "s": "britská státní zdravotní služba"
+        },
+        {
+          "t": "emergency",
+          "s": "naléhavý případ, nouze"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Why does Eva call the surgery?",
+          "options": [
+            "To make an appointment with a GP",
+            "To cancel an appointment",
+            "To ask about a prescription"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "When did her symptoms start?",
+          "options": [
+            "Yesterday",
+            "On Saturday",
+            "A week ago"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "What should she bring with her?",
+          "options": [
+            "Her passport",
+            "A letter from her employer",
+            "A list of the medicines she's taking"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "What number should she call if she feels worse tonight?",
+          "options": [
+            "111",
+            "999",
+            "The surgery's number"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "A: Dobré ráno, ordinace Riverside. Co pro vás můžu udělat?\nB: Dobrý den, chtěla bych se objednat k praktickému lékaři.\nA: Jste u nás registrovaná?\nB: Ano. Jmenuji se Eva Procházková.\nA: A vaše datum narození, prosím?\nB: Čtrnáctého května 1988.\nA: Děkuji. Co vás trápí?\nB: Od soboty mě bolí v krku a mám vysokou horečku. Beru léky proti bolesti, ale moc nepomáhají.\nA: Rozumím. Máte ještě nějaké další příznaky?\nB: Silný kašel a pořád se cítím hrozně unavená.\nA: Nejbližší volný termín mám zítra v devět deset u doktora Patela. Hodí se vám to?\nB: To je v pořádku, děkuji. Mám si s sebou něco přinést?\nA: Jen seznam léků, které teď užíváte.\nB: Dobře. A co mám dělat, kdyby mi dnes večer bylo hůř?\nA: Zavolejte na 111. To je číslo NHS, kde vám poradí, když je ordinace zavřená. V naléhavém případě samozřejmě volejte 999.\nB: Děkuji, to mi moc pomohlo.\nA: Není zač. Ať se brzy uzdravíte. Na shledanou.\nB: Na shledanou."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "b1-04-s1",
+      "task": "Popiš svůj životní styl: jídlo, pohyb, spánek, stres. Co děláš dobře a co bys chtěl(a) změnit? (6–8 vět)",
+      "useful": [
+        "I try to …",
+        "I'm trying to cut down on …",
+        "I work out / walk …",
+        "I don't get enough sleep.",
+        "I'd like to give up …"
+      ],
+      "model": "I think my lifestyle is quite healthy, but not perfect. I try to eat a balanced diet, and I cook at home most days. I walk to work, which takes about twenty minutes. I don't go to the gym, because I find it boring. My biggest problem is sleep: I often go to bed after midnight. I'm also trying to cut down on coffee. I'd like to start swimming again, because I used to love it."
+    },
+    {
+      "id": "b1-04-s2",
+      "task": "Byl(a) jsi u lékaře. Vyprávěj, na co se tě lékař(ka) ptal(a) a co ti řekl(a). Použij nepřímé otázky. (5–7 vět)",
+      "useful": [
+        "The doctor asked me if …",
+        "She asked me how long …",
+        "He wanted to know whether …",
+        "She told me to …",
+        "She said that …"
+      ],
+      "model": "Yesterday I went to see my GP because of my back. First she asked me how long I had had the pain. Then she asked whether I had had an injury. She wanted to know what kind of work I did and how many hours I sat at my desk. She also asked me if I did any exercise. In the end she said that I needed to move more and gave me some exercises."
+    },
+    {
+      "id": "b1-04-s3",
+      "task": "Vysvětli anglicky, co znamenají tato slova, pomocí vztažných vět: GP, gym, painkiller, chemist's, a healthy person. (5 vět)",
+      "useful": [
+        "A … is a person who …",
+        "A … is a place where …",
+        "A … is something which / that …"
+      ],
+      "model": "A GP is a doctor who treats general health problems. A gym is a place where people go to work out. A painkiller is a tablet which helps when something hurts. A chemist's is a shop where you can buy medicines. A healthy person is someone who eats well, moves a lot and gets enough sleep."
+    }
+  ]
+}

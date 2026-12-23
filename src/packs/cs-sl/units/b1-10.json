@@ -1,0 +1,1007 @@
+{
+  "id": "b1-10",
+  "level": "B1",
+  "order": 10,
+  "title": {
+    "t": "Učenje in prihodnost",
+    "s": "Vzdělávání a budoucnost"
+  },
+  "intro": "Škola, studium, zkoušky a plány do budoucna – a také to, jak se učíš ty sám. Z gramatiky se naučíš tvořit příslovce z přídavných jmen (hitro, bolje, najlepše) a používat předložky za, pred, med, nad, pod se správným pádem.",
+  "items": [
+    {
+      "id": "b1-10-001",
+      "kind": "word",
+      "t": "izobraževanje",
+      "s": "vzdělávání",
+      "pos": "noun",
+      "g": "n",
+      "forms": "izobraževanje, izobraževanja",
+      "ex": {
+        "t": "Vseživljenjsko izobraževanje je danes nujno.",
+        "s": "Celoživotní vzdělávání je dnes nutnost."
+      },
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "id": "b1-10-003",
+      "kind": "word",
+      "t": "študij",
+      "s": "studium",
+      "pos": "noun",
+      "g": "m",
+      "forms": "študij, študija",
+      "n": "izredni študij = dálkové studium",
+      "ex": {
+        "t": "Po študiju se bom vrnila domov.",
+        "s": "Po studiu se vrátím domů."
+      },
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "id": "b1-10-004",
+      "kind": "word",
+      "t": "fakulteta",
+      "s": "fakulta",
+      "pos": "noun",
+      "g": "f",
+      "forms": "fakulteta, fakultete",
+      "ex": {
+        "t": "Vpisala se je na filozofsko fakulteto.",
+        "s": "Zapsala se na filozofickou fakultu."
+      },
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "id": "b1-10-005",
+      "kind": "word",
+      "t": "vpisati se",
+      "s": "zapsat se, přihlásit se",
+      "pos": "verb",
+      "forms": "vpisati se, vpišem se",
+      "ex": {
+        "t": "Jeseni se bom vpisala na večerni tečaj.",
+        "s": "Na podzim se zapíšu do večerního kurzu."
+      },
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "id": "b1-10-006",
+      "kind": "word",
+      "t": "predavanje",
+      "s": "přednáška",
+      "pos": "noun",
+      "g": "n",
+      "forms": "predavanje, predavanja",
+      "ex": {
+        "t": "Predavanje se začne ob devetih.",
+        "s": "Přednáška začíná v devět."
+      },
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "id": "b1-10-008",
+      "kind": "word",
+      "t": "opraviti",
+      "s": "vykonat, vyřídit; složit (zkoušku)",
+      "pos": "verb",
+      "forms": "opraviti, opravim",
+      "ex": {
+        "t": "Vse izpite je opravil že junija.",
+        "s": "Všechny zkoušky složil už v červnu."
+      },
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "id": "b1-10-009",
+      "kind": "word",
+      "t": "ocena",
+      "s": "známka; hodnocení",
+      "pos": "noun",
+      "g": "f",
+      "forms": "ocena, ocene",
+      "n": "Ve slovinských školách je 5 nejlepší a 1 nejhorší známka – opačně než v Česku!",
+      "ex": {
+        "t": "Iz matematike sem dobila oceno pet.",
+        "s": "Z matematiky jsem dostala jedničku (5 = nejlepší)."
+      },
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "id": "b1-10-011",
+      "kind": "word",
+      "t": "matura",
+      "s": "maturita",
+      "pos": "noun",
+      "g": "f",
+      "forms": "matura, mature",
+      "ex": {
+        "t": "Po maturi se bo vpisal na fakulteto.",
+        "s": "Po maturitě se zapíše na fakultu."
+      },
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "id": "b1-10-012",
+      "kind": "word",
+      "t": "štipendija",
+      "s": "stipendium",
+      "pos": "noun",
+      "g": "f",
+      "forms": "štipendija, štipendije",
+      "ex": {
+        "t": "Za študij v tujini je dobila štipendijo.",
+        "s": "Na studium v zahraničí dostala stipendium."
+      },
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "id": "b1-10-015",
+      "kind": "word",
+      "t": "napredek",
+      "s": "pokrok",
+      "pos": "noun",
+      "g": "m",
+      "forms": "napredek, napredka",
+      "ex": {
+        "t": "V zadnjem letu si naredila velik napredek.",
+        "s": "Za poslední rok jsi udělala velký pokrok."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-017",
+      "kind": "word",
+      "t": "ponavljati",
+      "s": "opakovat",
+      "pos": "verb",
+      "forms": "ponavljati, ponavljam",
+      "ex": {
+        "t": "Nove besede ponavljam vsak večer.",
+        "s": "Nová slovíčka opakuji každý večer."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-018",
+      "kind": "word",
+      "t": "zapomniti si",
+      "s": "zapamatovat si",
+      "pos": "verb",
+      "forms": "zapomniti si, zapomnim si",
+      "ex": {
+        "t": "Imena si težko zapomnim.",
+        "s": "Jména si těžko pamatuji."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-019",
+      "kind": "word",
+      "t": "slovar",
+      "s": "slovník",
+      "pos": "noun",
+      "g": "m",
+      "forms": "slovar, slovarja",
+      "ex": {
+        "t": "Neznane besede iščem v spletnem slovarju.",
+        "s": "Neznámá slova hledám v online slovníku."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-020",
+      "kind": "word",
+      "t": "izgovorjava",
+      "s": "výslovnost",
+      "pos": "noun",
+      "g": "f",
+      "forms": "izgovorjava, izgovorjave",
+      "ex": {
+        "t": "Rada bi izboljšala izgovorjavo.",
+        "s": "Ráda bych zlepšila výslovnost."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-021",
+      "kind": "word",
+      "t": "naglas",
+      "s": "přízvuk; cizí přízvuk",
+      "pos": "noun",
+      "g": "m",
+      "forms": "naglas, naglasa",
+      "ex": {
+        "t": "Govori skoraj brez naglasa.",
+        "s": "Mluví skoro bez přízvuku."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-022",
+      "kind": "word",
+      "t": "izboljšati",
+      "s": "zlepšit",
+      "pos": "verb",
+      "forms": "izboljšati, izboljšam",
+      "ex": {
+        "t": "Z vajo boš izboljšala svoje znanje.",
+        "s": "Cvičením si zlepšíš znalosti."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-023",
+      "kind": "word",
+      "t": "nadaljevati",
+      "s": "pokračovat",
+      "pos": "verb",
+      "forms": "nadaljevati, nadaljujem",
+      "ex": {
+        "t": "Po poletju bom nadaljevala s tečajem.",
+        "s": "Po létě budu pokračovat v kurzu."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-024",
+      "kind": "word",
+      "t": "tekoče",
+      "s": "plynně",
+      "pos": "adv",
+      "ex": {
+        "t": "Po dveh letih govori slovensko že tekoče.",
+        "s": "Po dvou letech už mluví slovinsky plynně."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-025",
+      "kind": "word",
+      "t": "cilj",
+      "s": "cíl",
+      "pos": "noun",
+      "g": "m",
+      "forms": "cilj, cilja",
+      "ex": {
+        "t": "Moj cilj je, da do poletja govorim tekoče.",
+        "s": "Mým cílem je do léta mluvit plynně."
+      },
+      "tags": [
+        "future"
+      ]
+    },
+    {
+      "id": "b1-10-027",
+      "kind": "word",
+      "t": "prihodnost",
+      "s": "budoucnost",
+      "pos": "noun",
+      "g": "f",
+      "forms": "prihodnost, prihodnosti",
+      "ex": {
+        "t": "V prihodnosti bi rada delala kot prevajalka.",
+        "s": "V budoucnu bych ráda pracovala jako překladatelka."
+      },
+      "tags": [
+        "future"
+      ]
+    },
+    {
+      "id": "b1-10-029",
+      "kind": "word",
+      "t": "odločitev",
+      "s": "rozhodnutí",
+      "pos": "noun",
+      "g": "f",
+      "forms": "odločitev, odločitve",
+      "ex": {
+        "t": "Selitev v Slovenijo je bila najboljša odločitev v mojem življenju.",
+        "s": "Přestěhování do Slovinska bylo nejlepší rozhodnutí mého života."
+      },
+      "tags": [
+        "future"
+      ]
+    },
+    {
+      "id": "b1-10-031",
+      "kind": "word",
+      "t": "uspeh",
+      "s": "úspěch",
+      "pos": "noun",
+      "g": "m",
+      "forms": "uspeh, uspeha",
+      "ex": {
+        "t": "Čestitam za uspeh na izpitu!",
+        "s": "Gratuluji k úspěchu u zkoušky!"
+      },
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "id": "b1-10-032",
+      "kind": "word",
+      "t": "uspešen",
+      "s": "úspěšný",
+      "pos": "adj",
+      "forms": "uspešen, uspešna, uspešno",
+      "ex": {
+        "t": "Bila je uspešna študentka in kasneje uspešna podjetnica.",
+        "s": "Byla úspěšná studentka a později úspěšná podnikatelka."
+      },
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "id": "b1-10-033",
+      "kind": "word",
+      "t": "poskus",
+      "s": "pokus",
+      "pos": "noun",
+      "g": "m",
+      "forms": "poskus, poskusa",
+      "ex": {
+        "t": "Šele v tretjem poskusu je uspelo.",
+        "s": "Povedlo se to až na třetí pokus."
+      },
+      "tags": [
+        "education"
+      ]
+    },
+    {
+      "id": "b1-10-034",
+      "kind": "word",
+      "t": "vztrajen",
+      "s": "vytrvalý",
+      "pos": "adj",
+      "forms": "vztrajen, vztrajna, vztrajno",
+      "ex": {
+        "t": "Če si vztrajen, se boš naučil vsakega jezika.",
+        "s": "Když jsi vytrvalý, naučíš se jakýkoli jazyk."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-035",
+      "kind": "phrase",
+      "t": "učiti se na pamet",
+      "s": "učit se nazpaměť",
+      "pos": "phrase",
+      "ex": {
+        "t": "Pesem smo se morali naučiti na pamet.",
+        "s": "Báseň jsme se museli naučit nazpaměť."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-036",
+      "kind": "phrase",
+      "t": "v tujini",
+      "s": "v zahraničí",
+      "pos": "phrase",
+      "n": "Kam? – v tujino (do zahraničí)",
+      "ex": {
+        "t": "Leto dni je študirala v tujini.",
+        "s": "Rok studovala v zahraničí."
+      },
+      "tags": [
+        "future"
+      ]
+    },
+    {
+      "id": "b1-10-037",
+      "kind": "phrase",
+      "t": "iz dneva v dan",
+      "s": "ze dne na den, den za dnem",
+      "pos": "phrase",
+      "ex": {
+        "t": "Iz dneva v dan razumem več.",
+        "s": "Den ode dne rozumím víc."
+      },
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-038",
+      "kind": "phrase",
+      "t": "Vaja dela mojstra.",
+      "s": "Cvičení dělá mistra.",
+      "pos": "phrase",
+      "tags": [
+        "learning"
+      ]
+    },
+    {
+      "id": "b1-10-039",
+      "kind": "phrase",
+      "t": "Nikoli ni prepozno.",
+      "s": "Nikdy není pozdě.",
+      "pos": "phrase",
+      "ex": {
+        "t": "Nikoli ni prepozno, da začneš znova.",
+        "s": "Nikdy není pozdě začít znovu."
+      },
+      "tags": [
+        "future"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b1-10-g1",
+      "title": "Příslovce z přídavných jmen",
+      "body": [
+        {
+          "p": "Slovinské příslovce má stejný tvar jako přídavné jméno ve středním rodě jednotného čísla, tedy končí na **-o** (nebo -e po měkké souhlásce): lep → **lepo**, hiter → **hitro**, tekoč → **tekoče**. Česká příslovce končí většinou na -e/-ě (pěkně, rychle)."
+        },
+        {
+          "table": [
+            [
+              "přídavné jméno",
+              "příslovce",
+              "2. stupeň",
+              "3. stupeň",
+              "česky"
+            ],
+            [
+              "lep",
+              "lepo",
+              "lepše",
+              "najlepše",
+              "pěkně – hezčeji – nejhezčeji"
+            ],
+            [
+              "dober",
+              "dobro",
+              "bolje",
+              "najbolje",
+              "dobře – lépe – nejlépe"
+            ],
+            [
+              "slab",
+              "slabo",
+              "slabše",
+              "najslabše",
+              "špatně – hůř – nejhůř"
+            ],
+            [
+              "hiter",
+              "hitro",
+              "hitreje",
+              "najhitreje",
+              "rychle – rychleji – nejrychleji"
+            ],
+            [
+              "počasen",
+              "počasi",
+              "počasneje / bolj počasi",
+              "najpočasneje",
+              "pomalu – pomaleji – nejpomaleji"
+            ],
+            [
+              "natančen",
+              "natančno",
+              "bolj natančno",
+              "najbolj natančno",
+              "přesně – přesněji – nejpřesněji"
+            ]
+          ]
+        },
+        {
+          "p": "Jazyky: **govorim slovensko, češko, angleško** (česky: slovensky, česky, anglicky). Pozor: počasen → **počasi** je výjimka (a falešný přítel českého „počasí“)."
+        },
+        {
+          "p": "U delších slov se 2. a 3. stupeň tvoří opisem: **bolj** / **najbolj** + příslovce: bolj natančno, najbolj redno."
+        },
+        {
+          "ex": [
+            [
+              "Govori zelo hitro.",
+              "Mluví velmi rychle."
+            ],
+            [
+              "Danes se počutim bolje kot včeraj.",
+              "Dnes se cítím lépe než včera."
+            ],
+            [
+              "Ana piše najlepše v razredu.",
+              "Ana píše nejlépe ve třídě."
+            ]
+          ]
+        },
+        {
+          "tip": "Typická chyba Čechů: „hitre, dobre, lepe“ podle češtiny. Slovinsky vždy hitro, dobro, lepo."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-10-g1-d1",
+          "kind": "choice",
+          "prompt": "Profesor govori zelo ___ .",
+          "cs": "Profesor mluví velmi rychle.",
+          "options": [
+            "hitro",
+            "hiter",
+            "hitre"
+          ],
+          "answer": 0,
+          "explain": "Příslovce končí na -o: hitro."
+        },
+        {
+          "id": "b1-10-g1-d2",
+          "kind": "choice",
+          "prompt": "Ali govorite ___ ?",
+          "cs": "Mluvíte slovinsky?",
+          "options": [
+            "slovensko",
+            "slovenski",
+            "slovensky"
+          ],
+          "answer": 0,
+          "explain": "Jazyk jako příslovce: slovensko."
+        },
+        {
+          "id": "b1-10-g1-d3",
+          "kind": "fill",
+          "prompt": "Danes se počutim ___ kot včeraj. (dober)",
+          "cs": "Dnes se cítím lépe než včera.",
+          "answers": [
+            "bolje"
+          ],
+          "explain": "dobro → bolje → najbolje."
+        },
+        {
+          "id": "b1-10-g1-d4",
+          "kind": "fill",
+          "prompt": "Prosim, govorite bolj ___ . (počasen)",
+          "cs": "Mluvte prosím pomaleji.",
+          "answers": [
+            "počasi"
+          ],
+          "explain": "Výjimka: počasen → počasi."
+        },
+        {
+          "id": "b1-10-g1-d5",
+          "kind": "choice",
+          "prompt": "Ana piše ___ v razredu.",
+          "cs": "Ana píše nejlépe ve třídě.",
+          "options": [
+            "najbolje",
+            "najboljši",
+            "najboljša"
+          ],
+          "answer": 0,
+          "explain": "3. stupeň příslovce dobro: najbolje."
+        },
+        {
+          "id": "b1-10-g1-d6",
+          "kind": "fill",
+          "prompt": "Izpit je šel ___ , kot sem pričakovala. (slab)",
+          "cs": "Zkouška dopadla hůř, než jsem čekala.",
+          "answers": [
+            "slabše"
+          ],
+          "explain": "slabo → slabše."
+        },
+        {
+          "id": "b1-10-g1-d7",
+          "kind": "order",
+          "words": [
+            "Po",
+            "enem",
+            "letu",
+            "govori",
+            "že",
+            "tekoče."
+          ],
+          "answer": "Po enem letu govori že tekoče.",
+          "cs": "Po roce už mluví plynně."
+        },
+        {
+          "id": "b1-10-g1-d8",
+          "kind": "order",
+          "words": [
+            "Zdaj",
+            "se",
+            "učim",
+            "bolj",
+            "redno",
+            "kot",
+            "lani."
+          ],
+          "answer": "Zdaj se učim bolj redno kot lani.",
+          "cs": "Teď se učím pravidelněji než loni."
+        }
+      ]
+    },
+    {
+      "id": "b1-10-g2",
+      "title": "Předložky za, pred, med, nad, pod",
+      "body": [
+        {
+          "p": "Předložky **pred, med, nad, pod** a **za** mají 4. pád na otázku **kam?** (směr) a 7. pád na otázku **kje?** (místo). Předložka **za** má navíc 2. pád ve významu „v době (koho)“. Systém je skoro stejný jako v češtině."
+        },
+        {
+          "table": [
+            [
+              "předložka",
+              "kam? (4. pád)",
+              "kje? (7. pád)",
+              "česky"
+            ],
+            [
+              "pred",
+              "Avto sem zapeljal pred blok.",
+              "Avto stoji pred blokom.",
+              "před dům / před domem"
+            ],
+            [
+              "nad",
+              "Sliko sem obesila nad kavč.",
+              "Slika visi nad kavčem.",
+              "nad gauč / nad gaučem"
+            ],
+            [
+              "pod",
+              "Ključ je padel pod kavč.",
+              "Ključ je pod kavčem.",
+              "pod gauč / pod gaučem"
+            ],
+            [
+              "med",
+              "Sedla je med naju.",
+              "Sedi med nama.",
+              "mezi nás dva / mezi námi dvěma"
+            ],
+            [
+              "za",
+              "Mačka je skočila za omaro.",
+              "Mačka spi za omaro.",
+              "za skříň / za skříní"
+            ]
+          ]
+        },
+        {
+          "p": "**za + 2. pád** (čas): **za časa** Marije Terezije, za Marije Terezije = za Marie Terezie, v době Marie Terezie – stejně jako v češtině."
+        },
+        {
+          "p": "Pozor: u ženského rodu jednotného čísla zní 4. a 7. pád stejně (pred hišo, za omaro), rozdíl uvidíš u mužského a středního rodu a v množném čísle (pred bloke / pred bloki)."
+        },
+        {
+          "ex": [
+            [
+              "Za hišo imamo velik vrt.",
+              "Za domem máme velkou zahradu."
+            ],
+            [
+              "Šola je bila zgrajena za časa Marije Terezije.",
+              "Škola byla postavena za Marie Terezie."
+            ],
+            [
+              "Med predavanjem ne uporabljaj telefona.",
+              "Během přednášky nepoužívej telefon."
+            ]
+          ]
+        },
+        {
+          "tip": "med + 7. pád znamená i „během“: med poukom (během vyučování), med počitnicami (o prázdninách)."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-10-g2-d1",
+          "kind": "choice",
+          "prompt": "Avto stoji pred ___ .",
+          "cs": "Auto stojí před panelákem.",
+          "options": [
+            "blokom",
+            "blok",
+            "bloka"
+          ],
+          "answer": 0,
+          "explain": "Kje? → 7. pád: pred blokom."
+        },
+        {
+          "id": "b1-10-g2-d2",
+          "kind": "choice",
+          "prompt": "Ključ je padel pod ___ .",
+          "cs": "Klíč spadl pod gauč.",
+          "options": [
+            "kavč",
+            "kavčem",
+            "kavča"
+          ],
+          "answer": 0,
+          "explain": "Kam? → 4. pád: pod kavč."
+        },
+        {
+          "id": "b1-10-g2-d3",
+          "kind": "fill",
+          "prompt": "Sliko sem obesila nad ___ . (kavč)",
+          "cs": "Obraz jsem pověsila nad gauč.",
+          "answers": [
+            "kavč"
+          ],
+          "explain": "Směr (kam?) → 4. pád: nad kavč."
+        },
+        {
+          "id": "b1-10-g2-d4",
+          "kind": "fill",
+          "prompt": "Slika visi nad ___ . (kavč)",
+          "cs": "Obraz visí nad gaučem.",
+          "answers": [
+            "kavčem"
+          ],
+          "explain": "Místo (kje?) → 7. pád: nad kavčem."
+        },
+        {
+          "id": "b1-10-g2-d5",
+          "kind": "choice",
+          "prompt": "Šola je bila zgrajena za ___ Marije Terezije.",
+          "cs": "Škola byla postavena za Marie Terezie.",
+          "options": [
+            "časa",
+            "čas",
+            "časom"
+          ],
+          "answer": 0,
+          "explain": "za + 2. pád v časovém významu: za časa."
+        },
+        {
+          "id": "b1-10-g2-d6",
+          "kind": "fill",
+          "prompt": "Sestra je sedla med ___ . (midva)",
+          "cs": "Sestra si sedla mezi nás dva.",
+          "answers": [
+            "naju"
+          ],
+          "explain": "Kam? → 4. pád dvojného čísla: naju."
+        },
+        {
+          "id": "b1-10-g2-d7",
+          "kind": "choice",
+          "prompt": "Sestra sedi med ___ .",
+          "cs": "Sestra sedí mezi námi dvěma.",
+          "options": [
+            "nama",
+            "naju",
+            "nas"
+          ],
+          "answer": 0,
+          "explain": "Kje? → 7. pád dvojného čísla: nama."
+        },
+        {
+          "id": "b1-10-g2-d8",
+          "kind": "order",
+          "words": [
+            "Za",
+            "hišo",
+            "imamo",
+            "velik",
+            "vrt."
+          ],
+          "answer": "Za hišo imamo velik vrt.",
+          "cs": "Za domem máme velkou zahradu."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "b1-10-r1",
+      "title": "Pri petdesetih na fakulteto",
+      "text": "Marta Zupan iz Novega mesta je skoraj trideset let delala v računovodstvu velikega podjetja. Delo je opravljala natančno in zanesljivo, vendar je že od mladosti sanjala o nečem drugem: želela je postati učiteljica zgodovine. Ko je bila stara osemnajst let, si študija ni mogla privoščiti, ker je morala pomagati staršem na kmetiji.\n\nPred dvema letoma, ko so ji otroci odrasli in se odselili, se je odločila, da bo poskusila še enkrat. Vpisala se je na izredni študij zgodovine. »Prvi semester je bil grozen,« se spominja. »Sedela sem v predavalnici med dvajsetletniki in se počutila kot njihova mama. Mislila sem, da bom na prvem izpitu padla.«\n\nPa ni padla. Ugotovila je, da se zdaj uči drugače kot v mladosti: počasneje, a bolj premišljeno. Snov si zapisuje na kartice, ki jih ima vedno v torbici, in jih ponavlja na avtobusu. Ob sobotah se s sošolkami dobi v knjižnici, kjer skupaj pripravljajo seminarske naloge.\n\nŠtudenti so jo hitro sprejeli. Zdaj jo prosijo za nasvete, ona pa njih za pomoč pri računalniku. Diplomirati namerava v dveh letih. »Kaj bom potem delala, še ne vem natančno,« pravi. »Morda bom vodila skupine po muzeju ali poučevala odrasle. Vem pa, da nikoli ni prepozno, da začneš znova.«",
+      "glossary": [
+        {
+          "t": "računovodstvo",
+          "s": "účetnictví"
+        },
+        {
+          "t": "privoščiti si",
+          "s": "dovolit si (finančně)"
+        },
+        {
+          "t": "izredni študij",
+          "s": "dálkové studium"
+        },
+        {
+          "t": "predavalnica",
+          "s": "posluchárna"
+        },
+        {
+          "t": "premišljeno",
+          "s": "promyšleně, s rozmyslem"
+        },
+        {
+          "t": "snov",
+          "s": "učivo, látka"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kje je Marta delala skoraj trideset let?",
+          "options": [
+            "V računovodstvu",
+            "V šoli",
+            "Na kmetiji"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Zakaj pri osemnajstih ni študirala?",
+          "options": [
+            "Ni opravila mature",
+            "Morala je pomagati staršem na kmetiji",
+            "Ni je zanimala zgodovina"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kako se uči zdaj?",
+          "options": [
+            "Hitreje kot v mladosti",
+            "Počasneje, a bolj premišljeno",
+            "Samo ponoči"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kje ponavlja snov?",
+          "options": [
+            "Na avtobusu",
+            "V službi",
+            "Na predavanjih"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "Marta Zupanová z Nového Města pracovala skoro třicet let v účetním oddělení velké firmy. Práci dělala přesně a spolehlivě, ale už od mládí snila o něčem jiném: chtěla se stát učitelkou dějepisu. Když jí bylo osmnáct, nemohla si studium dovolit, protože musela pomáhat rodičům na statku.\n\nPřed dvěma lety, když jí děti dospěly a odstěhovaly se, se rozhodla, že to zkusí ještě jednou. Zapsala se na dálkové studium historie. „První semestr byl hrozný,“ vzpomíná. „Seděla jsem v posluchárně mezi dvacetiletými a cítila jsem se jako jejich máma. Myslela jsem si, že u první zkoušky propadnu.“\n\nAle nepropadla. Zjistila, že se teď učí jinak než v mládí: pomaleji, ale promyšleněji. Učivo si zapisuje na kartičky, které nosí pořád v kabelce, a opakuje si je v autobuse. O sobotách se se spolužačkami schází v knihovně, kde spolu připravují seminární práce.\n\nStudenti ji rychle přijali. Teď ji prosí o rady a ona je zase o pomoc s počítačem. Diplom chce získat za dva roky. „Co budu potom dělat, ještě přesně nevím,“ říká. „Možná budu provádět skupiny po muzeu nebo učit dospělé. Vím ale, že nikdy není pozdě začít znovu.“"
+    },
+    {
+      "id": "b1-10-r2",
+      "title": "Pismo nekdanji učiteljici",
+      "text": "Zadeva: Pozdrav iz Radovljice\n\nSpoštovana gospa Svobodová,\n\nne vem, če se me še spomnite. Pred petimi leti sem pri vas na jezikovni šoli v Olomoucu končala tečaj angleščine. Pišem vam, ker sem se spomnila, kar ste nam vedno ponavljali: jezika se ne naučiš v razredu, ampak med ljudmi.\n\nZdaj že tri leta živim v Sloveniji. Na začetku sem slovensko razumela dobro, govorila pa sem slabo in zelo počasi, ker sem vse besede najprej prevajala iz češčine. Velikokrat sem se zmotila. Enkrat sem v trgovini rekla, da iščem stol, mislila pa sem mizo.\n\nZadnje leto mi gre veliko bolje. Hodim na večerni tečaj, ki ga imamo v stari šoli pod gradom, in vsak dan berem novice. Pred dvema mesecema sem opravila izpit iz slovenščine na višji ravni. Najbolj sem ponosna na to, da me ljudje včasih sploh ne prepoznajo kot tujko.\n\nZa prihodnost imam velike načrte: rada bi se vpisala na študij prevajanja in nekoč prevajala slovenske knjige v češčino. Vem, da bo težko, a vaša nekdanja učenka je vztrajna.\n\nČe boste kdaj na počitnicah v Sloveniji, mi prosim pišite. Z veseljem vam bom pokazala Bled in Bohinj.\n\nS spoštovanjem in hvaležnostjo,\nTereza Horáková",
+      "glossary": [
+        {
+          "t": "nekdanji",
+          "s": "bývalý"
+        },
+        {
+          "t": "zmotiti se",
+          "s": "splést se, zmýlit se"
+        },
+        {
+          "t": "raven",
+          "s": "úroveň"
+        },
+        {
+          "t": "tujka",
+          "s": "cizinka"
+        },
+        {
+          "t": "hvaležnost",
+          "s": "vděčnost"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kaj se je Tereza nekoč učila pri gospe Svobodovi?",
+          "options": [
+            "Slovenščino",
+            "Angleščino",
+            "Prevajanje"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Zakaj je na začetku govorila počasi?",
+          "options": [
+            "Ker je vse prevajala iz češčine",
+            "Ker ni razumela slovensko",
+            "Ker je bila bolna"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kje je večerni tečaj?",
+          "options": [
+            "V knjižnici",
+            "V stari šoli pod gradom",
+            "Na fakulteti"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Kaj bi Tereza rada počela v prihodnosti?",
+          "options": [
+            "Učila angleščino",
+            "Prevajala slovenske knjige v češčino",
+            "Delala v trgovini"
+          ],
+          "answer": 1
+        }
+      ],
+      "translation": "Věc: Pozdrav z Radovljice\n\nVážená paní Svobodová,\n\nnevím, jestli si mě ještě pamatujete. Před pěti lety jsem u vás v jazykové škole v Olomouci dokončila kurz angličtiny. Píšu vám, protože jsem si vzpomněla na to, co jste nám pořád opakovala: jazyk se nenaučíš ve třídě, ale mezi lidmi.\n\nTeď už tři roky žiju ve Slovinsku. Zpočátku jsem slovinsky rozuměla dobře, ale mluvila jsem špatně a velmi pomalu, protože jsem všechna slova nejdřív překládala z češtiny. Mnohokrát jsem se spletla. Jednou jsem v obchodě řekla, že hledám „stol“, ale myslela jsem stůl (slovinsky miza).\n\nPoslední rok mi to jde mnohem lépe. Chodím na večerní kurz, který máme ve staré škole pod hradem, a každý den čtu zprávy. Před dvěma měsíci jsem složila zkoušku ze slovinštiny na vyšší úrovni. Nejvíc jsem hrdá na to, že mě lidé někdy vůbec nepoznají jako cizinku.\n\nDo budoucna mám velké plány: ráda bych se zapsala na studium překladatelství a jednou překládala slovinské knihy do češtiny. Vím, že to bude těžké, ale vaše bývalá žačka je vytrvalá.\n\nPokud někdy pojedete na dovolenou do Slovinska, napište mi prosím. Ráda vám ukážu Bled a Bohinj.\n\nS úctou a vděčností\nTereza Horáková"
+    }
+  ],
+  "speaking": [
+    {
+      "id": "b1-10-s1",
+      "task": "Popiš, jak se učíš slovinsky: co ti jde dobře, co hůř, co ti nejvíc pomáhá a jak často se učíš. Použij aspoň pět příslovcí (i ve 2. a 3. stupni). (6–8 vět)",
+      "useful": [
+        "Slovensko razumem dobro, govorim pa …",
+        "Najbolj mi pomaga …",
+        "Bolje kot lani …",
+        "Besede ponavljam redno …",
+        "Najtežje mi je …"
+      ],
+      "model": "Slovensko razumem že kar dobro, govorim pa še vedno počasi. Najbolj mi pomaga, da se vsak dan pogovarjam s sosedi. Besede ponavljam redno, vsak večer pol ure. Pišem bolje kot lani, ker si vse nove besede zapisujem. Najtežje mi je pravilno uporabljati dvojino. Ko poslušam radio, razumem vedno več. Vem, da vaja dela mojstra, zato se ne predam."
+    },
+    {
+      "id": "b1-10-s2",
+      "task": "Kde se vidíš za pět let? Mluv o práci, vzdělání, bydlení a jazycích. Použij budoucí čas i podmiňovací způsob. (7–9 vět)",
+      "useful": [
+        "Čez pet let bom …",
+        "Rada bi …",
+        "Ko bom …, bom …",
+        "Če bo šlo vse po načrtu, …",
+        "Moj cilj je …"
+      ],
+      "model": "Čez pet let bom, upam, še vedno živela na Gorenjskem. Moj cilj je, da bom govorila slovensko tekoče in brez velikega naglasa. Rada bi opravila izpit na višji ravni in se vpisala na študij prevajanja. Ko bom končala študij, bi rada delala kot prevajalka za češki in slovenski jezik. Če bo šlo vse po načrtu, bova s partnerjem kupila majhno hišo z vrtom. Vsak dan bom brala slovenske knjige. Nikoli ni prepozno, da začneš nekaj novega."
+    },
+    {
+      "id": "b1-10-s3",
+      "task": "Popiš svůj pokoj nebo učebnu, kde se učíš. Kde co stojí a kam co dáváš? Použij předložky pred, za, nad, pod, med se 4. i 7. pádem. (6–8 vět)",
+      "useful": [
+        "Nad mizo visi …",
+        "Pod oknom stoji …",
+        "Med … in … je …",
+        "Za vrati …",
+        "Knjige pospravim pod …"
+      ],
+      "model": "V moji sobi stoji pisalna miza pod oknom. Nad mizo visi zemljevid Slovenije, na katerega sem zapisala nove besede. Med omaro in posteljo je majhna polica s slovarji. Za vrati imam obešalnik za plašče. Ko končam z učenjem, knjige pospravim pod posteljo v škatlo. Pred posteljo leži mehka preproga, na kateri rada berem."
+    }
+  ]
+}

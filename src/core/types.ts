@@ -86,6 +86,8 @@ export interface PackMeta {
   targetName: Record<string, string>;
   ttsTarget: string; // BCP-47 for TTS, e.g. sl-SI
   ttsSource: string;
+  /** short sentence in the target language for the voice test */
+  sample: string;
   available: boolean;
 }
 

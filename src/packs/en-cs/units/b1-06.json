@@ -1,0 +1,1181 @@
+{
+  "id": "b1-06",
+  "level": "B1",
+  "order": 6,
+  "title": {
+    "t": "Životní prostředí",
+    "s": "Environment"
+  },
+  "intro": "Rubbish and recycling, energy, drought and floods. You learn svůj (one's own), a word English doesn't have, and the relative pronoun který, plus the formal jenž you will meet in newspapers and official notices.",
+  "items": [
+    {
+      "id": "b1-06-001",
+      "kind": "word",
+      "t": "životní prostředí",
+      "s": "environment",
+      "pos": "noun",
+      "g": "n",
+      "forms": "životní prostředí, životního prostředí",
+      "n": "Literally \"living surroundings\". In everyday speech people often just say příroda.",
+      "ex": {
+        "t": "Chceme chránit životní prostředí.",
+        "s": "We want to protect the environment."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-003",
+      "kind": "phrase",
+      "t": "změna klimatu",
+      "s": "climate change",
+      "pos": "phrase",
+      "n": "klima, klimatu (n) = climate.",
+      "ex": {
+        "t": "Změna klimatu se týká nás všech.",
+        "s": "Climate change concerns all of us."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-004",
+      "kind": "word",
+      "t": "znečištění",
+      "s": "pollution",
+      "pos": "noun",
+      "g": "n",
+      "forms": "znečištění, znečištění",
+      "n": "From znečistit = to pollute. Znečištění ovzduší = air pollution.",
+      "ex": {
+        "t": "Znečištění ovzduší je v zimě horší.",
+        "s": "Air pollution is worse in winter."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-005",
+      "kind": "word",
+      "t": "ovzduší",
+      "s": "air (outdoors), atmosphere",
+      "pos": "noun",
+      "g": "n",
+      "forms": "ovzduší, ovzduší",
+      "n": "Used when talking about air quality; the air you breathe in a room is vzduch.",
+      "ex": {
+        "t": "Ovzduší ve městě je dnes čisté.",
+        "s": "The air in the town is clean today."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-006",
+      "kind": "word",
+      "t": "odpad",
+      "s": "waste, rubbish",
+      "pos": "noun",
+      "g": "m",
+      "forms": "odpad, odpadu",
+      "n": "Odpadky (pl) = bits of rubbish; odpad is the general and official word.",
+      "ex": {
+        "t": "Kolik odpadu vyprodukuje jedna rodina?",
+        "s": "How much waste does one family produce?"
+      },
+      "tags": [
+        "rubbish"
+      ]
+    },
+    {
+      "id": "b1-06-007",
+      "kind": "word",
+      "t": "třídit",
+      "s": "to sort (rubbish), to separate",
+      "pos": "verb",
+      "forms": "třídit, třídím",
+      "n": "Imperfective; perfective vytřídit. Třídit odpad = to sort rubbish for recycling.",
+      "ex": {
+        "t": "Doma třídíme papír, plast a sklo.",
+        "s": "At home we sort paper, plastic and glass."
+      },
+      "tags": [
+        "rubbish"
+      ]
+    },
+    {
+      "id": "b1-06-008",
+      "kind": "word",
+      "t": "popelnice",
+      "s": "dustbin, wheelie bin",
+      "pos": "noun",
+      "g": "f",
+      "forms": "popelnice, popelnice",
+      "n": "The bin for mixed rubbish (směsný odpad) outside the house.",
+      "ex": {
+        "t": "Popelnice se vyvážejí každé úterý.",
+        "s": "The bins are emptied every Tuesday."
+      },
+      "tags": [
+        "rubbish"
+      ]
+    },
+    {
+      "id": "b1-06-009",
+      "kind": "word",
+      "t": "kontejner",
+      "s": "(recycling) bin, container",
+      "pos": "noun",
+      "g": "m",
+      "forms": "kontejner, kontejneru",
+      "n": "Usual colours: žlutý = plastic, modrý = paper, zelený = coloured glass, bílý = clear glass.",
+      "ex": {
+        "t": "Láhve patří do zeleného kontejneru.",
+        "s": "Bottles go in the green bin."
+      },
+      "tags": [
+        "rubbish"
+      ]
+    },
+    {
+      "id": "b1-06-010",
+      "kind": "word",
+      "t": "plast",
+      "s": "plastic",
+      "pos": "noun",
+      "g": "m",
+      "forms": "plast, plastu",
+      "n": "Adjective: plastový, plastová, plastové.",
+      "ex": {
+        "t": "Plasty dáváme do žlutého kontejneru.",
+        "s": "We put plastics in the yellow bin."
+      },
+      "tags": [
+        "rubbish"
+      ]
+    },
+    {
+      "id": "b1-06-011",
+      "kind": "word",
+      "t": "sklo",
+      "s": "glass (material)",
+      "pos": "noun",
+      "g": "n",
+      "forms": "sklo, skla",
+      "n": "A drinking glass is sklenice.",
+      "ex": {
+        "t": "Sklo dáváme zvlášť.",
+        "s": "We put glass separately."
+      },
+      "tags": [
+        "rubbish"
+      ]
+    },
+    {
+      "id": "b1-06-012",
+      "kind": "word",
+      "t": "obal",
+      "s": "packaging, wrapper",
+      "pos": "noun",
+      "g": "m",
+      "forms": "obal, obalu",
+      "n": "Bez obalu = unpackaged; a shop selling loose goods is a bezobalový obchod.",
+      "ex": {
+        "t": "Kupuji zeleninu bez obalu.",
+        "s": "I buy vegetables without packaging."
+      },
+      "tags": [
+        "rubbish"
+      ]
+    },
+    {
+      "id": "b1-06-013",
+      "kind": "word",
+      "t": "vyhodit",
+      "s": "to throw away",
+      "pos": "verb",
+      "forms": "vyhodit, vyhodím",
+      "n": "Perfective; imperfective vyhazovat, vyhazuji.",
+      "ex": {
+        "t": "Starou lednici jsme nevyhodili, opravili jsme ji.",
+        "s": "We didn't throw the old fridge away, we repaired it."
+      },
+      "tags": [
+        "rubbish"
+      ]
+    },
+    {
+      "id": "b1-06-014",
+      "kind": "word",
+      "t": "recyklovat",
+      "s": "to recycle",
+      "pos": "verb",
+      "forms": "recyklovat, recykluji",
+      "n": "Imperfective; perfective zrecyklovat. Spoken 1sg: recykluju.",
+      "ex": {
+        "t": "Papír se recykluje na nový papír.",
+        "s": "Paper is recycled into new paper."
+      },
+      "tags": [
+        "rubbish"
+      ]
+    },
+    {
+      "id": "b1-06-015",
+      "kind": "word",
+      "t": "šetřit",
+      "s": "to save, to use sparingly",
+      "pos": "verb",
+      "forms": "šetřit, šetřím",
+      "n": "Imperfective; perfective ušetřit. Šetřit vodou / energií (instrumental) = to save water / energy.",
+      "ex": {
+        "t": "Snažíme se šetřit vodou.",
+        "s": "We try to save water."
+      },
+      "tags": [
+        "energy"
+      ]
+    },
+    {
+      "id": "b1-06-016",
+      "kind": "word",
+      "t": "spotřeba",
+      "s": "consumption",
+      "pos": "noun",
+      "g": "f",
+      "forms": "spotřeba, spotřeby",
+      "n": "Spotřebitel = consumer.",
+      "ex": {
+        "t": "Spotřeba elektřiny v zimě roste.",
+        "s": "Electricity consumption goes up in winter."
+      },
+      "tags": [
+        "energy"
+      ]
+    },
+    {
+      "id": "b1-06-017",
+      "kind": "word",
+      "t": "elektřina",
+      "s": "electricity",
+      "pos": "noun",
+      "g": "f",
+      "forms": "elektřina, elektřiny",
+      "ex": {
+        "t": "Platíme hodně za elektřinu.",
+        "s": "We pay a lot for electricity."
+      },
+      "tags": [
+        "energy"
+      ]
+    },
+    {
+      "id": "b1-06-018",
+      "kind": "word",
+      "t": "obnovitelný",
+      "s": "renewable",
+      "pos": "adj",
+      "forms": "obnovitelný, obnovitelná, obnovitelné",
+      "n": "Obnovitelné zdroje = renewable sources.",
+      "ex": {
+        "t": "Chceme víc energie z obnovitelných zdrojů.",
+        "s": "We want more energy from renewable sources."
+      },
+      "tags": [
+        "energy"
+      ]
+    },
+    {
+      "id": "b1-06-020",
+      "kind": "word",
+      "t": "solární panel",
+      "s": "solar panel",
+      "pos": "noun",
+      "g": "m",
+      "forms": "solární panel, solárního panelu",
+      "n": "Also fotovoltaika = photovoltaics, solar power.",
+      "ex": {
+        "t": "Sousedé mají na střeše solární panely.",
+        "s": "The neighbours have solar panels on the roof."
+      },
+      "tags": [
+        "energy"
+      ]
+    },
+    {
+      "id": "b1-06-021",
+      "kind": "word",
+      "t": "sucho",
+      "s": "drought",
+      "pos": "noun",
+      "g": "n",
+      "forms": "sucho, sucha",
+      "n": "Also an adverb: je sucho = it is dry.",
+      "ex": {
+        "t": "Loni v létě bylo velké sucho.",
+        "s": "Last summer there was a big drought."
+      },
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "b1-06-022",
+      "kind": "word",
+      "t": "povodeň",
+      "s": "flood",
+      "pos": "noun",
+      "g": "f",
+      "forms": "povodeň, povodně",
+      "n": "Often plural: povodně. Also záplavy.",
+      "ex": {
+        "t": "Po povodni museli opravit most.",
+        "s": "After the flood they had to repair the bridge."
+      },
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "b1-06-023",
+      "kind": "word",
+      "t": "kůrovec",
+      "s": "bark beetle",
+      "pos": "noun",
+      "g": "m",
+      "forms": "kůrovec, kůrovce",
+      "n": "A beetle that has killed large areas of spruce forest in Czechia in dry years.",
+      "ex": {
+        "t": "Kůrovec napadl smrky za vesnicí.",
+        "s": "Bark beetle attacked the spruces outside the village."
+      },
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "b1-06-024",
+      "kind": "word",
+      "t": "chránit",
+      "s": "to protect",
+      "pos": "verb",
+      "forms": "chránit, chráním",
+      "n": "Imperfective; perfective ochránit. Chránit někoho před něčím = to protect someone from something.",
+      "ex": {
+        "t": "Les chrání půdu před suchem.",
+        "s": "The forest protects the soil from drought."
+      },
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "b1-06-025",
+      "kind": "phrase",
+      "t": "ochrana přírody",
+      "s": "nature conservation",
+      "pos": "phrase",
+      "n": "ochrana, ochrany (f) = protection.",
+      "ex": {
+        "t": "Pracuje v ochraně přírody.",
+        "s": "She works in nature conservation."
+      },
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "b1-06-026",
+      "kind": "phrase",
+      "t": "chráněná krajinná oblast",
+      "s": "protected landscape area",
+      "pos": "phrase",
+      "n": "Abbreviated CHKO; you will see it on signs in the countryside.",
+      "ex": {
+        "t": "Bydlíme na kraji chráněné krajinné oblasti.",
+        "s": "We live on the edge of a protected landscape area."
+      },
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "b1-06-027",
+      "kind": "word",
+      "t": "krajina",
+      "s": "landscape, countryside",
+      "pos": "noun",
+      "g": "f",
+      "forms": "krajina, krajiny",
+      "ex": {
+        "t": "Krajina na Vysočině je klidná.",
+        "s": "The landscape in the Vysočina region is peaceful."
+      },
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "b1-06-028",
+      "kind": "word",
+      "t": "ohrožený",
+      "s": "endangered, threatened",
+      "pos": "adj",
+      "forms": "ohrožený, ohrožená, ohrožené",
+      "n": "Ohrožený druh = endangered species.",
+      "ex": {
+        "t": "Rys je u nás ohrožený druh.",
+        "s": "The lynx is an endangered species in this country."
+      },
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "b1-06-029",
+      "kind": "word",
+      "t": "druh",
+      "s": "species; kind, sort",
+      "pos": "noun",
+      "g": "m",
+      "forms": "druh, druhu",
+      "ex": {
+        "t": "V rybníku žije mnoho druhů žab.",
+        "s": "Many species of frog live in the pond."
+      },
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "b1-06-030",
+      "kind": "word",
+      "t": "škodlivý",
+      "s": "harmful",
+      "pos": "adj",
+      "forms": "škodlivý, škodlivá, škodlivé",
+      "n": "Škodlivý pro zdraví = harmful to health.",
+      "ex": {
+        "t": "Tyhle čisticí prostředky jsou škodlivé pro vodu.",
+        "s": "These cleaning products are harmful to water."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-031",
+      "kind": "word",
+      "t": "jednorázový",
+      "s": "disposable, single-use",
+      "pos": "adj",
+      "forms": "jednorázový, jednorázová, jednorázové",
+      "ex": {
+        "t": "Na festivalu nebyly jednorázové kelímky.",
+        "s": "There were no disposable cups at the festival."
+      },
+      "tags": [
+        "rubbish"
+      ]
+    },
+    {
+      "id": "b1-06-032",
+      "kind": "word",
+      "t": "ekologický",
+      "s": "environmentally friendly; ecological",
+      "pos": "adj",
+      "forms": "ekologický, ekologická, ekologické",
+      "n": "In everyday Czech ekologický usually means \"green, eco-friendly\".",
+      "ex": {
+        "t": "Kolo je nejekologičtější doprava.",
+        "s": "The bike is the greenest way to travel."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-033",
+      "kind": "phrase",
+      "t": "šetrný k přírodě",
+      "s": "kind to nature, eco-friendly",
+      "pos": "phrase",
+      "n": "šetrný, šetrná, šetrné + k (dative). Also šetrný k životnímu prostředí.",
+      "ex": {
+        "t": "Hledáme prací prášek šetrný k přírodě.",
+        "s": "We're looking for a washing powder that's kind to nature."
+      },
+      "tags": [
+        "environment"
+      ]
+    },
+    {
+      "id": "b1-06-034",
+      "kind": "word",
+      "t": "hromadná doprava",
+      "s": "public transport",
+      "pos": "noun",
+      "g": "f",
+      "forms": "hromadná doprava, hromadné dopravy",
+      "n": "MHD (městská hromadná doprava) = city public transport.",
+      "ex": {
+        "t": "Do práce jezdím hromadnou dopravou.",
+        "s": "I go to work by public transport."
+      },
+      "tags": [
+        "energy"
+      ]
+    },
+    {
+      "id": "b1-06-035",
+      "kind": "word",
+      "t": "zalévat",
+      "s": "to water (plants)",
+      "pos": "verb",
+      "forms": "zalévat, zalévám",
+      "n": "Imperfective; perfective zalít, zaliji (spoken zaleju).",
+      "ex": {
+        "t": "Zahradu zaléváme dešťovou vodou.",
+        "s": "We water the garden with rainwater."
+      },
+      "tags": [
+        "nature"
+      ]
+    },
+    {
+      "id": "b1-06-036",
+      "kind": "phrase",
+      "t": "Kam s tím?",
+      "s": "Where does this go? What do I do with this?",
+      "pos": "phrase",
+      "n": "A very common short question, e.g. when sorting rubbish.",
+      "tags": [
+        "rubbish"
+      ]
+    },
+    {
+      "id": "b1-06-037",
+      "kind": "phrase",
+      "t": "Zhasni za sebou.",
+      "s": "Turn the light off when you leave.",
+      "pos": "phrase",
+      "n": "za sebou = behind you(rself). zhasnout = to switch off a light.",
+      "tags": [
+        "energy"
+      ]
+    },
+    {
+      "id": "b1-06-038",
+      "kind": "phrase",
+      "t": "Nenechávej téct vodu.",
+      "s": "Don't leave the water running.",
+      "pos": "phrase",
+      "n": "téct, teče = to flow, to run (water).",
+      "tags": [
+        "energy"
+      ]
+    },
+    {
+      "id": "b1-06-039",
+      "kind": "phrase",
+      "t": "Beru si vlastní tašku.",
+      "s": "I bring my own bag.",
+      "pos": "phrase",
+      "n": "vlastní = own; often together with svůj: svou vlastní tašku.",
+      "tags": [
+        "rubbish"
+      ]
+    },
+    {
+      "id": "b1-06-040",
+      "kind": "phrase",
+      "t": "Záleží mi na tom.",
+      "s": "It matters to me. I care about it.",
+      "pos": "phrase",
+      "n": "záležet na + locative. Nezáleží mi na tom = I don't mind / I don't care.",
+      "tags": [
+        "environment"
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "id": "b1-06-g1",
+      "title": "svůj – one's own",
+      "body": [
+        {
+          "p": "English has my, your, his, her … Czech has one more word, **svůj** (\"one's own\"). It always refers back to the **subject** of the clause, whoever that is: Petr hledá **svůj** klíč = Petr is looking for his (own) key."
+        },
+        {
+          "p": "With **he / she / they** the difference matters. Petr hledá **jeho** klíč = Petr is looking for **his** key, but the key belongs to another man. So svůj removes the ambiguity English \"his\" has."
+        },
+        {
+          "table": [
+            [
+              "",
+              "m",
+              "f",
+              "n",
+              "pl"
+            ],
+            [
+              "acc",
+              "svůj; anim. svého",
+              "svou (svoji)",
+              "své (svoje)",
+              "své (svoje)"
+            ],
+            [
+              "gen",
+              "svého",
+              "své",
+              "svého",
+              "svých"
+            ],
+            [
+              "dat",
+              "svému",
+              "své",
+              "svému",
+              "svým"
+            ],
+            [
+              "loc",
+              "svém",
+              "své",
+              "svém",
+              "svých"
+            ],
+            [
+              "ins",
+              "svým",
+              "svou (svojí)",
+              "svým",
+              "svými"
+            ]
+          ]
+        },
+        {
+          "p": "With **I / you / we** both are possible (Beru si svou tašku / Beru si mou tašku), but svůj is more natural. Svůj **cannot** be part of the subject itself: **Jeho** sestra bydlí v Brně (not svá sestra)."
+        },
+        {
+          "ex": [
+            [
+              "Jana zalévá svou zahradu.",
+              "Jana waters her (own) garden."
+            ],
+            [
+              "Jana zalévá její zahradu.",
+              "Jana waters her garden (another woman's, e.g. her neighbour's)."
+            ],
+            [
+              "Vezměte si své věci.",
+              "Take your things."
+            ]
+          ]
+        },
+        {
+          "tip": "The longer forms svoje, svoji, svojí are common in speech and correct. For emphasis add vlastní: jezdí svým vlastním autem."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-06-g1-d1",
+          "kind": "choice",
+          "prompt": "Pavel jede na výlet se ___ sestrou.",
+          "cs": "Pavel is going on a trip with his sister.",
+          "options": [
+            "svou",
+            "jeho",
+            "jejím"
+          ],
+          "answer": 0,
+          "explain": "The sister is Pavel's own (Pavel is the subject) → svou."
+        },
+        {
+          "id": "b1-06-g1-d2",
+          "kind": "choice",
+          "prompt": "Jana a ___ manžel bydlí v Olomouci.",
+          "cs": "Jana and her husband live in Olomouc.",
+          "options": [
+            "svůj",
+            "její"
+          ],
+          "answer": 1,
+          "explain": "Part of the subject → not svůj, but její."
+        },
+        {
+          "id": "b1-06-g1-d3",
+          "kind": "fill",
+          "prompt": "Odpad třídím ve ___ bytě.",
+          "cs": "I sort rubbish in my flat.",
+          "answers": [
+            "svém"
+          ],
+          "explain": "ve + locative: ve svém bytě."
+        },
+        {
+          "id": "b1-06-g1-d4",
+          "kind": "choice",
+          "prompt": "Eva mluví s Petrem o ___ práci.",
+          "cs": "Eva is talking to Petr about his work (Petr's).",
+          "options": [
+            "své",
+            "jeho"
+          ],
+          "answer": 1,
+          "explain": "The work belongs to Petr, not to the subject Eva → jeho."
+        },
+        {
+          "id": "b1-06-g1-d5",
+          "kind": "fill",
+          "prompt": "Vezměte si ___ odpadky s sebou.",
+          "cs": "Take your rubbish with you.",
+          "answers": [
+            "své",
+            "svoje"
+          ],
+          "explain": "Plural accusative: své / svoje."
+        },
+        {
+          "id": "b1-06-g1-d6",
+          "kind": "order",
+          "words": [
+            "Každý",
+            "si",
+            "nese",
+            "svou",
+            "tašku"
+          ],
+          "answer": "Každý si nese svou tašku",
+          "cs": "Everyone carries their own bag.",
+          "explain": "svou refers back to the subject každý."
+        },
+        {
+          "id": "b1-06-g1-d7",
+          "kind": "choice",
+          "prompt": "Martin zavolal ___ mámě.",
+          "cs": "Martin called his mum.",
+          "options": [
+            "svou",
+            "své",
+            "svým"
+          ],
+          "answer": 1,
+          "explain": "zavolat komu → dative; feminine dative: své."
+        }
+      ]
+    },
+    {
+      "id": "b1-06-g2",
+      "title": "který and the formal jenž",
+      "body": [
+        {
+          "p": "**který** (which, who, that) starts a relative clause. It takes its **gender and number** from the noun it refers to and its **case** from its role in its own clause. It declines like the adjective nový. Czech always puts a comma before it."
+        },
+        {
+          "ex": [
+            [
+              "Řeka, která teče městem, je čistá.",
+              "The river that flows through the town is clean."
+            ],
+            [
+              "To je soused, kterému pomáháme.",
+              "That's the neighbour we help."
+            ],
+            [
+              "Les, ve kterém jsme byli, je chráněný.",
+              "The forest we were in is protected."
+            ]
+          ]
+        },
+        {
+          "p": "Unlike English, the relative pronoun can **never be left out**: the bag I bought = taška, **kterou** jsem koupil. A preposition goes in front of it: the house I live in = dům, **ve kterém** bydlím."
+        },
+        {
+          "p": "**jenž** means the same as který but is formal. You meet it in newspapers, official notices and books; you don't need to use it yourself. Learn to recognise it:"
+        },
+        {
+          "table": [
+            [
+              "",
+              "který (normal)",
+              "jenž (formal)"
+            ],
+            [
+              "m nom",
+              "který",
+              "jenž"
+            ],
+            [
+              "f, n nom",
+              "která, které",
+              "jež"
+            ],
+            [
+              "pl nom",
+              "kteří, které",
+              "již, jež"
+            ],
+            [
+              "m, n gen",
+              "kterého",
+              "jehož"
+            ],
+            [
+              "m, n dat",
+              "kterému",
+              "jemuž"
+            ],
+            [
+              "m, n loc",
+              "(v) kterém",
+              "(v) němž"
+            ],
+            [
+              "m, n ins",
+              "kterým",
+              "jímž"
+            ],
+            [
+              "f gen, dat, ins",
+              "které, které, kterou",
+              "jíž"
+            ],
+            [
+              "f loc",
+              "(v) které",
+              "(v) níž"
+            ]
+          ]
+        },
+        {
+          "p": "After a preposition, forms of jenž start with **n-**: o němž, v níž, s nímž. And **což** (which) refers to a whole sentence: Třídíme odpad, **což** je dobře."
+        },
+        {
+          "tip": "In speech you will often hear **co** instead of který: ten kluk, co tam stojí. It's very common but colloquial; write který."
+        }
+      ],
+      "drills": [
+        {
+          "id": "b1-06-g2-d1",
+          "kind": "choice",
+          "prompt": "Řeka, ___ teče přes město, je čistší než dřív.",
+          "cs": "The river that flows through the town is cleaner than before.",
+          "options": [
+            "který",
+            "která",
+            "které"
+          ],
+          "answer": 1,
+          "explain": "řeka is feminine and the subject of its clause → která."
+        },
+        {
+          "id": "b1-06-g2-d2",
+          "kind": "choice",
+          "prompt": "To je les, ve ___ jsme sbírali houby.",
+          "cs": "That's the forest where we picked mushrooms.",
+          "options": [
+            "který",
+            "kterém",
+            "kterou"
+          ],
+          "answer": 1,
+          "explain": "v + locative: ve kterém."
+        },
+        {
+          "id": "b1-06-g2-d3",
+          "kind": "fill",
+          "prompt": "Taška, ___ jsem si koupila, je z látky.",
+          "cs": "The bag I bought is made of cloth.",
+          "answers": [
+            "kterou"
+          ],
+          "explain": "taška is feminine and the object of koupila → accusative kterou. It can't be left out."
+        },
+        {
+          "id": "b1-06-g2-d4",
+          "kind": "choice",
+          "prompt": "Lidé, ___ bydlí u řeky, se bojí povodní.",
+          "cs": "People who live by the river are afraid of floods.",
+          "options": [
+            "kteří",
+            "které",
+            "kterým"
+          ],
+          "answer": 0,
+          "explain": "Masculine animate plural, nominative → kteří."
+        },
+        {
+          "id": "b1-06-g2-d5",
+          "kind": "choice",
+          "prompt": "Pravidlo, ___ platí od ledna, se týká všech domácností.",
+          "cs": "The rule, which applies from January, concerns all households.",
+          "options": [
+            "jenž",
+            "jež",
+            "jemuž"
+          ],
+          "answer": 1,
+          "explain": "Formal: pravidlo is neuter → jež (= které)."
+        },
+        {
+          "id": "b1-06-g2-d6",
+          "kind": "choice",
+          "prompt": "Obec, v ___ žije tisíc lidí, má nový sběrný dvůr.",
+          "cs": "The village, where a thousand people live, has a new recycling centre.",
+          "options": [
+            "němž",
+            "níž",
+            "nichž"
+          ],
+          "answer": 1,
+          "explain": "obec is feminine; formal form after v: níž (= ve které)."
+        },
+        {
+          "id": "b1-06-g2-d7",
+          "kind": "fill",
+          "prompt": "Soused, ___ jsme půjčili žebřík, nám ho ještě nevrátil.",
+          "cs": "The neighbour we lent the ladder to hasn't given it back yet.",
+          "answers": [
+            "kterému"
+          ],
+          "explain": "půjčit komu → dative: kterému."
+        },
+        {
+          "id": "b1-06-g2-d8",
+          "kind": "order",
+          "words": [
+            "Kontejner",
+            "který",
+            "stojí",
+            "před",
+            "domem",
+            "je",
+            "plný"
+          ],
+          "answer": "Kontejner, který stojí před domem, je plný",
+          "cs": "The bin that stands in front of the house is full.",
+          "explain": "který refers to kontejner (m), the subject of its clause."
+        }
+      ]
+    }
+  ],
+  "reading": [
+    {
+      "id": "b1-06-r1",
+      "title": "Oznámení obecního úřadu",
+      "text": "Vážení spoluobčané,\nod 1. dubna bude v naší obci otevřen nový sběrný dvůr, který najdete za hasičskou zbrojnicí. Můžete sem odvézt velký odpad, jenž se nevejde do popelnice: starý nábytek, elektrospotřebiče, pneumatiky nebo stavební suť z menších oprav. Otevřeno bude ve středu odpoledne a v sobotu dopoledne. Pro obyvatele obce je odvoz zdarma, stačí ukázat občanský průkaz.\nZároveň bychom vás chtěli poprosit, abyste odpad pečlivě třídili. Do žlutých kontejnerů patří plasty a v naší obci i nápojové kartony, do modrých papír, do zelených barevné sklo a do bílých čiré sklo. Láhve od oleje a plechovky od barev do kontejnerů nepatří; odvezte je prosím na sběrný dvůr. Plastové láhve před vyhozením sešlápněte, ušetříte tím místo. Bioodpad z kuchyně a ze zahrady patří do hnědých popelnic, které obec rozdala loni na podzim.\nMinulý rok jsme za svoz směsného odpadu zaplatili víc než dřív, a proto chceme, aby každá domácnost vyhazovala méně. Kdo třídí, pomáhá nejen přírodě, ale i rozpočtu obce, a tedy i svým sousedům.\nPokud nevíte, kam s nějakou věcí, zavolejte na obecní úřad nebo se podívejte na webové stránky obce. Děkujeme, že vám na čistém okolí záleží.\nObecní úřad Lhota",
+      "glossary": [
+        {
+          "t": "sběrný dvůr",
+          "s": "recycling centre, household waste site"
+        },
+        {
+          "t": "hasičská zbrojnice",
+          "s": "(volunteer) fire station"
+        },
+        {
+          "t": "nevejde se",
+          "s": "doesn't fit"
+        },
+        {
+          "t": "elektrospotřebič",
+          "s": "electrical appliance"
+        },
+        {
+          "t": "stavební suť",
+          "s": "building rubble"
+        },
+        {
+          "t": "čirý",
+          "s": "clear (glass)"
+        },
+        {
+          "t": "plechovka",
+          "s": "tin, can"
+        },
+        {
+          "t": "sešlápnout",
+          "s": "to squash (with your foot)"
+        },
+        {
+          "t": "svoz",
+          "s": "collection (of rubbish)"
+        },
+        {
+          "t": "rozpočet",
+          "s": "budget"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Kde je nový sběrný dvůr?",
+          "options": [
+            "Za hasičskou zbrojnicí",
+            "Vedle obecního úřadu",
+            "U řeky"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Co patří do modrého kontejneru?",
+          "options": [
+            "Plasty",
+            "Papír",
+            "Čiré sklo"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Proč mají lidé sešlápnout plastové láhve?",
+          "options": [
+            "Aby ušetřili místo",
+            "Aby je mohli vrátit do obchodu",
+            "Protože se jinak nesmí vyhodit"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Proč chce obec, aby lidé vyhazovali méně?",
+          "options": [
+            "Svoz odpadu byl loni dražší",
+            "Sběrný dvůr se zavírá",
+            "Chybějí popelnice"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "Dear fellow residents,\nfrom 1 April a new recycling centre will be open in our village; you will find it behind the fire station. You can bring large waste here that does not fit into the bin: old furniture, electrical appliances, tyres or rubble from smaller building repairs. It will be open on Wednesday afternoons and Saturday mornings. For village residents it is free; you just need to show your identity card.\nAt the same time we would like to ask you to sort your waste carefully. Plastics, and in our village also drink cartons, go into the yellow bins; paper into the blue ones; coloured glass into the green ones and clear glass into the white ones. Oil bottles and paint tins do not belong in the bins; please take them to the recycling centre. Squash plastic bottles before you throw them away; it saves space. Kitchen and garden waste goes into the brown bins that the village handed out last autumn.\nLast year we paid more than before for the collection of mixed waste, and so we want every household to throw away less. Whoever sorts their rubbish helps not only nature but also the village budget, and therefore their neighbours too.\nIf you don't know where something goes, call the village office or look at the village website. Thank you for caring about a clean neighbourhood.\nLhota Village Office"
+    },
+    {
+      "id": "b1-06-r2",
+      "title": "Voda ze střechy",
+      "text": "Klára: Ahoj Ondro, ty jsi celý od hlíny. Co děláš?\nOndřej: Kopu díru pro nádrž na dešťovou vodu. Loni v létě bylo takové sucho, že jsme zahradu zalévali vodou z vodovodu, a ta je drahá.\nKlára: To je dobrý nápad. Kolik litrů se do ní vejde?\nOndřej: Dva tisíce. Voda, která stéká ze střechy, poteče rovnou do nádrže. Pak s ní budu zalévat zeleninu i stromy.\nKlára: A nebude ta voda smrdět?\nOndřej: Nebude, nádrž bude pod zemí, ve tmě a v chladu. Soused, od kterého mám ten nápad, ji má už pět let a je spokojený.\nKlára: My jsme si letos koupili jen velký sud. Táta ho dal pod okap a říkal, že to stačí. Ale v srpnu byl pořád prázdný.\nOndřej: Tak vidíš. A víš, co mi řekl soused? Že bych neměl sekat trávník tak nízko. Vyšší tráva prý tolik nevysychá.\nKlára: To dělá i moje babička. Svou louku za domem seká jen dvakrát za rok a je tam plno motýlů a včel.\nOndřej: Asi to zkusím taky. Stejně nemám čas sekat každý týden.\nKlára: A potřebuješ s tou dírou pomoct? Mám dneska volné odpoledne.\nOndřej: To by bylo skvělé. Lopatu ti půjčím, mám dvě.",
+      "glossary": [
+        {
+          "t": "celý od hlíny",
+          "s": "covered in mud"
+        },
+        {
+          "t": "kopat",
+          "s": "to dig"
+        },
+        {
+          "t": "nádrž",
+          "s": "tank"
+        },
+        {
+          "t": "vodovod",
+          "s": "mains water, water supply"
+        },
+        {
+          "t": "stékat",
+          "s": "to run down, to drain"
+        },
+        {
+          "t": "sud",
+          "s": "barrel"
+        },
+        {
+          "t": "okap",
+          "s": "gutter, drainpipe"
+        },
+        {
+          "t": "sekat trávník",
+          "s": "to mow the lawn"
+        },
+        {
+          "t": "vysychat",
+          "s": "to dry out"
+        },
+        {
+          "t": "smrdět",
+          "s": "to smell, to stink"
+        },
+        {
+          "t": "lopata",
+          "s": "spade, shovel"
+        }
+      ],
+      "questions": [
+        {
+          "q": "Co dělá Ondřej?",
+          "options": [
+            "Kope díru pro nádrž",
+            "Seká trávník",
+            "Opravuje střechu"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Kolik litrů se vejde do nádrže?",
+          "options": [
+            "Dvě stě",
+            "Dva tisíce",
+            "Dvacet tisíc"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Jaký problém měla Klářina rodina se sudem?",
+          "options": [
+            "V srpnu byl prázdný",
+            "Někdo ho ukradl",
+            "Stál na špatném místě"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Co dělá Klářina babička?",
+          "options": [
+            "Seká louku jen dvakrát za rok",
+            "Zalévá louku každý den",
+            "Chová včely"
+          ],
+          "answer": 0
+        }
+      ],
+      "translation": "Klára: Hi Ondra, you're covered in mud. What are you doing?\nOndřej: I'm digging a hole for a rainwater tank. Last summer there was such a drought that we watered the garden with mains water, and that's expensive.\nKlára: That's a good idea. How many litres does it hold?\nOndřej: Two thousand. The water that runs off the roof will flow straight into the tank. Then I'll water the vegetables and the trees with it.\nKlára: Won't the water start to smell?\nOndřej: No, the tank will be underground, in the dark and the cool. The neighbour I got the idea from has had one for five years and he's happy with it.\nKlára: This year we only bought a big barrel. Dad put it under the drainpipe and said it was enough. But in August it was always empty.\nOndřej: There you go. And do you know what my neighbour told me? That I shouldn't mow the lawn so short. Apparently longer grass doesn't dry out so much.\nKlára: My grandma does that too. She mows her meadow behind the house only twice a year and it's full of butterflies and bees.\nOndřej: I think I'll try it too. I don't have time to mow every week anyway.\nKlára: And do you need help with that hole? I've got the afternoon off today.\nOndřej: That would be great. I'll lend you a spade, I've got two."
+    }
+  ],
+  "speaking": [
+    {
+      "id": "b1-06-s1",
+      "task": "Describe how you deal with rubbish at home: what you sort, where the bins are, and what you find difficult. (5–6 sentences)",
+      "useful": [
+        "Doma třídíme …",
+        "Kontejnery jsou …",
+        "Do žlutého kontejneru dáváme …",
+        "Nevím vždycky, kam s …"
+      ],
+      "model": "Doma třídíme papír, plasty a sklo. Kontejnery jsou na rohu ulice, asi sto metrů od domu. Do žlutého kontejneru dáváme plasty, do modrého papír. Bioodpad dáváme do hnědé popelnice. Nevím vždycky, kam s bateriemi a starými žárovkami. Ty nosím na sběrný dvůr."
+    },
+    {
+      "id": "b1-06-s2",
+      "task": "What do you do to save water and energy? Use svůj at least twice. (5–6 sentences)",
+      "useful": [
+        "Šetřím vodou / energií, protože …",
+        "Zhasínám za sebou.",
+        "Jezdím do práce …",
+        "Na své zahradě …"
+      ],
+      "model": "Snažím se šetřit vodou i energií. Ráno se sprchuji jen pár minut a za sebou vždycky zhasínám. Do práce jezdím na svém kole nebo hromadnou dopravou. Na své zahradě zalévám dešťovou vodou ze sudu. Děti si berou do školy svou vlastní láhev na pití. Je to maličkost, ale záleží mi na tom."
+    },
+    {
+      "id": "b1-06-s3",
+      "task": "Describe a place in nature you like. Use at least two relative clauses with který. (5–6 sentences)",
+      "useful": [
+        "Mám rád/ráda místo, které …",
+        "Je tam les, ve kterém …",
+        "Vede tam cesta, která …",
+        "Chodím tam s …"
+      ],
+      "model": "Mám ráda jedno místo, které je kousek za naším městem. Je tam rybník, ve kterém žijí žáby a ryby. Kolem vede cesta, která jde lesem až na kopec. Z kopce je vidět celá krajina. Chodím tam se svým psem skoro každou neděli. Je tam ticho a čistý vzduch."
+    }
+  ]
+}
