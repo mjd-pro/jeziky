@@ -1,7 +1,8 @@
 # Jeziky – move onto @lutrik/sdk 2.12 (2026-12-23)
 
 OpenSpec change: `sdk-migration` (new capability `app-centre`). Branch `claude/objective-cartwright-c58ea9`.
-**Not archived, not merged, nothing released** – waiting for Matic's sign-off.
+Archived on Matic's go-ahead (`openspec/changes/archive/2026-12-23-sdk-migration`, new main spec `app-centre`).
+**Not merged, nothing released.**
 
 ## Done
 
@@ -36,21 +37,23 @@ OpenSpec change: `sdk-migration` (new capability `app-centre`). Branch `claude/o
   `\\.\pipe\lutrik-jeziky-<user>`); over the pipe: ping → `{ ok, id: jeziky, version: 0.2.0, pid }`, open-course →
   ok, `other/x` → `not-installed`, before-update → `{ ok: true }`, the app saved and quit, `stoppedAt` written.
 - `npm run dev`: start screen loads without console errors (375 px, dark).
-- Workflows: YAML parses; **not run on GitHub yet** (secrets missing, see below).
+- **GitHub Actions on the PR branch** (secrets set by Matic):
+  - "Release (App Centre)" by hand, version 0.2.0, publishing off: green. OpenSpec check `OK (12 specs)`, installers
+    collected as `Jeziky-0.2.0-Setup.exe`, `-portable.exe`, `-linux-x86_64.rpm`, `-linux-x86_64.AppImage`
+    (kept 1 day). The first try failed on a bug (`$prefix0.2.0`), fixed with `${prefix}`.
+  - "Build Jeziky": Android, Windows, Linux green; macOS queued as always and cancelled.
 
-## Not done / needs Matic
+## Done with Matic afterwards
 
-1. **SDK 2.12 is not on lutrikappcentre `main`** (only the local, unpushed branch `sdk-2.12-openspec`). Until it is
-   pushed: CI can't find `lutrik-openspec`. Push + merge it, or push the branch and set the repo variable
-   `LUTRIK_SDK_REF=sdk-2.12-openspec` in jeziky.
-2. **Secrets in the jeziky repo:** `LUTRIK_RELEASES_TOKEN` (also needed by "Build Jeziky" from now on – without it
-   every build fails at the SDK checkout) and `LUTRIK_SIGNING_KEY` (only for publishing).
-   `gh secret set LUTRIK_RELEASES_TOKEN --repo mjd-pro/jeziky` and
-   `gh secret set LUTRIK_SIGNING_KEY --repo mjd-pro/jeziky < C:\Users\matic\.lutrik\signing\lutrik-signing-key.pem`.
-   The token must include the jeziky repo's needs: read on lutrikappcentre, write on lutrik-releases.
-3. Then a test run: Actions → "Release (App Centre)" → Run workflow, version 0.2.0, publish off; and "Build Jeziky".
-4. **Registry entry** in `LutrikAppCentre/registry/apps.json` is stale (productName "Jezik", executableName "jezik",
-   0.1.0, no `contributes.recents`): the App Centre needs the recents kind there to show "Recent courses". Separate PR
-   in lutrikappcentre.
-5. Public clones of jeziky can no longer `npm install` without access to lutrikappcentre (README says so).
-6. Archive `sdk-migration` after sign-off: `npx openspec archive sdk-migration --yes`.
+- SDK 2.12 merged into lutrikappcentre main (mjd-pro/lutrikappcentre#1); the repo variable `LUTRIK_SDK_REF` was removed,
+  so CI uses `main`.
+- Registry entry fixed: name Jeziky, executable `jeziky`, 0.2.0, `open-course` action and "Recent courses"
+  (mjd-pro/lutrikappcentre#2, **open**).
+- Secrets `LUTRIK_RELEASES_TOKEN` (new fine-grained token `jeziky-releases`) and `LUTRIK_SIGNING_KEY` in the jeziky repo.
+
+## Still open
+
+1. Merge jeziky#6 and lutrikappcentre#2.
+2. The first real App Centre release: bump the version, then push `vX.Y.Z` (GitHub draft + APK) and an annotated
+   `jeziky-vX.Y.Z` (App Centre) on the same commit.
+3. Public clones of jeziky can no longer `npm install` without access to lutrikappcentre (README says so).

@@ -27,11 +27,11 @@
 
 - [x] 4.1 `build.yml`: every job checks out the app to `work/Jezik/Source` and lutrikappcentre to `work/LutrikAppCentre` (token) before `npm ci`; artifacts still kept 1 day
 - [x] 4.2 `release.yml` (`jeziky-v*`): meta → build win + linux (version check, OpenSpec check, collect) → publish (SHA256SUMS + signature, release in lutrik-releases, catalogue), scripts from lutrikappcentre, icon `public/icon-256.png`
-- [ ] 4.3 Test run by `workflow_dispatch` with publishing off (no release), after Matic set the secrets
+- [x] 4.3 Test run by `workflow_dispatch` with publishing off (no release), after Matic set the secrets: Release (App Centre) and Build Jeziky green (macOS queued, cancelled)
 
 ## 5. Docs and checks
 
 - [x] 5.1 README (SDK link, private SDK needed to build), CLAUDE.md (commands, the two release paths)
 - [x] 5.2 Report `docs/reports/jeziky-sdk-migration-2026-12-23.md`
 - [x] 5.3 `npm run typecheck`, `npm test`, `npx openspec validate --all --strict`, `npm run check:openspec`
-- [ ] 5.4 PR; archive the change only after Matic's sign-off
+- [x] 5.4 PR mjd-pro/jeziky#6; archived on Matic's go-ahead (2026-12-23)
