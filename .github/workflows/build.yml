@@ -38,7 +38,8 @@ jobs:
           cd android && chmod +x gradlew && ./gradlew --console=plain -q assembleRelease
           VERSION=$(node -p "require('../package.json').version")
           mkdir -p ../release && cp app/build/outputs/apk/release/app-release.apk "../release/Jeziky-$VERSION.apk"
-          "$ANDROID_HOME"/build-tools/*/apksigner verify --print-certs "../release/Jeziky-$VERSION.apk" | grep -i "SHA-256"
+          BT=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+          "$BT/apksigner" verify --print-certs "../release/Jeziky-$VERSION.apk" | grep -i "SHA-256"
           rm -f "$RUNNER_TEMP/jeziky.jks"
       - uses: actions/upload-artifact@v4
         with: { name: Jeziky-android, path: 'release/*.apk' }
