@@ -15,10 +15,12 @@ import { ToolsScreen } from './Tools';
 import { Stats } from './Stats';
 import { ReportFooter } from './common';
 import { setReportContext } from '../core/report';
+import { schemeOf } from '../core/schemes';
 
-function applyTheme(theme: 'auto' | 'light' | 'dark' | undefined) {
+function applyTheme(theme: 'auto' | 'light' | 'dark' | undefined, scheme: unknown) {
   const dark = theme === 'dark' || (theme !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches);
   document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+  document.documentElement.dataset.scheme = schemeOf(scheme);
 }
 
 export function App({ store, syncer }: { store: Store; syncer: Syncer }) {
@@ -33,9 +35,9 @@ export function App({ store, syncer }: { store: Store; syncer: Syncer }) {
   const course = courses.find((c) => c.id === store.meta.lastCourse) ?? courses[0];
 
   useEffect(() => {
-    applyTheme(store.meta.theme);
+    applyTheme(store.meta.theme, store.meta.scheme);
     const mq = window.matchMedia('(prefers-color-scheme: dark)');
-    const fn = () => applyTheme(store.meta.theme);
+    const fn = () => applyTheme(store.meta.theme, store.meta.scheme);
     mq.addEventListener('change', fn);
     return () => mq.removeEventListener('change', fn);
   }, [store, version]);

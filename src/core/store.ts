@@ -33,6 +33,8 @@ export interface Meta {
   lseq: number;
   remotes: Remote[];
   theme?: 'auto' | 'light' | 'dark';
+  /** colour scheme, per device (src/core/schemes.ts) */
+  scheme?: string;
   lastPerson?: string;
   lastCourse?: string;
   /** chosen Look-up tool per language (device setting) */

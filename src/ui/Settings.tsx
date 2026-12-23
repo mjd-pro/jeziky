@@ -4,6 +4,7 @@ import { TopBar } from './common';
 import { canExportFile, downloadText, speak, voiceNames } from '../platform';
 import { getPack } from '../packs';
 import { LANG_NAMES } from '../i18n';
+import { SCHEMES, SCHEME_SWATCH, schemeOf } from '../core/schemes';
 import type { UiLang } from '../core/types';
 
 export function Settings() {
@@ -22,6 +23,7 @@ export function Settings() {
   }, [tts]);
 
   const theme = store.meta.theme ?? 'auto';
+  const scheme = schemeOf(store.meta.scheme);
   const flags = view?.flags ?? [];
 
   return (
@@ -36,6 +38,18 @@ export function Settings() {
               {t(m === 'auto' ? 'themeAuto' : m === 'light' ? 'themeLight' : 'themeDark')}
             </button>
           ))}
+        </div>
+        <div className="field" style={{ marginTop: 14 }}>
+          <span>{t('colours')}</span>
+          {/* per device, like the theme */}
+          <div className="seg schemes">
+            {SCHEMES.map((s) => (
+              <button key={s} className={scheme === s ? 'on' : ''} aria-pressed={scheme === s} onClick={() => void store.saveMeta({ scheme: s })}>
+                <i className="swatch" style={{ background: `linear-gradient(135deg, ${SCHEME_SWATCH[s][0]}, ${SCHEME_SWATCH[s][1]})` }} />
+                {t(`scheme_${s}`)}
+              </button>
+            ))}
+          </div>
         </div>
         {person && (
           <div className="field" style={{ marginTop: 14 }}>
