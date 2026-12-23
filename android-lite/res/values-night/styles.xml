@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dark system theme (B-003). The WebView reports prefers-color-scheme from this theme's isLightTheme,
+     so "Systémový" in the app follows the phone only if the activity theme itself is day/night. -->
+<resources>
+    <style name="AppTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:statusBarColor">@color/bg</item>
+        <item name="android:navigationBarColor">@color/bg</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:colorAccent">#5aa9e6</item>
+    </style>
+    <color name="bg">#121418</color>
+</resources>

@@ -3,7 +3,10 @@
   "productName": "Jeziky",
   "version": "0.2.0",
   "description": "Daily language practice — Czech → Slovenian first, more pairs later. Wi-Fi sync between Android and desktop.",
-  "author": { "name": "Lutrik (MJD)", "email": "matic@mjd.si" },
+  "author": {
+    "name": "Lutrik (MJD)",
+    "email": "matic@mjd.si"
+  },
   "license": "UNLICENSED",
   "private": true,
   "type": "module",
@@ -101,5 +104,8 @@
       "packageName": "jeziky"
     },
     "asar": true
+  },
+  "dependencies": {
+    "@capacitor-community/speech-recognition": "^8.0.0"
   }
 }

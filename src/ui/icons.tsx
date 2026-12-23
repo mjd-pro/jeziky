@@ -12,6 +12,11 @@ export const IconSpeaker = () => (
     <path d="M15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14" />
   </P>
 );
+export const IconHome = () => (
+  <P>
+    <path d="M3 11 12 3l9 8M5 9.5V20h5v-6h4v6h5V9.5" />
+  </P>
+);
 export const IconBook = () => (
   <P>
     <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z" />

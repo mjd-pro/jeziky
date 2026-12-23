@@ -14,6 +14,8 @@ import { Settings } from './Settings';
 import { ToolsScreen } from './Tools';
 import { Stats } from './Stats';
 import { ReportFooter } from './common';
+import { BottomBar } from './BottomBar';
+import { mainTabOf } from './nav';
 import { setReportContext } from '../core/report';
 import { schemeOf } from '../core/schemes';
 
@@ -132,12 +134,15 @@ export function App({ store, syncer }: { store: Store; syncer: Syncer }) {
       <Stats />
     );
 
+  const tab = mainTabOf(screen, !!person && !!course);
+
   return (
     <Ctx.Provider value={ctx}>
-      <div className="app">
+      <div className={tab ? 'app has-bar' : 'app'}>
         {view}
         <ReportFooter />
       </div>
+      {tab && <BottomBar current={tab} />}
       {toastMsg && <div className="toast">{toastMsg}</div>}
     </Ctx.Provider>
   );

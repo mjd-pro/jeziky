@@ -111,8 +111,9 @@ interface EvBase {
 }
 export type ReviewEv = EvBase & { k: 'rev'; item: string; r: Rating; m: ReviewMode };
 export type DrillEv = EvBase & { k: 'drill'; drill: string; ok: boolean };
-export type ActKind = 'grammar' | 'reading' | 'speaking' | 'resource' | 'session';
-export type ActEv = EvBase & { k: 'act'; a: ActKind; ref: string; score?: number };
+export type ActKind = 'grammar' | 'reading' | 'speaking' | 'listening' | 'resource' | 'session';
+/** `text`: a speaking task's written answer (0.2+; older devices ignore it). */
+export type ActEv = EvBase & { k: 'act'; a: ActKind; ref: string; score?: number; text?: string };
 export type FlagEv = EvBase & { k: 'flag'; item: string; text: string };
 export type Ev = ReviewEv | DrillEv | ActEv | FlagEv;
 

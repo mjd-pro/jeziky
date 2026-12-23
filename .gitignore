@@ -18,3 +18,4 @@ signing/
 
 # local code-index cache
 .token-savior-cache.json
+.playwright-mcp/
