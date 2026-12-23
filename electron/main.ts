@@ -3,6 +3,8 @@ import os from 'node:os';
 import path from 'node:path';
 import { startHubServer, type HubServer } from './hubServer';
 import { migrateUserData } from './migrate';
+import { createAppCentre, type OpenCourse, type SessionDone } from './appCentre';
+import { manifest } from '../src/plugin/manifest';
 import type { SyncRequest } from '../src/sync/protocol';
 
 let win: BrowserWindow | null = null;
@@ -16,12 +18,34 @@ try {
   console.error('Could not copy data from the old Jezik folder', e);
 }
 
-if (!app.requestSingleInstanceLock()) app.quit();
-app.on('second-instance', () => {
+function showWindow() {
   if (win) {
     if (win.isMinimized()) win.restore();
     win.focus();
   }
+}
+
+// Lutrik App Centre: heartbeat, control pipe, recent courses, open-course action (openspec/specs/app-centre).
+// A course to open waits here until the renderer takes it (it may not have loaded yet on a first launch).
+let pendingCourse: OpenCourse | null = null;
+const appCentre = createAppCentre({
+  manifest,
+  packaged: app.isPackaged,
+  execPath: process.execPath,
+  appPath: app.getAppPath(),
+  openCourse: (c) => {
+    pendingCourse = c;
+    showWindow();
+    win?.webContents.send('jeziky:openCourse');
+  },
+  save: () => hub?.flush(),
+  quit: () => app.quit(),
+});
+
+if (!app.requestSingleInstanceLock()) app.quit();
+app.on('second-instance', (_e, argv) => {
+  showWindow();
+  appCentre.handleArgv(argv.slice(1));
 });
 
 function prettyHostName() {
@@ -96,9 +120,17 @@ app.whenReady().then(async () => {
     }
     return hub?.core.data.name;
   });
+  ipcMain.handle('jeziky:sessionDone', (_e, s: SessionDone) => appCentre.sessionDone(s));
+  ipcMain.handle('jeziky:takeOpenCourse', () => {
+    const c = pendingCourse;
+    pendingCourse = null;
+    return c;
+  });
   ipcMain.handle('app:info', () => ({ version: app.getVersion(), platform: process.platform, arch: process.arch, host: prettyHostName() }));
 
+  appCentre.handleArgv(process.argv.slice(1)); // the renderer takes the course once it has loaded
   await createWindow();
+  await appCentre.start();
   app.on('activate', () => {
     if (BrowserWindow.getAllWindows().length === 0) void createWindow();
   });
@@ -107,4 +139,7 @@ app.whenReady().then(async () => {
 app.on('window-all-closed', () => {
   if (process.platform !== 'darwin') app.quit();
 });
-app.on('before-quit', () => hub?.flush());
+app.on('before-quit', () => {
+  hub?.flush();
+  appCentre.stop();
+});

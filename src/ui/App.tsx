@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { App as CapApp } from '@capacitor/app';
-import { platform } from '../platform';
+import { desktop, platform } from '../platform';
 import type { Store } from '../core/store';
 import type { Syncer } from '../sync/client';
 import { Ctx, useStoreVersion, type AppCtx, type Screen } from './ctx';
@@ -18,6 +18,7 @@ import { BottomBar } from './BottomBar';
 import { mainTabOf } from './nav';
 import { setReportContext } from '../core/report';
 import { schemeOf } from '../core/schemes';
+import { courseToOpen } from '../core/recent';
 
 function applyTheme(theme: 'auto' | 'light' | 'dark' | undefined, scheme: unknown) {
   const dark = theme === 'dark' || (theme !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches);
@@ -50,6 +51,18 @@ export function App({ store, syncer }: { store: Store; syncer: Syncer }) {
     setBooted(true);
     if (person && course) setScreen({ name: 'home' });
   }, [booted, person, course]);
+
+  // Lutrik App Centre (desktop): a recent course was opened → that person's course; unknown ids are ignored
+  useEffect(() => {
+    if (!desktop?.onOpenCourse) return;
+    return desktop.onOpenCourse((req) => {
+      const c = courseToOpen(req, store.persons(), (id) => store.courses(id));
+      if (!c) return;
+      void store.saveMeta({ lastPerson: c.personId, lastCourse: c.courseId });
+      setScreen({ name: 'home' });
+      window.scrollTo(0, 0);
+    });
+  }, [store]);
 
   useEffect(() => {
     document.documentElement.lang = person?.ui ?? 'cs';

@@ -12,12 +12,15 @@ import { ResourceCard } from './ResourceCard';
 import { daysLabel, type TKey } from '../i18n';
 import { dayKey } from '../core/util';
 import { setReportContext } from '../core/report';
+import { recentCourseReport } from '../core/recent';
+import { desktop } from '../platform';
+import { PACK_METAS } from '../packs';
 
 type Step = 'cards' | 'grammar' | 'listening' | 'reading' | 'speaking' | 'tip';
 const STEP_LABEL: Record<Step, TKey> = { cards: 'stepCards', grammar: 'stepGrammar', listening: 'stepListening', reading: 'stepReading', speaking: 'stepSpeaking', tip: 'stepTip' };
 
 export function Session({ extra }: { extra?: boolean }) {
-  const { nav, store, course, syncer } = useApp();
+  const { nav, store, course, syncer, person } = useApp();
   const view = useCourseView();
   const { t, lang } = useT();
   const planRef = useRef<SessionPlan | null>(null);
@@ -63,6 +66,9 @@ export function Session({ extra }: { extra?: boolean }) {
     const already = view?.acts.some((a) => a.a === 'session' && dayKey(a.ts) === today);
     if (!already) await store.record({ k: 'act', course: course.id, a: 'session', ref: today });
     if (store.meta.remotes.length) void syncer.syncAll();
+    // desktop: "Recent courses" in the Lutrik App Centre (nothing on Android or the web)
+    const recent = person && recentCourseReport(person, course, PACK_METAS);
+    if (recent) void desktop?.sessionDone?.(recent).catch(() => undefined);
   }
   const next = () => setStepIdx((i) => i + 1);
 

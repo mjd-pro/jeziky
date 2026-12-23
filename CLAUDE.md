@@ -9,7 +9,10 @@ Checked 2026-12-23:
 - `npm install`
 - `npm run typecheck`
 - `npm test` (vitest)
-- `npm run check:openspec` (until the SDK migration: `openspec validate --all --strict`; after it: `lutrik-openspec`)
+- `npm run check:openspec` (`lutrik-openspec` from `@lutrik/sdk` 2.12; `dist:*` run it first)
+- `@lutrik/sdk` is `file:../../LutrikAppCentre/packages/sdk`. In a git worktree (`.claude/worktrees/<name>`) that path
+  doesn't resolve: make a junction `Jezik\Source\.claude\LutrikAppCentre` → `LUTRIK\Software\LutrikAppCentre`
+  before `npm install` (not committed), and keep the layout path in `package.json` / `package-lock.json`.
 - `npm run dev` (Vite on http://localhost:5173; `.claude/launch.json` starts it as "jeziky-dev")
 - `npm run desktop` (builds, then opens Electron; on first start it copies `%APPDATA%\Jezik` into `%APPDATA%\Jeziky`)
 - `npm run icons` (all icons from `build/otter-master.png`); `python scripts/make-logo.py` (logo PNGs from `..\Logo.pdf`,
@@ -40,4 +43,9 @@ Keep output small: pipe through `tail`, grep for `error`/`FAILED`.
   Android can't update installed apps; keep a backup off this PC.
 - macOS jobs have not got a runner on this account so far (`macos-latest` and `macos-15` both stay queued); the macOS
   job adds DMGs to the draft by itself if it ever runs.
-- `release.yml` (tags `jeziky-v*`) is the later App Centre path; don't use it before the SDK migration.
+- App Centre path: annotated tag `jeziky-v<version>` (message = "What's new", `• ` lines) → `release.yml` builds Windows +
+  Linux, signs `SHA256SUMS` with the Lutrik key and publishes to `mjd-pro/lutrik-releases` + catalogue. It can't
+  `uses:` lutrikappcentre's `release-app.yml` (private repo, Jeziky is public), so its jobs are copied; keep them in step.
+  Needs the secrets `LUTRIK_RELEASES_TOKEN` and `LUTRIK_SIGNING_KEY` in the jeziky repo. Test: run it by hand with
+  publish off. Both workflows check out lutrikappcentre at the repo variable `LUTRIK_SDK_REF` (default `main`).
+- Same version for both paths: push `vX.Y.Z` (GitHub draft + APK) and `jeziky-vX.Y.Z` (App Centre) on the same commit.
