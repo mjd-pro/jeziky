@@ -1,11 +1,19 @@
-# Builds Jeziky for Android (APK), Windows (installer + portable), macOS (Intel + Apple Silicon DMG) and
+# Builds Jeziky for Android (signed APK), Windows (installer + portable), macOS (Intel + Apple Silicon DMG) and
 # Linux (Fedora .rpm + AppImage).
-# Push to GitHub (private repo is fine) → Actions → "Build Jeziky" → Run workflow → download the artifacts.
+# - Actions → "Build Jeziky" → Run workflow: builds everything and keeps the files as run artifacts.
+# - Push a tag v* (e.g. v0.2.0): also writes SHA256SUMS and creates a DRAFT GitHub release with the Slovenian note
+#   from docs/release-notes/<tag>.sl.md. Matic checks the draft and publishes it. macOS adds its DMGs to the draft when its
+#   (sometimes slow) runner is done.
+# Build files are kept for one day only (storage); the release keeps its own copies.
+# The APK is signed with Jeziky's own key from the secrets JEZIKY_KEYSTORE_B64 and JEZIKY_KS_PASS (never committed).
 name: Build Jeziky
 on:
   workflow_dispatch:
   push:
     tags: ['v*']
+
+permissions:
+  contents: write
 
 jobs:
   android:
@@ -20,9 +28,22 @@ jobs:
         env: { ELECTRON_SKIP_BINARY_DOWNLOAD: '1' }
       - run: npm test
       - run: npm run android:sync
-      - run: cd android && chmod +x gradlew && ./gradlew assembleDebug
+      - name: Signed release APK
+        env:
+          KS_B64: ${{ secrets.JEZIKY_KEYSTORE_B64 }}
+          JEZIKY_KS_PASS: ${{ secrets.JEZIKY_KS_PASS }}
+        run: |
+          test -n "$KS_B64" || { echo "::error::secret JEZIKY_KEYSTORE_B64 missing"; exit 1; }
+          echo "$KS_B64" | base64 -d > "$RUNNER_TEMP/jeziky.jks"
+          export JEZIKY_KEYSTORE="$RUNNER_TEMP/jeziky.jks"
+          cd android && chmod +x gradlew && ./gradlew --console=plain -q assembleRelease
+          VERSION=$(node -p "require('../package.json').version")
+          mkdir -p ../release && cp app/build/outputs/apk/release/app-release.apk "../release/Jeziky-$VERSION.apk"
+          BT=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+          "$BT/apksigner" verify --print-certs "../release/Jeziky-$VERSION.apk" | grep -i "SHA-256"
+          rm -f "$RUNNER_TEMP/jeziky.jks"
       - uses: actions/upload-artifact@v4
-        with: { name: Jeziky-android, path: android/app/build/outputs/apk/debug/app-debug.apk }
+        with: { name: Jeziky-android, path: 'release/*.apk', retention-days: 1 }
 
   windows:
     runs-on: windows-latest
@@ -34,19 +55,7 @@ jobs:
       - run: npm run dist:win
         env: { CSC_IDENTITY_AUTO_DISCOVERY: 'false' }
       - uses: actions/upload-artifact@v4
-        with: { name: Jeziky-windows, path: 'release/*.exe' }
-
-  macos:
-    runs-on: macos-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
-        with: { node-version: 22, cache: npm }
-      - run: npm ci
-      - run: npm run dist:mac
-        env: { CSC_IDENTITY_AUTO_DISCOVERY: 'false' }
-      - uses: actions/upload-artifact@v4
-        with: { name: Jeziky-macos, path: 'release/*.dmg' }
+        with: { name: Jeziky-windows, path: 'release/*.exe', retention-days: 1 }
 
   linux:
     runs-on: ubuntu-latest
@@ -60,6 +69,46 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: Jeziky-linux
+          retention-days: 1
           path: |
             release/*.rpm
             release/*.AppImage
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: [android, windows, linux]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { path: out, merge-multiple: true }
+      - name: Checksums and draft release
+        env: { GH_TOKEN: '${{ github.token }}', TAG: '${{ github.ref_name }}' }
+        run: |
+          cd out && sha256sum * > SHA256SUMS && cat SHA256SUMS && cd ..
+          NOTE="docs/release-notes/$TAG.sl.md"
+          test -f "$NOTE" || { echo "::error::$NOTE missing"; exit 1; }
+          gh release create "$TAG" out/* --draft --title "Jeziky ${TAG#v}" --notes-file "$NOTE"
+
+  macos:
+    # Explicit label: macos-latest sat in the queue for hours on this repo.
+    runs-on: macos-15
+    needs: [release]
+    if: ${{ !cancelled() && (needs.release.result == 'success' || needs.release.result == 'skipped') }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npm run dist:mac
+        env: { CSC_IDENTITY_AUTO_DISCOVERY: 'false' }
+      - uses: actions/upload-artifact@v4
+        with: { name: Jeziky-macos, path: 'release/*.dmg', retention-days: 1 }
+      - name: Add the DMGs to the draft release
+        if: startsWith(github.ref, 'refs/tags/v')
+        env: { GH_TOKEN: '${{ github.token }}', TAG: '${{ github.ref_name }}' }
+        run: |
+          cd release
+          gh release download "$TAG" -p SHA256SUMS
+          shasum -a 256 *.dmg >> SHA256SUMS && cat SHA256SUMS
+          gh release upload "$TAG" *.dmg SHA256SUMS --clobber
