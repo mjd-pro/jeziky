@@ -2,8 +2,8 @@
 # Linux (Fedora .rpm + AppImage).
 # - Actions → "Build Jeziky" → Run workflow: builds everything and keeps the files as run artifacts.
 # - Push a tag v* (e.g. v0.2.0): also writes SHA256SUMS and creates a DRAFT GitHub release with the Slovenian note
-#   from docs/release-notes/<tag>.sl.md. Matic checks the draft and publishes it. macOS adds its DMGs to the draft when its
-#   (sometimes slow) runner is done.
+#   from docs/release-notes/<tag>.sl.md. Matic checks the draft and publishes it. macOS (paused: only with the repo variable
+#   JEZIKY_MACOS=true) adds its DMGs to the draft when its (sometimes slow) runner is done.
 # Build files are kept for one day only (storage); the release keeps its own copies.
 # The APK is signed with Jeziky's own key from the secrets JEZIKY_KEYSTORE_B64 and JEZIKY_KS_PASS (never committed).
 # Since the SDK migration (openspec/specs/app-centre) npm ci needs the private @lutrik/sdk: every build job puts the app
@@ -115,9 +115,10 @@ jobs:
 
   macos:
     # Explicit label: macos-latest sat in the queue for hours on this repo.
+    # Paused until Matic needs it: runs only when the repo variable JEZIKY_MACOS is 'true'.
     runs-on: macos-15
     needs: [release]
-    if: ${{ !cancelled() && (needs.release.result == 'success' || needs.release.result == 'skipped') }}
+    if: ${{ vars.JEZIKY_MACOS == 'true' && !cancelled() && (needs.release.result == 'success' || needs.release.result == 'skipped') }}
     defaults: { run: { working-directory: work/Jezik/Source } }
     steps:
       - uses: actions/checkout@v4
