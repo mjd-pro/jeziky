@@ -1,7 +1,7 @@
 import { createEmptyCard, fsrs, State, type Card, type Grade } from 'ts-fsrs';
 import type {
   ActEv, ActKind, Course, Drill, Ev, Grammar, Level, Pack, PackItem, Rating, Reading, Resource, ResourceType,
-  ReviewMode, Speaking, Unit,
+  Speaking, Unit,
 } from './types';
 import { LEVELS } from './types';
 import { addDays, dayKey, endOfDay, hash, seededShuffle, weekday } from './util';
@@ -350,16 +350,6 @@ export function pickResource(v: CourseView, now: number, skip = 0): Resource | u
 // ---------------------------------------------------------------------------
 // Card presentation mode
 // ---------------------------------------------------------------------------
-export function chooseMode(st: ItemState | undefined, itemId: string, ttsAvailable: boolean): ReviewMode {
-  if (!st) return 'intro';
-  const c = st.card;
-  if (c.state !== State.Review || c.stability < 3) return 'recog';
-  const h = hash(itemId + ':' + st.reviews) % 3;
-  if (h === 0) return 'produce';
-  if (h === 1) return c.stability < 15 ? 'recog' : 'produce';
-  return ttsAvailable ? 'listen' : 'produce';
-}
-
 /** After a rating: should the card come back in this session? (learning steps of minutes) */
 export function comesBackToday(card: Card, now: number): boolean {
   return card.due.getTime() - now < 30 * 60_000;

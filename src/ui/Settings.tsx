@@ -5,6 +5,7 @@ import { canExportFile, downloadText, platform, speak, voiceNames } from '../pla
 import { getPack } from '../packs';
 import { LANG_NAMES } from '../i18n';
 import { SCHEMES, SCHEME_SWATCH, schemeOf } from '../core/schemes';
+import { answerSound } from './sounds';
 import { APP_VERSION } from '../core/report';
 import type { UiLang } from '../core/types';
 
@@ -108,6 +109,18 @@ export function Settings() {
         <button className="btn small" onClick={() => void speak(pack?.meta.sample ?? '', tts)}>
           🔊 {t('test')}
         </button>
+        <label className="check" style={{ marginTop: 14 }}>
+          <input
+            type="checkbox"
+            checked={store.meta.sounds !== false}
+            onChange={(e) => {
+              void store.saveMeta({ sounds: e.target.checked });
+              answerSound(true, e.target.checked);
+            }}
+          />{' '}
+          {t('answerSounds')}
+        </label>
+        <p className="muted small">{t('answerSoundsSub')}</p>
         {platform === 'android' && (
           <>
             <label className="check" style={{ marginTop: 14 }}>

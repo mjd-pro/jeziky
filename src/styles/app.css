@@ -274,6 +274,18 @@ textarea { min-height: 90px; resize: vertical; }
 .verdict.close { background: var(--amber-soft); color: var(--amber); }
 .verdict.bad { background: var(--red-soft); color: var(--red); }
 .verdict .ans { display: block; color: var(--text); font-size: 22px; font-family: var(--serif); font-weight: 600; }
+.options { display: grid; grid-template-columns: 1fr; gap: 8px; width: 100%; margin-top: 6px; }
+.options .option { justify-content: flex-start; text-align: left; min-height: 52px; padding: 10px 14px; gap: 12px; font-size: 16.5px; font-weight: 500; border-radius: 14px; white-space: normal; }
+.options .option.serif { font-family: var(--serif); font-size: 19px; }
+.options .option kbd { flex: none; width: 24px; height: 24px; border-radius: 7px; display: grid; place-items: center; font: 600 12px/1 var(--sans, inherit); background: var(--panel-2); color: var(--muted); }
+.options .option:disabled { opacity: 1; cursor: default; }
+.options .option.right { background: var(--green-soft); border-color: var(--green); color: var(--green); }
+.options .option.right kbd { background: var(--green); color: #fff; }
+.options .option.wrongpick { background: var(--red-soft); border-color: var(--red); color: var(--red); }
+@media (min-width: 560px) { .options.six, .options:not(.six) { grid-template-columns: 1fr 1fr; } }
+.masked { display: flex; justify-content: center; flex-wrap: wrap; gap: 3px; font-size: 32px; font-weight: 650; letter-spacing: .02em; margin: 4px 0 2px; }
+.masked span { white-space: pre; min-width: .55em; text-align: center; }
+.masked i { display: inline-block; width: .62em; border-bottom: 3px solid var(--muted); margin: 0 1px .12em; }
 .speaker { color: var(--accent); }
 .cardfoot { display: flex; justify-content: space-between; align-items: center; color: var(--muted); font-size: 13px; margin-top: 8px; }
 .linkbtn { background: none; border: none; color: var(--muted); cursor: pointer; text-decoration: underline; font-size: 13px; padding: 4px; }
