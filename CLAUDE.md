@@ -41,8 +41,9 @@ Keep output small: pipe through `tail`, grep for `error`/`FAILED`.
 - The APK is signed with Jeziky's release key (alias `jeziky`, valid until 2054), kept outside the repo in
   `..\Signing\` and in the GitHub secrets `JEZIKY_KEYSTORE_B64` / `JEZIKY_KS_PASS`. Losing it means Obtainium and
   Android can't update installed apps; keep a backup off this PC.
-- macOS jobs have not got a runner on this account so far (`macos-latest` and `macos-15` both stay queued); the macOS
-  job adds DMGs to the draft by itself if it ever runs.
+- macOS builds are paused (Matic, 2026-12-24): the job runs only when the repo variable `JEZIKY_MACOS` is `true`.
+  It never got a runner on this account (`macos-latest` and `macos-15` stayed queued); when it runs it adds DMGs to
+  the draft by itself. Leave it off until Matic asks.
 - App Centre path: annotated tag `jeziky-v<version>` (message = "What's new", `• ` lines) → `release.yml` builds Windows +
   Linux, signs `SHA256SUMS` with the Lutrik key and publishes to `mjd-pro/lutrik-releases` + catalogue. It can't
   `uses:` lutrikappcentre's `release-app.yml` (private repo, Jeziky is public), so its jobs are copied; keep them in step.
