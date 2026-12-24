@@ -35,6 +35,8 @@ export interface Meta {
   theme?: 'auto' | 'light' | 'dark';
   /** colour scheme, per device (src/core/schemes.ts) */
   scheme?: string;
+  /** right/wrong answer sounds, per device; missing = on */
+  sounds?: boolean;
   lastPerson?: string;
   lastCourse?: string;
   /** chosen Look-up tool per language (device setting) */

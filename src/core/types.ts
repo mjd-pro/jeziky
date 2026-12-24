@@ -101,7 +101,7 @@ export interface Pack {
 
 // ---------- Synced data ----------
 export type Rating = 1 | 2 | 3 | 4; // Again, Hard, Good, Easy
-export type ReviewMode = 'intro' | 'recog' | 'produce' | 'listen';
+export type ReviewMode = 'intro' | 'recog' | 'choose' | 'fill' | 'produce' | 'listen';
 
 interface EvBase {
   id: string; // globally unique

@@ -2,7 +2,9 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { LookUp } from './Tools';
 import { createEmptyCard, type Card } from 'ts-fsrs';
 import type { PackItem, Rating, ReviewMode } from '../core/types';
-import { applyRating, chooseMode, comesBackToday, type CourseView, type QueueCard } from '../core/engine';
+import { applyRating, comesBackToday, type CourseView, type QueueCard } from '../core/engine';
+import { pickTask, type WordTask } from '../core/wordtask';
+import { answerSound } from './sounds';
 import { checkAnswer, expandAnswers, type Verdict } from '../core/util';
 import { useApp, useT } from './ctx';
 import { Rich, Speak, useTts } from './common';
@@ -17,10 +19,11 @@ const POS: Record<string, Record<string, string>> = {
 };
 const GENDER: Record<string, string> = { m: 'm.', f: 'ž.', n: 's.', pl: 'pl.' };
 
-export function gramLine(it: PackItem, lang: string) {
+/** withForms = false on the question side of a task, where the forms would give the answer away. */
+export function gramLine(it: PackItem, lang: string, withForms = true) {
   const parts = [POS[lang]?.[it.pos] ?? it.pos];
   if (it.g) parts.push(GENDER[it.g] ?? it.g);
-  if (it.forms) parts.push(it.forms);
+  if (it.forms && withForms) parts.push(it.forms);
   return parts.join(' · ');
 }
 
@@ -31,12 +34,13 @@ export function CardRunner({ view, initial, onFinish }: { view: CourseView; init
   const ttsOk = useTts(view.pack.meta.ttsTarget);
   const cur = queue[0];
 
-  // the presentation mode is fixed when a card comes up (not re-chosen after rating)
-  const mode = useMemo<ReviewMode | undefined>(
-    () => (cur ? chooseMode(view.states.get(cur.item.id), cur.item.id, ttsOk) : undefined),
+  // the task is fixed when a card comes up (not re-chosen after rating)
+  const task = useMemo<WordTask | undefined>(
+    () => (cur ? pickTask(view.states.get(cur.item.id), cur.item, view.course.level, view.pack.units, ttsOk) : undefined),
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [cur, ttsOk],
   );
+  const mode: ReviewMode | undefined = task?.mode;
 
   useEffect(() => {
     if (!cur) onFinish(stats);
@@ -67,15 +71,23 @@ export function CardRunner({ view, initial, onFinish }: { view: CourseView; init
     });
   }
 
-  if (!cur || !mode) return <div className="card center muted">{t('noCards')}</div>;
+  if (!cur || !mode || !task) return <div className="card center muted">{t('noCards')}</div>;
   return (
     <div className="card flash" key={cur.item.id + ':' + queue.length + ':' + mode}>
       {mode === 'intro' ? (
         <IntroCard item={cur.item} view={view} onRate={(r) => rate(r, 'intro')} />
-      ) : mode === 'recog' ? (
+      ) : task.mode === 'recog' ? (
         <RecogCard item={cur.item} view={view} onRate={(r) => rate(r, 'recog')} />
+      ) : task.mode === 'choose' ? (
+        <ChooseCard item={cur.item} view={view} task={task} onRate={(r) => rate(r, 'choose')} />
       ) : (
-        <TypeCard item={cur.item} view={view} listen={mode === 'listen'} onRate={(r) => rate(r, mode)} />
+        <TypeCard
+          item={cur.item}
+          view={view}
+          listen={task.mode === 'listen'}
+          masked={task.mode === 'fill' ? task.masked : undefined}
+          onRate={(r) => rate(r, task.mode)}
+        />
       )}
       <div className="cardfoot">
         <span>{t('cardsLeft', { n: queue.length })}</span>
@@ -197,8 +209,79 @@ function RecogCard({ item, view, onRate }: { item: PackItem; view: CourseView; o
   );
 }
 
-function TypeCard({ item, view, listen, onRate }: { item: PackItem; view: CourseView; listen: boolean; onRate: (r: Rating) => void }) {
+function ChooseCard({ item, view, task, onRate }: { item: PackItem; view: CourseView; task: Extract<WordTask, { mode: 'choose' }>; onRate: (r: Rating) => void }) {
   const { t, lang } = useT();
+  const { store } = useApp();
+  const [picked, setPicked] = useState<number | null>(null);
+  const tts = view.pack.meta.ttsTarget;
+  const targetName = view.pack.meta.targetName[lang] ?? view.pack.meta.target;
+  const ok = picked === task.answer;
+  function pick(i: number) {
+    if (picked !== null) return;
+    setPicked(i);
+    answerSound(i === task.answer, store.meta.sounds !== false);
+    void speak(item.t, tts);
+  }
+  const keys: Record<string, () => void> = {};
+  if (picked === null) task.options.forEach((_, i) => (keys[String(i + 1)] = () => pick(i)));
+  else keys.Enter = () => onRate(ok ? 3 : 1);
+  useKeys(keys);
+  return (
+    <>
+      <div className="front">
+        <span className="badge mode">{task.dir === 't2s' ? t('whatMeans') : t('chooseWord', { lang: targetName })}</span>
+        {task.dir === 't2s' ? (
+          <div className="row" style={{ justifyContent: 'center' }}>
+            <span className="word serif">{item.t}</span>
+            <Speak text={item.t} lang={tts} auto />
+          </div>
+        ) : (
+          <>
+            <div className="meaning" style={{ fontSize: 26, fontWeight: 600 }}>
+              {item.s}
+            </div>
+            <div className="gram">{gramLine(item, lang, false)}</div>
+          </>
+        )}
+        <div className={'options' + (task.options.length > 4 ? ' six' : '')} role="group" aria-label={t('chooseAnswer')}>
+          {task.options.map((o, i) => (
+            <button
+              key={i}
+              className={
+                'btn option' +
+                (task.dir === 's2t' ? ' serif' : '') +
+                (picked !== null && i === task.answer ? ' right' : '') +
+                (picked === i && !ok ? ' wrongpick' : '')
+              }
+              disabled={picked !== null}
+              onClick={() => pick(i)}
+            >
+              <kbd>{i + 1}</kbd>
+              <span>{o}</span>
+            </button>
+          ))}
+        </div>
+        {picked !== null && (
+          <>
+            {ok ? <div className="verdict ok">{t('correct')}</div> : <ItemDetails item={item} view={view} showWord={task.dir === 's2t'} />}
+          </>
+        )}
+      </div>
+      {picked !== null && (
+        <div className="row">
+          <span className="spacer" />
+          <button className="btn primary" onClick={() => onRate(ok ? 3 : 1)} autoFocus>
+            {t('next')}
+          </button>
+        </div>
+      )}
+    </>
+  );
+}
+
+function TypeCard({ item, view, listen, masked, onRate }: { item: PackItem; view: CourseView; listen: boolean; masked?: string; onRate: (r: Rating) => void }) {
+  const { t, lang } = useT();
+  const { store } = useApp();
   const [val, setVal] = useState('');
   const [verdict, setVerdict] = useState<Verdict | null>(null);
   const inputRef = useRef<HTMLInputElement>(null);
@@ -214,6 +297,7 @@ function TypeCard({ item, view, listen, onRate }: { item: PackItem; view: Course
   function check(giveUp = false) {
     const v = giveUp ? 'wrong' : checkAnswer(val, accepted).verdict;
     setVerdict(v);
+    answerSound(v !== 'wrong', store.meta.sounds !== false);
     if (v !== 'wrong' || listen) void speak(item.t, tts);
   }
   const rating: Rating = verdict === 'exact' ? 3 : verdict === 'close' ? 2 : 1;
@@ -222,7 +306,7 @@ function TypeCard({ item, view, listen, onRate }: { item: PackItem; view: Course
   return (
     <>
       <div className="front">
-        <span className="badge mode">{listen ? t('listenWrite') : t('writeSl', { lang: targetName })}</span>
+        <span className="badge mode">{listen ? t('listenWrite') : masked ? t('fillWord', { lang: targetName }) : t('writeSl', { lang: targetName })}</span>
         {listen ? (
           <button className="btn" onClick={() => void speak(item.t, tts, 0.8)}>
             🔊 {t('replay')}
@@ -232,7 +316,12 @@ function TypeCard({ item, view, listen, onRate }: { item: PackItem; view: Course
             <div className="meaning" style={{ fontSize: 26, fontWeight: 600 }}>
               {item.s}
             </div>
-            <div className="gram">{gramLine(item, lang)}</div>
+            <div className="gram">{gramLine(item, lang, false)}</div>
+            {masked && !verdict && (
+              <div className="masked serif" aria-label={t('maskedWord', { n: masked.split('_').length - 1 })}>
+                {[...masked].map((c, i) => (c === '_' ? <i key={i} /> : <span key={i}>{c}</span>))}
+              </div>
+            )}
           </>
         )}
         {!verdict ? (

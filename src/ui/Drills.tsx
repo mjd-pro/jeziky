@@ -5,6 +5,7 @@ import { useApp, useT } from './ctx';
 import { Rich, Speak } from './common';
 import { useKeys } from './Cards';
 import { setReportContext } from '../core/report';
+import { answerSound } from './sounds';
 
 export function GrammarBody({ g, tts }: { g: Grammar; tts: string }) {
   return (
@@ -72,6 +73,7 @@ export function DrillRunner({ drills, onFinish }: { drills: Drill[]; onFinish: (
   }, [d]);
 
   async function answered(correct: boolean) {
+    answerSound(correct, store.meta.sounds !== false);
     if (course) await store.record({ k: 'drill', course: course.id, drill: d.id, ok: correct });
     if (correct) setOk((x) => x + 1);
   }

@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { getPack } from '../src/packs';
 import { Store, MemoryBackend } from '../src/core/store';
-import { buildSession, computeView, streak, replay, chooseMode, pickResource, levelProgress } from '../src/core/engine';
+import { buildSession, computeView, streak, replay, pickResource, levelProgress } from '../src/core/engine';
 import type { Course, Ev } from '../src/core/types';
 import { checkAnswer, expandAnswers, dayKey, addDays } from '../src/core/util';
 
@@ -69,7 +69,6 @@ describe('session + scheduling', () => {
     const later = buildSession(v, t0 + 10 * 86400_000);
     expect(later.due).toBe(8);
     expect(later.fresh).toBe(8);
-    expect(chooseMode(undefined, 'x', true)).toBe('intro');
   });
 
   it('known items (Easy) jump ahead', () => {
